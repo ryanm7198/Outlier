@@ -1,0 +1,2077 @@
+{
+ "cat": "music",
+ "prompts": [
+  {
+   "id": "fmbd-band",
+   "tags": [
+    "rock",
+    "pop"
+   ],
+   "text": "Name a famous band",
+   "answers": [
+    "The Beatles",
+    "Queen",
+    [
+     "The Rolling Stones",
+     "the stones"
+    ],
+    "Oasis",
+    "Coldplay",
+    "ABBA",
+    "Take That",
+    [
+     "One Direction",
+     "1D"
+    ],
+    "Spice Girls",
+    "Little Mix",
+    "Arctic Monkeys",
+    "Pink Floyd",
+    "Led Zeppelin",
+    "U2",
+    "Blur",
+    "The Who",
+    "Fleetwood Mac",
+    "Nirvana",
+    "Foo Fighters",
+    [
+     "AC/DC",
+     "ACDC"
+    ],
+    "Westlife",
+    "Boyzone",
+    "Busted",
+    "McFly",
+    "Girls Aloud",
+    "Sugababes",
+    "Steps",
+    [
+     "S Club 7",
+     "S Club",
+     "S Club Seven"
+    ],
+    "Status Quo",
+    "Duran Duran",
+    "Spandau Ballet",
+    "Wham!",
+    "The Police",
+    "Dire Straits",
+    "Genesis",
+    "Iron Maiden",
+    "Black Sabbath",
+    "Def Leppard",
+    [
+     "Guns N' Roses",
+     "Guns and Roses",
+     "GNR"
+    ],
+    "Metallica",
+    "Bon Jovi",
+    [
+     "Red Hot Chili Peppers",
+     "Chili Peppers",
+     "RHCP",
+     "Red Hot Chilli Peppers"
+    ],
+    "Green Day",
+    "Muse",
+    "Radiohead",
+    "Kasabian",
+    "The Killers",
+    "Kings of Leon",
+    "Snow Patrol",
+    "Stereophonics",
+    [
+     "Manic Street Preachers",
+     "Manics"
+    ],
+    "The Stone Roses",
+    "Happy Mondays",
+    "The Smiths",
+    "The Cure",
+    "Joy Division",
+    "New Order",
+    "Depeche Mode",
+    "Pet Shop Boys",
+    "Tears for Fears",
+    "Simple Minds",
+    "UB40",
+    "Madness",
+    "The Specials",
+    "The Jam",
+    "The Clash",
+    "Sex Pistols",
+    "The Kinks",
+    "The Beach Boys",
+    "The Eagles",
+    "The Doors",
+    "The Bee Gees",
+    [
+     "Jackson 5",
+     "Jackson Five",
+     "The Jacksons"
+    ],
+    "The Supremes",
+    "Destiny's Child",
+    [
+     "Backstreet Boys",
+     "BSB"
+    ],
+    [
+     "NSYNC",
+     "N Sync"
+    ],
+    "Boyz II Men",
+    "East 17",
+    [
+     "Five",
+     "5ive"
+    ],
+    "Blue",
+    "All Saints",
+    "Atomic Kitten",
+    "Liberty X",
+    "Hear'Say",
+    "Bucks Fizz",
+    "JLS",
+    "The Wanted",
+    "Union J",
+    "Mumford & Sons",
+    [
+     "Florence and the Machine",
+     "Florence + the Machine"
+    ],
+    "Elbow",
+    "Keane",
+    "Travis",
+    "The Verve",
+    "Pulp",
+    "Suede",
+    "Supergrass",
+    "Ocean Colour Scene",
+    "The Charlatans",
+    "Shed Seven",
+    "Embrace",
+    "Feeder",
+    "Placebo",
+    "Bloc Party",
+    "Franz Ferdinand",
+    "Razorlight",
+    "The Libertines",
+    "Babyshambles",
+    "The Kooks",
+    "The Fratellis",
+    "Editors",
+    "Kaiser Chiefs",
+    "The Courteeners",
+    "The 1975",
+    "Catfish and the Bottlemen",
+    "Royal Blood",
+    "Bastille",
+    "Imagine Dragons",
+    [
+     "OneRepublic",
+     "One Republic"
+    ],
+    [
+     "Maroon 5",
+     "Maroon Five"
+    ],
+    "Linkin Park",
+    "Fall Out Boy",
+    [
+     "My Chemical Romance",
+     "MCR"
+    ],
+    "Paramore",
+    "Panic! at the Disco",
+    "Blink-182",
+    "Sum 41",
+    "Good Charlotte",
+    "You Me at Six",
+    "Biffy Clyro",
+    [
+     "Bring Me the Horizon",
+     "BMTH"
+    ],
+    "Slipknot",
+    "Korn",
+    "Limp Bizkit",
+    [
+     "System of a Down",
+     "SOAD"
+    ],
+    [
+     "Rage Against the Machine",
+     "RATM"
+    ],
+    "Pearl Jam",
+    "Soundgarden",
+    "Alice in Chains",
+    "Smashing Pumpkins",
+    [
+     "R.E.M.",
+     "REM"
+    ],
+    "The White Stripes",
+    "The Strokes",
+    "Arcade Fire",
+    "Vampire Weekend",
+    "The Black Keys",
+    [
+     "Queens of the Stone Age",
+     "QOTSA"
+    ],
+    "Kiss",
+    "Aerosmith",
+    "Van Halen",
+    "Deep Purple",
+    "Motörhead",
+    "Judas Priest",
+    "Thin Lizzy",
+    "Whitesnake",
+    "Rainbow",
+    "Yes",
+    "Jethro Tull",
+    [
+     "Emerson, Lake & Palmer",
+     "ELP"
+    ],
+    "King Crimson",
+    [
+     "Electric Light Orchestra",
+     "ELO"
+    ],
+    "Roxy Music",
+    "Slade",
+    "T. Rex",
+    "Sweet",
+    "Wizzard",
+    "Mud",
+    "The Bay City Rollers",
+    "The Osmonds",
+    "Showaddywaddy",
+    "Smokie",
+    "10cc",
+    "Supertramp",
+    "Toto",
+    "Journey",
+    "Foreigner",
+    "Boston",
+    "Chicago",
+    "Earth, Wind & Fire",
+    "Kool & the Gang",
+    "Chic",
+    "The Village People",
+    "Boney M.",
+    "The Carpenters",
+    "Simon & Garfunkel",
+    "The Monkees",
+    "The Hollies",
+    "The Animals",
+    "The Shadows",
+    "Gerry and the Pacemakers",
+    "The Searchers",
+    "The Small Faces",
+    "The Faces",
+    "The Yardbirds",
+    "Cream",
+    "The Moody Blues",
+    "The Zombies",
+    "The Mamas & the Papas",
+    "The Byrds",
+    [
+     "Creedence Clearwater Revival",
+     "CCR",
+     "Creedence"
+    ],
+    "The Velvet Underground",
+    "Lynyrd Skynyrd",
+    "ZZ Top",
+    "The Temptations",
+    "The Four Tops",
+    "The Drifters",
+    "Culture Club",
+    "Wet Wet Wet",
+    [
+     "Frankie Goes to Hollywood",
+     "FGTH"
+    ],
+    "Bananarama",
+    "Human League",
+    "Soft Cell",
+    "Erasure",
+    "Eurythmics",
+    "Yazoo",
+    "Ultravox",
+    "Japan",
+    [
+     "A-ha",
+     "aha"
+    ],
+    "Level 42",
+    "Simply Red",
+    "Deacon Blue",
+    "Texas",
+    "The Proclaimers",
+    "Del Amitri",
+    "Runrig",
+    "Big Country",
+    "Hue and Cry",
+    "Aztec Camera",
+    "Orange Juice",
+    "Belle and Sebastian",
+    "Primal Scream",
+    "The Jesus and Mary Chain",
+    "Teenage Fanclub",
+    "Mogwai",
+    "Idlewild",
+    "Twin Atlantic",
+    "Glasvegas",
+    "Chvrches",
+    "The View",
+    "The Fall",
+    "The Stranglers",
+    "The Buzzcocks",
+    "The Damned",
+    "Siouxsie and the Banshees",
+    "The Undertones",
+    "Stiff Little Fingers",
+    [
+     "Dexys Midnight Runners",
+     "Dexys"
+    ],
+    [
+     "The Beat",
+     "The English Beat"
+    ],
+    "Bad Manners",
+    "The Selecter",
+    "The Pogues",
+    "The Cranberries",
+    "The Corrs",
+    "The Script",
+    "Kodaline",
+    "The Coronas",
+    "Inhaler",
+    [
+     "Fontaines D.C.",
+     "Fontaines DC"
+    ],
+    "Ash",
+    "The Pretenders",
+    "Blondie",
+    "Talking Heads",
+    "The Ramones",
+    "New York Dolls",
+    [
+     "The B-52's",
+     "B52s"
+    ],
+    "INXS",
+    "Crowded House",
+    "Midnight Oil",
+    "Men at Work",
+    "Savage Garden",
+    "The Bangles",
+    "The Go-Go's",
+    "Heart",
+    "Roxette",
+    "Europe",
+    "Scorpions",
+    "Rammstein",
+    "Kraftwerk",
+    "Daft Punk",
+    "Massive Attack",
+    "Portishead",
+    "The Prodigy",
+    "The Chemical Brothers",
+    "Faithless",
+    "Underworld",
+    "Orbital",
+    "Leftfield",
+    "Groove Armada",
+    "Basement Jaxx",
+    "Rudimental",
+    "Disclosure",
+    "Chase & Status",
+    "Pendulum",
+    "Clean Bandit",
+    "Sigma",
+    "Gorillaz",
+    "The Streets",
+    "So Solid Crew",
+    [
+     "N-Dubz",
+     "NDubz"
+    ],
+    [
+     "Mis-Teeq",
+     "Misteeq"
+    ],
+    "Eternal",
+    "Honeyz",
+    "Cleopatra",
+    [
+     "B*Witched",
+     "Bewitched"
+    ],
+    "Hanson",
+    "Aqua",
+    "Vengaboys",
+    "Scooter",
+    [
+     "The Black Eyed Peas",
+     "BEP"
+    ],
+    "Outkast",
+    "Run-DMC",
+    "Public Enemy",
+    "Beastie Boys",
+    [
+     "N.W.A",
+     "NWA"
+    ],
+    [
+     "Wu-Tang Clan",
+     "Wu-Tang"
+    ],
+    "Fugees",
+    "TLC",
+    "En Vogue",
+    "Salt-N-Pepa",
+    [
+     "Pussycat Dolls",
+     "PCD"
+    ],
+    "The Saturdays",
+    "Fifth Harmony",
+    "BTS",
+    "Blackpink",
+    "Jonas Brothers",
+    "Haim",
+    "The Vamps",
+    [
+     "5 Seconds of Summer",
+     "5SOS",
+     "Five Seconds of Summer"
+    ],
+    "Scouting for Girls",
+    "The Hoosiers",
+    "The Feeling",
+    "Hard-Fi",
+    "The Zutons",
+    "The Coral",
+    "The Enemy",
+    "The Wombats",
+    "Two Door Cinema Club",
+    "Foals",
+    "Alt-J",
+    "Wolf Alice",
+    "Idles",
+    "Sleaford Mods",
+    "The Last Shadow Puppets",
+    [
+     "Noel Gallagher's High Flying Birds",
+     "High Flying Birds"
+    ],
+    "Beady Eye",
+    "The La's",
+    "The Lightning Seeds",
+    "Inspiral Carpets",
+    "James",
+    "The Farm",
+    "The Housemartins",
+    "The Beautiful South",
+    "Everything but the Girl",
+    "The Cardigans",
+    "The Bluetones",
+    "Cast",
+    "Space",
+    "Dodgy",
+    "Gene",
+    "Republica",
+    "Echobelly",
+    "Sleeper",
+    "Elastica",
+    "Garbage",
+    "Skunk Anansie",
+    "Catatonia",
+    "Super Furry Animals",
+    "Lostprophets",
+    "Funeral for a Friend",
+    "Bullet for My Valentine",
+    "The Darkness",
+    "Toploader",
+    "Starsailor",
+    "Turin Brakes",
+    "Athlete",
+    "Doves",
+    "I Am Kloot",
+    "Badly Drawn Boy",
+    "Mansun",
+    "Ride",
+    "Slowdive",
+    "My Bloody Valentine",
+    "Tindersticks",
+    "Hot Chip",
+    "Klaxons",
+    "Friendly Fires",
+    "The Ting Tings",
+    "Jamiroquai",
+    "M People",
+    "Lighthouse Family",
+    "D:Ream",
+    "Right Said Fred",
+    "Bros",
+    "Brother Beyond",
+    "Five Star",
+    "The Communards",
+    "Bronski Beat",
+    "Tight Fit",
+    "Black Lace",
+    "The Wurzels",
+    "Mungo Jerry",
+    "Lindisfarne",
+    "Fairport Convention",
+    "Steeleye Span",
+    "The Dubliners",
+    "The Chieftains",
+    "Clannad",
+    "The Wolfe Tones",
+    "Dr. Feelgood",
+    [
+     "Ian Dury and the Blockheads",
+     "The Blockheads"
+    ],
+    [
+     "Elvis Costello and the Attractions",
+     "The Attractions"
+    ],
+    "Hawkwind",
+    "Procol Harum",
+    "Free",
+    "Bad Company",
+    "Uriah Heep",
+    "UFO",
+    "Saxon",
+    "Motley Crue",
+    "Poison",
+    "Twisted Sister",
+    "Megadeth",
+    "Slayer",
+    "Anthrax",
+    "Pantera",
+    "Tool",
+    "Evanescence",
+    "Nickelback",
+    "Creed",
+    [
+     "Three Doors Down",
+     "3 Doors Down"
+    ],
+    [
+     "Matchbox Twenty",
+     "Matchbox 20"
+    ],
+    "The Goo Goo Dolls",
+    "Counting Crows",
+    "Hootie & the Blowfish",
+    "Weezer",
+    "The Offspring",
+    "Bloodhound Gang",
+    "Smash Mouth",
+    "Train",
+    "The Fray",
+    "The Lumineers",
+    "Of Monsters and Men",
+    "Tame Impala",
+    [
+     "Twenty One Pilots",
+     "21 Pilots"
+    ],
+    "Sly and the Family Stone",
+    "Parliament",
+    "Funkadelic",
+    "The Isley Brothers",
+    "The O'Jays",
+    "The Stylistics",
+    "The Three Degrees",
+    "Sister Sledge",
+    "The Pointer Sisters",
+    "Hot Chocolate",
+    "The Real Thing",
+    "Odyssey",
+    "Shalamar",
+    "Imagination",
+    "Living in a Box",
+    "Go West",
+    "Johnny Hates Jazz",
+    "Curiosity Killed the Cat",
+    "Swing Out Sister",
+    "Fine Young Cannibals",
+    "The Christians",
+    "Black",
+    "The Beloved",
+    [
+     "OMD",
+     "Orchestral Manoeuvres in the Dark"
+    ],
+    "Visage",
+    "Heaven 17",
+    "ABC",
+    "Thompson Twins",
+    "Talk Talk",
+    "China Crisis",
+    "Kajagoogoo",
+    "Haircut 100",
+    "Adam and the Ants",
+    "Bow Wow Wow",
+    "Echo & the Bunnymen",
+    "The Teardrop Explodes",
+    "The Psychedelic Furs",
+    "The Cult",
+    "The Mission",
+    "Sisters of Mercy",
+    "Bauhaus",
+    "New Model Army",
+    "The Waterboys",
+    "World Party",
+    "Marillion",
+    "Hollywood Undead",
+    "Nothing but Thieves",
+    "Blossoms",
+    "The Snuts",
+    "The Lathums",
+    "The Reytons",
+    "Sports Team",
+    "Shame",
+    "Black Midi",
+    "Yard Act",
+    "The Last Dinner Party",
+    "Picture This",
+    "The Vaccines",
+    "Måneskin",
+    "Ghost",
+    "Sleep Token"
+   ]
+  },
+  {
+   "id": "fmbd-solo-singer",
+   "tags": [
+    "pop"
+   ],
+   "text": "Name a famous solo singer",
+   "answers": [
+    [
+     "Elvis Presley",
+     "Elvis",
+     "The King",
+     "Presley"
+    ],
+    [
+     "Michael Jackson",
+     "MJ",
+     "Jacko"
+    ],
+    "Madonna",
+    "Adele",
+    [
+     "Ed Sheeran",
+     "Sheeran"
+    ],
+    [
+     "Taylor Swift",
+     "T Swift",
+     "Swift"
+    ],
+    "Beyoncé",
+    [
+     "Elton John",
+     "Sir Elton John",
+     "John"
+    ],
+    "Robbie Williams",
+    [
+     "Freddie Mercury",
+     "Mercury"
+    ],
+    [
+     "David Bowie",
+     "Bowie"
+    ],
+    [
+     "Whitney Houston",
+     "Houston"
+    ],
+    [
+     "Kylie Minogue",
+     "Kylie"
+    ],
+    [
+     "Lady Gaga",
+     "Gaga"
+    ],
+    "Rihanna",
+    [
+     "Britney Spears",
+     "Spears"
+    ],
+    [
+     "Justin Bieber",
+     "Bieber"
+    ],
+    [
+     "Harry Styles",
+     "Styles"
+    ],
+    [
+     "Amy Winehouse",
+     "Winehouse"
+    ],
+    [
+     "George Michael",
+     "Michael"
+    ],
+    [
+     "Tom Jones",
+     "Sir Tom Jones"
+    ],
+    [
+     "Rod Stewart",
+     "Sir Rod Stewart"
+    ],
+    [
+     "Cliff Richard",
+     "Sir Cliff Richard",
+     "Sir Cliff"
+    ],
+    [
+     "Dua Lipa",
+     "Lipa"
+    ],
+    [
+     "Lewis Capaldi",
+     "Capaldi"
+    ],
+    "Sam Smith",
+    [
+     "Billie Eilish",
+     "Eilish"
+    ],
+    [
+     "Ariana Grande",
+     "Grande"
+    ],
+    [
+     "Katy Perry",
+     "Perry"
+    ],
+    [
+     "Bruno Mars",
+     "Mars"
+    ],
+    "The Weeknd",
+    [
+     "Justin Timberlake",
+     "Timberlake"
+    ],
+    [
+     "Celine Dion",
+     "Dion"
+    ],
+    [
+     "Mariah Carey",
+     "Carey"
+    ],
+    "Tina Turner",
+    "Cher",
+    [
+     "Dolly Parton",
+     "Parton"
+    ],
+    [
+     "Frank Sinatra",
+     "Sinatra"
+    ],
+    [
+     "Bob Dylan",
+     "Dylan"
+    ],
+    [
+     "Bob Marley",
+     "Marley"
+    ],
+    "Prince",
+    [
+     "Stevie Wonder",
+     "Wonder"
+    ],
+    [
+     "Aretha Franklin",
+     "Franklin"
+    ],
+    [
+     "Paul McCartney",
+     "Sir Paul McCartney",
+     "Macca",
+     "McCartney"
+    ],
+    [
+     "John Lennon",
+     "Lennon"
+    ],
+    "Phil Collins",
+    "Sting",
+    [
+     "Mick Jagger",
+     "Jagger"
+    ],
+    [
+     "Bruce Springsteen",
+     "The Boss",
+     "Springsteen"
+    ],
+    [
+     "Billy Joel",
+     "Joel"
+    ],
+    [
+     "Lionel Richie",
+     "Richie"
+    ],
+    [
+     "Shania Twain",
+     "Twain"
+    ],
+    [
+     "Pink",
+     "P!nk"
+    ],
+    [
+     "Christina Aguilera",
+     "Aguilera"
+    ],
+    [
+     "Jennifer Lopez",
+     "J.Lo",
+     "JLo",
+     "Lopez"
+    ],
+    "Shakira",
+    [
+     "Miley Cyrus",
+     "Cyrus"
+    ],
+    [
+     "Selena Gomez",
+     "Gomez"
+    ],
+    [
+     "Olivia Rodrigo",
+     "Rodrigo"
+    ],
+    [
+     "Sabrina Carpenter",
+     "Carpenter"
+    ],
+    [
+     "Chappell Roan",
+     "Roan"
+    ],
+    [
+     "Charli XCX",
+     "Charli",
+     "XCX"
+    ],
+    "Lily Allen",
+    "Jessie J",
+    [
+     "Ellie Goulding",
+     "Goulding"
+    ],
+    "Leona Lewis",
+    [
+     "Paloma Faith",
+     "Faith"
+    ],
+    [
+     "Emeli Sandé",
+     "Sandé"
+    ],
+    [
+     "Rita Ora",
+     "Ora"
+    ],
+    "Anne-Marie",
+    [
+     "Jess Glynne",
+     "Glynne"
+    ],
+    "Raye",
+    "Duffy",
+    "Joss Stone",
+    "Dido",
+    "Natasha Bedingfield",
+    "Daniel Bedingfield",
+    [
+     "James Blunt",
+     "Blunt"
+    ],
+    "James Morrison",
+    [
+     "James Arthur",
+     "Arthur"
+    ],
+    [
+     "James Bay",
+     "Bay"
+    ],
+    [
+     "Tom Grennan",
+     "Grennan"
+    ],
+    [
+     "George Ezra",
+     "Ezra"
+    ],
+    [
+     "Sam Fender",
+     "Fender"
+    ],
+    [
+     "Olly Murs",
+     "Murs"
+    ],
+    [
+     "Craig David",
+     "David"
+    ],
+    "Gabrielle",
+    [
+     "Lisa Stansfield",
+     "Stansfield"
+    ],
+    [
+     "Annie Lennox",
+     "Lennox"
+    ],
+    [
+     "Bonnie Tyler",
+     "Tyler"
+    ],
+    [
+     "Shirley Bassey",
+     "Dame Shirley Bassey",
+     "Bassey"
+    ],
+    [
+     "Dusty Springfield",
+     "Springfield"
+    ],
+    "Cilla Black",
+    "Lulu",
+    [
+     "Sandie Shaw",
+     "Shaw"
+    ],
+    "Petula Clark",
+    [
+     "Kate Bush",
+     "Bush"
+    ],
+    [
+     "Alison Moyet",
+     "Moyet"
+    ],
+    "Sinéad O'Connor",
+    "Enya",
+    [
+     "Mel C",
+     "Melanie C",
+     "Sporty Spice",
+     "Melanie Chisholm"
+    ],
+    [
+     "Geri Halliwell",
+     "Geri Horner",
+     "Ginger Spice",
+     "Halliwell"
+    ],
+    [
+     "Victoria Beckham",
+     "Posh Spice",
+     "Beckham"
+    ],
+    [
+     "Emma Bunton",
+     "Baby Spice",
+     "Bunton"
+    ],
+    [
+     "Mel B",
+     "Scary Spice",
+     "Melanie Brown"
+    ],
+    [
+     "Cheryl",
+     "Cheryl Cole",
+     "Cheryl Tweedy"
+    ],
+    [
+     "Nadine Coyle",
+     "Coyle"
+    ],
+    [
+     "Sophie Ellis-Bextor",
+     "Ellis-Bextor"
+    ],
+    "Will Young",
+    [
+     "Gareth Gates",
+     "Gates"
+    ],
+    "Shayne Ward",
+    [
+     "Alexandra Burke",
+     "Burke"
+    ],
+    [
+     "Matt Cardle",
+     "Cardle"
+    ],
+    [
+     "Joe McElderry",
+     "McElderry"
+    ],
+    [
+     "Ronan Keating",
+     "Keating"
+    ],
+    [
+     "Louis Tomlinson",
+     "Tomlinson"
+    ],
+    [
+     "Niall Horan",
+     "Horan"
+    ],
+    [
+     "Zayn Malik",
+     "Zayn",
+     "Malik"
+    ],
+    [
+     "Liam Payne",
+     "Payne"
+    ],
+    [
+     "Gary Barlow",
+     "Barlow"
+    ],
+    [
+     "Mark Owen",
+     "Owen"
+    ],
+    [
+     "Brian McFadden",
+     "McFadden"
+    ],
+    [
+     "Shane Filan",
+     "Filan"
+    ],
+    [
+     "Jason Donovan",
+     "Donovan"
+    ],
+    [
+     "Rick Astley",
+     "Astley"
+    ],
+    "Paul Young",
+    [
+     "Boy George",
+     "George"
+    ],
+    "Morrissey",
+    "Liam Gallagher",
+    "Noel Gallagher",
+    "Ian Brown",
+    [
+     "Richard Ashcroft",
+     "Ashcroft"
+    ],
+    "Jarvis Cocker",
+    [
+     "Damon Albarn",
+     "Albarn"
+    ],
+    [
+     "Paul Weller",
+     "Weller"
+    ],
+    [
+     "Billy Bragg",
+     "Bragg"
+    ],
+    [
+     "Elvis Costello",
+     "Costello"
+    ],
+    "Joe Cocker",
+    "Van Morrison",
+    [
+     "Gary Numan",
+     "Numan"
+    ],
+    [
+     "Billy Idol",
+     "Idol"
+    ],
+    [
+     "Adam Ant",
+     "Ant"
+    ],
+    [
+     "Marc Bolan",
+     "Bolan"
+    ],
+    [
+     "Gary Glitter",
+     "Glitter"
+    ],
+    [
+     "Alvin Stardust",
+     "Stardust"
+    ],
+    [
+     "David Essex",
+     "Essex"
+    ],
+    [
+     "Shakin' Stevens",
+     "Shaky"
+    ],
+    [
+     "Peter Andre",
+     "Andre"
+    ],
+    "Mika",
+    [
+     "Paolo Nutini",
+     "Nutini"
+    ],
+    [
+     "Amy Macdonald",
+     "Macdonald"
+    ],
+    [
+     "Susan Boyle",
+     "Boyle"
+    ],
+    "Calum Scott",
+    "Tom Walker",
+    [
+     "Rag'n'Bone Man",
+     "Rag n Bone Man",
+     "Man"
+    ],
+    [
+     "John Newman",
+     "Newman"
+    ],
+    "Labrinth",
+    [
+     "Tinie Tempah",
+     "Tempah"
+    ],
+    "Stormzy",
+    [
+     "Dizzee Rascal",
+     "Rascal"
+    ],
+    "Wiley",
+    "Skepta",
+    "Dave",
+    [
+     "Central Cee",
+     "Cee"
+    ],
+    "Aitch",
+    [
+     "Little Simz",
+     "Simz"
+    ],
+    [
+     "Ms Dynamite",
+     "Dynamite"
+    ],
+    "Example",
+    "Professor Green",
+    "Plan B",
+    "Wretch 32",
+    "Tion Wayne",
+    "Bugzy Malone",
+    "Kano",
+    "Giggs",
+    [
+     "AJ Tracey",
+     "Tracey"
+    ],
+    [
+     "Headie One",
+     "One"
+    ],
+    "Jorja Smith",
+    "Mabel",
+    [
+     "Ella Henderson",
+     "Henderson"
+    ],
+    "Becky Hill",
+    "Jamie T",
+    [
+     "Jake Bugg",
+     "Bugg"
+    ],
+    [
+     "Ben Howard",
+     "Howard"
+    ],
+    "Passenger",
+    [
+     "Tom Odell",
+     "Odell"
+    ],
+    [
+     "Rex Orange County",
+     "County"
+    ],
+    [
+     "Declan McKenna",
+     "McKenna"
+    ],
+    "Yungblud",
+    [
+     "Mimi Webb",
+     "Webb"
+    ],
+    "Griff",
+    [
+     "Cat Burns",
+     "Burns"
+    ],
+    "Olivia Dean",
+    "Lola Young",
+    "Myles Smith",
+    "PinkPantheress",
+    [
+     "Holly Humberstone",
+     "Humberstone"
+    ],
+    [
+     "Arlo Parks",
+     "Parks"
+    ],
+    [
+     "Nina Nesbitt",
+     "Nesbitt"
+    ],
+    "Birdy",
+    [
+     "Lianne La Havas",
+     "Havas"
+    ],
+    [
+     "Corinne Bailey Rae",
+     "Rae"
+    ],
+    [
+     "KT Tunstall",
+     "Tunstall"
+    ],
+    [
+     "Sandi Thom",
+     "Thom"
+    ],
+    [
+     "Katie Melua",
+     "Melua"
+    ],
+    "Norah Jones",
+    [
+     "Michael Bublé",
+     "Bublé"
+    ],
+    [
+     "Josh Groban",
+     "Groban"
+    ],
+    [
+     "Andrea Bocelli",
+     "Bocelli"
+    ],
+    [
+     "Luciano Pavarotti",
+     "Pavarotti"
+    ],
+    [
+     "Katherine Jenkins",
+     "Jenkins"
+    ],
+    [
+     "Charlotte Church",
+     "Church"
+    ],
+    "Russell Watson",
+    [
+     "Lesley Garrett",
+     "Garrett"
+    ],
+    [
+     "Alfie Boe",
+     "Boe"
+    ],
+    "Michael Ball",
+    [
+     "Elaine Paige",
+     "Paige"
+    ],
+    [
+     "Barbra Streisand",
+     "Streisand"
+    ],
+    [
+     "Liza Minnelli",
+     "Minnelli"
+    ],
+    [
+     "Judy Garland",
+     "Garland"
+    ],
+    [
+     "Bing Crosby",
+     "Crosby"
+    ],
+    "Dean Martin",
+    "Nat King Cole",
+    [
+     "Perry Como",
+     "Como"
+    ],
+    [
+     "Tony Bennett",
+     "Bennett"
+    ],
+    "Andy Williams",
+    [
+     "Engelbert Humperdinck",
+     "Engelbert",
+     "Humperdinck"
+    ],
+    [
+     "Matt Monro",
+     "Monro"
+    ],
+    [
+     "Val Doonican",
+     "Doonican"
+    ],
+    "Des O'Connor",
+    [
+     "Max Bygraves",
+     "Bygraves"
+    ],
+    [
+     "Neil Diamond",
+     "Diamond"
+    ],
+    [
+     "Barry Manilow",
+     "Manilow"
+    ],
+    "Barry White",
+    [
+     "Luther Vandross",
+     "Vandross"
+    ],
+    [
+     "Marvin Gaye",
+     "Gaye"
+    ],
+    [
+     "Sam Cooke",
+     "Cooke"
+    ],
+    [
+     "Otis Redding",
+     "Redding"
+    ],
+    [
+     "Ray Charles",
+     "Charles"
+    ],
+    "James Brown",
+    "Little Richard",
+    [
+     "Chuck Berry",
+     "Berry"
+    ],
+    "Jerry Lee Lewis",
+    [
+     "Buddy Holly",
+     "Holly"
+    ],
+    [
+     "Roy Orbison",
+     "Orbison"
+    ],
+    [
+     "Johnny Cash",
+     "Cash"
+    ],
+    "Willie Nelson",
+    [
+     "Kenny Rogers",
+     "Rogers"
+    ],
+    [
+     "Garth Brooks",
+     "Brooks"
+    ],
+    "Glen Campbell",
+    [
+     "John Denver",
+     "Denver"
+    ],
+    [
+     "Patsy Cline",
+     "Cline"
+    ],
+    [
+     "Loretta Lynn",
+     "Lynn"
+    ],
+    [
+     "Tammy Wynette",
+     "Wynette"
+    ],
+    [
+     "Reba McEntire",
+     "McEntire"
+    ],
+    [
+     "Carrie Underwood",
+     "Underwood"
+    ],
+    [
+     "Kacey Musgraves",
+     "Musgraves"
+    ],
+    [
+     "Morgan Wallen",
+     "Wallen"
+    ],
+    [
+     "Luke Combs",
+     "Combs"
+    ],
+    [
+     "Chris Stapleton",
+     "Stapleton"
+    ],
+    [
+     "Diana Ross",
+     "Ross"
+    ],
+    "Gladys Knight",
+    [
+     "Donna Summer",
+     "Summer"
+    ],
+    [
+     "Gloria Gaynor",
+     "Gaynor"
+    ],
+    "Grace Jones",
+    [
+     "Chaka Khan",
+     "Khan"
+    ],
+    "Janet Jackson",
+    [
+     "Toni Braxton",
+     "Braxton"
+    ],
+    [
+     "Mary J. Blige",
+     "Blige"
+    ],
+    [
+     "Alicia Keys",
+     "Keys"
+    ],
+    "Lauryn Hill",
+    [
+     "Erykah Badu",
+     "Badu"
+    ],
+    "Usher",
+    "R. Kelly",
+    "Ne-Yo",
+    "Chris Brown",
+    [
+     "John Legend",
+     "Legend"
+    ],
+    [
+     "Pharrell Williams",
+     "Pharrell"
+    ],
+    [
+     "Frank Ocean",
+     "Ocean"
+    ],
+    "SZA",
+    [
+     "Doja Cat",
+     "Cat"
+    ],
+    "Lizzo",
+    "Cardi B",
+    [
+     "Nicki Minaj",
+     "Minaj"
+    ],
+    [
+     "Megan Thee Stallion",
+     "Stallion"
+    ],
+    [
+     "Missy Elliott",
+     "Elliott"
+    ],
+    [
+     "Eminem",
+     "Slim Shady",
+     "Marshall Mathers"
+    ],
+    "Drake",
+    [
+     "Kanye West",
+     "Kanye",
+     "Ye",
+     "West"
+    ],
+    "Jay-Z",
+    [
+     "Snoop Dogg",
+     "Snoop",
+     "Snoop Doggy Dogg",
+     "Dogg"
+    ],
+    [
+     "Dr. Dre",
+     "Dre"
+    ],
+    [
+     "50 Cent",
+     "Cent"
+    ],
+    [
+     "Tupac Shakur",
+     "Tupac",
+     "2Pac",
+     "Shakur"
+    ],
+    [
+     "The Notorious B.I.G.",
+     "Biggie",
+     "Biggie Smalls",
+     "Notorious BIG"
+    ],
+    [
+     "Kendrick Lamar",
+     "Lamar"
+    ],
+    "Travis Scott",
+    "Post Malone",
+    "Lil Nas X",
+    "Lil Wayne",
+    "Pitbull",
+    [
+     "Flo Rida",
+     "Rida"
+    ],
+    "will.i.am",
+    "Fergie",
+    [
+     "Gwen Stefani",
+     "Stefani"
+    ],
+    [
+     "Avril Lavigne",
+     "Lavigne"
+    ],
+    [
+     "Alanis Morissette",
+     "Morissette"
+    ],
+    [
+     "Sheryl Crow",
+     "Crow"
+    ],
+    "Jewel",
+    [
+     "Natalie Imbruglia",
+     "Imbruglia"
+    ],
+    [
+     "Kelly Clarkson",
+     "Clarkson"
+    ],
+    [
+     "Demi Lovato",
+     "Lovato"
+    ],
+    [
+     "Hilary Duff",
+     "Duff"
+    ],
+    "Jessica Simpson",
+    "Mandy Moore",
+    "Ashlee Simpson",
+    [
+     "Nelly Furtado",
+     "Furtado"
+    ],
+    "Sia",
+    "Lorde",
+    "Halsey",
+    [
+     "Camila Cabello",
+     "Cabello"
+    ],
+    [
+     "Ava Max",
+     "Max"
+    ],
+    [
+     "Bebe Rexha",
+     "Rexha"
+    ],
+    [
+     "Meghan Trainor",
+     "Trainor"
+    ],
+    "Tove Lo",
+    [
+     "Zara Larsson",
+     "Larsson"
+    ],
+    "Robyn",
+    "Björk",
+    "Dannii Minogue",
+    [
+     "Delta Goodrem",
+     "Goodrem"
+    ],
+    [
+     "Vance Joy",
+     "Joy"
+    ],
+    [
+     "Troye Sivan",
+     "Sivan"
+    ],
+    [
+     "Shawn Mendes",
+     "Mendes"
+    ],
+    [
+     "Charlie Puth",
+     "Puth"
+    ],
+    [
+     "Benson Boone",
+     "Boone"
+    ],
+    [
+     "Teddy Swims",
+     "Swims"
+    ],
+    [
+     "Noah Kahan",
+     "Kahan"
+    ],
+    "Hozier",
+    [
+     "Dermot Kennedy",
+     "Kennedy"
+    ],
+    [
+     "Gilbert O'Sullivan",
+     "O'Sullivan"
+    ],
+    [
+     "Chris de Burgh",
+     "Burgh"
+    ],
+    [
+     "Daniel O'Donnell",
+     "O'Donnell"
+    ],
+    [
+     "Johnny Logan",
+     "Logan"
+    ],
+    [
+     "Damien Rice",
+     "Rice"
+    ],
+    "Rory Gallagher",
+    [
+     "Phil Lynott",
+     "Lynott"
+    ],
+    [
+     "Bob Geldof",
+     "Geldof"
+    ],
+    [
+     "Gerry Cinnamon",
+     "Cinnamon"
+    ],
+    [
+     "Sheena Easton",
+     "Easton"
+    ],
+    [
+     "Midge Ure",
+     "Ure"
+    ],
+    [
+     "Jimmy Somerville",
+     "Somerville"
+    ],
+    [
+     "Marti Pellow",
+     "Pellow"
+    ],
+    [
+     "Sharleen Spiteri",
+     "Spiteri"
+    ],
+    [
+     "Cerys Matthews",
+     "Matthews"
+    ],
+    "Aled Jones",
+    [
+     "Bryn Terfel",
+     "Terfel"
+    ],
+    [
+     "Jimi Hendrix",
+     "Hendrix"
+    ],
+    [
+     "Janis Joplin",
+     "Joplin"
+    ],
+    [
+     "Eric Clapton",
+     "Clapton"
+    ],
+    [
+     "Ozzy Osbourne",
+     "Osbourne"
+    ],
+    "Alice Cooper",
+    [
+     "Meat Loaf",
+     "Meatloaf",
+     "Loaf"
+    ],
+    [
+     "Jon Bon Jovi",
+     "Bon Jovi",
+     "Jovi"
+    ],
+    [
+     "Lenny Kravitz",
+     "Kravitz"
+    ],
+    [
+     "Iggy Pop",
+     "Pop"
+    ],
+    [
+     "Lou Reed",
+     "Reed"
+    ],
+    "Patti Smith",
+    [
+     "Debbie Harry",
+     "Harry"
+    ],
+    [
+     "Joan Jett",
+     "Jett"
+    ],
+    [
+     "Stevie Nicks",
+     "Nicks"
+    ],
+    [
+     "Tracy Chapman",
+     "Chapman"
+    ],
+    "Joni Mitchell",
+    "Carole King",
+    "Carly Simon",
+    [
+     "Cat Stevens",
+     "Yusuf Islam"
+    ],
+    "James Taylor",
+    "Paul Simon",
+    "Neil Young",
+    [
+     "Leonard Cohen",
+     "Cohen"
+    ],
+    [
+     "Jeff Buckley",
+     "Buckley"
+    ],
+    [
+     "Tom Petty",
+     "Petty"
+    ],
+    [
+     "Bryan Adams",
+     "Adams"
+    ],
+    [
+     "Chris Rea",
+     "Rea"
+    ],
+    [
+     "Chris Isaak",
+     "Isaak"
+    ],
+    [
+     "Michael Bolton",
+     "Bolton"
+    ],
+    [
+     "Richard Marx",
+     "Marx"
+    ],
+    [
+     "Gloria Estefan",
+     "Estefan"
+    ],
+    "Ricky Martin",
+    "Enrique Iglesias",
+    "Julio Iglesias",
+    [
+     "Marc Anthony",
+     "Anthony"
+    ],
+    [
+     "Bad Bunny",
+     "Bunny"
+    ],
+    [
+     "Luis Fonsi",
+     "Fonsi"
+    ],
+    [
+     "J Balvin",
+     "Balvin"
+    ],
+    "Rosalía",
+    [
+     "Charles Aznavour",
+     "Aznavour"
+    ],
+    [
+     "Édith Piaf",
+     "Piaf"
+    ],
+    [
+     "Serge Gainsbourg",
+     "Gainsbourg"
+    ],
+    [
+     "Johnny Hallyday",
+     "Hallyday"
+    ],
+    [
+     "Nana Mouskouri",
+     "Mouskouri"
+    ],
+    [
+     "Demis Roussos",
+     "Roussos"
+    ],
+    [
+     "Lana Del Rey",
+     "Rey"
+    ],
+    [
+     "Jason Derulo",
+     "Derulo"
+    ],
+    [
+     "Sean Paul",
+     "Paul"
+    ],
+    "Shaggy",
+    [
+     "Wyclef Jean",
+     "Jean"
+    ],
+    [
+     "Gregory Isaacs",
+     "Isaacs"
+    ],
+    [
+     "Jimmy Cliff",
+     "Cliff"
+    ],
+    [
+     "Desmond Dekker",
+     "Dekker"
+    ],
+    [
+     "Peter Tosh",
+     "Tosh"
+    ],
+    [
+     "Toots Hibbert",
+     "Hibbert"
+    ],
+    [
+     "Bill Withers",
+     "Withers"
+    ],
+    "Smokey Robinson",
+    [
+     "Tom Waits",
+     "Waits"
+    ],
+    [
+     "Thom Yorke",
+     "Yorke"
+    ],
+    [
+     "Brandon Flowers",
+     "Flowers"
+    ],
+    [
+     "Pete Doherty",
+     "Doherty"
+    ],
+    [
+     "Kele Okereke",
+     "Okereke"
+    ],
+    "Hayley Williams",
+    [
+     "Debbie Gibson",
+     "Gibson"
+    ],
+    "Tiffany",
+    [
+     "Belinda Carlisle",
+     "Carlisle"
+    ],
+    [
+     "Cyndi Lauper",
+     "Lauper"
+    ],
+    "Toyah",
+    "Hazel O'Connor",
+    [
+     "Kim Wilde",
+     "Wilde"
+    ],
+    "Sinitta",
+    "Samantha Fox",
+    "Sonia",
+    "Hazell Dean",
+    "Mandy Smith",
+    "Yazz",
+    [
+     "Betty Boo",
+     "Boo"
+    ],
+    "Des'ree",
+    "Shara Nelson",
+    "Jamelia",
+    "Javine",
+    "Lemar",
+    "Beverley Knight",
+    [
+     "Mica Paris",
+     "Paris"
+    ],
+    "Seal",
+    [
+     "Tasmin Archer",
+     "Archer"
+    ],
+    "Sade",
+    [
+     "Terence Trent D'Arby",
+     "D'Arby"
+    ],
+    [
+     "Roland Gift",
+     "Gift"
+    ],
+    [
+     "Bryan Ferry",
+     "Ferry"
+    ],
+    [
+     "Steve Harley",
+     "Harley"
+    ],
+    [
+     "Peter Gabriel",
+     "Gabriel"
+    ],
+    [
+     "Roger Daltrey",
+     "Daltrey"
+    ],
+    [
+     "Robert Plant",
+     "Plant"
+    ],
+    [
+     "Bruce Dickinson",
+     "Dickinson"
+    ],
+    [
+     "Ringo Starr",
+     "Starr"
+    ],
+    [
+     "George Harrison",
+     "Harrison"
+    ],
+    "Ray Davies",
+    [
+     "Mark Knopfler",
+     "Knopfler"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1372 @@
+{
+ "cat": "words",
+ "prompts": [
+  {
+   "id": "fmbd-author",
+   "tags": [
+    "books"
+   ],
+   "text": "Name a famous author or novelist",
+   "answers": [
+    [
+     "J.K. Rowling",
+     "JK Rowling",
+     "Rowling"
+    ],
+    [
+     "Roald Dahl",
+     "Dahl"
+    ],
+    [
+     "William Shakespeare",
+     "Shakespeare"
+    ],
+    [
+     "Charles Dickens",
+     "Dickens"
+    ],
+    [
+     "Jane Austen",
+     "Austen"
+    ],
+    "Stephen King",
+    [
+     "Agatha Christie",
+     "Christie"
+    ],
+    [
+     "George Orwell",
+     "Orwell",
+     "Eric Blair"
+    ],
+    [
+     "J.R.R. Tolkien",
+     "JRR Tolkien",
+     "Tolkien"
+    ],
+    [
+     "C.S. Lewis",
+     "CS Lewis"
+    ],
+    [
+     "David Walliams",
+     "Walliams"
+    ],
+    [
+     "Enid Blyton",
+     "Blyton"
+    ],
+    "Charlotte Brontë",
+    "Emily Brontë",
+    "Anne Brontë",
+    [
+     "Thomas Hardy",
+     "Hardy"
+    ],
+    [
+     "Mark Twain",
+     "Twain"
+    ],
+    [
+     "Ernest Hemingway",
+     "Hemingway"
+    ],
+    [
+     "F. Scott Fitzgerald",
+     "Scott Fitzgerald",
+     "Fitzgerald"
+    ],
+    [
+     "John Steinbeck",
+     "Steinbeck"
+    ],
+    "Harper Lee",
+    [
+     "Leo Tolstoy",
+     "Tolstoy"
+    ],
+    [
+     "Fyodor Dostoevsky",
+     "Dostoevsky",
+     "Dostoyevsky"
+    ],
+    [
+     "Victor Hugo",
+     "Hugo"
+    ],
+    [
+     "Alexandre Dumas",
+     "Dumas"
+    ],
+    [
+     "Jules Verne",
+     "Verne"
+    ],
+    [
+     "H.G. Wells",
+     "HG Wells",
+     "Wells"
+    ],
+    [
+     "Arthur Conan Doyle",
+     "Sir Arthur Conan Doyle",
+     "Conan Doyle"
+    ],
+    [
+     "Ian Fleming",
+     "Fleming"
+    ],
+    [
+     "Lewis Carroll",
+     "Carroll"
+    ],
+    [
+     "Beatrix Potter",
+     "Potter"
+    ],
+    [
+     "A.A. Milne",
+     "AA Milne",
+     "Milne"
+    ],
+    [
+     "Oscar Wilde",
+     "Wilde"
+    ],
+    [
+     "Virginia Woolf",
+     "Woolf"
+    ],
+    "Mary Shelley",
+    [
+     "Bram Stoker",
+     "Stoker"
+    ],
+    [
+     "Robert Louis Stevenson",
+     "Stevenson"
+    ],
+    [
+     "Rudyard Kipling",
+     "Kipling"
+    ],
+    [
+     "Daniel Defoe",
+     "Defoe"
+    ],
+    "Jonathan Swift",
+    "George Eliot",
+    "Wilkie Collins",
+    [
+     "Aldous Huxley",
+     "Huxley"
+    ],
+    [
+     "Evelyn Waugh",
+     "Waugh"
+    ],
+    [
+     "Graham Greene",
+     "Greene"
+    ],
+    [
+     "D.H. Lawrence",
+     "DH Lawrence",
+     "Lawrence"
+    ],
+    [
+     "E.M. Forster",
+     "EM Forster",
+     "Forster"
+    ],
+    [
+     "Joseph Conrad",
+     "Conrad"
+    ],
+    [
+     "James Joyce",
+     "Joyce"
+    ],
+    [
+     "Samuel Beckett",
+     "Beckett"
+    ],
+    [
+     "William Golding",
+     "Golding"
+    ],
+    [
+     "Ian McEwan",
+     "McEwan"
+    ],
+    [
+     "Kazuo Ishiguro",
+     "Ishiguro"
+    ],
+    [
+     "Salman Rushdie",
+     "Rushdie"
+    ],
+    [
+     "Margaret Atwood",
+     "Atwood"
+    ],
+    [
+     "Hilary Mantel",
+     "Mantel"
+    ],
+    "Zadie Smith",
+    [
+     "Sally Rooney",
+     "Rooney"
+    ],
+    [
+     "Terry Pratchett",
+     "Sir Terry Pratchett",
+     "Pratchett"
+    ],
+    "Douglas Adams",
+    [
+     "Neil Gaiman",
+     "Gaiman"
+    ],
+    [
+     "Philip Pullman",
+     "Pullman"
+    ],
+    "Jacqueline Wilson",
+    [
+     "Julia Donaldson",
+     "Donaldson"
+    ],
+    [
+     "Michael Morpurgo",
+     "Morpurgo"
+    ],
+    [
+     "Anthony Horowitz",
+     "Horowitz"
+    ],
+    [
+     "Malorie Blackman",
+     "Blackman"
+    ],
+    [
+     "Dr. Seuss",
+     "Seuss"
+    ],
+    [
+     "Judy Blume",
+     "Blume"
+    ],
+    [
+     "R.L. Stine",
+     "RL Stine",
+     "Stine"
+    ],
+    [
+     "Jeff Kinney",
+     "Kinney"
+    ],
+    [
+     "Eric Carle",
+     "Carle"
+    ],
+    [
+     "Maurice Sendak",
+     "Sendak"
+    ],
+    [
+     "Michael Bond",
+     "Bond"
+    ],
+    [
+     "Rick Riordan",
+     "Riordan"
+    ],
+    "Suzanne Collins",
+    [
+     "Stephenie Meyer",
+     "Meyer"
+    ],
+    "Dan Brown",
+    [
+     "John Grisham",
+     "Grisham"
+    ],
+    [
+     "James Patterson",
+     "Patterson"
+    ],
+    "Lee Child",
+    [
+     "Ian Rankin",
+     "Rankin"
+    ],
+    [
+     "Val McDermid",
+     "McDermid"
+    ],
+    [
+     "Ruth Rendell",
+     "Rendell"
+    ],
+    [
+     "P.D. James",
+     "PD James"
+    ],
+    [
+     "Colin Dexter",
+     "Dexter"
+    ],
+    "Patricia Cornwell",
+    [
+     "Kathy Reichs",
+     "Reichs"
+    ],
+    [
+     "Jeffrey Archer",
+     "Archer"
+    ],
+    "Jilly Cooper",
+    "Jackie Collins",
+    [
+     "Danielle Steel",
+     "Steel"
+    ],
+    [
+     "Barbara Cartland",
+     "Cartland"
+    ],
+    [
+     "Catherine Cookson",
+     "Cookson"
+    ],
+    [
+     "Maeve Binchy",
+     "Binchy"
+    ],
+    [
+     "Marian Keyes",
+     "Keyes"
+    ],
+    [
+     "Cecelia Ahern",
+     "Ahern"
+    ],
+    [
+     "Sophie Kinsella",
+     "Kinsella"
+    ],
+    [
+     "Jojo Moyes",
+     "Moyes"
+    ],
+    "Helen Fielding",
+    [
+     "Nick Hornby",
+     "Hornby"
+    ],
+    [
+     "Richard Osman",
+     "Osman"
+    ],
+    [
+     "Jack Higgins",
+     "Higgins"
+    ],
+    "Wilbur Smith",
+    [
+     "Frederick Forsyth",
+     "Forsyth"
+    ],
+    [
+     "John le Carré",
+     "Carré"
+    ],
+    [
+     "Ken Follett",
+     "Follett"
+    ],
+    "Bernard Cornwell",
+    "Robert Harris",
+    [
+     "Tom Clancy",
+     "Clancy"
+    ],
+    [
+     "Michael Crichton",
+     "Crichton"
+    ],
+    [
+     "Dean Koontz",
+     "Koontz"
+    ],
+    "Clive Barker",
+    "James Herbert",
+    [
+     "Anne Rice",
+     "Rice"
+    ],
+    [
+     "Edgar Allan Poe",
+     "Poe"
+    ],
+    [
+     "H.P. Lovecraft",
+     "HP Lovecraft",
+     "Lovecraft"
+    ],
+    [
+     "George R.R. Martin",
+     "George RR Martin",
+     "GRRM"
+    ],
+    [
+     "Brandon Sanderson",
+     "Sanderson"
+    ],
+    [
+     "Robert Jordan",
+     "Jordan"
+    ],
+    [
+     "Terry Goodkind",
+     "Goodkind"
+    ],
+    [
+     "Ursula K. Le Guin",
+     "Ursula Le Guin",
+     "Guin"
+    ],
+    [
+     "Isaac Asimov",
+     "Asimov"
+    ],
+    "Arthur C. Clarke",
+    [
+     "Ray Bradbury",
+     "Bradbury"
+    ],
+    [
+     "Philip K. Dick",
+     "Dick"
+    ],
+    "Frank Herbert",
+    [
+     "Kurt Vonnegut",
+     "Vonnegut"
+    ],
+    [
+     "Joseph Heller",
+     "Heller"
+    ],
+    [
+     "J.D. Salinger",
+     "JD Salinger",
+     "Salinger"
+    ],
+    [
+     "Jack Kerouac",
+     "Kerouac"
+    ],
+    [
+     "Toni Morrison",
+     "Morrison"
+    ],
+    [
+     "Maya Angelou",
+     "Angelou"
+    ],
+    "Alice Walker",
+    [
+     "James Baldwin",
+     "Baldwin"
+    ],
+    [
+     "Cormac McCarthy",
+     "McCarthy"
+    ],
+    [
+     "Paul Auster",
+     "Auster"
+    ],
+    [
+     "Donna Tartt",
+     "Tartt"
+    ],
+    [
+     "Jonathan Franzen",
+     "Franzen"
+    ],
+    [
+     "John Irving",
+     "Irving"
+    ],
+    [
+     "Khaled Hosseini",
+     "Hosseini"
+    ],
+    [
+     "Yann Martel",
+     "Martel"
+    ],
+    [
+     "Paulo Coelho",
+     "Coelho"
+    ],
+    [
+     "Gabriel García Márquez",
+     "Marquez"
+    ],
+    [
+     "Isabel Allende",
+     "Allende"
+    ],
+    [
+     "Umberto Eco",
+     "Eco"
+    ],
+    [
+     "Franz Kafka",
+     "Kafka"
+    ],
+    [
+     "Albert Camus",
+     "Camus"
+    ],
+    [
+     "Jean-Paul Sartre",
+     "Sartre"
+    ],
+    [
+     "Gustave Flaubert",
+     "Flaubert"
+    ],
+    [
+     "Émile Zola",
+     "Zola"
+    ],
+    [
+     "Marcel Proust",
+     "Proust"
+    ],
+    [
+     "Anton Chekhov",
+     "Chekhov"
+    ],
+    "Homer",
+    "Virgil",
+    [
+     "Dante",
+     "Dante Alighieri"
+    ],
+    [
+     "Geoffrey Chaucer",
+     "Chaucer"
+    ],
+    [
+     "John Milton",
+     "Milton"
+    ],
+    [
+     "Miguel de Cervantes",
+     "Cervantes"
+    ],
+    [
+     "Haruki Murakami",
+     "Murakami"
+    ],
+    [
+     "Chinua Achebe",
+     "Achebe"
+    ],
+    [
+     "Wole Soyinka",
+     "Soyinka"
+    ],
+    [
+     "Arundhati Roy",
+     "Roy"
+    ],
+    [
+     "Vikram Seth",
+     "Seth"
+    ],
+    [
+     "R.K. Narayan",
+     "RK Narayan",
+     "Narayan"
+    ],
+    [
+     "Rabindranath Tagore",
+     "Tagore"
+    ],
+    [
+     "Louisa May Alcott",
+     "Alcott"
+    ],
+    [
+     "Harriet Beecher Stowe",
+     "Stowe"
+    ],
+    [
+     "Herman Melville",
+     "Melville"
+    ],
+    [
+     "Nathaniel Hawthorne",
+     "Hawthorne"
+    ],
+    "Henry James",
+    [
+     "Edith Wharton",
+     "Wharton"
+    ],
+    [
+     "Sylvia Plath",
+     "Plath"
+    ],
+    "Ted Hughes",
+    [
+     "William Wordsworth",
+     "Wordsworth"
+    ],
+    [
+     "John Keats",
+     "Keats"
+    ],
+    [
+     "Lord Byron",
+     "Byron"
+    ],
+    [
+     "Percy Bysshe Shelley",
+     "Percy Shelley"
+    ],
+    [
+     "Samuel Taylor Coleridge",
+     "Coleridge"
+    ],
+    "William Blake",
+    [
+     "Robert Burns",
+     "Rabbie Burns",
+     "Burns"
+    ],
+    "Dylan Thomas",
+    [
+     "Wilfred Owen",
+     "Owen"
+    ],
+    [
+     "Siegfried Sassoon",
+     "Sassoon"
+    ],
+    [
+     "Rupert Brooke",
+     "Brooke"
+    ],
+    [
+     "T.S. Eliot",
+     "TS Eliot"
+    ],
+    [
+     "W.B. Yeats",
+     "WB Yeats",
+     "Yeats"
+    ],
+    [
+     "Seamus Heaney",
+     "Heaney"
+    ],
+    [
+     "Philip Larkin",
+     "Larkin"
+    ],
+    [
+     "John Betjeman",
+     "Betjeman"
+    ],
+    [
+     "Carol Ann Duffy",
+     "Duffy"
+    ],
+    [
+     "Benjamin Zephaniah",
+     "Zephaniah"
+    ],
+    [
+     "Spike Milligan",
+     "Milligan"
+    ],
+    [
+     "Pam Ayres",
+     "Ayres"
+    ],
+    [
+     "Roger McGough",
+     "McGough"
+    ],
+    [
+     "Walter Scott",
+     "Sir Walter Scott"
+    ],
+    [
+     "Muriel Spark",
+     "Spark"
+    ],
+    [
+     "Irvine Welsh",
+     "Welsh"
+    ],
+    [
+     "Iain Banks",
+     "Iain M. Banks",
+     "Banks"
+    ],
+    "Alexander McCall Smith",
+    [
+     "Diana Gabaldon",
+     "Gabaldon"
+    ],
+    [
+     "Douglas Stuart",
+     "Stuart"
+    ],
+    [
+     "J.M. Barrie",
+     "JM Barrie",
+     "Barrie"
+    ],
+    [
+     "Kenneth Grahame",
+     "Grahame"
+    ],
+    [
+     "Anna Sewell",
+     "Sewell"
+    ],
+    [
+     "Frances Hodgson Burnett",
+     "Burnett"
+    ],
+    [
+     "E. Nesbit",
+     "Edith Nesbit",
+     "Nesbit"
+    ],
+    [
+     "Arthur Ransome",
+     "Ransome"
+    ],
+    "Richard Adams",
+    "Dodie Smith",
+    [
+     "Mary Norton",
+     "Norton"
+    ],
+    [
+     "Michael Rosen",
+     "Rosen"
+    ],
+    [
+     "Raymond Briggs",
+     "Briggs"
+    ],
+    [
+     "Judith Kerr",
+     "Kerr"
+    ],
+    "Shirley Hughes",
+    [
+     "Allan Ahlberg",
+     "Ahlberg"
+    ],
+    "Quentin Blake",
+    [
+     "Cressida Cowell",
+     "Cowell"
+    ],
+    [
+     "Francesca Simon",
+     "Simon"
+    ],
+    [
+     "Eoin Colfer",
+     "Colfer"
+    ],
+    [
+     "Darren Shan",
+     "Shan"
+    ],
+    [
+     "Derek Landy",
+     "Landy"
+    ],
+    [
+     "Lemony Snicket",
+     "Daniel Handler",
+     "Snicket"
+    ],
+    [
+     "Charlie Higson",
+     "Higson"
+    ],
+    [
+     "Robert Muchamore",
+     "Muchamore"
+    ],
+    "Holly Black",
+    [
+     "Cassandra Clare",
+     "Clare"
+    ],
+    [
+     "Veronica Roth",
+     "Roth"
+    ],
+    "John Green",
+    [
+     "Jenny Han",
+     "Han"
+    ],
+    [
+     "Colleen Hoover",
+     "Hoover"
+    ],
+    [
+     "Taylor Jenkins Reid",
+     "Reid"
+    ],
+    [
+     "Sarah J. Maas",
+     "Maas"
+    ],
+    [
+     "Rebecca Yarros",
+     "Yarros"
+    ],
+    [
+     "Delia Owens",
+     "Owens"
+    ],
+    [
+     "Paula Hawkins",
+     "Hawkins"
+    ],
+    [
+     "Gillian Flynn",
+     "Flynn"
+    ],
+    [
+     "Lucy Foley",
+     "Foley"
+    ],
+    [
+     "Liane Moriarty",
+     "Moriarty"
+    ],
+    [
+     "Elly Griffiths",
+     "Griffiths"
+    ],
+    [
+     "Ann Cleeves",
+     "Cleeves"
+    ],
+    "Peter James",
+    [
+     "Mark Billingham",
+     "Billingham"
+    ],
+    "Martina Cole",
+    [
+     "Kimberley Chambers",
+     "Chambers"
+    ],
+    [
+     "Lynda La Plante",
+     "Plante"
+    ],
+    [
+     "Jodi Picoult",
+     "Picoult"
+    ],
+    [
+     "Nicholas Sparks",
+     "Sparks"
+    ],
+    [
+     "Mitch Albom",
+     "Albom"
+    ],
+    [
+     "Matt Haig",
+     "Haig"
+    ],
+    [
+     "Adam Kay",
+     "Kay"
+    ],
+    [
+     "Bernardine Evaristo",
+     "Evaristo"
+    ],
+    [
+     "Andrea Levy",
+     "Levy"
+    ],
+    [
+     "Monica Ali",
+     "Ali"
+    ],
+    [
+     "Hanif Kureishi",
+     "Kureishi"
+    ],
+    [
+     "Kate Atkinson",
+     "Atkinson"
+    ],
+    [
+     "Sebastian Faulks",
+     "Faulks"
+    ],
+    [
+     "Louis de Bernières",
+     "Bernières"
+    ],
+    [
+     "Julian Barnes",
+     "Barnes"
+    ],
+    "Martin Amis",
+    "Kingsley Amis",
+    [
+     "Anthony Burgess",
+     "Burgess"
+    ],
+    [
+     "Iris Murdoch",
+     "Murdoch"
+    ],
+    [
+     "Doris Lessing",
+     "Lessing"
+    ],
+    "Penelope Fitzgerald",
+    [
+     "Barbara Pym",
+     "Pym"
+    ],
+    [
+     "Daphne du Maurier",
+     "Maurier"
+    ],
+    [
+     "Nancy Mitford",
+     "Mitford"
+    ],
+    [
+     "P.G. Wodehouse",
+     "PG Wodehouse",
+     "Wodehouse"
+    ],
+    [
+     "Somerset Maugham",
+     "W. Somerset Maugham",
+     "Maugham"
+    ],
+    "Arnold Bennett",
+    [
+     "John Buchan",
+     "Buchan"
+    ],
+    [
+     "Rider Haggard",
+     "H. Rider Haggard",
+     "Haggard"
+    ],
+    "Anthony Trollope",
+    [
+     "William Makepeace Thackeray",
+     "Thackeray"
+    ],
+    [
+     "Elizabeth Gaskell",
+     "Mrs Gaskell",
+     "Gaskell"
+    ],
+    "Henry Fielding",
+    [
+     "Laurence Sterne",
+     "Sterne"
+    ],
+    [
+     "Samuel Richardson",
+     "Richardson"
+    ],
+    [
+     "Samuel Pepys",
+     "Pepys"
+    ],
+    [
+     "Samuel Johnson",
+     "Dr Johnson"
+    ],
+    [
+     "John Bunyan",
+     "Bunyan"
+    ],
+    [
+     "Christopher Marlowe",
+     "Marlowe"
+    ],
+    [
+     "Ben Jonson",
+     "Jonson"
+    ],
+    [
+     "John Donne",
+     "Donne"
+    ],
+    [
+     "Alfred Tennyson",
+     "Lord Tennyson",
+     "Tennyson"
+    ],
+    "Robert Browning",
+    "Elizabeth Barrett Browning",
+    [
+     "Christina Rossetti",
+     "Rossetti"
+    ],
+    [
+     "Gerard Manley Hopkins",
+     "Hopkins"
+    ],
+    [
+     "A.E. Housman",
+     "AE Housman",
+     "Housman"
+    ],
+    [
+     "Thomas Paine",
+     "Paine"
+    ],
+    [
+     "Charles Darwin",
+     "Darwin"
+    ],
+    [
+     "Stephen Hawking",
+     "Hawking"
+    ],
+    [
+     "Bill Bryson",
+     "Bryson"
+    ],
+    "Michael Lewis",
+    [
+     "Malcolm Gladwell",
+     "Gladwell"
+    ],
+    [
+     "Yuval Noah Harari",
+     "Harari"
+    ],
+    [
+     "Richard Dawkins",
+     "Dawkins"
+    ],
+    [
+     "Jordan Peterson",
+     "Peterson"
+    ],
+    [
+     "Dale Carnegie",
+     "Carnegie"
+    ],
+    [
+     "Michelle Obama",
+     "Obama"
+    ],
+    [
+     "Anne Frank",
+     "Frank"
+    ],
+    [
+     "Andy McNab",
+     "McNab"
+    ],
+    [
+     "Chris Ryan",
+     "Ryan"
+    ],
+    [
+     "Tess Gerritsen",
+     "Gerritsen"
+    ],
+    [
+     "Harlan Coben",
+     "Coben"
+    ],
+    [
+     "Karin Slaughter",
+     "Slaughter"
+    ],
+    [
+     "Michael Connelly",
+     "Connelly"
+    ],
+    [
+     "Jo Nesbø",
+     "Nesbø"
+    ],
+    [
+     "Stieg Larsson",
+     "Larsson"
+    ],
+    [
+     "Henning Mankell",
+     "Mankell"
+    ],
+    [
+     "Georges Simenon",
+     "Simenon"
+    ],
+    [
+     "Raymond Chandler",
+     "Chandler"
+    ],
+    [
+     "Dashiell Hammett",
+     "Hammett"
+    ],
+    [
+     "Patricia Highsmith",
+     "Highsmith"
+    ],
+    [
+     "Dorothy L. Sayers",
+     "Dorothy Sayers",
+     "Sayers"
+    ],
+    [
+     "Margery Allingham",
+     "Allingham"
+    ],
+    [
+     "Ngaio Marsh",
+     "Marsh"
+    ],
+    [
+     "G.K. Chesterton",
+     "GK Chesterton",
+     "Chesterton"
+    ],
+    [
+     "Edgar Wallace",
+     "Wallace"
+    ],
+    [
+     "Rosamunde Pilcher",
+     "Pilcher"
+    ],
+    "Joanna Trollope",
+    [
+     "Penny Vincenzi",
+     "Vincenzi"
+    ],
+    [
+     "Kate Morton",
+     "Morton"
+    ],
+    [
+     "Philippa Gregory",
+     "Gregory"
+    ],
+    [
+     "Conn Iggulden",
+     "Iggulden"
+    ],
+    [
+     "Simon Scarrow",
+     "Scarrow"
+    ],
+    [
+     "C.J. Sansom",
+     "CJ Sansom",
+     "Sansom"
+    ],
+    [
+     "Alison Weir",
+     "Weir"
+    ],
+    [
+     "Tracy Chevalier",
+     "Chevalier"
+    ],
+    [
+     "Sarah Waters",
+     "Waters"
+    ],
+    [
+     "Rose Tremain",
+     "Tremain"
+    ],
+    "Ali Smith",
+    "Graham Swift",
+    [
+     "Alan Hollinghurst",
+     "Hollinghurst"
+    ],
+    "Pat Barker",
+    [
+     "Jeanette Winterson",
+     "Winterson"
+    ],
+    "Angela Carter",
+    "Susan Hill",
+    "Lauren Child",
+    [
+     "David Almond",
+     "Almond"
+    ],
+    [
+     "Patrick Ness",
+     "Ness"
+    ],
+    [
+     "Mark Haddon",
+     "Haddon"
+    ],
+    [
+     "John Boyne",
+     "Boyne"
+    ],
+    [
+     "Markus Zusak",
+     "Zusak"
+    ],
+    [
+     "Ruta Sepetys",
+     "Sepetys"
+    ],
+    [
+     "R.J. Palacio",
+     "RJ Palacio",
+     "Palacio"
+    ],
+    [
+     "Kiran Millwood Hargrave",
+     "Hargrave"
+    ],
+    [
+     "Katherine Rundell",
+     "Rundell"
+    ],
+    "Holly Jackson",
+    [
+     "Alice Oseman",
+     "Oseman"
+    ],
+    [
+     "Karen McManus",
+     "McManus"
+    ],
+    [
+     "Jenny Colgan",
+     "Colgan"
+    ],
+    [
+     "Freida McFadden",
+     "McFadden"
+    ],
+    [
+     "Emily Henry",
+     "Henry"
+    ],
+    [
+     "Elena Ferrante",
+     "Ferrante"
+    ],
+    [
+     "Hanya Yanagihara",
+     "Yanagihara"
+    ],
+    [
+     "Ottessa Moshfegh",
+     "Moshfegh"
+    ],
+    [
+     "Ocean Vuong",
+     "Vuong"
+    ],
+    [
+     "Bret Easton Ellis",
+     "Ellis"
+    ],
+    [
+     "Chuck Palahniuk",
+     "Palahniuk"
+    ],
+    "Hunter S. Thompson",
+    [
+     "Truman Capote",
+     "Capote"
+    ],
+    "Tennessee Williams",
+    [
+     "Arthur Miller",
+     "Miller"
+    ],
+    [
+     "Harold Pinter",
+     "Pinter"
+    ],
+    "Alan Bennett",
+    [
+     "Tom Stoppard",
+     "Stoppard"
+    ],
+    [
+     "George Bernard Shaw",
+     "Bernard Shaw",
+     "GBS",
+     "Shaw"
+    ],
+    [
+     "Noël Coward",
+     "Coward"
+    ],
+    [
+     "Sue Townsend",
+     "Townsend"
+    ],
+    "Roddy Doyle",
+    [
+     "Frank McCourt",
+     "McCourt"
+    ],
+    [
+     "Colm Tóibín",
+     "Tóibín"
+    ],
+    [
+     "John Banville",
+     "Banville"
+    ],
+    [
+     "Anne Enright",
+     "Enright"
+    ],
+    [
+     "Edna O'Brien",
+     "O'Brien"
+    ]
+   ]
+  }
+ ]
+}

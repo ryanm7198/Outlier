@@ -1,0 +1,466 @@
+{
+ "cat": "sport",
+ "prompts": [
+  {
+   "id": "fmbc-sports",
+   "text": "Name a sport (any sport)",
+   "tags": [
+    "othersport"
+   ],
+   "answers": [
+    [
+     "Football",
+     "soccer",
+     "association football"
+    ],
+    "Rugby",
+    "Cricket",
+    "Tennis",
+    "Golf",
+    "Basketball",
+    "Boxing",
+    "Swimming",
+    [
+     "Athletics",
+     "track and field"
+    ],
+    "Snooker",
+    "Darts",
+    [
+     "Formula 1",
+     "F1",
+     "Formula One"
+    ],
+    [
+     "Hockey",
+     "field hockey"
+    ],
+    "Ice hockey",
+    "Netball",
+    "Badminton",
+    [
+     "Table tennis",
+     "ping pong"
+    ],
+    "Cycling",
+    "Horse racing",
+    "Rugby union",
+    "Rugby league",
+    [
+     "American football",
+     "NFL",
+     "gridiron"
+    ],
+    "Baseball",
+    "Volleyball",
+    "Squash",
+    "Rowing",
+    "Sailing",
+    "Gymnastics",
+    "Skiing",
+    "Snowboarding",
+    [
+     "Ice skating",
+     "figure skating"
+    ],
+    "Surfing",
+    [
+     "Bowling",
+     "ten-pin bowling",
+     "tenpin bowling"
+    ],
+    [
+     "Bowls",
+     "lawn bowls",
+     "crown green bowls"
+    ],
+    "Pool",
+    "Billiards",
+    "Archery",
+    "Fencing",
+    "Judo",
+    "Karate",
+    "Taekwondo",
+    "Wrestling",
+    [
+     "MMA",
+     "mixed martial arts",
+     "UFC"
+    ],
+    "Kickboxing",
+    [
+     "Muay Thai",
+     "Thai boxing"
+    ],
+    "Weightlifting",
+    "Powerlifting",
+    "Bodybuilding",
+    "CrossFit",
+    [
+     "Marathon",
+     "marathon running"
+    ],
+    "Running",
+    "Triathlon",
+    "Decathlon",
+    "Heptathlon",
+    [
+     "Pentathlon",
+     "modern pentathlon"
+    ],
+    "Biathlon",
+    "Diving",
+    "Water polo",
+    [
+     "Synchronised swimming",
+     "artistic swimming"
+    ],
+    "Canoeing",
+    "Kayaking",
+    [
+     "Rafting",
+     "white-water rafting"
+    ],
+    "Windsurfing",
+    "Kitesurfing",
+    "Water skiing",
+    "Wakeboarding",
+    [
+     "Paddleboarding",
+     "stand-up paddleboarding",
+     "SUP"
+    ],
+    [
+     "Bobsleigh",
+     "bobsled"
+    ],
+    "Luge",
+    "Skeleton",
+    "Curling",
+    "Ski jumping",
+    "Speed skating",
+    "Cross-country skiing",
+    "Freestyle skiing",
+    "Ice dancing",
+    "Polo",
+    "Show jumping",
+    "Dressage",
+    "Eventing",
+    "Equestrian",
+    "Rodeo",
+    [
+     "Motor racing",
+     "motorsport"
+    ],
+    "MotoGP",
+    [
+     "Rally",
+     "rallying"
+    ],
+    "NASCAR",
+    "IndyCar",
+    "Speedway",
+    "Motocross",
+    [
+     "Karting",
+     "go-karting"
+    ],
+    "Drag racing",
+    "Superbikes",
+    [
+     "Touring cars",
+     "BTCC"
+    ],
+    "Endurance racing",
+    "Lacrosse",
+    "Handball",
+    "Hurling",
+    "Gaelic football",
+    "Camogie",
+    "Shinty",
+    "Rounders",
+    "Softball",
+    [
+     "Australian rules football",
+     "Aussie rules",
+     "AFL"
+    ],
+    "Futsal",
+    "Beach volleyball",
+    "Beach football",
+    "Five-a-side",
+    "Walking football",
+    "Touch rugby",
+    "Tag rugby",
+    "Rugby sevens",
+    [
+     "Ultimate frisbee",
+     "ultimate",
+     "frisbee"
+    ],
+    "Disc golf",
+    "Dodgeball",
+    "Kabaddi",
+    "Sepak takraw",
+    "Korfball",
+    "Floorball",
+    "Bandy",
+    "Pickleball",
+    [
+     "Padel",
+     "padel tennis"
+    ],
+    "Real tennis",
+    [
+     "Racketball",
+     "racquetball"
+    ],
+    "Fives",
+    "Croquet",
+    "Skittles",
+    [
+     "Petanque",
+     "boules"
+    ],
+    "Bocce",
+    "Shuffleboard",
+    "Quoits",
+    "Horseshoes",
+    "Tug of war",
+    [
+     "Sumo",
+     "sumo wrestling"
+    ],
+    [
+     "Jiu-jitsu",
+     "Brazilian jiu-jitsu",
+     "BJJ"
+    ],
+    "Kung fu",
+    "Aikido",
+    "Kendo",
+    "Capoeira",
+    "Sambo",
+    "Krav Maga",
+    "Savate",
+    "Arm wrestling",
+    [
+     "Climbing",
+     "rock climbing"
+    ],
+    "Bouldering",
+    "Mountaineering",
+    "Abseiling",
+    "Orienteering",
+    "Fell running",
+    "Cross-country running",
+    "Hurdles",
+    "Sprinting",
+    "Long jump",
+    "High jump",
+    "Triple jump",
+    "Pole vault",
+    "Javelin",
+    "Discus",
+    "Shot put",
+    "Hammer throw",
+    "Steeplechase",
+    [
+     "Race walking",
+     "speed walking"
+    ],
+    [
+     "Parkour",
+     "free running"
+    ],
+    "Skateboarding",
+    "BMX",
+    "Mountain biking",
+    "Track cycling",
+    "Road cycling",
+    "Cyclo-cross",
+    "Trampolining",
+    "Cheerleading",
+    "Rhythmic gymnastics",
+    "Acrobatics",
+    "Pole dancing",
+    [
+     "Dance sport",
+     "ballroom dancing"
+    ],
+    [
+     "Breakdancing",
+     "breaking"
+    ],
+    [
+     "Mini golf",
+     "crazy golf"
+    ],
+    [
+     "Fishing",
+     "angling"
+    ],
+    "Fly fishing",
+    "Shooting",
+    "Clay pigeon shooting",
+    "Paintball",
+    "Airsoft",
+    "Laser tag",
+    [
+     "Esports",
+     "e-sports",
+     "gaming"
+    ],
+    "Chess",
+    "Poker",
+    "Bridge",
+    "Backgammon",
+    "Greyhound racing",
+    "Harness racing",
+    "Point-to-point",
+    "Camel racing",
+    "Pigeon racing",
+    [
+     "Sled dog racing",
+     "mushing"
+    ],
+    "Bullfighting",
+    "Jousting",
+    [
+     "Caber toss",
+     "tossing the caber"
+    ],
+    "Strongman",
+    "Hang gliding",
+    "Paragliding",
+    [
+     "Skydiving",
+     "parachuting"
+    ],
+    [
+     "Base jumping",
+     "BASE jumping"
+    ],
+    "Bungee jumping",
+    "Gliding",
+    "Air racing",
+    "Powerboat racing",
+    "Jet skiing",
+    "Scuba diving",
+    "Free diving",
+    "Snorkelling",
+    "Spearfishing",
+    "Coasteering",
+    "Canyoning",
+    [
+     "Caving",
+     "potholing"
+    ],
+    "Ice climbing",
+    "Snowshoeing",
+    [
+     "Sledging",
+     "sledding"
+    ],
+    "Tobogganing",
+    "Skijoring",
+    "Ice fishing",
+    "Bossaball",
+    [
+     "Quidditch",
+     "quadball"
+    ],
+    "Underwater hockey",
+    "Underwater rugby",
+    "Unicycling",
+    "Roller derby",
+    "Roller skating",
+    [
+     "Inline skating",
+     "rollerblading"
+    ],
+    "Roller hockey",
+    "Kickball",
+    "Stoolball",
+    "Wiffle ball",
+    "Teqball",
+    "Footgolf",
+    [
+     "Foot volley",
+     "footvolley"
+    ],
+    [
+     "Jai alai",
+     "pelota"
+    ],
+    [
+     "Table football",
+     "foosball"
+    ],
+    "Air hockey",
+    "Bar billiards",
+    "Duathlon",
+    "Aquathlon",
+    "Ultramarathon",
+    [
+     "Obstacle course racing",
+     "Tough Mudder"
+    ],
+    "Swimrun",
+    "Open water swimming",
+    "Cliff diving",
+    "Synchronised diving",
+    "Para athletics",
+    "Wheelchair basketball",
+    [
+     "Wheelchair rugby",
+     "murderball"
+    ],
+    "Wheelchair tennis",
+    "Boccia",
+    "Goalball",
+    "Sitting volleyball",
+    "Blind football",
+    "Powerchair football",
+    "Canoe polo",
+    "Canoe slalom",
+    "Dragon boat racing",
+    "Gig rowing",
+    "Yachting",
+    "Ocean rowing",
+    [
+     "Sand yachting",
+     "land yachting"
+    ],
+    "Ice yachting",
+    "Mountain running",
+    "Trail running",
+    "Skimboarding",
+    "Bodyboarding",
+    "Snowkiting",
+    [
+     "Professional wrestling",
+     "pro wrestling",
+     "WWE"
+    ],
+    "Greco-Roman wrestling",
+    "Freestyle wrestling",
+    "Lucha libre",
+    "Cornish wrestling",
+    "Cumberland wrestling",
+    "Shin kicking",
+    "Cheese rolling",
+    "Bog snorkelling",
+    "Toe wrestling",
+    "Wife carrying",
+    "Worm charming",
+    "Conkers",
+    "Three-legged race",
+    [
+     "Relay",
+     "relay race"
+    ]
+   ]
+  }
+ ]
+}

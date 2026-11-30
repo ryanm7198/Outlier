@@ -1,0 +1,1790 @@
+{
+ "cat": "history",
+ "prompts": [
+  {
+   "id": "fmbd-historical-person",
+   "tags": [
+    "events",
+    "royals"
+   ],
+   "text": "Name a famous person from history",
+   "answers": [
+    [
+     "Winston Churchill",
+     "Churchill",
+     "Sir Winston Churchill"
+    ],
+    [
+     "Henry VIII",
+     "Henry the Eighth",
+     "King Henry VIII",
+     "Henry 8th"
+    ],
+    [
+     "Queen Victoria",
+     "Victoria"
+    ],
+    [
+     "Elizabeth I",
+     "Queen Elizabeth I",
+     "Elizabeth the First",
+     "Good Queen Bess"
+    ],
+    [
+     "Napoleon",
+     "Napoleon Bonaparte",
+     "Bonaparte"
+    ],
+    [
+     "Julius Caesar",
+     "Caesar"
+    ],
+    [
+     "Adolf Hitler",
+     "Hitler"
+    ],
+    "Cleopatra",
+    [
+     "Abraham Lincoln",
+     "Lincoln"
+    ],
+    [
+     "Martin Luther King",
+     "Martin Luther King Jr",
+     "MLK"
+    ],
+    [
+     "Nelson Mandela",
+     "Mandela"
+    ],
+    [
+     "Mahatma Gandhi",
+     "Gandhi"
+    ],
+    "Florence Nightingale",
+    [
+     "Albert Einstein",
+     "Einstein"
+    ],
+    [
+     "Isaac Newton",
+     "Sir Isaac Newton"
+    ],
+    [
+     "Charles Darwin",
+     "Darwin"
+    ],
+    [
+     "William Shakespeare",
+     "Shakespeare"
+    ],
+    [
+     "Leonardo da Vinci",
+     "Da Vinci"
+    ],
+    [
+     "Christopher Columbus",
+     "Columbus"
+    ],
+    "Joan of Arc",
+    "Anne Boleyn",
+    "Guy Fawkes",
+    [
+     "Horatio Nelson",
+     "Lord Nelson",
+     "Admiral Nelson"
+    ],
+    [
+     "Duke of Wellington",
+     "Wellington",
+     "Arthur Wellesley"
+    ],
+    "Oliver Cromwell",
+    [
+     "Boudica",
+     "Boudicca",
+     "Boadicea"
+    ],
+    [
+     "Alfred the Great",
+     "King Alfred"
+    ],
+    "William the Conqueror",
+    [
+     "Richard the Lionheart",
+     "Richard I",
+     "Richard the Lionhearted"
+    ],
+    "Robert the Bruce",
+    [
+     "William Wallace",
+     "Braveheart"
+    ],
+    "Mary, Queen of Scots",
+    [
+     "Bonnie Prince Charlie",
+     "Charles Edward Stuart"
+    ],
+    [
+     "Queen Elizabeth II",
+     "Elizabeth II",
+     "The Queen",
+     "Queen Elizabeth"
+    ],
+    [
+     "Margaret Thatcher",
+     "Thatcher",
+     "Maggie Thatcher"
+    ],
+    [
+     "John F. Kennedy",
+     "JFK",
+     "John Kennedy"
+    ],
+    "George Washington",
+    "Thomas Jefferson",
+    "Benjamin Franklin",
+    [
+     "Theodore Roosevelt",
+     "Teddy Roosevelt"
+    ],
+    [
+     "Franklin D. Roosevelt",
+     "FDR",
+     "Franklin Roosevelt"
+    ],
+    [
+     "Joseph Stalin",
+     "Stalin"
+    ],
+    [
+     "Vladimir Lenin",
+     "Lenin"
+    ],
+    [
+     "Karl Marx",
+     "Marx"
+    ],
+    [
+     "Mao Zedong",
+     "Mao",
+     "Chairman Mao",
+     "Mao Tse-tung"
+    ],
+    [
+     "Benito Mussolini",
+     "Mussolini"
+    ],
+    "Genghis Khan",
+    "Alexander the Great",
+    [
+     "Attila the Hun",
+     "Attila"
+    ],
+    "Hannibal",
+    "Spartacus",
+    [
+     "Tutankhamun",
+     "King Tut",
+     "Tutankhamen"
+    ],
+    [
+     "Ramesses II",
+     "Ramses II",
+     "Ramesses the Great"
+    ],
+    "Nefertiti",
+    "Socrates",
+    "Plato",
+    "Aristotle",
+    "Archimedes",
+    "Pythagoras",
+    "Confucius",
+    [
+     "Buddha",
+     "Siddhartha Gautama"
+    ],
+    [
+     "Jesus",
+     "Jesus Christ"
+    ],
+    "Moses",
+    [
+     "Muhammad",
+     "Prophet Muhammad"
+    ],
+    "Charlemagne",
+    "Marco Polo",
+    "Vasco da Gama",
+    [
+     "Ferdinand Magellan",
+     "Magellan"
+    ],
+    [
+     "Francis Drake",
+     "Sir Francis Drake"
+    ],
+    [
+     "Walter Raleigh",
+     "Sir Walter Raleigh"
+    ],
+    [
+     "Captain James Cook",
+     "Captain Cook",
+     "James Cook"
+    ],
+    [
+     "Ernest Shackleton",
+     "Shackleton"
+    ],
+    [
+     "Robert Falcon Scott",
+     "Captain Scott",
+     "Scott of the Antarctic"
+    ],
+    [
+     "Roald Amundsen",
+     "Amundsen"
+    ],
+    [
+     "Edmund Hillary",
+     "Sir Edmund Hillary"
+    ],
+    "Tenzing Norgay",
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    [
+     "Yuri Gagarin",
+     "Gagarin"
+    ],
+    "Amelia Earhart",
+    "The Wright Brothers",
+    "Orville Wright",
+    "Wilbur Wright",
+    "Charles Lindbergh",
+    [
+     "Thomas Edison",
+     "Edison"
+    ],
+    [
+     "Nikola Tesla",
+     "Tesla"
+    ],
+    "Alexander Graham Bell",
+    "James Watt",
+    "George Stephenson",
+    [
+     "Isambard Kingdom Brunel",
+     "Brunel"
+    ],
+    "Michael Faraday",
+    [
+     "Galileo",
+     "Galileo Galilei"
+    ],
+    [
+     "Nicolaus Copernicus",
+     "Copernicus"
+    ],
+    [
+     "Johannes Kepler",
+     "Kepler"
+    ],
+    "Marie Curie",
+    [
+     "Louis Pasteur",
+     "Pasteur"
+    ],
+    "Alexander Fleming",
+    "Edward Jenner",
+    "Joseph Lister",
+    "Mary Seacole",
+    "Edith Cavell",
+    "Grace Darling",
+    [
+     "Emmeline Pankhurst",
+     "Mrs Pankhurst"
+    ],
+    [
+     "Emily Davison",
+     "Emily Wilding Davison"
+    ],
+    "Rosa Parks",
+    "Harriet Tubman",
+    "Frederick Douglass",
+    "Malcolm X",
+    [
+     "Che Guevara",
+     "Che"
+    ],
+    [
+     "Fidel Castro",
+     "Castro"
+    ],
+    "Ho Chi Minh",
+    [
+     "Simón Bolívar",
+     "Bolivar"
+    ],
+    "Mother Teresa",
+    [
+     "Pope John Paul II",
+     "John Paul II"
+    ],
+    "Martin Luther",
+    "John Calvin",
+    [
+     "Henry Tudor",
+     "Henry VII"
+    ],
+    [
+     "Richard III",
+     "Richard the Third"
+    ],
+    [
+     "Edward I",
+     "Longshanks"
+    ],
+    "Edward VI",
+    "Edward VIII",
+    [
+     "George III",
+     "Mad King George"
+    ],
+    "Charles I",
+    "Charles II",
+    "James I",
+    [
+     "William of Orange",
+     "William III"
+    ],
+    "Queen Anne",
+    [
+     "Mary I",
+     "Bloody Mary",
+     "Mary Tudor"
+    ],
+    "Lady Jane Grey",
+    "Catherine of Aragon",
+    "Jane Seymour",
+    "Anne of Cleves",
+    "Catherine Howard",
+    "Catherine Parr",
+    "Thomas Cromwell",
+    [
+     "Thomas More",
+     "Sir Thomas More"
+    ],
+    [
+     "Cardinal Wolsey",
+     "Thomas Wolsey"
+    ],
+    "Thomas Becket",
+    [
+     "Harold Godwinson",
+     "Harold II",
+     "King Harold"
+    ],
+    [
+     "Canute",
+     "Cnut",
+     "King Canute"
+    ],
+    [
+     "Æthelred the Unready",
+     "Ethelred the Unready"
+    ],
+    "Edward the Confessor",
+    "King John",
+    "Eleanor of Aquitaine",
+    "Henry V",
+    [
+     "Owain Glyndŵr",
+     "Owen Glendower"
+    ],
+    "Llywelyn the Great",
+    "Macbeth",
+    "Rob Roy",
+    "Flora MacDonald",
+    "Dick Turpin",
+    "Jack the Ripper",
+    "Ned Kelly",
+    "Billy the Kid",
+    "Jesse James",
+    [
+     "Al Capone",
+     "Capone"
+    ],
+    "Bonnie and Clyde",
+    [
+     "Blackbeard",
+     "Edward Teach"
+    ],
+    [
+     "Captain Kidd",
+     "William Kidd"
+    ],
+    "Grace O'Malley",
+    "Anne Bonny",
+    "Rasputin",
+    "Catherine the Great",
+    "Peter the Great",
+    "Ivan the Terrible",
+    [
+     "Tsar Nicholas II",
+     "Nicholas II"
+    ],
+    "Anastasia",
+    "Marie Antoinette",
+    [
+     "Louis XIV",
+     "Sun King"
+    ],
+    "Louis XVI",
+    [
+     "Maximilien Robespierre",
+     "Robespierre"
+    ],
+    [
+     "Otto von Bismarck",
+     "Bismarck"
+    ],
+    [
+     "Kaiser Wilhelm II",
+     "Kaiser Wilhelm",
+     "Wilhelm II"
+    ],
+    [
+     "Franz Ferdinand",
+     "Archduke Franz Ferdinand"
+    ],
+    "Anne Frank",
+    "Oskar Schindler",
+    [
+     "Charles de Gaulle",
+     "De Gaulle"
+    ],
+    [
+     "Dwight D. Eisenhower",
+     "Eisenhower",
+     "Ike"
+    ],
+    [
+     "Bernard Montgomery",
+     "Monty",
+     "Field Marshal Montgomery"
+    ],
+    [
+     "Erwin Rommel",
+     "Rommel"
+    ],
+    [
+     "Douglas MacArthur",
+     "MacArthur"
+    ],
+    [
+     "George S. Patton",
+     "Patton"
+    ],
+    [
+     "Alan Turing",
+     "Turing"
+    ],
+    "Douglas Bader",
+    "Guy Gibson",
+    [
+     "Lawrence of Arabia",
+     "T.E. Lawrence",
+     "TE Lawrence"
+    ],
+    [
+     "Field Marshal Haig",
+     "Douglas Haig"
+    ],
+    [
+     "Lord Kitchener",
+     "Kitchener"
+    ],
+    [
+     "David Lloyd George",
+     "Lloyd George"
+    ],
+    [
+     "Clement Attlee",
+     "Attlee"
+    ],
+    "Neville Chamberlain",
+    [
+     "Benjamin Disraeli",
+     "Disraeli"
+    ],
+    [
+     "William Gladstone",
+     "Gladstone"
+    ],
+    "Robert Walpole",
+    [
+     "William Pitt the Younger",
+     "Pitt the Younger"
+    ],
+    [
+     "Robert Peel",
+     "Sir Robert Peel"
+    ],
+    "Harold Wilson",
+    [
+     "Edward Heath",
+     "Ted Heath"
+    ],
+    "Anthony Eden",
+    "Harold Macmillan",
+    [
+     "Aneurin Bevan",
+     "Nye Bevan"
+    ],
+    [
+     "William Wilberforce",
+     "Wilberforce"
+    ],
+    "Thomas Clarkson",
+    "Elizabeth Fry",
+    "Octavia Hill",
+    [
+     "Dr Barnardo",
+     "Thomas Barnardo"
+    ],
+    "Charles Dickens",
+    "Jane Austen",
+    "Lord Byron",
+    "Oscar Wilde",
+    [
+     "Captain Bligh",
+     "William Bligh"
+    ],
+    "Thomas Paine",
+    "Paul Revere",
+    "Davy Crockett",
+    "Pocahontas",
+    "Sitting Bull",
+    "Geronimo",
+    "Crazy Horse",
+    "Buffalo Bill",
+    "Wild Bill Hickok",
+    "Calamity Jane",
+    "Wyatt Earp",
+    "Ulysses S. Grant",
+    "Robert E. Lee",
+    [
+     "Mozart",
+     "Wolfgang Amadeus Mozart"
+    ],
+    [
+     "Ludwig van Beethoven",
+     "Beethoven"
+    ],
+    [
+     "Johann Sebastian Bach",
+     "Bach"
+    ],
+    [
+     "Handel",
+     "George Frideric Handel"
+    ],
+    "Michelangelo",
+    "Raphael",
+    "Rembrandt",
+    [
+     "Vincent van Gogh",
+     "Van Gogh"
+    ],
+    [
+     "Pablo Picasso",
+     "Picasso"
+    ],
+    [
+     "Claude Monet",
+     "Monet"
+    ],
+    [
+     "Salvador Dalí",
+     "Dali"
+    ],
+    "Frida Kahlo",
+    [
+     "J.M.W. Turner",
+     "JMW Turner",
+     "William Turner"
+    ],
+    "John Constable",
+    [
+     "L.S. Lowry",
+     "LS Lowry",
+     "Lowry"
+    ],
+    "Elvis Presley",
+    "Marilyn Monroe",
+    "Charlie Chaplin",
+    "Walt Disney",
+    "Henry Ford",
+    "John Lennon",
+    [
+     "Princess Diana",
+     "Diana",
+     "Princess of Wales",
+     "Lady Di",
+     "Diana Spencer"
+    ],
+    [
+     "Prince Albert",
+     "Albert"
+    ],
+    "Queen Mother",
+    [
+     "King George VI",
+     "George VI"
+    ],
+    [
+     "John Logie Baird",
+     "Logie Baird"
+    ],
+    "Tim Berners-Lee",
+    "Stephen Hawking",
+    "Ada Lovelace",
+    "Charles Babbage",
+    "Rosalind Franklin",
+    "Francis Crick",
+    "James Watson",
+    "Dorothy Hodgkin",
+    "Edmund Halley",
+    "Robert Hooke",
+    "William Harvey",
+    "John Snow",
+    "Alexander von Humboldt",
+    [
+     "David Livingstone",
+     "Livingstone",
+     "Dr Livingstone"
+    ],
+    [
+     "Henry Morton Stanley",
+     "Stanley"
+    ],
+    "Cecil Rhodes",
+    [
+     "Clive of India",
+     "Robert Clive"
+    ],
+    "Gertrude Bell",
+    "Mary Kingsley",
+    "Mungo Park",
+    [
+     "Hernán Cortés",
+     "Cortes"
+    ],
+    [
+     "Francisco Pizarro",
+     "Pizarro"
+    ],
+    [
+     "Montezuma",
+     "Moctezuma"
+    ],
+    "Atahualpa",
+    "Saladin",
+    "Suleiman the Magnificent",
+    [
+     "Tamerlane",
+     "Timur"
+    ],
+    "Kublai Khan",
+    [
+     "Emperor Hirohito",
+     "Hirohito"
+    ],
+    [
+     "Akbar the Great",
+     "Akbar"
+    ],
+    "Shah Jahan",
+    "Ashoka",
+    [
+     "Qin Shi Huang",
+     "First Emperor of China"
+    ],
+    "Sun Tzu",
+    "Hammurabi",
+    "Nebuchadnezzar",
+    "Cyrus the Great",
+    [
+     "Darius the Great",
+     "Darius I"
+    ],
+    "Xerxes",
+    "Leonidas",
+    "Pericles",
+    [
+     "Augustus",
+     "Emperor Augustus",
+     "Octavian"
+    ],
+    "Nero",
+    "Caligula",
+    "Hadrian",
+    "Marcus Aurelius",
+    [
+     "Constantine the Great",
+     "Constantine"
+    ],
+    [
+     "Mark Antony",
+     "Marc Antony"
+    ],
+    "Cicero",
+    "Brutus",
+    "Pontius Pilate",
+    [
+     "Herod",
+     "King Herod"
+    ],
+    [
+     "King Solomon",
+     "Solomon"
+    ],
+    "King David",
+    [
+     "Saint Patrick",
+     "St Patrick"
+    ],
+    [
+     "Saint George",
+     "St George"
+    ],
+    [
+     "Saint Augustine",
+     "St Augustine"
+    ],
+    [
+     "Bede",
+     "The Venerable Bede"
+    ],
+    "Thomas Aquinas",
+    "Erasmus",
+    [
+     "Niccolò Machiavelli",
+     "Machiavelli"
+    ],
+    [
+     "Johannes Gutenberg",
+     "Gutenberg"
+    ],
+    [
+     "William Caxton",
+     "Caxton"
+    ],
+    "John Wycliffe",
+    "William Tyndale",
+    "Lucrezia Borgia",
+    "Cesare Borgia",
+    "Lorenzo de' Medici",
+    "Catherine de' Medici",
+    [
+     "Isabella of Castile",
+     "Queen Isabella"
+    ],
+    "Ferdinand of Aragon",
+    [
+     "Philip II of Spain",
+     "Philip II"
+    ],
+    "Voltaire",
+    [
+     "Jean-Jacques Rousseau",
+     "Rousseau"
+    ],
+    "Adam Smith",
+    "John Locke",
+    "Thomas Hobbes",
+    [
+     "René Descartes",
+     "Descartes"
+    ],
+    [
+     "Immanuel Kant",
+     "Kant"
+    ],
+    [
+     "Friedrich Nietzsche",
+     "Nietzsche"
+    ],
+    [
+     "Sigmund Freud",
+     "Freud"
+    ],
+    [
+     "Carl Jung",
+     "Jung"
+    ],
+    [
+     "Harry Houdini",
+     "Houdini"
+    ],
+    [
+     "P.T. Barnum",
+     "PT Barnum"
+    ],
+    "Annie Oakley",
+    [
+     "Emperor Haile Selassie",
+     "Haile Selassie"
+    ],
+    "Idi Amin",
+    "Pol Pot",
+    "Saddam Hussein",
+    [
+     "Muammar Gaddafi",
+     "Gaddafi",
+     "Colonel Gaddafi"
+    ],
+    [
+     "Osama bin Laden",
+     "Bin Laden"
+    ],
+    "Kim Il-sung",
+    [
+     "Francisco Franco",
+     "Franco"
+    ],
+    [
+     "Augusto Pinochet",
+     "Pinochet"
+    ],
+    [
+     "Eva Perón",
+     "Evita"
+    ],
+    "Juan Perón",
+    "Indira Gandhi",
+    [
+     "Jawaharlal Nehru",
+     "Nehru"
+    ],
+    [
+     "Muhammad Ali Jinnah",
+     "Jinnah"
+    ],
+    "Golda Meir",
+    "David Ben-Gurion",
+    "Anwar Sadat",
+    [
+     "Gamal Abdel Nasser",
+     "Nasser"
+    ],
+    [
+     "Mikhail Gorbachev",
+     "Gorbachev"
+    ],
+    [
+     "Boris Yeltsin",
+     "Yeltsin"
+    ],
+    [
+     "Leon Trotsky",
+     "Trotsky"
+    ],
+    [
+     "Nikita Khrushchev",
+     "Khrushchev"
+    ],
+    [
+     "Ronald Reagan",
+     "Reagan"
+    ],
+    [
+     "Richard Nixon",
+     "Nixon"
+    ],
+    [
+     "Lyndon B. Johnson",
+     "LBJ"
+    ],
+    [
+     "Harry S. Truman",
+     "Harry Truman",
+     "Truman"
+    ],
+    "Woodrow Wilson",
+    "Andrew Jackson",
+    "Jimmy Carter",
+    [
+     "Robert F. Kennedy",
+     "Bobby Kennedy",
+     "RFK"
+    ],
+    [
+     "Jackie Kennedy",
+     "Jacqueline Kennedy",
+     "Jackie Onassis"
+    ],
+    "Eleanor Roosevelt",
+    "Susan B. Anthony",
+    "Sojourner Truth",
+    "Booker T. Washington",
+    "Muhammad Ali",
+    "Jesse Owens",
+    "Babe Ruth",
+    [
+     "W.G. Grace",
+     "WG Grace"
+    ],
+    [
+     "Captain Matthew Webb",
+     "Matthew Webb"
+    ],
+    "Roger Bannister",
+    "Bobby Moore",
+    "George Best",
+    "Dick Whittington",
+    [
+     "Nell Gwyn",
+     "Nell Gwynne"
+    ],
+    "Samuel Pepys",
+    [
+     "Christopher Wren",
+     "Sir Christopher Wren"
+    ],
+    [
+     "Capability Brown",
+     "Lancelot Brown"
+    ],
+    [
+     "Josiah Wedgwood",
+     "Wedgwood"
+    ],
+    [
+     "Richard Arkwright",
+     "Arkwright"
+    ],
+    "Thomas Telford",
+    "John Harrison",
+    "Robert Stephenson",
+    "Richard Trevithick",
+    "Frank Whittle",
+    "Barnes Wallis",
+    [
+     "R.J. Mitchell",
+     "Reginald Mitchell"
+    ],
+    "Amy Johnson",
+    [
+     "Edward Elgar",
+     "Elgar"
+    ],
+    "Gustav Holst",
+    "Thomas Crapper",
+    "Joseph Bazalgette",
+    "Eglantyne Jebb",
+    "Noor Inayat Khan",
+    "Violette Szabo",
+    "Odette Hallowes",
+    [
+     "Vera Lynn",
+     "Dame Vera Lynn"
+    ],
+    "Walter Tull",
+    "Jack Cornwell",
+    [
+     "Nancy Astor",
+     "Lady Astor"
+    ],
+    "Millicent Fawcett",
+    "Constance Markievicz",
+    "Michael Collins",
+    [
+     "Éamon de Valera",
+     "De Valera"
+    ],
+    [
+     "Wolfe Tone",
+     "Theobald Wolfe Tone"
+    ],
+    "Daniel O'Connell",
+    [
+     "Charles Stewart Parnell",
+     "Parnell"
+    ],
+    "Brian Boru",
+    [
+     "St Columba",
+     "Saint Columba"
+    ],
+    [
+     "St David",
+     "Saint David"
+    ],
+    [
+     "St Andrew",
+     "Saint Andrew"
+    ],
+    "St Cuthbert",
+    [
+     "King Offa",
+     "Offa"
+    ],
+    "Hereward the Wake",
+    "Wat Tyler",
+    "Jack Cade",
+    "John Ball",
+    "Simon de Montfort",
+    "Matthew Hopkins",
+    "Titus Oates",
+    "Robert Owen",
+    "Titus Salt",
+    "Jethro Tull",
+    "Joseph Paxton",
+    "Prince Rupert",
+    "Thomas Fairfax",
+    [
+     "John Churchill",
+     "Duke of Marlborough"
+    ],
+    "Lord Raglan",
+    "Lord Cardigan",
+    [
+     "General Gordon",
+     "Charles Gordon",
+     "Gordon of Khartoum"
+    ],
+    [
+     "Robert Baden-Powell",
+     "Baden-Powell",
+     "Lord Baden-Powell"
+    ],
+    [
+     "Sir John Franklin",
+     "John Franklin"
+    ],
+    "Henry Hudson",
+    "John Cabot",
+    "Martin Frobisher",
+    [
+     "Leif Erikson",
+     "Leif Ericson"
+    ],
+    "Erik the Red",
+    [
+     "Ragnar Lodbrok",
+     "Ragnar Lothbrok"
+    ],
+    "Ivar the Boneless",
+    "Harald Hardrada",
+    "Sweyn Forkbeard"
+   ]
+  },
+  {
+   "id": "fmbd-british-royal",
+   "tags": [
+    "royals"
+   ],
+   "text": "Name a member of the British royal family (past or present)",
+   "answers": [
+    [
+     "King Charles III",
+     "Charles III",
+     "King Charles",
+     "Prince Charles",
+     "Charles",
+     "Charles 3",
+     "Charles the Third",
+     "Prince of Wales Charles"
+    ],
+    [
+     "Queen Elizabeth II",
+     "Elizabeth II",
+     "The Queen",
+     "Queen Elizabeth",
+     "Elizabeth 2",
+     "Elizabeth the Second",
+     "Queen Elizabeth 2",
+     "Lilibet"
+    ],
+    [
+     "Prince William",
+     "William",
+     "Prince of Wales",
+     "Duke of Cambridge",
+     "William Wales"
+    ],
+    [
+     "Prince Harry",
+     "Harry",
+     "Duke of Sussex",
+     "Prince Henry",
+     "Harry Windsor"
+    ],
+    [
+     "Princess Diana",
+     "Diana",
+     "Princess of Wales Diana",
+     "Lady Di",
+     "Diana Spencer",
+     "Lady Diana",
+     "Princess Di"
+    ],
+    [
+     "Kate Middleton",
+     "Catherine, Princess of Wales",
+     "Princess Kate",
+     "Catherine Middleton",
+     "Princess Catherine",
+     "Kate",
+     "Duchess of Cambridge"
+    ],
+    [
+     "Meghan Markle",
+     "Meghan",
+     "Duchess of Sussex"
+    ],
+    [
+     "Queen Camilla",
+     "Camilla",
+     "Camilla Parker Bowles",
+     "Duchess of Cornwall"
+    ],
+    [
+     "Prince Philip",
+     "Philip",
+     "Duke of Edinburgh Philip",
+     "Prince Philip Duke of Edinburgh"
+    ],
+    [
+     "Prince Andrew",
+     "Andrew",
+     "Andrew Mountbatten-Windsor",
+     "Duke of York"
+    ],
+    [
+     "Princess Anne",
+     "Anne",
+     "Princess Royal"
+    ],
+    [
+     "Prince Edward",
+     "Edward",
+     "Duke of Edinburgh",
+     "Earl of Wessex"
+    ],
+    [
+     "Prince George",
+     "George of Wales",
+     "George of Cambridge"
+    ],
+    [
+     "Princess Charlotte",
+     "Charlotte"
+    ],
+    [
+     "Prince Louis",
+     "Louis"
+    ],
+    [
+     "Prince Archie",
+     "Archie",
+     "Archie Mountbatten-Windsor"
+    ],
+    [
+     "Princess Lilibet",
+     "Lilibet Mountbatten-Windsor",
+     "Lili"
+    ],
+    [
+     "Princess Beatrice",
+     "Beatrice"
+    ],
+    [
+     "Princess Eugenie",
+     "Eugenie"
+    ],
+    [
+     "Sarah Ferguson",
+     "Fergie",
+     "Sarah, Duchess of York",
+     "Duchess of York"
+    ],
+    [
+     "Zara Tindall",
+     "Zara Phillips",
+     "Zara"
+    ],
+    "Peter Phillips",
+    "Mike Tindall",
+    [
+     "Lady Louise Windsor",
+     "Lady Louise",
+     "Louise Windsor"
+    ],
+    [
+     "James, Earl of Wessex",
+     "Viscount Severn",
+     "James Windsor",
+     "Earl of Wessex James"
+    ],
+    [
+     "Sophie, Duchess of Edinburgh",
+     "Sophie Wessex",
+     "Sophie Rhys-Jones",
+     "Duchess of Edinburgh",
+     "Sophie"
+    ],
+    [
+     "Princess Margaret",
+     "Margaret"
+    ],
+    [
+     "The Queen Mother",
+     "Queen Elizabeth the Queen Mother",
+     "Elizabeth Bowes-Lyon",
+     "Queen Mum"
+    ],
+    [
+     "King George VI",
+     "George VI",
+     "George 6",
+     "George the Sixth",
+     "Bertie",
+     "King George 6"
+    ],
+    [
+     "King Edward VIII",
+     "Edward VIII",
+     "Edward 8",
+     "Edward the Eighth",
+     "Duke of Windsor",
+     "King Edward 8"
+    ],
+    [
+     "Wallis Simpson",
+     "Mrs Simpson",
+     "Duchess of Windsor"
+    ],
+    [
+     "King George V",
+     "George V",
+     "George 5",
+     "George the Fifth",
+     "King George 5"
+    ],
+    [
+     "Queen Mary",
+     "Mary of Teck"
+    ],
+    [
+     "King Edward VII",
+     "Edward VII",
+     "Edward 7",
+     "Edward the Seventh",
+     "King Edward 7"
+    ],
+    [
+     "Queen Alexandra",
+     "Alexandra of Denmark"
+    ],
+    [
+     "Queen Victoria",
+     "Victoria"
+    ],
+    [
+     "Prince Albert",
+     "Albert",
+     "Prince Consort"
+    ],
+    [
+     "Henry VIII",
+     "King Henry VIII",
+     "Henry 8",
+     "Henry 8th",
+     "Henry the Eighth",
+     "King Henry the Eighth"
+    ],
+    [
+     "Elizabeth I",
+     "Queen Elizabeth I",
+     "Elizabeth 1",
+     "Elizabeth the First",
+     "Good Queen Bess",
+     "Virgin Queen"
+    ],
+    "Anne Boleyn",
+    "Mary, Queen of Scots",
+    [
+     "Mary I",
+     "Bloody Mary",
+     "Mary Tudor",
+     "Queen Mary I",
+     "Mary 1",
+     "Mary the First"
+    ],
+    "Catherine of Aragon",
+    "Jane Seymour",
+    "Anne of Cleves",
+    "Catherine Howard",
+    "Catherine Parr",
+    [
+     "Lady Jane Grey",
+     "Jane Grey",
+     "Nine Days' Queen"
+    ],
+    [
+     "Edward VI",
+     "King Edward VI",
+     "Edward 6",
+     "Edward the Sixth"
+    ],
+    [
+     "Henry VII",
+     "King Henry VII",
+     "Henry 7",
+     "Henry the Seventh",
+     "Henry Tudor"
+    ],
+    [
+     "Richard III",
+     "King Richard III",
+     "Richard 3",
+     "Richard the Third"
+    ],
+    [
+     "William the Conqueror",
+     "William I",
+     "William 1",
+     "William the First",
+     "King William I"
+    ],
+    [
+     "Richard the Lionheart",
+     "Richard I",
+     "Richard 1",
+     "Richard the First",
+     "King Richard I",
+     "Richard the Lionhearted"
+    ],
+    [
+     "King John",
+     "John Lackland",
+     "Prince John"
+    ],
+    [
+     "Alfred the Great",
+     "King Alfred",
+     "Alfred"
+    ],
+    [
+     "Charles I",
+     "King Charles I",
+     "Charles 1",
+     "Charles the First"
+    ],
+    [
+     "Charles II",
+     "King Charles II",
+     "Charles 2",
+     "Charles the Second",
+     "Merry Monarch"
+    ],
+    "Queen Anne",
+    [
+     "George III",
+     "King George III",
+     "George 3",
+     "George the Third",
+     "Mad King George"
+    ],
+    [
+     "George IV",
+     "King George IV",
+     "George 4",
+     "George the Fourth",
+     "Prince Regent"
+    ],
+    [
+     "William IV",
+     "King William IV",
+     "William 4",
+     "William the Fourth",
+     "Sailor King"
+    ],
+    [
+     "William III",
+     "William of Orange",
+     "King William III",
+     "William 3",
+     "William the Third"
+    ],
+    [
+     "Mary II",
+     "Queen Mary II",
+     "Mary 2",
+     "Mary the Second"
+    ],
+    [
+     "James I",
+     "King James I",
+     "James 1",
+     "James the First",
+     "James VI",
+     "James VI and I"
+    ],
+    [
+     "James II",
+     "King James II",
+     "James 2",
+     "James the Second"
+    ],
+    [
+     "George I",
+     "King George I",
+     "George 1",
+     "George the First"
+    ],
+    [
+     "George II",
+     "King George II",
+     "George 2",
+     "George the Second"
+    ],
+    [
+     "Henry V",
+     "King Henry V",
+     "Henry 5",
+     "Henry the Fifth"
+    ],
+    [
+     "Henry VI",
+     "King Henry VI",
+     "Henry 6",
+     "Henry the Sixth"
+    ],
+    [
+     "Henry IV",
+     "King Henry IV",
+     "Henry 4",
+     "Henry the Fourth",
+     "Henry Bolingbroke"
+    ],
+    [
+     "Henry II",
+     "King Henry II",
+     "Henry 2",
+     "Henry the Second"
+    ],
+    [
+     "Henry III",
+     "King Henry III",
+     "Henry 3",
+     "Henry the Third"
+    ],
+    [
+     "Henry I",
+     "King Henry I",
+     "Henry 1",
+     "Henry the First"
+    ],
+    [
+     "Edward I",
+     "King Edward I",
+     "Edward 1",
+     "Edward the First",
+     "Longshanks"
+    ],
+    [
+     "Edward II",
+     "King Edward II",
+     "Edward 2",
+     "Edward the Second"
+    ],
+    [
+     "Edward III",
+     "King Edward III",
+     "Edward 3",
+     "Edward the Third"
+    ],
+    [
+     "Edward IV",
+     "King Edward IV",
+     "Edward 4",
+     "Edward the Fourth"
+    ],
+    [
+     "Edward V",
+     "King Edward V",
+     "Edward 5",
+     "Edward the Fifth"
+    ],
+    [
+     "Richard II",
+     "King Richard II",
+     "Richard 2",
+     "Richard the Second"
+    ],
+    [
+     "William II",
+     "William Rufus",
+     "King William II",
+     "William 2",
+     "William the Second"
+    ],
+    [
+     "King Stephen",
+     "Stephen of Blois"
+    ],
+    [
+     "Empress Matilda",
+     "Matilda",
+     "Empress Maud"
+    ],
+    "Eleanor of Aquitaine",
+    [
+     "Edward the Black Prince",
+     "Black Prince",
+     "Edward of Woodstock"
+    ],
+    "Edward the Confessor",
+    [
+     "Harold Godwinson",
+     "Harold II",
+     "King Harold",
+     "Harold 2"
+    ],
+    [
+     "King Canute",
+     "Cnut",
+     "Canute"
+    ],
+    [
+     "Æthelred the Unready",
+     "Ethelred the Unready",
+     "Aethelred"
+    ],
+    [
+     "Athelstan",
+     "Æthelstan"
+    ],
+    [
+     "Edgar the Peaceful",
+     "King Edgar"
+    ],
+    "Edmund Ironside",
+    [
+     "Robert the Bruce",
+     "Robert I of Scotland"
+    ],
+    [
+     "Macbeth",
+     "King Macbeth"
+    ],
+    [
+     "Bonnie Prince Charlie",
+     "Charles Edward Stuart",
+     "Young Pretender"
+    ],
+    [
+     "James Francis Edward Stuart",
+     "Old Pretender"
+    ],
+    "Elizabeth of York",
+    [
+     "Margaret Beaufort",
+     "Lady Margaret Beaufort"
+    ],
+    "Margaret Tudor",
+    [
+     "Mary Tudor, Queen of France",
+     "Mary Rose Tudor"
+    ],
+    [
+     "Arthur, Prince of Wales",
+     "Prince Arthur Tudor"
+    ],
+    "Henry Fitzroy",
+    [
+     "Prince Rupert of the Rhine",
+     "Prince Rupert"
+    ],
+    [
+     "Queen Charlotte",
+     "Charlotte of Mecklenburg-Strelitz"
+    ],
+    "Caroline of Brunswick",
+    [
+     "Queen Adelaide",
+     "Adelaide"
+    ],
+    [
+     "Duke of Monmouth",
+     "James Scott, Duke of Monmouth"
+    ],
+    [
+     "Duke of Cumberland",
+     "Butcher Cumberland"
+    ],
+    "Frederick, Prince of Wales",
+    [
+     "Prince Albert Victor",
+     "Prince Eddy"
+    ],
+    "Prince Henry, Duke of Gloucester",
+    "Prince George, Duke of Kent",
+    [
+     "Princess Alice of Battenberg",
+     "Princess Andrew of Greece"
+    ],
+    [
+     "Louis Mountbatten",
+     "Lord Mountbatten",
+     "Mountbatten"
+    ],
+    [
+     "Antony Armstrong-Jones",
+     "Lord Snowdon"
+    ],
+    [
+     "Mark Phillips",
+     "Captain Mark Phillips"
+    ],
+    "Timothy Laurence",
+    "Prince Michael of Kent",
+    "Princess Michael of Kent",
+    [
+     "Duke of Kent",
+     "Prince Edward, Duke of Kent"
+    ],
+    [
+     "Duchess of Kent",
+     "Katharine, Duchess of Kent"
+    ],
+    "Princess Alexandra",
+    [
+     "Duke of Gloucester",
+     "Prince Richard, Duke of Gloucester"
+    ],
+    [
+     "Lady Gabriella Windsor",
+     "Lady Gabriella Kingston"
+    ],
+    "Lord Frederick Windsor",
+    [
+     "David Armstrong-Jones",
+     "Earl of Snowdon"
+    ],
+    [
+     "Lady Sarah Chatto",
+     "Sarah Armstrong-Jones"
+    ],
+    "Jack Brooksbank",
+    "Edoardo Mapelli Mozzi",
+    "Savannah Phillips",
+    "Isla Phillips",
+    "Mia Tindall",
+    "Lena Tindall",
+    "Lucas Tindall",
+    "August Brooksbank",
+    "Sienna Mapelli Mozzi",
+    "Ernest Brooksbank",
+    "Princess Louise, Duchess of Argyll",
+    "Princess Beatrice of Battenberg",
+    "Prince Alfred, Duke of Edinburgh",
+    "Prince Arthur, Duke of Connaught",
+    "Prince Leopold, Duke of Albany",
+    [
+     "Victoria, Princess Royal",
+     "Vicky, Princess Royal",
+     "Empress Frederick"
+    ],
+    [
+     "Mary, Princess Royal",
+     "Princess Mary"
+    ],
+    [
+     "Queen Henrietta Maria",
+     "Henrietta Maria"
+    ],
+    "Catherine of Braganza",
+    "Anne of Denmark",
+    "Mary of Modena",
+    "Anne Neville",
+    "Elizabeth Woodville",
+    "Margaret of Anjou",
+    "Catherine of Valois",
+    [
+     "Isabella of France",
+     "She-Wolf of France"
+    ],
+    "Philippa of Hainault",
+    "Eleanor of Castile",
+    "Matilda of Flanders",
+    "Edith of Wessex",
+    "Emma of Normandy",
+    "John of Gaunt",
+    "Thomas of Woodstock",
+    "Lionel of Antwerp",
+    [
+     "Henry Stuart, Prince of Wales",
+     "Henry Frederick"
+    ],
+    [
+     "Elizabeth Stuart",
+     "Winter Queen"
+    ],
+    [
+     "Sophia of Hanover",
+     "Electress Sophia"
+    ],
+    "Prince William of Gloucester",
+    [
+     "Marina, Duchess of Kent",
+     "Princess Marina"
+    ],
+    [
+     "Lady Helen Taylor",
+     "Lady Helen Windsor"
+    ],
+    "Lady Amelia Windsor",
+    "Lady Davina Lewis",
+    "Lady Rose Gilman",
+    [
+     "James IV of Scotland",
+     "James IV"
+    ],
+    [
+     "James V of Scotland",
+     "James V"
+    ],
+    [
+     "Malcolm III",
+     "Malcolm Canmore"
+    ],
+    [
+     "David I of Scotland",
+     "David I"
+    ],
+    [
+     "Kenneth MacAlpin",
+     "Kenneth I"
+    ],
+    [
+     "Margaret of Scotland",
+     "Saint Margaret of Scotland"
+    ],
+    [
+     "Lord Darnley",
+     "Henry Stuart, Lord Darnley",
+     "Darnley"
+    ],
+    [
+     "Duke of Clarence",
+     "George, Duke of Clarence"
+    ]
+   ]
+  }
+ ]
+}

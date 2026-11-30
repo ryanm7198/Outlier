@@ -1,0 +1,479 @@
+{
+ "cat": "food",
+ "prompts": [
+  {
+   "id": "fmbb-fast-food-order",
+   "tags": [
+    "food"
+   ],
+   "text": "Name something you'd order at a fast food restaurant",
+   "answers": [
+    [
+     "Burger",
+     "Hamburger"
+    ],
+    [
+     "Chips",
+     "Fries",
+     "French fries"
+    ],
+    [
+     "Chicken nuggets",
+     "Nuggets"
+    ],
+    "Cheeseburger",
+    [
+     "Milkshake",
+     "Shake"
+    ],
+    "Big Mac",
+    "Happy Meal",
+    [
+     "Fizzy drink",
+     "Soft drink",
+     "Pop"
+    ],
+    [
+     "Coke",
+     "Coca-Cola"
+    ],
+    "Diet Coke",
+    "Coke Zero",
+    "Fanta",
+    "Sprite",
+    "Chicken burger",
+    "Fried chicken",
+    "Hot dog",
+    "Pizza",
+    "Wrap",
+    "McFlurry",
+    "Whopper",
+    [
+     "Zinger burger",
+     "Zinger"
+    ],
+    [
+     "Bucket of chicken",
+     "Chicken bucket",
+     "Family bucket"
+    ],
+    "Popcorn chicken",
+    [
+     "Chicken wings",
+     "Wings"
+    ],
+    "Hot wings",
+    [
+     "Chicken strips",
+     "Chicken tenders",
+     "Mini fillets"
+    ],
+    [
+     "Fish burger",
+     "Fish fillet burger"
+    ],
+    "Filet-O-Fish",
+    "Veggie burger",
+    "Bean burger",
+    "Double cheeseburger",
+    "Quarter Pounder",
+    [
+     "McChicken Sandwich",
+     "McChicken"
+    ],
+    "Chicken Legend",
+    "McMuffin",
+    "Sausage and Egg McMuffin",
+    "Egg McMuffin",
+    "Sausage McMuffin",
+    "Hash brown",
+    "Breakfast wrap",
+    [
+     "Pancakes",
+     "Hotcakes"
+    ],
+    [
+     "Bacon roll",
+     "Bacon butty"
+    ],
+    [
+     "Sausage and egg muffin",
+     "Breakfast muffin"
+    ],
+    "Onion rings",
+    "Mozzarella sticks",
+    "Curly fries",
+    [
+     "Cheesy fries",
+     "Cheese fries"
+    ],
+    "Loaded fries",
+    "Sweet potato fries",
+    [
+     "Wedges",
+     "Potato wedges"
+    ],
+    "Corn on the cob",
+    "Coleslaw",
+    [
+     "Beans",
+     "Baked beans"
+    ],
+    "Gravy",
+    [
+     "Mashed potato",
+     "Mash"
+    ],
+    "Side salad",
+    "Salad",
+    "Apple pie",
+    "Apple slices",
+    "Fruit bag",
+    "Carrot sticks",
+    "Cookie",
+    [
+     "Doughnut",
+     "Donut"
+    ],
+    "Muffin",
+    "Brownie",
+    "Ice cream",
+    "Sundae",
+    [
+     "Soft serve",
+     "Ice cream cone",
+     "Cone"
+    ],
+    "Krushem",
+    "Coffee",
+    "Latte",
+    "Cappuccino",
+    "Tea",
+    "Hot chocolate",
+    "Orange juice",
+    [
+     "Water",
+     "Bottle of water"
+    ],
+    "Iced coffee",
+    "Frappe",
+    "Smoothie",
+    [
+     "Slushie",
+     "Slush"
+    ],
+    "Lemonade",
+    [
+     "Sauce",
+     "Dip"
+    ],
+    [
+     "Ketchup",
+     "Tomato sauce"
+    ],
+    [
+     "Mayo",
+     "Mayonnaise"
+    ],
+    [
+     "Barbecue sauce",
+     "BBQ sauce"
+    ],
+    "Sweet chilli sauce",
+    "Sweet and sour sauce",
+    "Garlic mayo",
+    "Burger sauce",
+    "Mustard",
+    [
+     "Meal",
+     "Meal deal",
+     "Combo"
+    ],
+    "Large meal",
+    "Large fries",
+    "Value meal",
+    "Kids' meal",
+    "Box meal",
+    "Boneless box",
+    [
+     "Sub",
+     "Sub sandwich"
+    ],
+    "Sandwich",
+    "Footlong",
+    [
+     "Meatball marinara",
+     "Meatball sub"
+    ],
+    "Toastie",
+    "Panini",
+    "Baguette",
+    "Sausage roll",
+    "Steak bake",
+    "Pasty",
+    "Pie",
+    [
+     "Doner kebab",
+     "Kebab",
+     "Doner"
+    ],
+    "Chicken kebab",
+    "Shish kebab",
+    "Falafel",
+    "Burrito",
+    "Taco",
+    "Nachos",
+    "Quesadilla",
+    "Churros",
+    "Fish and chips",
+    "Chicken and chips",
+    "Chips and gravy",
+    "Cheesy chips",
+    "Pizza slice",
+    "Garlic bread",
+    "Chicken wrap",
+    [
+     "Twister wrap",
+     "Twister"
+    ],
+    "Boxmaster",
+    [
+     "Fillet burger",
+     "Chicken fillet burger"
+    ],
+    "Tower burger",
+    [
+     "Rizo rice",
+     "Rice"
+    ],
+    "Gravy pot",
+    [
+     "Mac and cheese",
+     "Macaroni cheese"
+    ],
+    [
+     "Plant-based burger",
+     "Vegan burger"
+    ],
+    "Big Tasty",
+    "McPlant",
+    "Spicy McChicken",
+    "Chicken Selects",
+    "McWrap",
+    "Double Big Mac",
+    "Grand Big Mac",
+    "Mighty Angus",
+    "Cheese melt dippers",
+    "Mayo Chicken",
+    [
+     "McNuggets",
+     "Chicken McNuggets"
+    ],
+    "Bacon double cheeseburger",
+    "Royale with cheese",
+    "Chicken Royale",
+    "Double Whopper",
+    "Whopper Jr",
+    "Bacon Double Cheese XL",
+    "Fries Supreme",
+    "Double Down",
+    "Wicked Wings",
+    [
+     "Original Recipe chicken",
+     "Original Recipe"
+    ],
+    "Dirty fries",
+    "Cajun fries",
+    "Animal style fries",
+    "Peri-peri chicken",
+    "Butterfly chicken",
+    "Halloumi fries",
+    "Halloumi",
+    "Corn ribs",
+    "Chicken thighs",
+    "Spicy rice",
+    "McRib",
+    "McCrispy",
+    "Mozzarella Dippers",
+    "McFlurry Oreo",
+    "Chicken Nugget Meal",
+    "Big Breakfast",
+    "Bagel",
+    "Porridge",
+    "Sweet Chilli Wrap",
+    "Crispy Chicken Wrap",
+    "Cheeseburger meal",
+    "Spicy Veggie One",
+    "Veggie Dippers",
+    "Mac Jr.",
+    "Big Flavour Wrap",
+    "Chicken Big Mac",
+    [
+     "Bacon and Egg McMuffin",
+     "McMuffin Bacon"
+    ],
+    "Double Sausage and Egg McMuffin",
+    "Chicken McMuffin",
+    "Hamburger Happy Meal",
+    "Toffee Latte",
+    "Pineapple stick",
+    "Cheese bites",
+    "Chicken Legend Wrap",
+    "Steak Bagel",
+    "McCafé",
+    "Mighty Wings",
+    "Spicy McCrispy",
+    "Triple Cheeseburger",
+    "McDouble",
+    "Big N' Tasty",
+    "Arch Deluxe",
+    "McFeast",
+    "McSpicy",
+    "McArabia",
+    "McVeggie",
+    "Snack Wrap",
+    "McGriddles",
+    "Shamrock Shake",
+    "Big Xtra",
+    "McPizza",
+    "McLobster",
+    "McHotDog",
+    "McSpaghetti",
+    "McDLT",
+    "Hula Burger",
+    "McLean Deluxe",
+    "Fish McBites",
+    "McAloo Tikki",
+    "Maharaja Mac",
+    "Ebi Filet-O",
+    "Teriyaki McBurger",
+    "Samurai Burger",
+    "McKroket",
+    "McBaguette",
+    "Le Croque McDo",
+    "McRice",
+    "Bulgogi Burger",
+    "Shaka Shaka Chicken",
+    "Chicken McDo",
+    "McShaker Fries",
+    "Big America",
+    "McNuggets Sharebox",
+    "Bubble Tea",
+    "Taro Pie",
+    "Pineapple Pie",
+    "Banana Pie",
+    "Corn Cup",
+    "McBifana",
+    "McFalafel",
+    "Big Rösti",
+    "Grand Royal",
+    "Royal Cheese",
+    "Prosperity Burger",
+    "Chicken Mighty",
+    "Chicken Selects Wrap",
+    "The Travis Scott Meal",
+    "BTS Meal",
+    "Hershey Pie",
+    "Holiday Pie",
+    "Spicy Chicken McNuggets",
+    "Cheesy Bacon Flatbread",
+    "Chicken Fajita Wrap",
+    "Chicken Legend with Cool Mayo",
+    "Grilled Chicken Wrap",
+    "Bacon and Egg Bagel",
+    "Sausage and Egg Bagel",
+    "Triple Breakfast Stack",
+    "Pancakes and Sausage",
+    "Egg and Cheese McMuffin",
+    "Double Quarter Pounder",
+    [
+     "Big Tasty with Bacon",
+     "big tasty bacon"
+    ],
+    "Double Big Tasty",
+    "Big Mac Bacon",
+    "Big Arch",
+    "Hot 'n Spicy McChicken",
+    "McCrispy Deluxe",
+    "Double Filet-O-Fish",
+    "Double McPlant",
+    [
+     "Veggie Deluxe",
+     "vegetable deluxe"
+    ],
+    "Spicy Bean Burger",
+    "Crispy Chicken and Bacon Wrap",
+    "Grilled Chicken Salad",
+    "Crispy Chicken Salad",
+    "Caesar Salad",
+    "Cherry Pie",
+    "Hot Fudge Sundae",
+    "Strawberry Sundae",
+    "Toffee Sundae",
+    "Caramel Sundae",
+    "Mini McFlurry",
+    "Dairy Milk McFlurry",
+    "Smarties McFlurry",
+    "Crunchie McFlurry",
+    "Maltesers McFlurry",
+    "Galaxy McFlurry",
+    "Rolo McFlurry",
+    "Kit Kat McFlurry",
+    "Triple Chocolate Cookie",
+    "Chocolate Muffin",
+    "Blueberry Muffin",
+    "Strawberry Milkshake",
+    "Chocolate Milkshake",
+    "Banana Milkshake",
+    "Vanilla Milkshake",
+    "Flat White",
+    "Americano",
+    "Caramel Latte",
+    "Iced Latte",
+    "Mocha",
+    "Oasis",
+    "Fruit Shoot",
+    "Irn-Bru",
+    "Milk",
+    "Sweet and Sour Dip",
+    [
+     "Barbecue Dip",
+     "bbq dip"
+    ],
+    "Sweet Chilli Dip",
+    "Big Mac Sauce",
+    "Szechuan Sauce",
+    "McSpicy Paneer",
+    "Pizza McPuff",
+    "McEgg",
+    "Gracoro",
+    "Tsukimi Burger",
+    "Chicken Tatsuta",
+    "Mega Mac",
+    "Twisty Pasta",
+    "Burger McDo",
+    "Peach Mango Pie",
+    "Ube Pie",
+    "McOz",
+    "Brekkie Wrap",
+    "Poutine",
+    "McCamembert",
+    "Nürnburger",
+    "McItaly",
+    "Greek Mac",
+    "McRaclette",
+    "McMolletes",
+    "McTurco",
+    "Nasi Lemak Burger",
+    "Angus Third Pounder",
+    "Sausage Burrito",
+    "Egg White Delight",
+    "Fruit and Maple Oatmeal",
+    "McSkillet",
+    "Cinnamon Melts",
+    "Grimace Shake",
+    "Chicken McGriddle"
+   ]
+  }
+ ]
+}

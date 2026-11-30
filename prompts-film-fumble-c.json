@@ -1,0 +1,1451 @@
+{
+ "cat": "film",
+ "prompts": [
+  {
+   "id": "fmbc-superheroes",
+   "text": "Name a superhero (any comic, film or TV)",
+   "tags": [
+    "characters"
+   ],
+   "answers": [
+    [
+     "Superman",
+     "Clark Kent",
+     "Kal-El"
+    ],
+    [
+     "Batman",
+     "Bruce Wayne"
+    ],
+    [
+     "Spider-Man",
+     "Spiderman",
+     "Peter Parker"
+    ],
+    [
+     "Iron Man",
+     "Tony Stark"
+    ],
+    [
+     "Wonder Woman",
+     "Diana Prince"
+    ],
+    [
+     "Captain America",
+     "Steve Rogers",
+     "Cap"
+    ],
+    [
+     "Hulk",
+     "Incredible Hulk",
+     "Bruce Banner"
+    ],
+    "Thor",
+    [
+     "Black Widow",
+     "Natasha Romanoff"
+    ],
+    [
+     "Wolverine",
+     "Logan"
+    ],
+    [
+     "The Flash",
+     "Flash",
+     "Barry Allen"
+    ],
+    "Aquaman",
+    [
+     "Black Panther",
+     "T'Challa"
+    ],
+    "Deadpool",
+    [
+     "Green Lantern",
+     "Hal Jordan"
+    ],
+    [
+     "Captain Marvel",
+     "Carol Danvers"
+    ],
+    [
+     "Hawkeye",
+     "Clint Barton"
+    ],
+    [
+     "Robin",
+     "Dick Grayson"
+    ],
+    [
+     "Doctor Strange",
+     "Dr Strange",
+     "Stephen Strange"
+    ],
+    [
+     "Ant-Man",
+     "Ant Man",
+     "Scott Lang"
+    ],
+    [
+     "Batgirl",
+     "Barbara Gordon"
+    ],
+    [
+     "Supergirl",
+     "Kara Zor-El"
+    ],
+    "Catwoman",
+    "Storm",
+    "Cyclops",
+    [
+     "Jean Grey",
+     "Phoenix"
+    ],
+    [
+     "Professor X",
+     "Charles Xavier"
+    ],
+    [
+     "Scarlet Witch",
+     "Wanda Maximoff",
+     "Wanda"
+    ],
+    "Vision",
+    [
+     "Falcon",
+     "Sam Wilson"
+    ],
+    [
+     "Winter Soldier",
+     "Bucky Barnes",
+     "Bucky"
+    ],
+    "Groot",
+    [
+     "Rocket",
+     "Rocket Raccoon"
+    ],
+    [
+     "Star-Lord",
+     "Peter Quill"
+    ],
+    "Gamora",
+    "Drax",
+    "Daredevil",
+    "Punisher",
+    [
+     "Green Arrow",
+     "Oliver Queen"
+    ],
+    "Shazam",
+    "Cyborg",
+    "Martian Manhunter",
+    "Mr Incredible",
+    "The Incredibles",
+    [
+     "Elastigirl",
+     "Mrs Incredible"
+    ],
+    "Frozone",
+    "Dash",
+    "Violet",
+    [
+     "Teenage Mutant Ninja Turtles",
+     "Ninja Turtles",
+     "TMNT"
+    ],
+    "Leonardo",
+    "Michelangelo",
+    "Donatello",
+    "Raphael",
+    "Power Rangers",
+    "Ghost Rider",
+    "Silver Surfer",
+    "Fantastic Four",
+    [
+     "Mister Fantastic",
+     "Mr Fantastic",
+     "Reed Richards"
+    ],
+    [
+     "Invisible Woman",
+     "Sue Storm"
+    ],
+    [
+     "Human Torch",
+     "Johnny Storm"
+    ],
+    [
+     "The Thing",
+     "Thing",
+     "Ben Grimm"
+    ],
+    "Beast",
+    "Rogue",
+    "Gambit",
+    "Nightcrawler",
+    "Iceman",
+    "Colossus",
+    [
+     "Kitty Pryde",
+     "Shadowcat"
+    ],
+    "Jubilee",
+    "Psylocke",
+    [
+     "Angel",
+     "Archangel"
+    ],
+    "Cable",
+    "Domino",
+    "Bishop",
+    "Havok",
+    "Emma Frost",
+    "Polaris",
+    "Dazzler",
+    [
+     "X-23",
+     "Laura Kinney"
+    ],
+    "Quicksilver",
+    [
+     "She-Hulk",
+     "Jennifer Walters"
+    ],
+    [
+     "Ms Marvel",
+     "Kamala Khan"
+    ],
+    "Moon Knight",
+    "Blade",
+    "Luke Cage",
+    "Iron Fist",
+    "Jessica Jones",
+    "Elektra",
+    [
+     "Wasp",
+     "Janet van Dyne"
+    ],
+    "Hope van Dyne",
+    [
+     "War Machine",
+     "James Rhodes",
+     "Rhodey"
+    ],
+    "Spider-Woman",
+    [
+     "Spider-Gwen",
+     "Ghost-Spider",
+     "Gwen Stacy"
+    ],
+    "Miles Morales",
+    "Spider-Man 2099",
+    "Venom",
+    "Silk",
+    "Squirrel Girl",
+    "Nova",
+    "Captain Britain",
+    "Black Bolt",
+    "Medusa",
+    [
+     "Namor",
+     "Sub-Mariner"
+    ],
+    "Adam Warlock",
+    "Mantis",
+    "Shang-Chi",
+    "Shuri",
+    "White Wolf",
+    "Kate Bishop",
+    "Yelena Belova",
+    [
+     "US Agent",
+     "John Walker"
+    ],
+    "Sentry",
+    "Hercules",
+    "Valkyrie",
+    "Sif",
+    "Beta Ray Bill",
+    "Captain Universe",
+    "Echo",
+    "Black Knight",
+    "Hulkling",
+    "Wiccan",
+    "America Chavez",
+    "Ironheart",
+    "Nightwing",
+    [
+     "Red Hood",
+     "Jason Todd"
+    ],
+    [
+     "Red Robin",
+     "Tim Drake"
+    ],
+    "Batwoman",
+    "Huntress",
+    "Black Canary",
+    "Zatanna",
+    "Hawkman",
+    "Hawkgirl",
+    [
+     "Atom",
+     "The Atom",
+     "Ray Palmer"
+    ],
+    "Firestorm",
+    "Blue Beetle",
+    "Booster Gold",
+    "Plastic Man",
+    "Elongated Man",
+    "John Stewart",
+    "Kyle Rayner",
+    "Guy Gardner",
+    "Jessica Cruz",
+    "Starfire",
+    "Raven",
+    "Beast Boy",
+    [
+     "Kid Flash",
+     "Wally West"
+    ],
+    "Wonder Girl",
+    "Superboy",
+    "Power Girl",
+    "Steel",
+    "Black Lightning",
+    "Vixen",
+    "Mister Miracle",
+    "Big Barda",
+    "Orion",
+    "Swamp Thing",
+    [
+     "Constantine",
+     "John Constantine"
+    ],
+    "Spectre",
+    "Doctor Fate",
+    "Sandman",
+    "Jonah Hex",
+    "Animal Man",
+    "Captain Atom",
+    "Question",
+    "Rorschach",
+    [
+     "Doctor Manhattan",
+     "Dr Manhattan"
+    ],
+    "Nite Owl",
+    "Silk Spectre",
+    "Ozymandias",
+    "Hellboy",
+    "Spawn",
+    [
+     "The Tick",
+     "Tick"
+    ],
+    [
+     "Invincible",
+     "Mark Grayson"
+    ],
+    "Omni-Man",
+    "Atom Eve",
+    "Homelander",
+    "Starlight",
+    "Queen Maeve",
+    "A-Train",
+    "The Deep",
+    "Black Noir",
+    "Stormfront",
+    "Soldier Boy",
+    "Hit-Girl",
+    "Kick-Ass",
+    "Big Daddy",
+    "Rocketeer",
+    "Phantom",
+    "Green Hornet",
+    "Zorro",
+    "Shadow",
+    "Bananaman",
+    "Danger Mouse",
+    [
+     "Super Ted",
+     "SuperTed"
+    ],
+    "Mighty Mouse",
+    "Underdog",
+    "Atomic Betty",
+    "Powerpuff Girls",
+    "Blossom",
+    "Bubbles",
+    "Buttercup",
+    "Darkwing Duck",
+    "Kim Possible",
+    [
+     "Ben 10",
+     "Ben Tennyson"
+    ],
+    "Captain Planet",
+    "He-Man",
+    "She-Ra",
+    "Inspector Gadget",
+    "Megamind",
+    "Hancock",
+    "David Dunn",
+    "Captain Underpants",
+    "Dog Man",
+    "PJ Masks",
+    "Catboy",
+    "Owlette",
+    "Gekko",
+    [
+     "Ladybug",
+     "Miraculous Ladybug"
+    ],
+    "Cat Noir",
+    "Sailor Moon",
+    "All Might",
+    [
+     "Deku",
+     "Izuku Midoriya"
+    ],
+    [
+     "Saitama",
+     "One Punch Man"
+    ],
+    "Astro Boy",
+    "Ultraman",
+    "Kamen Rider",
+    "Red Ranger",
+    "Pink Ranger",
+    "Green Ranger",
+    "Superwoman",
+    [
+     "Krypto",
+     "Krypto the Superdog"
+    ],
+    "Mera",
+    "Aqualad",
+    "Speedy",
+    "Arsenal",
+    "Tempest",
+    "Atom Smasher",
+    "Wildcat",
+    "Stargirl",
+    "Hourman",
+    "Doctor Mid-Nite",
+    "Mr Terrific",
+    "Jay Garrick",
+    "Alan Scott",
+    "Ted Kord",
+    "Jaime Reyes",
+    "Ryan Choi",
+    "Firehawk",
+    "Peacemaker",
+    "Spider-Ham",
+    "Spider-Punk",
+    "Peni Parker",
+    "Cosmo",
+    "Moondragon",
+    "Quasar",
+    "Firestar",
+    "Thunderstrike",
+    "Ronin",
+    "Mockingbird",
+    "Tigra",
+    "Hellcat",
+    "Wonder Man",
+    "Patriot",
+    "Speed",
+    "Stature",
+    [
+     "Captain Carter",
+     "Peggy Carter"
+    ],
+    [
+     "Quake",
+     "Daisy Johnson"
+    ],
+    "Deathlok",
+    "Morph",
+    "Sunfire",
+    "Banshee",
+    "Forge",
+    "Longshot",
+    "Northstar",
+    "Aurora",
+    "Magik",
+    "Cannonball",
+    "Sunspot",
+    "Mirage",
+    "Karma",
+    "Warlock",
+    "Feral",
+    "Shatterstar",
+    "Siryn",
+    "Multiple Man",
+    "Strong Guy",
+    "Thunderbird",
+    "Blink",
+    "Armor",
+    "Pixie",
+    "Hope Summers"
+   ]
+  },
+  {
+   "id": "fmbc-cartoon-characters",
+   "text": "Name a cartoon character (TV or animated film)",
+   "tags": [
+    "animation",
+    "characters"
+   ],
+   "answers": [
+    [
+     "Mickey Mouse",
+     "Mickey"
+    ],
+    "Bugs Bunny",
+    [
+     "Homer Simpson",
+     "Homer"
+    ],
+    [
+     "Bart Simpson",
+     "Bart"
+    ],
+    [
+     "SpongeBob SquarePants",
+     "SpongeBob"
+    ],
+    [
+     "Scooby-Doo",
+     "Scooby Doo",
+     "Scooby"
+    ],
+    [
+     "Tom",
+     "Tom the cat"
+    ],
+    [
+     "Jerry",
+     "Jerry the mouse"
+    ],
+    "Donald Duck",
+    "Shrek",
+    "Fred Flintstone",
+    "Peter Griffin",
+    "Garfield",
+    "Snoopy",
+    "Charlie Brown",
+    "Popeye",
+    "Pink Panther",
+    "Road Runner",
+    [
+     "Wile E. Coyote",
+     "Wile E Coyote",
+     "Coyote"
+    ],
+    "Daffy Duck",
+    "Porky Pig",
+    [
+     "Tweety",
+     "Tweety Pie",
+     "Tweety Bird"
+    ],
+    "Sylvester",
+    "Elmer Fudd",
+    "Yosemite Sam",
+    "Speedy Gonzales",
+    [
+     "Taz",
+     "Tasmanian Devil"
+    ],
+    "Foghorn Leghorn",
+    [
+     "Pepé Le Pew",
+     "Pepe Le Pew"
+    ],
+    "Marvin the Martian",
+    "Lola Bunny",
+    "Goofy",
+    "Pluto",
+    [
+     "Minnie Mouse",
+     "Minnie"
+    ],
+    "Daisy Duck",
+    "Huey",
+    "Dewey",
+    "Louie",
+    "Scrooge McDuck",
+    "Chip",
+    "Dale",
+    [
+     "Marge Simpson",
+     "Marge"
+    ],
+    [
+     "Lisa Simpson",
+     "Lisa"
+    ],
+    [
+     "Maggie Simpson",
+     "Maggie"
+    ],
+    "Mr Burns",
+    [
+     "Ned Flanders",
+     "Flanders"
+    ],
+    [
+     "Krusty the Clown",
+     "Krusty"
+    ],
+    "Apu",
+    "Moe",
+    "Barney Gumble",
+    "Milhouse",
+    "Ralph Wiggum",
+    "Chief Wiggum",
+    "Sideshow Bob",
+    "Smithers",
+    "Nelson Muntz",
+    "Comic Book Guy",
+    "Itchy",
+    "Scratchy",
+    [
+     "Patrick Star",
+     "Patrick"
+    ],
+    "Squidward",
+    "Mr Krabs",
+    "Sandy Cheeks",
+    "Plankton",
+    "Gary the Snail",
+    "Shaggy",
+    "Velma",
+    "Daphne",
+    "Fred Jones",
+    [
+     "Scrappy-Doo",
+     "Scrappy Doo"
+    ],
+    "Wilma Flintstone",
+    "Barney Rubble",
+    "Betty Rubble",
+    "Pebbles",
+    "Bamm-Bamm",
+    "Dino",
+    [
+     "Yogi Bear",
+     "Yogi"
+    ],
+    "Boo-Boo",
+    "Top Cat",
+    "Huckleberry Hound",
+    "Snagglepuss",
+    "Quick Draw McGraw",
+    "Hong Kong Phooey",
+    "Dick Dastardly",
+    "Muttley",
+    "Penelope Pitstop",
+    "George Jetson",
+    "Jane Jetson",
+    "Judy Jetson",
+    "Elroy Jetson",
+    "Astro",
+    "Rosie the Robot",
+    "Captain Caveman",
+    "Secret Squirrel",
+    "Atom Ant",
+    "Wally Gator",
+    "Magilla Gorilla",
+    [
+     "Stewie Griffin",
+     "Stewie"
+    ],
+    "Brian Griffin",
+    "Lois Griffin",
+    "Meg Griffin",
+    "Chris Griffin",
+    "Quagmire",
+    "Cleveland Brown",
+    "Stan Smith",
+    "Roger",
+    "Bob Belcher",
+    "Tina Belcher",
+    "Louise Belcher",
+    [
+     "Rick Sanchez",
+     "Rick"
+    ],
+    [
+     "Morty Smith",
+     "Morty"
+    ],
+    [
+     "Eric Cartman",
+     "Cartman"
+    ],
+    [
+     "Kenny McCormick",
+     "Kenny"
+    ],
+    "Stan Marsh",
+    "Kyle Broflovski",
+    "Butters",
+    "Beavis",
+    "Butt-Head",
+    "Hank Hill",
+    "Bender",
+    "Fry",
+    "Leela",
+    "Professor Farnsworth",
+    "Zoidberg",
+    [
+     "BoJack Horseman",
+     "BoJack"
+    ],
+    "Princess Carolyn",
+    "Archer",
+    "Woody",
+    [
+     "Buzz Lightyear",
+     "Buzz"
+    ],
+    "Jessie",
+    "Mr Potato Head",
+    "Rex",
+    "Hamm",
+    [
+     "Slinky Dog",
+     "Slinky"
+    ],
+    "Bo Peep",
+    "Lotso",
+    "Forky",
+    "Nemo",
+    "Dory",
+    "Marlin",
+    "Crush",
+    "Bruce",
+    "Sulley",
+    [
+     "Mike Wazowski",
+     "Mike"
+    ],
+    "Boo",
+    "Randall",
+    "Lightning McQueen",
+    [
+     "Mater",
+     "Tow Mater"
+    ],
+    "Remy",
+    [
+     "WALL-E",
+     "Wall-E"
+    ],
+    "EVE",
+    "Carl Fredricksen",
+    "Russell",
+    "Dug",
+    "Merida",
+    "Joy",
+    "Sadness",
+    "Anger",
+    "Disgust",
+    "Fear",
+    "Anxiety",
+    "Bing Bong",
+    "Miguel",
+    "Hector",
+    "Elsa",
+    "Anna",
+    "Olaf",
+    "Kristoff",
+    "Sven",
+    "Hans",
+    "Simba",
+    "Mufasa",
+    "Scar",
+    "Nala",
+    "Timon",
+    "Pumbaa",
+    "Rafiki",
+    "Zazu",
+    "Ariel",
+    "Sebastian",
+    "Flounder",
+    "Ursula",
+    "King Triton",
+    "Belle",
+    "Beast",
+    "Gaston",
+    [
+     "Lumière",
+     "Lumiere"
+    ],
+    "Cogsworth",
+    "Mrs Potts",
+    "Aladdin",
+    "Genie",
+    "Jasmine",
+    "Jafar",
+    "Abu",
+    "Iago",
+    "Mulan",
+    "Mushu",
+    "Pocahontas",
+    "Meeko",
+    "Hercules",
+    "Hades",
+    [
+     "Megara",
+     "Meg"
+    ],
+    "Phil",
+    "Pegasus",
+    "Tarzan",
+    "Jane",
+    "Terk",
+    "Quasimodo",
+    "Esmeralda",
+    "Frollo",
+    "Cinderella",
+    "Prince Charming",
+    "Fairy Godmother",
+    "Gus",
+    "Jaq",
+    "Snow White",
+    "Seven Dwarfs",
+    "Dopey",
+    "Grumpy",
+    "Doc",
+    "Happy",
+    "Sleepy",
+    "Bashful",
+    "Sneezy",
+    "Evil Queen",
+    [
+     "Aurora",
+     "Sleeping Beauty"
+    ],
+    "Maleficent",
+    "Peter Pan",
+    [
+     "Tinker Bell",
+     "Tinkerbell"
+    ],
+    "Captain Hook",
+    [
+     "Mr Smee",
+     "Smee"
+    ],
+    "Wendy",
+    "Pinocchio",
+    "Jiminy Cricket",
+    "Geppetto",
+    "Dumbo",
+    "Timothy Q. Mouse",
+    "Bambi",
+    "Thumper",
+    "Flower",
+    "Mowgli",
+    "Baloo",
+    "Bagheera",
+    "Shere Khan",
+    "Kaa",
+    "King Louie",
+    "Alice",
+    "Mad Hatter",
+    "Cheshire Cat",
+    "White Rabbit",
+    "Queen of Hearts",
+    [
+     "Cruella de Vil",
+     "Cruella"
+    ],
+    "Pongo",
+    "Perdita",
+    "Lady",
+    "Tramp",
+    "Robin Hood",
+    "Little John",
+    "Prince John",
+    "Sir Hiss",
+    "Sheriff of Nottingham",
+    "Tigger",
+    "Piglet",
+    "Eeyore",
+    "Rabbit",
+    "Owl",
+    "Kanga",
+    "Roo",
+    "Christopher Robin",
+    "Heffalump",
+    "Stitch",
+    "Lilo",
+    "Moana",
+    "Maui",
+    "Hei Hei",
+    "Pua",
+    "Rapunzel",
+    "Flynn Rider",
+    "Pascal",
+    "Maximus",
+    "Mother Gothel",
+    "Tiana",
+    "Naveen",
+    "Ray",
+    "Louis",
+    "Dr Facilier",
+    "Vanellope",
+    [
+     "Wreck-It Ralph",
+     "Ralph"
+    ],
+    "Baymax",
+    "Hiro",
+    "Judy Hopps",
+    "Nick Wilde",
+    "Flash the sloth",
+    "Mirabel",
+    "Bruno",
+    "Isabela",
+    "Luisa",
+    "Raya",
+    "Sisu",
+    "Asha",
+    "Kuzco",
+    "Kronk",
+    "Yzma",
+    "Pacha",
+    "Donkey",
+    [
+     "Fiona",
+     "Princess Fiona"
+    ],
+    [
+     "Puss in Boots",
+     "Puss"
+    ],
+    [
+     "Lord Farquaad",
+     "Farquaad"
+    ],
+    [
+     "Gingerbread Man",
+     "Gingy"
+    ],
+    "Po",
+    [
+     "Master Shifu",
+     "Shifu"
+    ],
+    "Tigress",
+    "Tai Lung",
+    "Alex the Lion",
+    "Marty",
+    "Gloria",
+    "Melman",
+    "King Julien",
+    "Mort",
+    "Skipper",
+    "Kowalski",
+    "Rico",
+    "Private",
+    "Gru",
+    [
+     "Minions",
+     "Minion"
+    ],
+    "Kevin",
+    "Stuart",
+    "Bob",
+    "Agnes",
+    "Edith",
+    "Margo",
+    "Vector",
+    "Dr Nefario",
+    "Scrat",
+    "Manny",
+    "Sid",
+    "Diego",
+    "Hiccup",
+    "Toothless",
+    "Astrid",
+    "Stoick",
+    "Bob the Builder",
+    "Postman Pat",
+    "Fireman Sam",
+    [
+     "Thomas the Tank Engine",
+     "Thomas"
+    ],
+    [
+     "Peppa Pig",
+     "Peppa"
+    ],
+    "George Pig",
+    "Daddy Pig",
+    "Mummy Pig",
+    "Suzy Sheep",
+    "Danny Dog",
+    "Pedro Pony",
+    "Rebecca Rabbit",
+    "Bluey",
+    "Bingo",
+    "Bandit",
+    "Chilli",
+    "Muffin",
+    "Ben Elf",
+    [
+     "Holly",
+     "Princess Holly"
+    ],
+    "Nanny Plum",
+    "Wise Old Elf",
+    "Paddington",
+    "Wallace",
+    "Gromit",
+    [
+     "Shaun the Sheep",
+     "Shaun"
+    ],
+    "Morph",
+    "Bagpuss",
+    "Danger Mouse",
+    "Penfold",
+    "Count Duckula",
+    "Bananaman",
+    "SuperTed",
+    "Spotty",
+    "Henry's Cat",
+    "Mr Benn",
+    "Noddy",
+    "Big Ears",
+    "Jess",
+    "Roobarb",
+    "Custard",
+    "Ivor the Engine",
+    "Captain Pugwash",
+    "Baron Greenback",
+    "Willo the Wisp",
+    [
+     "The Clangers",
+     "Clangers"
+    ],
+    "Soup Dragon",
+    "Iron Chicken",
+    [
+     "The Wombles",
+     "Wombles"
+    ],
+    "Great Uncle Bulgaria",
+    "Orinoco",
+    "Tobermory",
+    "Wellington",
+    "Tomsk",
+    "Bungo",
+    "Mr Tickle",
+    "Mr Happy",
+    "Mr Bump",
+    "Mr Greedy",
+    "Mr Strong",
+    "Little Miss Sunshine",
+    "Peter Rabbit",
+    [
+     "Spot",
+     "Spot the Dog"
+    ],
+    "Lola",
+    "Charlie",
+    "Timmy Time",
+    "Pingu",
+    "Rastamouse",
+    "Fifi",
+    "Scoop",
+    "Wendy Builder",
+    "Dizzy",
+    "Muck",
+    "Roley",
+    "Lofty",
+    [
+     "Hey Duggee",
+     "Duggee"
+    ],
+    "Tag",
+    "Bing",
+    "Flop",
+    "Sarah",
+    "Duck",
+    "Kipper",
+    "Tots",
+    "Angelina Ballerina",
+    [
+     "Maisy",
+     "Maisy Mouse"
+    ],
+    [
+     "Dora the Explorer",
+     "Dora"
+    ],
+    "Boots",
+    "Swiper",
+    [
+     "Blue",
+     "Blue's Clues"
+    ],
+    [
+     "Ash Ketchum",
+     "Ash"
+    ],
+    "Pikachu",
+    "Misty",
+    "Brock",
+    "Team Rocket",
+    "Meowth",
+    "Goku",
+    "Vegeta",
+    "Gohan",
+    "Naruto",
+    "Sasuke",
+    [
+     "Luffy",
+     "Monkey D. Luffy"
+    ],
+    "Totoro",
+    "No-Face",
+    "Chihiro",
+    "Kiki",
+    "Ponyo",
+    "Howl",
+    "Sailor Moon",
+    "Doraemon",
+    "Astro Boy",
+    "Speed Racer",
+    "Inspector Gadget",
+    "Penny",
+    "Brain",
+    "Dr Claw",
+    "He-Man",
+    "Skeletor",
+    "She-Ra",
+    "Lion-O",
+    "Optimus Prime",
+    "Megatron",
+    "Bumblebee",
+    "Starscream",
+    [
+     "Teenage Mutant Ninja Turtles",
+     "Ninja Turtles"
+    ],
+    "Leonardo",
+    "Michelangelo",
+    "Donatello",
+    "Raphael",
+    "Splinter",
+    "Shredder",
+    "April O'Neil",
+    [
+     "Ben Tennyson",
+     "Ben 10"
+    ],
+    "Kim Possible",
+    "Ron Stoppable",
+    "Rufus",
+    "Phineas",
+    "Ferb",
+    [
+     "Perry the Platypus",
+     "Perry",
+     "Agent P"
+    ],
+    [
+     "Dr Doofenshmirtz",
+     "Doofenshmirtz"
+    ],
+    "Candace",
+    "Johnny Bravo",
+    "Dexter",
+    "Dee Dee",
+    [
+     "Courage the Cowardly Dog",
+     "Courage"
+    ],
+    "Ed",
+    [
+     "Edd",
+     "Double D"
+    ],
+    "Eddy",
+    "Blossom",
+    "Bubbles",
+    "Buttercup",
+    "Mojo Jojo",
+    "Professor Utonium",
+    "Cow",
+    "Chicken",
+    "I.R. Baboon",
+    "Samurai Jack",
+    "Billy",
+    "Mandy",
+    "Grim",
+    "Finn",
+    [
+     "Jake the Dog",
+     "Jake"
+    ],
+    "Princess Bubblegum",
+    "Marceline",
+    "Ice King",
+    "BMO",
+    "Lumpy Space Princess",
+    [
+     "Gumball",
+     "Gumball Watterson"
+    ],
+    "Darwin",
+    "Anais",
+    "Mordecai",
+    "Rigby",
+    "Steven Universe",
+    "Garnet",
+    "Amethyst",
+    "Pearl",
+    "Aang",
+    "Katara",
+    "Sokka",
+    "Zuko",
+    "Toph",
+    "Appa",
+    "Momo",
+    [
+     "Arthur",
+     "Arthur Read"
+    ],
+    "D.W.",
+    "Buster",
+    "Caillou",
+    "Clifford",
+    "Franklin",
+    "Babar",
+    "Curious George",
+    "Arnold",
+    "Helga",
+    "Tommy Pickles",
+    "Chuckie",
+    "Angelica",
+    "Phil DeVille",
+    "Lil DeVille",
+    "Reptar",
+    "Doug",
+    "Patti Mayonnaise",
+    "CatDog",
+    "Rocko",
+    "Heffer",
+    "Ren",
+    "Stimpy",
+    "Jimmy Neutron",
+    "Timmy Turner",
+    "Cosmo",
+    "Wanda",
+    "Danny Phantom",
+    [
+     "Invader Zim",
+     "Zim"
+    ],
+    "GIR",
+    "Daria",
+    "Olive Oyl",
+    [
+     "Bluto",
+     "Brutus"
+    ],
+    "Wimpy",
+    "Swee'Pea",
+    "Betty Boop",
+    [
+     "Felix the Cat",
+     "Felix"
+    ],
+    [
+     "Casper",
+     "Casper the Friendly Ghost"
+    ],
+    "Richie Rich",
+    "Woody Woodpecker",
+    "Mighty Mouse",
+    "Heckle and Jeckle",
+    "Mr Magoo",
+    "Droopy",
+    "Spike",
+    "Tyke",
+    [
+     "Nibbles",
+     "Tuffy"
+    ],
+    "Butch",
+    "Underdog",
+    "Rocky",
+    "Bullwinkle",
+    "Boris Badenov",
+    "Natasha Fatale",
+    "Dudley Do-Right",
+    "Mr Peabody",
+    "Sherman",
+    "Odie",
+    "Jon Arbuckle",
+    "Nermal",
+    "Linus",
+    "Lucy",
+    "Woodstock",
+    "Peppermint Patty",
+    "Schroeder",
+    "Pig-Pen",
+    "Sally Brown",
+    "Marcie",
+    "Alvin",
+    "Simon",
+    "Theodore",
+    [
+     "Smurfs",
+     "Smurf"
+    ],
+    "Papa Smurf",
+    "Smurfette",
+    "Gargamel",
+    "Azrael",
+    "Tintin",
+    "Snowy",
+    "Captain Haddock",
+    "Thomson and Thompson",
+    "Asterix",
+    "Obelix",
+    "Getafix",
+    "Dogmatix",
+    "Lucky Luke",
+    [
+     "Moomin",
+     "Moomintroll"
+    ],
+    "Little My",
+    "Snufkin",
+    "Barbapapa",
+    "Feathers McGraw",
+    "Were-Rabbit",
+    "Ginger",
+    "Babs",
+    "Mr Tweedy",
+    [
+     "Fantastic Mr Fox",
+     "Mr Fox"
+    ],
+    "Coraline",
+    "Jack Skellington",
+    "Sally",
+    "Oogie Boogie",
+    "Zero",
+    [
+     "Corpse Bride",
+     "Emily"
+    ],
+    "Victor Van Dort",
+    [
+     "Frankenweenie",
+     "Sparky"
+    ],
+    "Kubo",
+    [
+     "ParaNorman",
+     "Norman"
+    ],
+    "Iron Giant",
+    "Hogarth",
+    "Anastasia",
+    "Rasputin",
+    "Bartok",
+    "Thumbelina",
+    "Fievel",
+    "Tiger",
+    "Littlefoot",
+    "Cera",
+    "Ducky",
+    "Petrie",
+    "Balto",
+    "Spirit",
+    "Sinbad",
+    "Eris",
+    "Moses",
+    [
+     "The Grinch",
+     "Grinch"
+    ],
+    "Cindy Lou Who",
+    "Max",
+    [
+     "The Lorax",
+     "Lorax"
+    ],
+    "Once-ler",
+    "Horton",
+    "Cat in the Hat",
+    "Buster Moon",
+    "Johnny",
+    "Meena",
+    "Rosita",
+    "Gunter",
+    "Snowball",
+    "Gidget",
+    "Duke",
+    "Chloe",
+    "Branch",
+    "Poppy",
+    "King Peppy",
+    "DJ Suki",
+    "Ferdinand",
+    "Blu",
+    "Jewel",
+    "Flik",
+    "Atta",
+    "Hopper",
+    "Heimlich",
+    "Dot",
+    "Francis",
+    [
+     "Mr Incredible",
+     "Bob Parr"
+    ],
+    [
+     "Elastigirl",
+     "Helen Parr"
+    ],
+    "Violet",
+    "Dash",
+    "Jack-Jack",
+    "Frozone",
+    [
+     "Edna Mode",
+     "Edna"
+    ],
+    "Syndrome",
+    "Linguini",
+    "Colette",
+    "Anton Ego",
+    "Luca",
+    "Alberto",
+    "Giulia",
+    "Mei",
+    "Ember",
+    "Wade",
+    "Joe Gardner",
+    "22",
+    "Ian Lightfoot",
+    "Barley Lightfoot",
+    "Arlo"
+   ]
+  }
+ ]
+}
