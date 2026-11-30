@@ -272,6 +272,10 @@ def match_detail(pid, raw):
         return hit, True
     if n in PROMPTS[pid]["wrong"]:
         return None, False
+    for one in singulars(n):   # "owls", "foxes", "berries": a plural of an answer is that answer
+        hit = table.get(one)
+        if hit:
+            return hit, True
     cap = 0 if len(n) < 5 else 1 if len(n) < 9 else 2
     if not cap:
         return None, False
@@ -313,6 +317,19 @@ def match(pid, raw):
 
 
 HINT_STOP = {"the", "and", "of", "in", "on", "to", "for", "a", "an", "mr", "mrs", "dr"}
+
+
+def singulars(n):
+    """Every singular the last word of n could be: "foxes" -> fox, "horses" -> horse, "berries" -> berry."""
+    head, _, w = n.rpartition(" ")
+    if len(w) < 3 or not w.endswith("s") or w.endswith("ss"):
+        return []
+    out = [w[:-1]]
+    if w.endswith("es"):
+        out.append(w[:-2])
+    if w.endswith("ies") and len(w) > 4:
+        out.append(w[:-3] + "y")
+    return [f"{head} {x}" if head else x for x in out]
 
 
 def singular(w):
