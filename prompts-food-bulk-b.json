@@ -1,0 +1,4381 @@
+{
+ "cat": "food",
+ "prompts": [
+  {
+   "id": "fdbb-pot-noodle-flavours",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name a Pot Noodle flavour (past or present)",
+   "answers": [
+    [
+     "Chicken & Mushroom",
+     "chicken and mushroom",
+     "chicken mushroom",
+     "king chicken and mushroom"
+    ],
+    [
+     "Beef & Tomato",
+     "beef and tomato",
+     "beef tomato",
+     "king beef and tomato"
+    ],
+    [
+     "Original Curry",
+     "curry",
+     "original curry flavour",
+     "king original curry"
+    ],
+    [
+     "Bombay Bad Boy",
+     "bombay",
+     "king bombay bad boy"
+    ],
+    [
+     "Sweet & Sour",
+     "sweet and sour"
+    ],
+    [
+     "Chinese Chow Mein",
+     "chow mein",
+     "king chow mein"
+    ],
+    [
+     "Sticky Rib",
+     "sticky ribs",
+     "king sticky rib",
+     "rib"
+    ],
+    [
+     "Doner Kebab",
+     "doner",
+     "kebab",
+     "donner kebab"
+    ],
+    [
+     "Piri Piri Chicken",
+     "peri peri chicken",
+     "piri piri",
+     "peri peri"
+    ],
+    [
+     "Chicken Fajita",
+     "fajita"
+    ],
+    [
+     "Flame Grilled Steak",
+     "steak"
+    ],
+    [
+     "Katsu Curry",
+     "katsu",
+     "chicken katsu"
+    ],
+    [
+     "Thai Green Curry",
+     "thai green",
+     "green curry"
+    ],
+    [
+     "Chilli Chicken",
+     "chili chicken"
+    ],
+    [
+     "Korean BBQ Beef",
+     "korean bbq",
+     "korean barbecue beef"
+    ],
+    [
+     "Chicken Korma",
+     "korma"
+    ],
+    [
+     "Chilli Beef",
+     "chili beef"
+    ],
+    [
+     "Jamaican Jerk",
+     "jerk",
+     "jerk chicken"
+    ],
+    "Southern Fried Chicken",
+    [
+     "Seedy Sanchez",
+     "seedy sanchez mexican fajita",
+     "mexican fajita"
+    ],
+    [
+     "Cheese & Tomato",
+     "cheese and tomato"
+    ],
+    [
+     "Chicken Satay",
+     "satay"
+    ],
+    [
+     "Turkey & Stuffing",
+     "christmas dinner",
+     "pot noel",
+     "gravy and stuffing",
+     "noel gravy and stuffing"
+    ],
+    [
+     "Mac & Cheese",
+     "macaroni cheese",
+     "mac n cheese"
+    ],
+    [
+     "Spaghetti Bolognese",
+     "bolognese",
+     "spag bol",
+     "king bolognese",
+     "pot pasta bolognese"
+    ],
+    [
+     "Carbonara",
+     "pot pasta carbonara",
+     "king carbonara",
+     "spaghetti carbonara"
+    ],
+    "Malaysian Curry",
+    "Chip Shop Curry",
+    "Roast Chicken",
+    [
+     "Sweet Chilli",
+     "sweet chili"
+    ],
+    "Champion Chicken",
+    [
+     "Smokin' BBQ",
+     "smoking bbq",
+     "smokin barbecue"
+    ],
+    "Noodle Curry"
+   ]
+  },
+  {
+   "id": "fdbb-haribo",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name a Haribo sweet or bag of sweets sold in the UK (past or present)",
+   "answers": [
+    [
+     "Starmix",
+     "star mix"
+    ],
+    [
+     "Tangfastics",
+     "tangfastic"
+    ],
+    [
+     "Goldbears",
+     "gold bears",
+     "gummy bears",
+     "gummi bears",
+     "golden bears",
+     "haribo bears",
+     "bears"
+    ],
+    [
+     "Supermix",
+     "super mix"
+    ],
+    [
+     "Happy Cola",
+     "cola bottles",
+     "cola bottle"
+    ],
+    [
+     "Fizzy Cola",
+     "fizzy cola bottles"
+    ],
+    [
+     "Giant Strawbs",
+     "strawbs"
+    ],
+    [
+     "Twin Snakes",
+     "snakes"
+    ],
+    "Jelly Babies",
+    "Jelly Beans",
+    [
+     "Milkshakes",
+     "strawberry milkshakes",
+     "milkshake"
+    ],
+    "Wine Gums",
+    [
+     "Fried Eggs",
+     "fried egg",
+     "eggs"
+    ],
+    [
+     "Kiddies Supermix",
+     "kiddies super mix",
+     "kiddies"
+    ],
+    [
+     "Balla Stixx",
+     "balla sticks",
+     "balla stix"
+    ],
+    "Balla Bites",
+    [
+     "Rainbow Strips",
+     "rainbow strips zing"
+    ],
+    [
+     "Chamallows",
+     "marshmallows",
+     "chamallows pink and white"
+    ],
+    [
+     "Pontefract Cakes",
+     "pontefract cake",
+     "dunhills pontefract cakes"
+    ],
+    [
+     "Liquorice Allsorts",
+     "allsorts"
+    ],
+    [
+     "Mega Roulette",
+     "roulette",
+     "roulettes"
+    ],
+    [
+     "Goldbears Sour",
+     "sour goldbears",
+     "sour gold bears",
+     "sour bears"
+    ],
+    [
+     "Heart Throbs",
+     "hearts",
+     "heart throb"
+    ],
+    [
+     "Rings",
+     "ring"
+    ],
+    [
+     "Crocodiles",
+     "crocodile",
+     "crocs"
+    ],
+    [
+     "Dummies",
+     "dummy"
+    ],
+    [
+     "Sour Cherries",
+     "cherries"
+    ],
+    [
+     "Happy Cherries",
+     "cherries happy"
+    ],
+    [
+     "Milk Bottles",
+     "milk bottle"
+    ],
+    [
+     "Rhubarb and Custard",
+     "rhubarb & custard"
+    ],
+    "Maoam",
+    [
+     "Maoam Stripes",
+     "stripes"
+    ],
+    [
+     "Maoam Pinballs",
+     "pinballs",
+     "pinball"
+    ],
+    [
+     "Maoam Bloxx",
+     "bloxx"
+    ],
+    [
+     "Maoam Joystixx",
+     "joystixx"
+    ],
+    "Nostalgix",
+    [
+     "Frutilicious",
+     "fruitilicious"
+    ],
+    [
+     "Funtasia",
+     "fantasia",
+     "phantasia"
+    ],
+    [
+     "Tropi Slices",
+     "tropical slices"
+    ],
+    [
+     "Strawberry Softies",
+     "softies"
+    ],
+    "Sour Sparks",
+    "Zingfest",
+    [
+     "Soda Twist Zing",
+     "soda twist"
+    ],
+    "Monsters Zing",
+    [
+     "Sour Skeletons",
+     "skeletons"
+    ],
+    "Bone Shakers",
+    "Trick or Treat",
+    "Scary Movie Night",
+    "Merry Mix",
+    "Elf Surprises",
+    "Alienauts",
+    [
+     "Sharing Medley",
+     "sweet medley"
+    ],
+    [
+     "Jelly Babies Double Trouble",
+     "double trouble"
+    ],
+    [
+     "Terrific Turtles",
+     "turtles"
+    ],
+    "Yellow Bellies",
+    "Horror Mix",
+    [
+     "Harry Potter sweets",
+     "harry potter",
+     "harry",
+     "hermione granger",
+     "ron weasley"
+    ],
+    "Megastars",
+    "Box of Happy",
+    [
+     "Squidglets",
+     "squidglet"
+    ],
+    [
+     "Smurfs",
+     "smurf"
+    ],
+    [
+     "Tropifrutti",
+     "tropi frutti"
+    ],
+    [
+     "Peaches",
+     "haribo peaches"
+    ],
+    [
+     "Dinosaurs",
+     "dinosaur"
+    ]
+   ]
+  },
+  {
+   "id": "fdbb-nandos-menu",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name something on the Nando's menu in the UK, including drinks, sauces and spice levels (past or present)",
+   "answers": [
+    [
+     "PERi-PERi Chicken",
+     "peri peri chicken",
+     "piri piri chicken",
+     "chicken",
+     "peri peri",
+     "flame grilled chicken"
+    ],
+    [
+     "Half Chicken",
+     "1/2 chicken",
+     "half a chicken"
+    ],
+    [
+     "Quarter Chicken",
+     "1/4 chicken",
+     "quarter chicken leg",
+     "quarter chicken breast"
+    ],
+    [
+     "Whole Chicken",
+     "whole bird"
+    ],
+    [
+     "Chicken Wings",
+     "wings",
+     "peri peri wings"
+    ],
+    [
+     "Extra Saucy Wings",
+     "saucy wings"
+    ],
+    "Spicy Rice",
+    "Spicy Rice Bowl",
+    [
+     "PERi-Salted Chips",
+     "peri chips",
+     "peri peri chips",
+     "peri salted chips",
+     "peri fries"
+    ],
+    [
+     "Chips",
+     "fries",
+     "plain chips"
+    ],
+    [
+     "Halloumi",
+     "grilled halloumi",
+     "halloumi cheese"
+    ],
+    [
+     "Halloumi Sticks",
+     "halloumi sticks and chilli jam",
+     "halloumi fries"
+    ],
+    "Garlic Bread",
+    [
+     "Coleslaw",
+     "slaw"
+    ],
+    [
+     "Macho Peas",
+     "peas"
+    ],
+    [
+     "Corn on the Cob",
+     "corn",
+     "sweetcorn"
+    ],
+    [
+     "Creamy Mash",
+     "mash",
+     "mashed potato"
+    ],
+    [
+     "Rostinas",
+     "rostina"
+    ],
+    "Charred Corn",
+    [
+     "Portuguese Tomato Salad",
+     "tomato salad"
+    ],
+    "Hearty Grains",
+    [
+     "Chicken Burger",
+     "peri peri chicken burger",
+     "breast burger",
+     "chicken breast burger",
+     "grilled chicken burger"
+    ],
+    [
+     "Chicken Wrap",
+     "wrap"
+    ],
+    [
+     "Chicken Pitta",
+     "pitta"
+    ],
+    [
+     "Butterfly Chicken",
+     "chicken butterfly",
+     "butterfly"
+    ],
+    [
+     "Chicken Thighs",
+     "thighs",
+     "boneless thighs",
+     "thigh",
+     "4 boneless chicken thighs"
+    ],
+    [
+     "Chicken Breast",
+     "breast fillet",
+     "chicken fillet",
+     "chicken breast fillet"
+    ],
+    [
+     "Chicken Livers",
+     "livers",
+     "peri peri chicken livers"
+    ],
+    [
+     "Espetada",
+     "chicken espetada",
+     "skewer"
+    ],
+    [
+     "Wing Platter",
+     "wings platter",
+     "xl wing platter"
+    ],
+    "Wing Roulette",
+    "Sunset Burger",
+    "Butterfly Burger",
+    [
+     "Garlic Churrasco Burger",
+     "churrasco burger"
+    ],
+    [
+     "The Big Cheese",
+     "big cheese burger"
+    ],
+    [
+     "Cheesy Chickle Burger",
+     "chickle burger"
+    ],
+    [
+     "Double Chicken Burger",
+     "double burger"
+    ],
+    [
+     "Chicken Thigh Burger",
+     "thigh burger"
+    ],
+    [
+     "Beanie Burger",
+     "bean burger",
+     "beanie"
+    ],
+    "Beanie Wrap",
+    "Veggie Burger",
+    [
+     "The Great Imitator",
+     "great imitator",
+     "great imitator wrap",
+     "great imitator burger"
+    ],
+    [
+     "PERi-Plant Fillet",
+     "plant fillet"
+    ],
+    [
+     "Mushroom & Halloumi Pitta",
+     "mushroom and halloumi pitta",
+     "halloumi and mushroom pitta"
+    ],
+    "Halloumi Pitta",
+    [
+     "Fino Pitta",
+     "fino"
+    ],
+    [
+     "Supergrain Salad",
+     "super grain salad"
+    ],
+    [
+     "Caesar Salad",
+     "chicken caesar salad"
+    ],
+    "Mediterranean Salad",
+    [
+     "Mixed Leaf Salad",
+     "mixed salad",
+     "side salad"
+    ],
+    [
+     "Leafy Green Salad",
+     "leafy greens"
+    ],
+    [
+     "Nando's Bowl",
+     "grain bowl",
+     "bowl"
+    ],
+    [
+     "Houmous with PERi-PERi Drizzle",
+     "houmous",
+     "hummus",
+     "houmous and pitta"
+    ],
+    "Red Pepper Dip",
+    [
+     "Spicy Mixed Olives",
+     "olives",
+     "mixed olives"
+    ],
+    [
+     "PERi-PERi Nuts",
+     "nuts",
+     "peri nuts"
+    ],
+    "Cheesy Garlic Pitta",
+    "Sweet Potato Mash",
+    "Sweet Potato Wedges",
+    "Sweet Potato & Butternut Squash",
+    [
+     "Fillet Steak",
+     "steak",
+     "steak wrap",
+     "fillet steak and chargrilled veg"
+    ],
+    [
+     "Feta",
+     "feta cheese"
+    ],
+    [
+     "Long-Stem Broccoli",
+     "broccoli",
+     "tenderstem broccoli"
+    ],
+    "Rainbow Slaw",
+    [
+     "Spiced Grains & Butternut Squash",
+     "spiced grains",
+     "butternut squash"
+    ],
+    [
+     "PERi-Mac & Cheese",
+     "mac and cheese",
+     "mac n cheese",
+     "macaroni cheese"
+    ],
+    [
+     "Grilled Pineapple",
+     "pineapple"
+    ],
+    "Avocado",
+    [
+     "Sharing Platter",
+     "platter",
+     "platters"
+    ],
+    [
+     "Family Platter",
+     "family platters"
+    ],
+    "Full Platter",
+    "Boneless Platter",
+    "All-in Platter",
+    [
+     "Loaded Chips",
+     "pulled chicken loaded chips",
+     "fully loaded chips"
+    ],
+    [
+     "Grilled Vegetables",
+     "grilled veg"
+    ],
+    [
+     "Pastel de Nata",
+     "nata",
+     "natas",
+     "custard tart",
+     "portuguese custard tart"
+    ],
+    [
+     "Bottomless Frozen Yoghurt",
+     "frozen yoghurt",
+     "frozen yogurt",
+     "froyo",
+     "bottomless froyo"
+    ],
+    [
+     "Choc-A-Lot Cake",
+     "chocolate cake",
+     "choc a lot",
+     "choc a lot cake"
+    ],
+    [
+     "Ultimate Chocolate Brownie",
+     "chocolate brownie",
+     "brownie"
+    ],
+    "Carrot Cake",
+    [
+     "Gooey Caramel Cheesecake",
+     "caramel cheesecake",
+     "cheesecake"
+    ],
+    [
+     "Warm Chocolate Pud",
+     "chocolate pudding"
+    ],
+    [
+     "Gelado",
+     "vanilla gelado",
+     "ice cream",
+     "mango gelado"
+    ],
+    [
+     "Bottomless Soft Swirl",
+     "soft swirl",
+     "soft serve"
+    ],
+    [
+     "Bottomless Drinks",
+     "bottomless refill",
+     "bottomless soft drinks",
+     "refills"
+    ],
+    [
+     "RUBRO Iced Tea",
+     "rubro",
+     "iced tea"
+    ],
+    [
+     "Cloudy Lemonade",
+     "lemonade"
+    ],
+    [
+     "Coca-Cola",
+     "coke",
+     "coca cola classic"
+    ],
+    "Diet Coke",
+    [
+     "Coke Zero",
+     "coca-cola zero sugar"
+    ],
+    [
+     "Fanta",
+     "fanta zero"
+    ],
+    [
+     "Sprite",
+     "sprite no sugar"
+    ],
+    [
+     "Dr Pepper",
+     "dr pepper zero"
+    ],
+    [
+     "Strawberry & Dragon Fruit Quencher",
+     "dragon fruit quencher",
+     "quencher"
+    ],
+    [
+     "Kombucha",
+     "elderflower kombucha"
+    ],
+    [
+     "Ginger Beer",
+     "gingerella"
+    ],
+    [
+     "Mineral Water",
+     "water",
+     "sparkling water"
+    ],
+    [
+     "Wine",
+     "red wine",
+     "white wine",
+     "rose"
+    ],
+    [
+     "Cider",
+     "sxollie cider"
+    ],
+    [
+     "Camden Pale Ale",
+     "pale ale"
+    ],
+    "Freedom Pils",
+    "Sagres",
+    "Super Bock",
+    "Sangria",
+    [
+     "Nandinos",
+     "kids meal",
+     "nandinos meal"
+    ],
+    [
+     "Lemon & Herb",
+     "lemon and herb"
+    ],
+    [
+     "Mango & Lime",
+     "mango and lime"
+    ],
+    [
+     "Mango & Passionfruit",
+     "mango and passion fruit"
+    ],
+    "Medium",
+    "Hot",
+    [
+     "Extra Hot",
+     "x hot"
+    ],
+    [
+     "XX Hot",
+     "double extra hot",
+     "xxhot",
+     "extra extra hot"
+    ],
+    [
+     "Plain...ish",
+     "plainish",
+     "plain ish",
+     "plain"
+    ],
+    "Wild Herb",
+    [
+     "Garlic",
+     "garlic sauce",
+     "garlic peri peri"
+    ],
+    [
+     "Smoky Churrasco",
+     "churrasco"
+    ],
+    [
+     "PERi-PERi Saka",
+     "saka"
+    ],
+    [
+     "PERinaise",
+     "perinaise",
+     "peri mayo",
+     "peri peri mayo",
+     "peri peri mayonnaise"
+    ],
+    [
+     "Garlic PERinaise",
+     "garlic perinaise",
+     "garlic mayo"
+    ],
+    [
+     "Lemon & Herb Mayo",
+     "lemon and herb mayo"
+    ],
+    [
+     "PERi-Ketchup",
+     "peri ketchup"
+    ],
+    [
+     "PERi-PERi Drizzle",
+     "peri drizzle",
+     "peri peri drizzle"
+    ],
+    [
+     "Chilli Jam",
+     "chili jam"
+    ],
+    "PERi-Honey",
+    [
+     "PERi-Chicken Gravy",
+     "peri gravy",
+     "gravy"
+    ],
+    "PERi-Tamer",
+    [
+     "Herby Pickles",
+     "pickles",
+     "herby pickle bowl"
+    ],
+    [
+     "Creamy Dressing",
+     "creamy salad dressing"
+    ],
+    [
+     "Wild Garlic Aioli",
+     "aioli",
+     "garlic aioli"
+    ],
+    [
+     "Portuguese Roll",
+     "roll"
+    ],
+    [
+     "Peri-Peri Salt",
+     "peri salt"
+    ]
+   ]
+  },
+  {
+   "id": "fdbb-kfc-menu",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name something on the KFC menu in the UK (past or present)",
+   "answers": [
+    [
+     "Zinger Burger",
+     "zinger",
+     "zinger burger meal"
+    ],
+    [
+     "Original Recipe Chicken",
+     "original recipe",
+     "fried chicken",
+     "chicken on the bone",
+     "chicken pieces",
+     "kentucky fried chicken",
+     "chicken"
+    ],
+    [
+     "Popcorn Chicken",
+     "popcorn"
+    ],
+    [
+     "Drip'd Bites",
+     "dripd bites",
+     "dipped bites",
+     "kansas bbq bites",
+     "drip bites"
+    ],
+    [
+     "Bargain Bucket",
+     "bucket",
+     "family bucket"
+    ],
+    "Party Bucket",
+    [
+     "Wicked Variety Bucket",
+     "variety bucket"
+    ],
+    [
+     "Tenders Bargain Bucket",
+     "tenders bucket"
+    ],
+    [
+     "Dipping Boneless Feast",
+     "boneless feast"
+    ],
+    [
+     "Hot Wings",
+     "wings",
+     "chicken wings"
+    ],
+    [
+     "Fries",
+     "chips",
+     "seasoned fries",
+     "kfc fries",
+     "signature fries"
+    ],
+    [
+     "Gravy",
+     "kfc gravy"
+    ],
+    [
+     "Zinger Tower Burger",
+     "zinger tower",
+     "tower burger",
+     "tower"
+    ],
+    [
+     "Fillet Burger",
+     "fillet burger meal",
+     "chicken fillet burger"
+    ],
+    [
+     "Fillet Tower Burger",
+     "fillet tower"
+    ],
+    [
+     "Twister",
+     "twister wrap",
+     "zinger twister",
+     "wrap",
+     "zinger wrap",
+     "fillet wrap",
+     "chicken wrap"
+    ],
+    [
+     "Mini Wrap",
+     "flamin mini wrap",
+     "bbq mini wrap",
+     "mini wraps"
+    ],
+    [
+     "Kentucky Original Wrap",
+     "original wrap"
+    ],
+    [
+     "Boxmaster",
+     "zinger boxmaster",
+     "box master",
+     "original recipe boxmaster"
+    ],
+    [
+     "Rice Box",
+     "zinger rice box",
+     "riceboxes",
+     "rice bowl",
+     "kfc rice",
+     "rice bowls",
+     "ranch rice bowl",
+     "zinger ranch rice bowl",
+     "original ranch rice bowl",
+     "ricebox"
+    ],
+    [
+     "Mini Fillets",
+     "mini fillet",
+     "fillets",
+     "chicken fillets",
+     "mini breast fillets"
+    ],
+    [
+     "Coleslaw",
+     "slaw"
+    ],
+    [
+     "Beans",
+     "bbq beans",
+     "baked beans",
+     "beanz"
+    ],
+    [
+     "Corn on the Cob",
+     "corn",
+     "corn cobette",
+     "cobette",
+     "corn cob"
+    ],
+    [
+     "Mashed Potato and Gravy",
+     "mash",
+     "mashed potato",
+     "mash and gravy",
+     "potato and gravy",
+     "creamy mash",
+     "whipped potato",
+     "mashed potatoes"
+    ],
+    [
+     "Southern Rice",
+     "cajun rice",
+     "spicy rice"
+    ],
+    [
+     "Mighty Bucket for One",
+     "mighty bucket",
+     "bucket for one"
+    ],
+    "Boneless Banquet",
+    [
+     "Krushems",
+     "krushem",
+     "krusher",
+     "krushem shake"
+    ],
+    [
+     "Oreo Krushem",
+     "oreo krushems"
+    ],
+    [
+     "Malteser Krushem",
+     "maltesers krushem",
+     "malteasers krushem"
+    ],
+    [
+     "Milkybar Krushem",
+     "milkybar krushems"
+    ],
+    "Skittles Krushem",
+    "Viennetta Krushem",
+    [
+     "Millionaire Shake",
+     "dirty millionaire shake"
+    ],
+    [
+     "Milkshake",
+     "shake",
+     "krunch shake",
+     "krunch shakes",
+     "milkshakes"
+    ],
+    [
+     "Mini Fillet Burger",
+     "mini burger"
+    ],
+    "Double Down",
+    [
+     "Hacker Burger",
+     "hacker"
+    ],
+    [
+     "Daredevil Zinger",
+     "daredevil"
+    ],
+    [
+     "Sticky BBQ Drip Burger",
+     "sticky bbq drip"
+    ],
+    [
+     "Hot Honey Drip Burger",
+     "hot honey drip"
+    ],
+    [
+     "Cheesy Melt Burger",
+     "cheesy melt"
+    ],
+    "Pickle Burger",
+    "Doom Burger",
+    [
+     "Stuffing Tower Burger",
+     "stuffing tower"
+    ],
+    [
+     "Stuffing Stacker",
+     "stuffing stacker burger"
+    ],
+    [
+     "Supercharger Sub",
+     "kfc sub",
+     "sub"
+    ],
+    [
+     "Garlic Parmesan Sub",
+     "garlic parm sub"
+    ],
+    "Hot Shots",
+    [
+     "Big Daddy Burger",
+     "big daddy",
+     "big daddy box meal"
+    ],
+    [
+     "Dirty Louisiana Burger",
+     "dirty louisiana"
+    ],
+    [
+     "Gravy Burger",
+     "gravymas burger",
+     "gravy burger box meal"
+    ],
+    [
+     "Original Recipe Burger",
+     "original recipe fillet burger"
+    ],
+    [
+     "Vegan Burger",
+     "imposter burger",
+     "plant-based burger",
+     "vegan zinger"
+    ],
+    [
+     "Zinger Stacker",
+     "stacker"
+    ],
+    [
+     "Supercharger Burger",
+     "supercharger"
+    ],
+    [
+     "Supercharger Sauce",
+     "supercharger mayo",
+     "supercharged mayo"
+    ],
+    [
+     "Dip Pot",
+     "dips",
+     "dip"
+    ],
+    [
+     "Original Recipe Tenders",
+     "tenders",
+     "chicken tenders"
+    ],
+    [
+     "Chicken Strips",
+     "strips",
+     "crispy strips"
+    ],
+    [
+     "Boneless Box",
+     "boneless"
+    ],
+    [
+     "Wings Bucket",
+     "wing bucket"
+    ],
+    [
+     "Family Feast",
+     "feast"
+    ],
+    [
+     "Zinger Box Meal",
+     "box meal"
+    ],
+    "Fillet Box Meal",
+    [
+     "Colonel's Box Meal",
+     "colonels box meal",
+     "colonels meal",
+     "colonel's meal"
+    ],
+    [
+     "Mega Box",
+     "gravy mega box"
+    ],
+    [
+     "Popcorn Chicken Snack Box",
+     "snack box"
+    ],
+    [
+     "Kids Meal",
+     "kentucky kids",
+     "kids box"
+    ],
+    [
+     "Loaded Fries",
+     "dirty fries",
+     "cheese fries",
+     "dirty loaded fries"
+    ],
+    "Pickle Loaded Fries",
+    [
+     "Mega Mozza Sticks",
+     "mozzarella sticks",
+     "mozza sticks"
+    ],
+    [
+     "Side Salad",
+     "salad"
+    ],
+    "Zinger Salad",
+    "Fillet Salad",
+    [
+     "Sundae",
+     "ice cream sundae"
+    ],
+    [
+     "Oreo Sundae",
+     "oreo biscuit sundae"
+    ],
+    [
+     "Aero Peppermint Sundae",
+     "aero sundae"
+    ],
+    "Milkybar Sundae",
+    "Strawberry Sundae",
+    "Toffee Sundae",
+    "Chocolate Sundae",
+    [
+     "Ice Cream",
+     "soft serve"
+    ],
+    [
+     "Cookie",
+     "cookies",
+     "chocolate chip cookie"
+    ],
+    [
+     "Pepsi",
+     "pepsi max"
+    ],
+    "Tango",
+    [
+     "7Up",
+     "7 up",
+     "seven up"
+    ],
+    "Diet Pepsi",
+    "Fruit Shoot",
+    [
+     "Orange Juice",
+     "tropicana"
+    ],
+    [
+     "Water",
+     "still water"
+    ],
+    [
+     "Coffee",
+     "espresso"
+    ],
+    "Breakfast Boxmaster",
+    [
+     "Hash Brown",
+     "hash browns"
+    ],
+    [
+     "Chicken AM",
+     "chicken a m"
+    ],
+    [
+     "Bacon Roll",
+     "bacon butty",
+     "bacon and egg roll"
+    ],
+    [
+     "Crispy Naan",
+     "tandoori zinger crispy naan",
+     "naan"
+    ],
+    "Tandoori Dipping Feast",
+    "Tandoori Loaded Fries",
+    [
+     "Kwench",
+     "kwench drink",
+     "kwench by kfc"
+    ],
+    [
+     "Iced Latte",
+     "iced coffee",
+     "iced caramel latte",
+     "koffee krunch"
+    ],
+    [
+     "Sparkling Lemonade",
+     "lemonade",
+     "cloudy lemonade"
+    ],
+    [
+     "Boba Refresher",
+     "boba",
+     "refresher",
+     "bubble tea"
+    ],
+    [
+     "Sweet Chilli Dip",
+     "sweet chilli",
+     "sweet chilli sauce"
+    ],
+    [
+     "BBQ Dip",
+     "kentucky bbq",
+     "bbq sauce"
+    ],
+    [
+     "Garlic Mayo",
+     "garlic dip",
+     "garlic buttermilk mayo"
+    ],
+    [
+     "Ketchup",
+     "tomato ketchup",
+     "real tomato sauce",
+     "tomato sauce"
+    ],
+    "Toasted Twister",
+    [
+     "Kentucky Savers",
+     "savers"
+    ]
+   ]
+  },
+  {
+   "id": "fdbb-walkers-flavours",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name a flavour of Walkers crisps (any Walkers crisps range, past or present)",
+   "answers": [
+    [
+     "Cheese & Onion",
+     "cheese and onion",
+     "chunky cheese and onion"
+    ],
+    [
+     "Ready Salted",
+     "plain",
+     "salted",
+     "ready salt"
+    ],
+    [
+     "Salt & Vinegar",
+     "salt and vinegar",
+     "salt and malt vinegar",
+     "salt & malt vinegar"
+    ],
+    [
+     "Prawn Cocktail",
+     "prawn"
+    ],
+    [
+     "Smoky Bacon",
+     "bacon",
+     "smokey bacon"
+    ],
+    [
+     "Roast Chicken",
+     "chicken"
+    ],
+    [
+     "Tomato Ketchup",
+     "ketchup",
+     "tomato"
+    ],
+    "Pickled Onion",
+    [
+     "BBQ",
+     "barbecue",
+     "bbq sauce",
+     "barbecue sauce"
+    ],
+    [
+     "Worcester Sauce",
+     "worcestershire sauce",
+     "worcester"
+    ],
+    "Marmite",
+    [
+     "Sweet Chilli",
+     "sweet chili",
+     "thai sweet chilli"
+    ],
+    [
+     "Beef & Onion",
+     "beef and onion"
+    ],
+    [
+     "Cheese & Chive",
+     "cheese and chive"
+    ],
+    [
+     "Lamb & Mint",
+     "lamb and mint"
+    ],
+    "Toasted Cheese",
+    [
+     "Chicken Tikka",
+     "tikka"
+    ],
+    [
+     "Sour Cream & Spring Onion",
+     "sour cream and spring onion",
+     "sour cream and onion"
+    ],
+    [
+     "Baked Ham & Mustard",
+     "ham and mustard",
+     "baked ham and mustard"
+    ],
+    [
+     "Masala Chicken",
+     "chicken masala"
+    ],
+    [
+     "Sticky Teriyaki",
+     "teriyaki"
+    ],
+    "Hot Honey",
+    [
+     "Salt & Shake",
+     "salt n shake",
+     "salt 'n' shake"
+    ],
+    "Sea Salt",
+    [
+     "Cheese & Jalapeño",
+     "cheese and jalapeno",
+     "jalapeno and cheese",
+     "jalapeño & cheese"
+    ],
+    [
+     "Slow Roasted Beef",
+     "roast beef",
+     "beef"
+    ],
+    [
+     "Extra Flamin' Hot",
+     "flamin hot",
+     "flaming hot",
+     "extra flaming hot"
+    ],
+    [
+     "Hot Chicken Wings",
+     "chicken wings",
+     "hot wings"
+    ],
+    [
+     "Flame Grilled Steak",
+     "steak",
+     "chargrilled steak"
+    ],
+    "Paprika",
+    [
+     "Chip Shop Curry",
+     "curry"
+    ],
+    [
+     "Red Hot Max",
+     "red hot"
+    ],
+    [
+     "Hotsauce Blaze",
+     "max strong hotsauce blaze",
+     "hot sauce blaze"
+    ],
+    [
+     "Balsamic Vinegar & Caramelised Onion",
+     "balsamic vinegar and caramelised onion",
+     "balsamic vinegar"
+    ],
+    [
+     "Roast Chicken & Thyme",
+     "roasted chicken and thyme",
+     "roast chicken and thyme"
+    ],
+    [
+     "Crushed Sea Salt & Black Peppercorn",
+     "sea salt and black pepper",
+     "salt and pepper",
+     "sea salt & black peppercorn"
+    ],
+    [
+     "Mature Cheddar & Chilli Chutney",
+     "cheddar and chilli chutney"
+    ],
+    [
+     "Lime & Coriander Chutney",
+     "lime and coriander"
+    ],
+    [
+     "Mango & Red Chilli Chutney",
+     "mango and chilli"
+    ],
+    [
+     "Builder's Breakfast",
+     "builders breakfast"
+    ],
+    [
+     "Cajun Squirrel",
+     "squirrel"
+    ],
+    [
+     "Fish & Chips",
+     "fish and chips"
+    ],
+    [
+     "Crispy Duck & Hoisin",
+     "crispy duck and hoisin",
+     "crispy duck",
+     "duck and hoisin"
+    ],
+    [
+     "Onion Bhaji",
+     "bhaji"
+    ],
+    [
+     "Chilli & Chocolate",
+     "chilli and chocolate",
+     "chocolate"
+    ],
+    [
+     "Pulled Pork in a Sticky BBQ Sauce",
+     "pulled pork"
+    ],
+    [
+     "Cheesy Beans on Toast",
+     "beans on toast"
+    ],
+    [
+     "Chip Shop Chicken Curry",
+     "chicken curry"
+    ],
+    [
+     "Hot Dog with Tomato Ketchup",
+     "hot dog"
+    ],
+    [
+     "Ranch Raccoon",
+     "ranch racoon",
+     "raccoon"
+    ],
+    [
+     "Sizzling Steak Fajita",
+     "steak fajita",
+     "fajita"
+    ],
+    [
+     "Salt & Pepper Chicken",
+     "salt and pepper chicken"
+    ],
+    [
+     "Grilled Cheese & Chilli Jam",
+     "grilled cheese and chilli jam"
+    ],
+    [
+     "Salt & Lineker",
+     "salt and lineker"
+    ],
+    [
+     "Cheese & Owen",
+     "cheese and owen"
+    ],
+    "Vardy Salted",
+    "Salt and Victory",
+    [
+     "English Roast Beef & Yorkshire Pudding",
+     "roast beef and yorkshire pudding",
+     "yorkshire pudding"
+    ],
+    [
+     "Lincolnshire Sausage & Brown Sauce",
+     "sausage and brown sauce"
+    ],
+    [
+     "Birmingham Chicken Balti",
+     "chicken balti",
+     "balti"
+    ],
+    "Chicken Tackle Masala",
+    [
+     "Steak & Ale Pie-nalty",
+     "steak and ale"
+    ],
+    "Sweet Chilli Kicker",
+    [
+     "BBQ Pork Ribs",
+     "pork ribs",
+     "ribs"
+    ],
+    [
+     "Grilled Cheese Toastie",
+     "cheese toastie"
+    ],
+    [
+     "Brussels Sprout",
+     "brussel sprout",
+     "sprouts"
+    ],
+    [
+     "Pigs in Blankets",
+     "pigs in blanket"
+    ],
+    "Turkey & Stuffing",
+    "Glazed Ham",
+    "Cheese & Cranberry"
+   ]
+  },
+  {
+   "id": "fdbb-nestle-products",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name a Nestlé brand or product sold in the UK (past or present, food, drink or pet food)",
+   "answers": [
+    [
+     "KitKat",
+     "kit kat"
+    ],
+    [
+     "KitKat Chunky",
+     "kit kat chunky",
+     "chunky kitkat",
+     "chunky kit kat",
+     "chunky"
+    ],
+    "Aero",
+    [
+     "Aero Mint",
+     "aero peppermint",
+     "mint aero"
+    ],
+    "Aero Bubbles",
+    "Smarties",
+    [
+     "Milkybar",
+     "milky bar",
+     "galak"
+    ],
+    [
+     "Milkybar Buttons",
+     "milky bar buttons"
+    ],
+    "Yorkie",
+    [
+     "Rolo",
+     "rolos"
+    ],
+    "Quality Street",
+    [
+     "Nescafé",
+     "nescafe original"
+    ],
+    [
+     "Nescafé Gold Blend",
+     "gold blend"
+    ],
+    "Shreddies",
+    "Frosted Shreddies",
+    "Coco Shreddies",
+    "Toffee Crisp",
+    "Yorkie Raisin & Biscuit",
+    [
+     "Lion Bar",
+     "lion"
+    ],
+    [
+     "Polo",
+     "polos",
+     "polo mints"
+    ],
+    [
+     "After Eight",
+     "after eights",
+     "after eight mints"
+    ],
+    [
+     "Fruit Pastilles",
+     "rowntree's fruit pastilles",
+     "rowntrees fruit pastilles"
+    ],
+    "Munchies",
+    "Cheerios",
+    "Honey Cheerios",
+    "Multigrain Cheerios",
+    "Shredded Wheat",
+    [
+     "Nesquik",
+     "nesquick",
+     "quik",
+     "nestle quik"
+    ],
+    "Purina",
+    [
+     "Purina ONE",
+     "purina 1"
+    ],
+    [
+     "Pro Plan",
+     "purina pro plan"
+    ],
+    "Felix",
+    [
+     "Go Cat",
+     "gocat"
+    ],
+    [
+     "Rowntree's",
+     "rowntrees",
+     "rowntree"
+    ],
+    [
+     "Fruit Gums",
+     "rowntree's fruit gums"
+    ],
+    "Jelly Tots",
+    [
+     "Randoms",
+     "rowntree's randoms"
+    ],
+    "Golden Grahams",
+    [
+     "Shredded Wheat Bitesize",
+     "bitesize shredded wheat"
+    ],
+    "Cookie Crisp",
+    [
+     "Curiously Cinnamon",
+     "cinnamon grahams"
+    ],
+    "Cini Minis",
+    [
+     "Clusters",
+     "honey nut clusters"
+    ],
+    "Golden Nuggets",
+    [
+     "Nesquik cereal",
+     "nesquik balls"
+    ],
+    "Lion cereal",
+    [
+     "Fitness cereal",
+     "fitness"
+    ],
+    [
+     "Coffee-Mate",
+     "coffee mate",
+     "coffeemate"
+    ],
+    [
+     "Dolce Gusto",
+     "nescafe dolce gusto"
+    ],
+    "Nespresso",
+    [
+     "Azera",
+     "nescafe azera"
+    ],
+    [
+     "Blend 37",
+     "nescafe blend 37"
+    ],
+    [
+     "Carnation",
+     "carnation milk"
+    ],
+    "Black Magic",
+    "Dairy Box",
+    "Matchmakers",
+    "Blue Riband",
+    "Walnut Whip",
+    "Caramac",
+    "Breakaway",
+    "Drifter",
+    [
+     "Texan",
+     "texan bar"
+    ],
+    "Toffo",
+    [
+     "Tooty Frooties",
+     "tootie frooties"
+    ],
+    [
+     "Nestlé Milk Chocolate",
+     "nestle milk chocolate",
+     "nestle chocolate"
+    ],
+    [
+     "Wonka",
+     "wonka bar"
+    ],
+    [
+     "Buxton",
+     "buxton water"
+    ],
+    "Perrier",
+    [
+     "San Pellegrino",
+     "s.pellegrino",
+     "pellegrino"
+    ],
+    "Vittel",
+    "Acqua Panna",
+    [
+     "Pure Life",
+     "nestle pure life"
+    ],
+    "Buitoni",
+    [
+     "Maggi",
+     "maggi noodles",
+     "maggi cubes"
+    ],
+    [
+     "Herta",
+     "herta frankfurters"
+    ],
+    "Garden Gourmet",
+    "Lean Cuisine",
+    [
+     "Crosse & Blackwell",
+     "crosse and blackwell"
+    ],
+    [
+     "Branston",
+     "branston pickle"
+    ],
+    [
+     "Sarson's",
+     "sarsons"
+    ],
+    [
+     "Gale's Honey",
+     "gales honey",
+     "gale's"
+    ],
+    "Munch Bunch",
+    [
+     "Ski",
+     "ski yoghurt",
+     "ski yogurt"
+    ],
+    [
+     "Bakers",
+     "bakers dog food",
+     "bakers complete"
+    ],
+    "Bonio",
+    "Winalot",
+    [
+     "Gourmet",
+     "purina gourmet"
+    ],
+    [
+     "Beta",
+     "beta dog food"
+    ],
+    [
+     "Lily's Kitchen",
+     "lilys kitchen"
+    ],
+    "Bakers Meaty Meals",
+    [
+     "Beggin' Strips",
+     "beggin strips"
+    ],
+    [
+     "Dentalife",
+     "dental life"
+    ],
+    "Friskies",
+    "Supercoat",
+    [
+     "SMA",
+     "sma baby milk"
+    ],
+    "Mindful Chef",
+    "Nestea",
+    [
+     "Starbucks at Home",
+     "starbucks coffee pods",
+     "starbucks"
+    ],
+    [
+     "Fab",
+     "fab lolly"
+    ],
+    "Mivvi",
+    [
+     "Rocket",
+     "rocket lolly"
+    ],
+    [
+     "Fox's Glacier Mints",
+     "glacier mints",
+     "fox's mints"
+    ],
+    [
+     "Animal Bar",
+     "animal bars"
+    ],
+    [
+     "Fruit Pastille Lollies",
+     "fruit pastille lolly"
+    ],
+    "Milkybar Eggs",
+    "Aero Hot Chocolate",
+    "Kit Kat Cereal"
+   ]
+  },
+  {
+   "id": "fdbb-mars-wrigley",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name a chocolate, sweet or chewing gum made by Mars or Wrigley's, sold in the UK (past or present)",
+   "answers": [
+    [
+     "Mars Bar",
+     "mars",
+     "mars bars"
+    ],
+    [
+     "Snickers",
+     "marathon"
+    ],
+    "Twix",
+    [
+     "Maltesers",
+     "malteser",
+     "malteasers"
+    ],
+    [
+     "Galaxy",
+     "galaxy chocolate"
+    ],
+    "Bounty",
+    [
+     "M&M's",
+     "m and ms",
+     "m&ms",
+     "peanut m&ms",
+     "peanut m and ms",
+     "chocolate m&ms"
+    ],
+    "Milky Way",
+    "Skittles",
+    [
+     "Starburst",
+     "opal fruits"
+    ],
+    "Celebrations",
+    "Revels",
+    [
+     "Minstrels",
+     "galaxy minstrels"
+    ],
+    "Topic",
+    [
+     "Extra",
+     "extra gum",
+     "wrigley's extra"
+    ],
+    "Hubba Bubba",
+    [
+     "Wrigley's Spearmint",
+     "spearmint",
+     "spearmint gum"
+    ],
+    [
+     "Doublemint",
+     "wrigley's doublemint"
+    ],
+    [
+     "Juicy Fruit",
+     "wrigley's juicy fruit"
+    ],
+    [
+     "P.K.",
+     "pk",
+     "pk gum",
+     "pk chewing gum"
+    ],
+    "Airwaves",
+    [
+     "Orbit",
+     "orbit gum"
+    ],
+    "Tunes",
+    "Lockets",
+    [
+     "Galaxy Caramel",
+     "caramel"
+    ],
+    [
+     "Galaxy Ripple",
+     "ripple"
+    ],
+    [
+     "Galaxy Counters",
+     "counters"
+    ],
+    "Galaxy Truffles",
+    "Galaxy Bubbles",
+    "Galaxy Cookie Crumble",
+    [
+     "Milky Way Magic Stars",
+     "magic stars"
+    ],
+    [
+     "Milky Way Crispy Rolls",
+     "crispy rolls"
+    ],
+    [
+     "Maltesers Teasers",
+     "teasers"
+    ],
+    "Maltesers Buttons",
+    "Maltesers Truffles",
+    [
+     "Twix Xtra",
+     "twix extra"
+    ],
+    [
+     "Mars Planets",
+     "planets"
+    ],
+    "Mars Delight",
+    "Snickers Duo",
+    "Snickers Crisper",
+    [
+     "Mars Protein",
+     "mars protein bar",
+     "snickers protein",
+     "hi protein"
+    ],
+    [
+     "Bounty Dark",
+     "dark bounty"
+    ],
+    "Amicelli",
+    [
+     "Twix Top",
+     "twix tops"
+    ],
+    "Treets",
+    "Spangles",
+    "Banjo",
+    "Flyte",
+    "Tracker",
+    "Freedent",
+    [
+     "Eclipse",
+     "eclipse mints"
+    ],
+    [
+     "5 Gum",
+     "five gum"
+    ],
+    "Altoids",
+    [
+     "Bubble Tape",
+     "hubba bubba bubble tape"
+    ],
+    [
+     "Mars Ice Cream",
+     "mars ice cream bar"
+    ],
+    [
+     "Snickers Ice Cream",
+     "snickers ice cream bar"
+    ],
+    "Twix Ice Cream",
+    "Bounty Ice Cream",
+    "Galaxy Ice Cream",
+    "Galaxy Hot Chocolate",
+    "Maltesers Hot Chocolate"
+   ]
+  },
+  {
+   "id": "fdbb-kelloggs-products",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name a Kellogg's product sold in the UK (past or present)",
+   "answers": [
+    [
+     "Corn Flakes",
+     "cornflakes",
+     "kellogg's corn flakes"
+    ],
+    "Frosties",
+    [
+     "Coco Pops",
+     "choco krispies",
+     "cocoa krispies",
+     "coco pops cereal"
+    ],
+    [
+     "Rice Krispies",
+     "krispies"
+    ],
+    [
+     "Crunchy Nut",
+     "crunchy nut cornflakes",
+     "crunchy nut corn flakes"
+    ],
+    "Special K",
+    [
+     "All-Bran",
+     "all bran"
+    ],
+    "Bran Flakes",
+    [
+     "Fruit 'n Fibre",
+     "fruit and fibre",
+     "fruit n fibre"
+    ],
+    [
+     "Krave",
+     "krave milk chocolate",
+     "krave chocolate hazelnut"
+    ],
+    [
+     "Pop-Tarts",
+     "pop tarts",
+     "poptarts"
+    ],
+    [
+     "Nutri-Grain",
+     "nutrigrain",
+     "nutri grain bars"
+    ],
+    [
+     "Rice Krispies Squares",
+     "squares",
+     "krispie squares"
+    ],
+    [
+     "Special K Red Berries",
+     "red berries special k"
+    ],
+    [
+     "Coco Pops Rocks",
+     "coco rocks",
+     "coco pops coco rocks"
+    ],
+    [
+     "Coco Pops Moons and Stars",
+     "moons and stars"
+    ],
+    "Coco Pops Chocos",
+    [
+     "Coco Pops bars",
+     "coco pops snack bar"
+    ],
+    "Crunchy Nut Clusters",
+    "Crunchy Nut Granola",
+    [
+     "Crunchy Nut Chocolate Clusters",
+     "crunchy nut chocolate"
+    ],
+    "Crunchy Nut Bites",
+    [
+     "Special K bars",
+     "special k bar"
+    ],
+    "Special K Peanut Butter",
+    "Special K Oats & Honey",
+    "Special K Protein",
+    [
+     "Frosted Wheats",
+     "frosted mini wheats",
+     "mini wheats",
+     "toppas"
+    ],
+    [
+     "Raisin Wheats",
+     "raisin splitz",
+     "raisin wheatleys"
+    ],
+    [
+     "Sultana Bran",
+     "raisin bran"
+    ],
+    [
+     "Honey Loops",
+     "honey nut loops"
+    ],
+    "Start",
+    "Optivita",
+    "Just Right",
+    "Country Store",
+    "Ricicles",
+    "Choco Ricicles",
+    [
+     "Corn Pops",
+     "cornpops"
+    ],
+    "Banana Bubbles",
+    [
+     "Puffa Puffa Rice",
+     "puffa puffa"
+    ],
+    [
+     "Smacks",
+     "honey smacks",
+     "sugar smacks"
+    ],
+    "Bran Buds",
+    "Rice Krispies Multigrain",
+    [
+     "Rice Krispies Multigrain Shapes",
+     "multigrain shapes"
+    ],
+    [
+     "Frosties Chocolate",
+     "chocolate frosties"
+    ],
+    "Frosties Reduced Sugar",
+    [
+     "Kellogg's Variety Pack",
+     "variety pack",
+     "variety packs"
+    ],
+    [
+     "Kellogg's Extra",
+     "extra"
+    ],
+    "Crunchy Bran",
+    [
+     "Nutri-Grain Elevenses",
+     "elevenses",
+     "nutri grain bakes",
+     "nutri-grain breakfast bakes",
+     "breakfast bakes",
+     "bakes"
+    ],
+    [
+     "Fruit Winders",
+     "winders"
+    ],
+    [
+     "Special K Crisps",
+     "special k cracker crisps"
+    ],
+    "Special K Granola",
+    [
+     "W.K. Kellogg",
+     "wk kellogg"
+    ],
+    "Pringles"
+   ]
+  },
+  {
+   "id": "fdbb-subway-menu",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name something on the Subway menu in the UK, including breads, sauces and fillings (past or present)",
+   "answers": [
+    [
+     "Meatball Marinara",
+     "meatball sub",
+     "meatball",
+     "meatballs",
+     "meatball marinara sub"
+    ],
+    [
+     "Footlong",
+     "foot long",
+     "footlong sub"
+    ],
+    [
+     "6-Inch Sub",
+     "6 inch",
+     "six inch"
+    ],
+    [
+     "Italian B.M.T.",
+     "bmt",
+     "italian bmt",
+     "b.m.t",
+     "classic bmt"
+    ],
+    [
+     "Chicken Teriyaki",
+     "sweet onion chicken teriyaki",
+     "teriyaki chicken",
+     "chicken teriyaki sub"
+    ],
+    [
+     "Chicken Tikka",
+     "tikka",
+     "chicken tikka sub"
+    ],
+    [
+     "Tuna",
+     "tuna mayo",
+     "tuna sub",
+     "tuna melt"
+    ],
+    [
+     "Steak & Cheese",
+     "steak and cheese",
+     "philly steak",
+     "philly cheese steak",
+     "philly cheesesteak",
+     "steak"
+    ],
+    "Spicy Italian",
+    [
+     "Veggie Delite",
+     "veggie delight",
+     "salad sub"
+    ],
+    [
+     "Subway Melt",
+     "melt",
+     "submelt",
+     "submelts",
+     "sub melt"
+    ],
+    [
+     "Chicken & Bacon Ranch Melt",
+     "chicken and bacon ranch",
+     "chicken bacon ranch"
+    ],
+    [
+     "Turkey Breast",
+     "turkey",
+     "turkey sub"
+    ],
+    [
+     "Ham",
+     "ham sub",
+     "ham sandwich"
+    ],
+    [
+     "Rotisserie-Style Chicken",
+     "rotisserie chicken"
+    ],
+    [
+     "Chicken Breast",
+     "chicken"
+    ],
+    "Chicken Strips",
+    [
+     "Turkey & Ham",
+     "turkey and ham"
+    ],
+    "BLT",
+    [
+     "Subway Club",
+     "club"
+    ],
+    [
+     "Veggie Patty",
+     "veggie burger",
+     "vegan patty",
+     "plant patty",
+     "plant patty sub"
+    ],
+    [
+     "Meatless Meatball Marinara",
+     "vegan meatball marinara",
+     "meatless meatballs"
+    ],
+    [
+     "Pizza Sub",
+     "pizza"
+    ],
+    "Furious Chicken",
+    "Tex Mexan",
+    [
+     "The Baller",
+     "baller"
+    ],
+    [
+     "Notorious B.M.T.",
+     "notorious bmt"
+    ],
+    "Big Bombay",
+    [
+     "Great Caesar",
+     "caesar sub"
+    ],
+    "Meatless Philly",
+    [
+     "Big Cheese-Steak",
+     "big cheesesteak"
+    ],
+    "Tuna Kahuna",
+    "Supremo",
+    [
+     "Pizziola",
+     "chicken pizziola",
+     "pizziola submelt"
+    ],
+    [
+     "Rockin' Moroccan",
+     "rocking moroccan",
+     "rockin moroccan wrap"
+    ],
+    [
+     "Emperor Wrap",
+     "emperor"
+    ],
+    [
+     "Great Goddess Salad",
+     "great goddess"
+    ],
+    [
+     "Fine Catch Salad",
+     "fine catch"
+    ],
+    "Garlic Cheese Steak",
+    [
+     "Breaded Chicken Sub",
+     "breaded chicken"
+    ],
+    [
+     "Smashed Falafel Sub",
+     "falafel",
+     "smashed falafel",
+     "falafel sub"
+    ],
+    [
+     "Shawarma Spiced Chicken Sub",
+     "shawarma chicken",
+     "shawarma",
+     "shawarma chicken sub"
+    ],
+    [
+     "Beef Chilli Sub",
+     "chilli sub",
+     "beef chilli"
+    ],
+    [
+     "5 Bean Chilli",
+     "five bean chilli",
+     "bean chilli"
+    ],
+    "Sub of the Day",
+    [
+     "Breakfast Sub",
+     "breakfast",
+     "breakfast sandwich"
+    ],
+    [
+     "Bacon Sub",
+     "bacon"
+    ],
+    [
+     "Sausage Sub",
+     "sausage"
+    ],
+    [
+     "Egg",
+     "egg and cheese",
+     "egg sub"
+    ],
+    [
+     "Big Breakwich",
+     "breakwich"
+    ],
+    [
+     "Bacon & Sausage Sub",
+     "bacon and sausage"
+    ],
+    [
+     "Wrap",
+     "wraps",
+     "tortilla wrap"
+    ],
+    [
+     "Salad",
+     "salads",
+     "salad bowl"
+    ],
+    [
+     "Toastie",
+     "toasties",
+     "deli toastie"
+    ],
+    [
+     "Spudway",
+     "jacket potato",
+     "spudway jacket potato"
+    ],
+    "Flatbread",
+    [
+     "Italian White",
+     "white bread",
+     "white",
+     "italian bread"
+    ],
+    "Hearty Italian",
+    [
+     "9-Grain Wheat",
+     "wheat",
+     "9 grain wheat",
+     "brown",
+     "wholegrain",
+     "wholemeal",
+     "brown bread"
+    ],
+    "Honey Oat",
+    [
+     "Italian Herbs & Cheese",
+     "herbs and cheese",
+     "italian herbs and cheese",
+     "herb and cheese"
+    ],
+    "Monterey Cheddar",
+    "Multigrain",
+    [
+     "Tiger Bread",
+     "tiger"
+    ],
+    [
+     "Gluten-Free Bread",
+     "gluten free"
+    ],
+    [
+     "Sweet Onion",
+     "sweet onion sauce",
+     "sweet onion teriyaki"
+    ],
+    [
+     "Chipotle Southwest",
+     "chipotle",
+     "southwest",
+     "chipotle sauce"
+    ],
+    "Honey Mustard",
+    [
+     "Mayonnaise",
+     "mayo",
+     "lite mayo",
+     "light mayo"
+    ],
+    [
+     "Ranch",
+     "ranch dressing"
+    ],
+    [
+     "BBQ",
+     "barbecue",
+     "bbq sauce",
+     "smoky bbq"
+    ],
+    [
+     "Sweet Chilli",
+     "sweet chili",
+     "sweet chilli sauce"
+    ],
+    [
+     "Garlic & Herb",
+     "garlic and herb",
+     "garlic sauce",
+     "garlic aioli"
+    ],
+    [
+     "Marinara",
+     "marinara sauce"
+    ],
+    [
+     "Mustard",
+     "american mustard",
+     "yellow mustard"
+    ],
+    [
+     "Ketchup",
+     "tomato ketchup"
+    ],
+    [
+     "Teriyaki Glaze",
+     "teriyaki sauce",
+     "teriyaki"
+    ],
+    "Pesto",
+    [
+     "Caesar Sauce",
+     "caesar dressing"
+    ],
+    [
+     "Cool Mint Sauce",
+     "mint sauce"
+    ],
+    [
+     "Hot Chilli Sauce",
+     "chilli sauce",
+     "hot sauce",
+     "extra spicy sauce"
+    ],
+    [
+     "Oil & Vinegar",
+     "oil and vinegar",
+     "vinegar"
+    ],
+    [
+     "Salt & Pepper",
+     "salt and pepper",
+     "pepper"
+    ],
+    [
+     "American Cheese",
+     "cheese",
+     "processed cheese"
+    ],
+    [
+     "Cheddar",
+     "cheddar cheese"
+    ],
+    "Mozzarella",
+    "Monterey Jack",
+    "Pepperoni",
+    "Salami",
+    [
+     "Bacon Bits",
+     "crispy bacon"
+    ],
+    [
+     "Avocado",
+     "guacamole",
+     "guac"
+    ],
+    [
+     "Lettuce",
+     "iceberg lettuce"
+    ],
+    [
+     "Tomato",
+     "tomatoes"
+    ],
+    "Cucumber",
+    [
+     "Peppers",
+     "green peppers"
+    ],
+    [
+     "Red Onion",
+     "onion",
+     "onions"
+    ],
+    [
+     "Jalapeños",
+     "jalapenos",
+     "jalapeno"
+    ],
+    [
+     "Olives",
+     "black olives"
+    ],
+    [
+     "Gherkins",
+     "pickles",
+     "pickle"
+    ],
+    "Spinach",
+    [
+     "Sweetcorn",
+     "corn"
+    ],
+    [
+     "Cookie",
+     "cookies"
+    ],
+    [
+     "Double Chocolate Cookie",
+     "double choc chip"
+    ],
+    [
+     "Chocolate Chunk Cookie",
+     "chocolate chip cookie",
+     "choc chip cookie"
+    ],
+    [
+     "White Chip Macadamia Nut Cookie",
+     "white chocolate macadamia",
+     "macadamia"
+    ],
+    [
+     "Oat & Raisin Cookie",
+     "oatmeal raisin",
+     "oat and raisin"
+    ],
+    [
+     "Rainbow Chip Cookie",
+     "rainbow candy cookie",
+     "rainbow cookie"
+    ],
+    [
+     "Raspberry Cheesecake Cookie",
+     "raspberry cheesecake"
+    ],
+    [
+     "Waffle Fries",
+     "fries"
+    ],
+    [
+     "Hash Browns",
+     "hash brown"
+    ],
+    "Nachos",
+    "Nacho Chicken Bites",
+    [
+     "Mozzarella & Cheddar Bites",
+     "cheese bites"
+    ],
+    [
+     "Footlong Dipper",
+     "dipper",
+     "sub dippers"
+    ],
+    [
+     "Footlong Sidekick",
+     "sidekick"
+    ],
+    [
+     "Crisps",
+     "doritos"
+    ],
+    [
+     "Kids' Pack",
+     "kids meal",
+     "kids pack"
+    ],
+    [
+     "Coca-Cola",
+     "coke",
+     "diet coke",
+     "coke zero"
+    ],
+    "Fanta",
+    "Sprite",
+    "Dr Pepper",
+    "Coffee",
+    [
+     "Water",
+     "still water"
+    ],
+    [
+     "Monster",
+     "monster energy"
+    ],
+    "Meal Deal",
+    [
+     "Seafood Sensation",
+     "seafood and crab",
+     "seafood sub",
+     "seafood"
+    ]
+   ]
+  },
+  {
+   "id": "fdbb-starbucks-drinks",
+   "tags": [
+    "drinks",
+    "brands"
+   ],
+   "text": "Name a drink you can order at Starbucks in the UK (past or present)",
+   "answers": [
+    [
+     "Latte",
+     "caffe latte",
+     "caffè latte"
+    ],
+    "Cappuccino",
+    [
+     "Frappuccino",
+     "frap",
+     "frappe"
+    ],
+    [
+     "Caramel Macchiato",
+     "caramel macchiato latte"
+    ],
+    "Latte Macchiato",
+    "Iced Latte Macchiato",
+    [
+     "Americano",
+     "caffe americano"
+    ],
+    "Flat White",
+    [
+     "Pumpkin Spice Latte",
+     "psl",
+     "pumpkin spice"
+    ],
+    [
+     "Iced Pumpkin Spice Latte",
+     "iced psl"
+    ],
+    "Pumpkin Spice Caramel Macchiato",
+    [
+     "Maple Pecan Macchiato",
+     "maple pecan",
+     "iced maple pecan macchiato"
+    ],
+    [
+     "Iced Apple Crumble Matcha Latte",
+     "apple crumble matcha",
+     "apple crumble"
+    ],
+    [
+     "Mocha",
+     "caffe mocha",
+     "caffè mocha"
+    ],
+    [
+     "Hot Chocolate",
+     "signature hot chocolate",
+     "classic hot chocolate"
+    ],
+    "Espresso",
+    [
+     "Caramel Frappuccino",
+     "caramel frappe",
+     "caramel cream frappuccino"
+    ],
+    [
+     "Java Chip Frappuccino",
+     "java chip"
+    ],
+    [
+     "Chai Tea Latte",
+     "chai latte",
+     "chai"
+    ],
+    [
+     "Matcha Latte",
+     "green tea latte",
+     "matcha",
+     "matcha tea latte",
+     "matcha green tea latte"
+    ],
+    "Iced Latte",
+    "Iced Americano",
+    [
+     "Iced Cappuccino",
+     "classic iced cappuccino"
+    ],
+    [
+     "Iced Chocolate",
+     "iced hot chocolate"
+    ],
+    [
+     "Iced Coffee",
+     "vanilla iced coffee",
+     "cold brew iced coffee"
+    ],
+    [
+     "Cold Brew",
+     "cold brew coffee"
+    ],
+    [
+     "Nitro Cold Brew",
+     "nitro"
+    ],
+    "Vanilla Latte",
+    "Caramel Latte",
+    "Hazelnut Latte",
+    [
+     "Gingerbread Latte",
+     "gingerbread"
+    ],
+    [
+     "Toffee Nut Latte",
+     "toffee nut"
+    ],
+    [
+     "Eggnog Latte",
+     "eggnog"
+    ],
+    [
+     "Chestnut Praline Latte",
+     "chestnut praline"
+    ],
+    [
+     "Caramel Brulée Latte",
+     "caramel brulee latte",
+     "creme brulee latte"
+    ],
+    [
+     "Peppermint Mocha",
+     "peppermint hot chocolate"
+    ],
+    [
+     "Salted Caramel Mocha",
+     "salted caramel latte"
+    ],
+    [
+     "White Chocolate Mocha",
+     "white mocha",
+     "white hot chocolate"
+    ],
+    "Fudge Hot Chocolate",
+    [
+     "Black Forest Hot Chocolate",
+     "black forest mocha"
+    ],
+    [
+     "Pistachio Latte",
+     "pistachio"
+    ],
+    [
+     "Cinnamon Dolce Latte",
+     "cinnamon dolce"
+    ],
+    [
+     "Honey Almond Milk Flat White",
+     "honey almondmilk flat white"
+    ],
+    "Cortado",
+    [
+     "Macchiato",
+     "espresso macchiato"
+    ],
+    [
+     "Espresso Con Panna",
+     "con panna"
+    ],
+    [
+     "Filter Coffee",
+     "brewed coffee",
+     "coffee",
+     "black coffee",
+     "drip coffee",
+     "freshly brewed coffee",
+     "pike place"
+    ],
+    [
+     "Caffè Misto",
+     "misto",
+     "cafe au lait"
+    ],
+    [
+     "Blonde Latte",
+     "blonde espresso",
+     "blonde roast"
+    ],
+    "Iced Caramel Macchiato",
+    [
+     "Iced Shaken Espresso",
+     "shaken espresso"
+    ],
+    [
+     "Iced Brown Sugar Oat Shaken Espresso",
+     "brown sugar oatmilk shaken espresso",
+     "brown sugar shaken espresso"
+    ],
+    [
+     "Iced Toasted Vanilla Oat Shaken Espresso",
+     "toasted vanilla shaken espresso"
+    ],
+    [
+     "Iced Matcha Latte",
+     "iced matcha",
+     "iced matcha green tea latte"
+    ],
+    [
+     "Iced Chai Latte",
+     "iced chai"
+    ],
+    "Iced Mocha",
+    "Iced White Mocha",
+    [
+     "Iced Tea",
+     "shaken iced tea",
+     "teavana iced tea",
+     "classic shaken iced black tea",
+     "iced black tea"
+    ],
+    "Mocha Frappuccino",
+    [
+     "Mocha Cookie Crumble Frappuccino",
+     "mocha cookie crumble",
+     "cookie crumble frappuccino"
+    ],
+    [
+     "Strawberries & Cream Frappuccino",
+     "strawberries and cream",
+     "strawberry frappuccino",
+     "strawberry cream frappuccino"
+    ],
+    [
+     "Vanilla Cream Frappuccino",
+     "vanilla frappuccino",
+     "vanilla bean frappuccino",
+     "vanilla creme frappuccino"
+    ],
+    "Coffee Frappuccino",
+    "Espresso Frappuccino",
+    [
+     "Matcha Frappuccino",
+     "green tea frappuccino",
+     "matcha creme frappuccino"
+    ],
+    [
+     "Chai Frappuccino",
+     "chai creme frappuccino"
+    ],
+    [
+     "White Chocolate Mocha Frappuccino",
+     "white mocha frappuccino"
+    ],
+    [
+     "Caramel Cookie Crumble Frappuccino",
+     "caramel cookie frappuccino",
+     "caramel crumble frappuccino"
+    ],
+    "Salted Caramel Frappuccino",
+    [
+     "Chocolate Cream Frappuccino",
+     "chocolate frappuccino",
+     "double chocolaty chip creme frappuccino",
+     "double chocolatey chip cream frappuccino",
+     "double chocolate chip frappuccino",
+     "double chocolatey chip frappuccino"
+    ],
+    "Pumpkin Spice Frappuccino",
+    "Gingerbread Frappuccino",
+    "Toffee Nut Frappuccino",
+    [
+     "Strawberry Açaí Refresha",
+     "strawberry acai",
+     "strawberry acai refresher"
+    ],
+    [
+     "Mango Dragonfruit Refresha",
+     "mango dragonfruit",
+     "mango dragonfruit lemonade"
+    ],
+    [
+     "Very Berry Hibiscus Refresha",
+     "very berry hibiscus",
+     "very berry refresha",
+     "very berry"
+    ],
+    [
+     "Cool Lime Refresha",
+     "cool lime"
+    ],
+    [
+     "Pink Drink",
+     "pink coconut",
+     "pink coconut refresha"
+    ],
+    [
+     "Dragon Coconut Refresha",
+     "dragon coconut",
+     "dragon drink"
+    ],
+    [
+     "Melon Pearls Refresha",
+     "melon pearls",
+     "frozen melon pearls"
+    ],
+    [
+     "Pomegranate Refresha",
+     "pomegranate"
+    ],
+    [
+     "Refresha",
+     "refresher",
+     "refreshers",
+     "starbucks refreshers"
+    ],
+    [
+     "Lemonade",
+     "iced lemonade"
+    ],
+    [
+     "English Breakfast Tea",
+     "english breakfast",
+     "tea",
+     "builders tea",
+     "breakfast tea"
+    ],
+    [
+     "Earl Grey",
+     "earl grey tea"
+    ],
+    [
+     "Mint Tea",
+     "peppermint tea",
+     "mint blend"
+    ],
+    [
+     "Green Tea",
+     "jade citrus mint",
+     "mint citrus green tea"
+    ],
+    [
+     "Chamomile Tea",
+     "chamomile",
+     "camomile"
+    ],
+    [
+     "Peach Tranquility",
+     "peach tea"
+    ],
+    [
+     "Herbal Tea",
+     "fruit tea"
+    ],
+    [
+     "Hibiscus Tea",
+     "hibiscus"
+    ],
+    [
+     "Youthberry Tea",
+     "youthberry"
+    ],
+    [
+     "Emperor's Clouds & Mist",
+     "emperors clouds and mist",
+     "mist tea"
+    ],
+    [
+     "Jasmine Pearls Tea",
+     "jasmine pearls",
+     "jasmine tea"
+    ],
+    [
+     "Shaken Tea Lemonade",
+     "iced tea lemonade",
+     "green tea lemonade",
+     "hibiscus tea lemonade",
+     "black tea lemonade"
+    ],
+    "Peach Iced Tea",
+    "Lemon Iced Tea",
+    [
+     "London Fog",
+     "london fog tea latte",
+     "earl grey latte"
+    ],
+    [
+     "Babyccino",
+     "babycino",
+     "steamed milk",
+     "steamer"
+    ],
+    [
+     "Vanilla Steamer",
+     "vanilla milk"
+    ],
+    [
+     "Orange Juice",
+     "juice"
+    ],
+    [
+     "Iced Caramel Cloud Macchiato",
+     "cloud macchiato",
+     "caramel cloud macchiato"
+    ],
+    "Ristretto Bianco",
+    [
+     "Doppio",
+     "double espresso"
+    ],
+    "Affogato",
+    [
+     "Lavender Latte",
+     "iced lavender latte",
+     "lavender"
+    ],
+    [
+     "Oatmilk Latte",
+     "oat latte",
+     "oat milk latte"
+    ],
+    [
+     "Protein Latte",
+     "caramel protein latte",
+     "protein matcha latte"
+    ],
+    [
+     "Protein Americano",
+     "caramel protein americano"
+    ],
+    [
+     "Protein Cold Foam",
+     "cold foam",
+     "cream cold foam"
+    ],
+    [
+     "Velvet Latte",
+     "caramelised banana velvet latte",
+     "banana latte",
+     "ube vanilla velvet latte"
+    ],
+    [
+     "Ube Vanilla Frappuccino",
+     "ube frappuccino",
+     "ube vanilla"
+    ],
+    [
+     "Iced Ube Vanilla Macchiato",
+     "ube macchiato"
+    ],
+    [
+     "Iced Caramelised Macadamia Oat Shaken Espresso",
+     "macadamia shaken espresso"
+    ],
+    "Mummy Frappuccino",
+    [
+     "Decaf",
+     "decaf coffee",
+     "decaf latte"
+    ],
+    [
+     "Water",
+     "bottled water"
+    ],
+    "Caramel Hot Chocolate"
+   ]
+  },
+  {
+   "id": "fdbb-burger-king-menu",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name something on the Burger King menu (past or present, anywhere in the world)",
+   "answers": [
+    [
+     "Whopper",
+     "whopper meal",
+     "whopper with cheese"
+    ],
+    [
+     "Whopper Jr.",
+     "whopper junior",
+     "whopper jr"
+    ],
+    [
+     "Double Whopper",
+     "double whopper with cheese"
+    ],
+    [
+     "Chicken Royale",
+     "royale",
+     "chicken royale with cheese"
+    ],
+    [
+     "Fries",
+     "chips",
+     "french fries",
+     "king fries"
+    ],
+    [
+     "Onion Rings",
+     "onion ring"
+    ],
+    [
+     "Chicken Nuggets",
+     "nuggets",
+     "king nuggets",
+     "bk nuggets"
+    ],
+    [
+     "Chicken Wings",
+     "wings",
+     "king wings"
+    ],
+    [
+     "Bacon Double Cheeseburger",
+     "bacon double",
+     "bdc"
+    ],
+    "Cheeseburger",
+    "Hamburger",
+    "Double Cheeseburger",
+    "Bacon Cheeseburger",
+    "Chicken Fries",
+    [
+     "Big King",
+     "big king xl"
+    ],
+    [
+     "Long Chicken",
+     "long chicken burger",
+     "original chicken sandwich",
+     "chicken sandwich"
+    ],
+    [
+     "Ch'King",
+     "chking",
+     "spicy chking"
+    ],
+    [
+     "Royal Crispy Chicken",
+     "royal crispy"
+    ],
+    [
+     "Plant-Based Whopper",
+     "rebel whopper",
+     "vegan whopper",
+     "impossible whopper",
+     "plant based whopper"
+    ],
+    [
+     "Vegan Royale",
+     "plant-based royale",
+     "vegan chicken royale"
+    ],
+    [
+     "Vegan Nuggets",
+     "plant-based nuggets"
+    ],
+    [
+     "Spicy Bean Burger",
+     "bean burger",
+     "veggie bean burger",
+     "spicy bean"
+    ],
+    [
+     "BK Veggie",
+     "veggie burger"
+    ],
+    [
+     "Steakhouse Burger",
+     "steakhouse",
+     "angus steakhouse"
+    ],
+    [
+     "Angus Burger",
+     "angus",
+     "angus steak burger"
+    ],
+    [
+     "Bacon King",
+     "bacon king burger"
+    ],
+    "Triple Whopper",
+    "Texas Double Whopper",
+    [
+     "BK Stacker",
+     "stacker",
+     "stackers"
+    ],
+    [
+     "TenderCrisp",
+     "tendercrisp chicken"
+    ],
+    [
+     "TenderGrill",
+     "tendergrill chicken"
+    ],
+    [
+     "Chicken Tenders",
+     "tenders",
+     "chicken strips",
+     "chicken tenders strips"
+    ],
+    "Chicken Whopper",
+    [
+     "BK Chicken Wrap",
+     "chicken wrap",
+     "wrap"
+    ],
+    "BK Broiler",
+    [
+     "BK Baguette",
+     "baguette"
+    ],
+    [
+     "Big Fish",
+     "fish burger",
+     "fish sandwich"
+    ],
+    "Ocean Catch",
+    "Whaler",
+    [
+     "Rodeo Burger",
+     "rodeo cheeseburger",
+     "rodeo"
+    ],
+    [
+     "Halloumi King",
+     "halloumi burger"
+    ],
+    "Halloumi Fries",
+    [
+     "Mozzarella Sticks",
+     "mozzarella dippers",
+     "cheese sticks"
+    ],
+    [
+     "Chilli Cheese Bites",
+     "cheese bites",
+     "jalapeno cheese bites"
+    ],
+    [
+     "Jalapeño Poppers",
+     "jalapeno poppers"
+    ],
+    [
+     "Hash Browns",
+     "hash brown"
+    ],
+    [
+     "Croissan'wich",
+     "croissanwich"
+    ],
+    [
+     "Breakfast Muffin",
+     "breakfast sandwich",
+     "breakfast butty"
+    ],
+    "French Toast Sticks",
+    [
+     "Pancakes",
+     "pancake platter"
+    ],
+    [
+     "Breakfast Burrito",
+     "egg-normous burrito"
+    ],
+    [
+     "Cini-Minis",
+     "cini minis"
+    ],
+    [
+     "Potato Wedges",
+     "wedges"
+    ],
+    "Twister Fries",
+    "Apple Fries",
+    "King Krinkz",
+    [
+     "Side Salad",
+     "salad"
+    ],
+    [
+     "Sundae",
+     "ice cream sundae"
+    ],
+    [
+     "Soft Serve",
+     "ice cream",
+     "ice cream cone"
+    ],
+    [
+     "King Fusion",
+     "fusion",
+     "kit kat fusion",
+     "oreo fusion"
+    ],
+    [
+     "BK Storm",
+     "storm"
+    ],
+    [
+     "Milkshake",
+     "shake",
+     "thick shake"
+    ],
+    [
+     "Apple Pie",
+     "hot apple pie"
+    ],
+    [
+     "Hershey's Sundae Pie",
+     "hershey pie"
+    ],
+    [
+     "Chocolate Brownie",
+     "brownie"
+    ],
+    [
+     "Cookie",
+     "chocolate chip cookie",
+     "cookies"
+    ],
+    "Muffin",
+    [
+     "BK Joe",
+     "coffee"
+    ],
+    [
+     "Coca-Cola",
+     "coke",
+     "diet coke",
+     "coke zero"
+    ],
+    "Fanta",
+    "Sprite",
+    [
+     "Icee",
+     "slushie"
+    ],
+    [
+     "Burger Shots",
+     "sliders"
+    ],
+    "Burger Bundles",
+    [
+     "King Box",
+     "king box meal",
+     "box meal"
+    ],
+    [
+     "Kids Meal",
+     "junior meal",
+     "big kids meal"
+    ],
+    "Whopperito",
+    [
+     "Halloween Whopper",
+     "black bun whopper",
+     "a.1. halloween whopper"
+    ],
+    "Pizza Burger",
+    "Bacon Sundae",
+    [
+     "Satisfries",
+     "satis fries"
+    ],
+    [
+     "Grilled Dogs",
+     "hot dog",
+     "hot dogs"
+    ],
+    "Whopper Melt",
+    [
+     "Mushroom & Swiss",
+     "mushroom swiss burger"
+    ],
+    "Mac n' Cheetos",
+    "Chicken Whopper Jr.",
+    "Enormous Omelet Sandwich",
+    "Great American Burger",
+    "Windows 7 Whopper",
+    "Angry Whopper",
+    [
+     "Bull's-Eye BBQ Burger",
+     "bulls eye bbq"
+    ],
+    "Back Porch Griller",
+    [
+     "Sourdough King",
+     "sourdough burger"
+    ],
+    "Buck Double",
+    "King Supreme",
+    "Double Supreme",
+    "Ultimate Bacon King",
+    [
+     "Spicy Chicken Royale",
+     "spicy royale"
+    ],
+    [
+     "Crispy Chicken",
+     "crispy chicken burger"
+    ],
+    [
+     "Peri-Peri Chicken",
+     "peri peri chicken"
+    ],
+    [
+     "Dirty Fries",
+     "loaded fries"
+    ]
+   ]
+  },
+  {
+   "id": "fdbb-mr-kipling",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name a Mr Kipling cake, pie or tart (past or present)",
+   "answers": [
+    [
+     "French Fancies",
+     "french fancy",
+     "fondant fancies",
+     "fondant fancy",
+     "fancies"
+    ],
+    [
+     "Cherry Bakewells",
+     "cherry bakewell",
+     "bakewell tarts",
+     "bakewell tart",
+     "bakewells"
+    ],
+    [
+     "Angel Slices",
+     "angel slice",
+     "angel cake"
+    ],
+    [
+     "Bramley Apple Pies",
+     "apple pies",
+     "apple pie",
+     "bramley apple pie"
+    ],
+    [
+     "Mince Pies",
+     "mince pie",
+     "deep filled mince pies"
+    ],
+    [
+     "Battenberg",
+     "battenberg cake",
+     "battenburg"
+    ],
+    [
+     "Viennese Whirls",
+     "viennese whirl"
+    ],
+    [
+     "Jam Tarts",
+     "jam tart"
+    ],
+    [
+     "Almond Slices",
+     "almond slice"
+    ],
+    [
+     "Lemon Slices",
+     "lemon layered slices",
+     "lemon slice"
+    ],
+    [
+     "Bakewell Slices",
+     "bakewell slice"
+    ],
+    [
+     "Victoria Slices",
+     "victoria sponge slices",
+     "victoria sponge"
+    ],
+    [
+     "Chocolate Slices",
+     "chocolate slice"
+    ],
+    [
+     "Country Slices",
+     "country slice",
+     "fruit slices"
+    ],
+    [
+     "Carrot Cake Slices",
+     "carrot cake"
+    ],
+    [
+     "Manor House Cake",
+     "manor house"
+    ],
+    [
+     "Loaf Cake",
+     "loaf cakes",
+     "chocolate and fudge loaf",
+     "lemon loaf",
+     "milk chocolate & fudge loaf cake"
+    ],
+    [
+     "Mini Battenbergs",
+     "mini battenberg"
+    ],
+    [
+     "Mini Bakewells",
+     "mini bakewell"
+    ],
+    [
+     "Victoria Mini Classics",
+     "mini victoria sponges",
+     "mini victorias"
+    ],
+    [
+     "Bramley Apple & Blackcurrant Pies",
+     "apple and blackcurrant pies",
+     "apple and blackcurrant"
+    ],
+    [
+     "Mini Fruit Pies",
+     "mini pies",
+     "fruit pies"
+    ],
+    [
+     "Mini Sponge Tarts",
+     "sponge tarts"
+    ],
+    [
+     "Lemon Fancies",
+     "lemon fancy"
+    ],
+    [
+     "Chocolate Fancies",
+     "chocolate french fancies"
+    ],
+    [
+     "Big French Fancy",
+     "giant french fancy"
+    ],
+    "British Fancies",
+    [
+     "Unicorn Slices",
+     "unicorn"
+    ],
+    [
+     "Trifle Tarts",
+     "trifle"
+    ],
+    [
+     "Minion Slices",
+     "banana slices",
+     "minions slices"
+    ],
+    [
+     "Treacle Tart",
+     "treacle tarts"
+    ],
+    [
+     "Frosty Fancies",
+     "frosty fancy"
+    ],
+    [
+     "Fiendish Fancies",
+     "fiendish fancy",
+     "halloween fancies"
+    ],
+    "Festive Bakewells",
+    "Christmas Slices",
+    "Mince Pie Whirls",
+    "Festive Novelty Tarts",
+    "Gingerbread Cake Bites",
+    "Christmassy Cake Bites",
+    [
+     "Hot Brownie Puddings",
+     "brownie puddings"
+    ],
+    "Mince Pie Ice Cream"
+   ]
+  },
+  {
+   "id": "fdbb-lucozade",
+   "tags": [
+    "drinks",
+    "brands"
+   ],
+   "text": "Name a Lucozade drink, range or flavour (past or present)",
+   "answers": [
+    [
+     "Original",
+     "lucozade original",
+     "lucozade energy original",
+     "classic"
+    ],
+    [
+     "Orange",
+     "lucozade orange",
+     "orange sport",
+     "lucozade sport orange"
+    ],
+    [
+     "Lucozade Sport",
+     "sport"
+    ],
+    [
+     "Lucozade Energy",
+     "energy"
+    ],
+    [
+     "Lucozade Zero",
+     "zero",
+     "sugar free"
+    ],
+    "Pink Lemonade",
+    [
+     "Tropical",
+     "tropical fusion"
+    ],
+    [
+     "Wild Cherry",
+     "cherry"
+    ],
+    [
+     "Wild Berry",
+     "berry"
+    ],
+    "Mixed Berry",
+    [
+     "Lemon",
+     "lemon lucozade"
+    ],
+    "Cloudy Lemon",
+    [
+     "Raspberry",
+     "raspberry sport"
+    ],
+    "Raspberry Ripple",
+    "Strawberry",
+    [
+     "Watermelon & Strawberry",
+     "watermelon and strawberry",
+     "watermelon"
+    ],
+    "Blackcurrant",
+    [
+     "Blue Burst",
+     "blue"
+    ],
+    "Caribbean Crush",
+    "Caribbean Burst",
+    [
+     "Brazilian Mango & Mandarin",
+     "mango and mandarin"
+    ],
+    [
+     "Mango & Passion Fruit",
+     "mango and passion fruit",
+     "mango passion fruit"
+    ],
+    [
+     "Brazilian Guava",
+     "guava"
+    ],
+    "Melonade",
+    "Citrus Chill",
+    [
+     "Citrus Clear",
+     "clear",
+     "citrus"
+    ],
+    [
+     "Grafruitti",
+     "grapefruity",
+     "grapefruit"
+    ],
+    [
+     "Pineapple Punch",
+     "pineapple"
+    ],
+    [
+     "Black Edition Cola",
+     "cola",
+     "lucozade cola"
+    ],
+    [
+     "Fruit Punch",
+     "aj edition"
+    ],
+    "Blue Force",
+    [
+     "Ice Kick",
+     "jude bellingham edition",
+     "bellingham"
+    ],
+    [
+     "Lemon & Lime",
+     "lemon and lime",
+     "low cal lemon and lime"
+    ],
+    [
+     "Lucozade Sport Low Cal",
+     "low cal",
+     "lucozade sport lite",
+     "sport lite"
+    ],
+    [
+     "Lucozade Alert",
+     "alert"
+    ],
+    "Tropical Burst",
+    "Cherry Blast",
+    "Blue Rush",
+    [
+     "Lucozade Revive",
+     "revive"
+    ],
+    [
+     "Lucozade Hydro Active",
+     "hydro active",
+     "hydroactive"
+    ],
+    [
+     "Lucozade Tablets",
+     "tablets",
+     "energy tablets",
+     "glucose tablets"
+    ],
+    "Glucozade",
+    [
+     "Lucozade Sport Gel",
+     "gel",
+     "gels",
+     "energy gel"
+    ]
+   ]
+  },
+  {
+   "id": "fdbb-tango-flavours",
+   "tags": [
+    "drinks",
+    "brands"
+   ],
+   "text": "Name a flavour of Tango, including Tango Ice Blast (past or present)",
+   "answers": [
+    [
+     "Orange",
+     "tango orange",
+     "orange tango",
+     "diet tango",
+     "diet tango orange",
+     "orange sugar free",
+     "tango orange sugar free"
+    ],
+    [
+     "Apple",
+     "tango apple",
+     "apple tango"
+    ],
+    [
+     "Cherry",
+     "tango cherry",
+     "cherry sugar free"
+    ],
+    [
+     "Blackcurrant",
+     "tango blackcurrant"
+    ],
+    [
+     "Tropical",
+     "tropical tango",
+     "tango tropical",
+     "tropical sugar free"
+    ],
+    [
+     "Lemon",
+     "tango lemon",
+     "lemon ice blast"
+    ],
+    [
+     "Blue Raspberry",
+     "blue raspberry ice blast",
+     "blue rasp"
+    ],
+    [
+     "Strawberry and Kiwi",
+     "strawberry & kiwi",
+     "strawberry kiwi"
+    ],
+    [
+     "Bubblegum",
+     "bubble gum"
+    ],
+    [
+     "Mango",
+     "mango tango",
+     "mango sugar free"
+    ],
+    [
+     "Mango with a Squeeze of Lime",
+     "mango and lime",
+     "mango lime"
+    ],
+    [
+     "Mango with a Squeeze of Strawberry",
+     "mango and strawberry",
+     "mango strawberry"
+    ],
+    "Grapefruit",
+    [
+     "Lemon and Lime",
+     "lemon & lime"
+    ],
+    [
+     "Orange and Pineapple",
+     "orange & pineapple"
+    ],
+    [
+     "Orange and Passionfruit",
+     "orange & passion fruit",
+     "orange and passion fruit"
+    ],
+    [
+     "Pineapple and Grapefruit",
+     "pineapple & grapefruit"
+    ],
+    "Fruit Fling",
+    [
+     "Aargh! Intense Citrus",
+     "aargh",
+     "intense citrus"
+    ],
+    "Blood Orange",
+    [
+     "Strawberry Watermelon",
+     "strawberry and watermelon"
+    ],
+    "Dark Berry",
+    "Berry Peachy",
+    "Paradise Punch",
+    [
+     "Raspberry Blast",
+     "raspberry"
+    ],
+    "Cherry Blast",
+    "Strawberry Smash",
+    [
+     "Thirst Trap",
+     "zero'd thirst trap"
+    ],
+    "Strange Strawberry",
+    "Odd Orange",
+    [
+     "Apple and Watermelon",
+     "apple & watermelon"
+    ],
+    [
+     "Lemon and Kiwi",
+     "lemon & kiwi"
+    ],
+    [
+     "Raspberry and White Cranberry",
+     "raspberry & white cranberry"
+    ],
+    "Citrus",
+    "Dark Cherry",
+    "Lemon Fizz",
+    [
+     "Piña Coco'lada",
+     "pina colada",
+     "pina cocolada"
+    ],
+    "Pineapple",
+    [
+     "Punchy Peach and Passionfruit",
+     "peach and passionfruit",
+     "punchy peach"
+    ],
+    [
+     "Sour Watermelon",
+     "watermelon"
+    ],
+    [
+     "Peach & Pomegranate",
+     "peach and pomegranate"
+    ]
+   ]
+  },
+  {
+   "id": "fdbb-pizza-hut-menu",
+   "tags": [
+    "food",
+    "brands"
+   ],
+   "text": "Name something on the Pizza Hut menu (past or present, anywhere in the world)",
+   "answers": [
+    [
+     "Stuffed Crust",
+     "stuffed crust pizza",
+     "cheese stuffed crust"
+    ],
+    [
+     "Pan Pizza",
+     "pan",
+     "original pan",
+     "personal pan pizza",
+     "personal pan"
+    ],
+    [
+     "Pepperoni Pizza",
+     "pepperoni",
+     "pepperoni feast",
+     "pepperoni lovers"
+    ],
+    [
+     "Margherita",
+     "margarita",
+     "cheese and tomato",
+     "cheese pizza"
+    ],
+    [
+     "Pizza",
+     "pizzas"
+    ],
+    [
+     "Meat Feast",
+     "meat lovers",
+     "meat feast pizza"
+    ],
+    [
+     "Super Supreme",
+     "supreme",
+     "supremo"
+    ],
+    [
+     "Hawaiian",
+     "ham and pineapple"
+    ],
+    [
+     "Veggie Supreme",
+     "vegetable supreme",
+     "veggie",
+     "vegetarian supreme"
+    ],
+    "Chicken Supreme",
+    [
+     "BBQ Americano",
+     "bbq americana"
+    ],
+    [
+     "BBQ Meat Feast",
+     "bbq meat"
+    ],
+    [
+     "Hot One",
+     "the hot one"
+    ],
+    [
+     "Vegetarian Hot One",
+     "veg hot one"
+    ],
+    [
+     "Vegan Margherita",
+     "vegan pizza"
+    ],
+    [
+     "Beyond Pepperoni",
+     "vegan pepperoni",
+     "beyond meat pepperoni"
+    ],
+    [
+     "Big New Yorker",
+     "new yorker"
+    ],
+    [
+     "Cheesy Bites",
+     "cheesy bites pizza"
+    ],
+    [
+     "Thin 'N Crispy",
+     "thin crust",
+     "thin and crispy",
+     "italian thin"
+    ],
+    [
+     "Hand-Tossed",
+     "hand tossed",
+     "classic crust"
+    ],
+    [
+     "Bigfoot",
+     "bigfoot pizza"
+    ],
+    [
+     "Triple Treat Box",
+     "triple treat"
+    ],
+    "Priazzo",
+    [
+     "P'Zone",
+     "pzone",
+     "calzone"
+    ],
+    [
+     "Dippin' Strips",
+     "dipping strips"
+    ],
+    "Twisted Crust",
+    [
+     "Hot Dog Stuffed Crust",
+     "hot dog crust"
+    ],
+    [
+     "Cheeseburger Stuffed Crust",
+     "cheeseburger crust"
+    ],
+    [
+     "Garlic Bread",
+     "garlic bread with cheese",
+     "cheesy garlic bread"
+    ],
+    [
+     "Garlic Mushrooms",
+     "mushrooms"
+    ],
+    [
+     "Chicken Wings",
+     "wings",
+     "wingstreet",
+     "bbq wings",
+     "buffalo wings"
+    ],
+    [
+     "Potato Wedges",
+     "wedges"
+    ],
+    [
+     "Fries",
+     "chips",
+     "seasoned fries"
+    ],
+    [
+     "Mozzarella Sticks",
+     "mozzarella dippers"
+    ],
+    "Onion Rings",
+    "Nachos",
+    [
+     "Chicken Strips",
+     "chicken tenders",
+     "crispy chicken strips"
+    ],
+    [
+     "Breadsticks",
+     "bread sticks"
+    ],
+    "Garlic Knots",
+    "Cinnamon Sticks",
+    [
+     "Cinnabon Mini Rolls",
+     "cinnabon rolls"
+    ],
+    [
+     "Salad Bar",
+     "unlimited salad bar",
+     "salad",
+     "salad cart"
+    ],
+    [
+     "Pasta",
+     "tuscani pasta"
+    ],
+    [
+     "Chicken Alfredo",
+     "alfredo",
+     "tuscani chicken alfredo"
+    ],
+    [
+     "Spaghetti Bolognese",
+     "bolognese"
+    ],
+    [
+     "Lasagne",
+     "lasagna"
+    ],
+    [
+     "Mac & Cheese",
+     "mac and cheese",
+     "macaroni cheese"
+    ],
+    "Chicken Pomodoro",
+    [
+     "Ice Cream Factory",
+     "ice cream",
+     "unlimited ice cream"
+    ],
+    [
+     "Cookie Dough",
+     "cookie dough dessert",
+     "hot cookie dough"
+    ],
+    [
+     "Hershey's Cookie",
+     "ultimate hershey's chocolate chip cookie",
+     "hersheys cookie"
+    ],
+    [
+     "Chocolate Fudge Cake",
+     "fudge cake",
+     "chocolate cake"
+    ],
+    [
+     "Chocolate Brownie",
+     "brownie"
+    ],
+    "Cheesecake",
+    "Sundae",
+    [
+     "Lunch Buffet",
+     "buffet",
+     "all you can eat buffet"
+    ],
+    [
+     "Bottomless Drinks",
+     "refills",
+     "free refills"
+    ],
+    [
+     "Pepsi",
+     "pepsi max"
+    ],
+    [
+     "7Up",
+     "7 up"
+    ],
+    [
+     "Mountain Dew",
+     "mtn dew"
+    ],
+    "Beer",
+    "Curry Zazzle",
+    "Bread Pudding",
+    [
+     "Hamburger",
+     "burger"
+    ],
+    [
+     "Melts",
+     "pizza hut melts"
+    ],
+    [
+     "Tavern Style Pizza",
+     "tavern pizza"
+    ],
+    [
+     "Detroit-Style Pizza",
+     "detroit style"
+    ],
+    [
+     "Edge Pizza",
+     "the edge"
+    ]
+   ]
+  }
+ ]
+}

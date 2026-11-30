@@ -1,0 +1,6563 @@
+{
+ "cat": "food",
+ "prompts": [
+  {
+   "id": "fdbc-smoothie",
+   "tags": [
+    "food"
+   ],
+   "text": "Name something you'd put in a smoothie",
+   "answers": [
+    [
+     "Banana",
+     "bananas",
+     "frozen banana"
+    ],
+    [
+     "Strawberries",
+     "strawberry"
+    ],
+    [
+     "Blueberries",
+     "blueberry"
+    ],
+    [
+     "Raspberries",
+     "raspberry"
+    ],
+    [
+     "Mango",
+     "mangoes",
+     "frozen mango"
+    ],
+    [
+     "Spinach",
+     "baby spinach"
+    ],
+    [
+     "Yoghurt",
+     "yogurt",
+     "greek yoghurt",
+     "natural yoghurt",
+     "plain yoghurt"
+    ],
+    [
+     "Milk",
+     "whole milk",
+     "semi-skimmed milk",
+     "skimmed milk",
+     "cow's milk"
+    ],
+    [
+     "Oats",
+     "porridge oats",
+     "rolled oats",
+     "oatmeal"
+    ],
+    "Honey",
+    "Pineapple",
+    [
+     "Kiwi",
+     "kiwi fruit",
+     "kiwifruit"
+    ],
+    [
+     "Orange juice",
+     "OJ"
+    ],
+    "Apple juice",
+    [
+     "Apple",
+     "apples"
+    ],
+    [
+     "Ice",
+     "ice cubes",
+     "crushed ice"
+    ],
+    "Peanut butter",
+    "Almond milk",
+    [
+     "Oat milk",
+     "oatly"
+    ],
+    [
+     "Soya milk",
+     "soy milk"
+    ],
+    "Coconut milk",
+    "Coconut water",
+    [
+     "Coconut",
+     "desiccated coconut",
+     "coconut flakes"
+    ],
+    "Kale",
+    "Avocado",
+    [
+     "Protein powder",
+     "protein",
+     "protein shake",
+     "vegan protein powder"
+    ],
+    [
+     "Whey protein",
+     "whey"
+    ],
+    "Pea protein",
+    [
+     "Chia seeds",
+     "chia"
+    ],
+    [
+     "Flaxseed",
+     "flax seeds",
+     "linseed",
+     "linseeds",
+     "ground flaxseed"
+    ],
+    [
+     "Mixed berries",
+     "berries",
+     "frozen berries",
+     "summer fruits",
+     "forest fruits",
+     "berry mix"
+    ],
+    "Frozen fruit",
+    [
+     "Fruit",
+     "fruits",
+     "fresh fruit"
+    ],
+    [
+     "Juice",
+     "fruit juice",
+     "juices"
+    ],
+    [
+     "Blackberries",
+     "blackberry"
+    ],
+    [
+     "Cherries",
+     "cherry"
+    ],
+    [
+     "Peach",
+     "peaches"
+    ],
+    [
+     "Nectarine",
+     "nectarines"
+    ],
+    [
+     "Apricot",
+     "apricots"
+    ],
+    [
+     "Pear",
+     "pears"
+    ],
+    [
+     "Orange",
+     "oranges"
+    ],
+    [
+     "Grapes",
+     "grape"
+    ],
+    "Watermelon",
+    "Melon",
+    [
+     "Honeydew melon",
+     "honeydew"
+    ],
+    [
+     "Cantaloupe",
+     "cantaloupe melon",
+     "rockmelon"
+    ],
+    [
+     "Galia melon",
+     "galia"
+    ],
+    [
+     "Passion fruit",
+     "passionfruit"
+    ],
+    [
+     "Papaya",
+     "pawpaw"
+    ],
+    [
+     "Pomegranate",
+     "pomegranate seeds"
+    ],
+    [
+     "Pomegranate juice"
+    ],
+    [
+     "Dragon fruit",
+     "pitaya",
+     "pitahaya"
+    ],
+    [
+     "Acai",
+     "açaí",
+     "acai berries",
+     "acai powder"
+    ],
+    [
+     "Goji berries",
+     "goji"
+    ],
+    [
+     "Cranberries",
+     "cranberry"
+    ],
+    [
+     "Cranberry juice"
+    ],
+    [
+     "Blackcurrants",
+     "blackcurrant"
+    ],
+    [
+     "Lemon",
+     "lemon juice"
+    ],
+    [
+     "Lime",
+     "lime juice"
+    ],
+    [
+     "Ginger",
+     "fresh ginger",
+     "root ginger"
+    ],
+    "Turmeric",
+    "Cinnamon",
+    "Nutmeg",
+    [
+     "Vanilla",
+     "vanilla extract",
+     "vanilla essence"
+    ],
+    [
+     "Cocoa",
+     "cocoa powder",
+     "cacao",
+     "cacao powder",
+     "raw cacao"
+    ],
+    [
+     "Chocolate",
+     "dark chocolate",
+     "milk chocolate"
+    ],
+    [
+     "Chocolate syrup",
+     "chocolate sauce"
+    ],
+    [
+     "Coffee",
+     "espresso",
+     "cold brew"
+    ],
+    [
+     "Matcha",
+     "matcha powder"
+    ],
+    "Green tea",
+    [
+     "Mint",
+     "mint leaves",
+     "fresh mint"
+    ],
+    "Basil",
+    "Cucumber",
+    "Celery",
+    [
+     "Carrot",
+     "carrots"
+    ],
+    [
+     "Beetroot",
+     "beets"
+    ],
+    [
+     "Courgette",
+     "zucchini"
+    ],
+    [
+     "Cauliflower",
+     "frozen cauliflower"
+    ],
+    "Sweet potato",
+    [
+     "Pumpkin",
+     "pumpkin puree"
+    ],
+    [
+     "Lettuce",
+     "romaine"
+    ],
+    [
+     "Rocket",
+     "arugula"
+    ],
+    [
+     "Swiss chard",
+     "chard"
+    ],
+    "Wheatgrass",
+    "Spirulina",
+    "Chlorella",
+    [
+     "Greens powder",
+     "super greens",
+     "green powder",
+     "superfood powder"
+    ],
+    [
+     "AG1",
+     "athletic greens"
+    ],
+    [
+     "Maca",
+     "maca powder"
+    ],
+    [
+     "Collagen",
+     "collagen powder"
+    ],
+    "Almond butter",
+    "Cashew butter",
+    "Nut butter",
+    "Tahini",
+    [
+     "Almonds",
+     "almond"
+    ],
+    [
+     "Cashews",
+     "cashew nuts",
+     "cashew"
+    ],
+    [
+     "Walnuts",
+     "walnut"
+    ],
+    [
+     "Brazil nuts",
+     "brazil nut"
+    ],
+    [
+     "Hazelnuts",
+     "hazelnut"
+    ],
+    [
+     "Pecans",
+     "pecan"
+    ],
+    [
+     "Hemp seeds",
+     "hemp hearts",
+     "hemp"
+    ],
+    [
+     "Pumpkin seeds",
+     "pepitas"
+    ],
+    "Sunflower seeds",
+    "Sesame seeds",
+    [
+     "Dates",
+     "date",
+     "medjool dates"
+    ],
+    [
+     "Figs",
+     "fig"
+    ],
+    [
+     "Prunes",
+     "prune"
+    ],
+    [
+     "Raisins",
+     "raisin"
+    ],
+    [
+     "Sultanas",
+     "sultana"
+    ],
+    "Maple syrup",
+    [
+     "Agave",
+     "agave syrup",
+     "agave nectar"
+    ],
+    "Sugar",
+    [
+     "Sweetener",
+     "sweeteners"
+    ],
+    "Stevia",
+    [
+     "Ice cream",
+     "vanilla ice cream"
+    ],
+    [
+     "Frozen yoghurt",
+     "froyo"
+    ],
+    "Kefir",
+    "Skyr",
+    "Cottage cheese",
+    [
+     "Cream",
+     "single cream",
+     "double cream"
+    ],
+    "Buttermilk",
+    [
+     "Tofu",
+     "silken tofu"
+    ],
+    "Rice milk",
+    "Cashew milk",
+    "Hazelnut milk",
+    "Hemp milk",
+    "Pea milk",
+    [
+     "Plant milk",
+     "dairy-free milk",
+     "non-dairy milk",
+     "plant-based milk"
+    ],
+    [
+     "Lactose-free milk",
+     "lactofree"
+    ],
+    "Water",
+    "Sparkling water",
+    "Lemonade",
+    "Pineapple juice",
+    "Mango juice",
+    "Carrot juice",
+    "Beetroot juice",
+    [
+     "Grapefruit"
+    ],
+    [
+     "Grapefruit juice"
+    ],
+    [
+     "Clementine",
+     "clementines"
+    ],
+    [
+     "Satsuma",
+     "satsumas"
+    ],
+    [
+     "Mandarin",
+     "mandarins"
+    ],
+    [
+     "Tangerine",
+     "tangerines"
+    ],
+    [
+     "Plums",
+     "plum"
+    ],
+    [
+     "Lychee",
+     "lychees",
+     "litchi"
+    ],
+    "Guava",
+    "Rhubarb",
+    [
+     "Gooseberries",
+     "gooseberry"
+    ],
+    [
+     "Redcurrants",
+     "redcurrant"
+    ],
+    [
+     "Elderberries",
+     "elderberry"
+    ],
+    "Physalis",
+    "Kumquat",
+    [
+     "Persimmon",
+     "sharon fruit"
+    ],
+    "Jackfruit",
+    [
+     "Starfruit",
+     "carambola"
+    ],
+    [
+     "Sea moss",
+     "irish moss"
+    ],
+    "Bee pollen",
+    "Ashwagandha",
+    "Creatine",
+    [
+     "Psyllium husk",
+     "psyllium"
+    ],
+    "Wheat germ",
+    [
+     "Bran",
+     "oat bran"
+    ],
+    "Granola",
+    "Weetabix",
+    "Muesli",
+    [
+     "Baobab",
+     "baobab powder"
+    ],
+    "Moringa",
+    [
+     "Cayenne pepper",
+     "cayenne"
+    ],
+    "Black pepper",
+    "Cardamom",
+    [
+     "Rosewater",
+     "rose water"
+    ],
+    "Coconut yoghurt",
+    "MCT oil",
+    "Coconut oil",
+    "Olive oil",
+    [
+     "Nuts",
+     "mixed nuts"
+    ],
+    [
+     "Seeds",
+     "mixed seeds"
+    ],
+    [
+     "Vegetables",
+     "veg",
+     "veggies"
+    ],
+    [
+     "Sorbet"
+    ],
+    [
+     "Parsley"
+    ],
+    [
+     "Watercress"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-prep-methods",
+   "tags": [
+    "food"
+   ],
+   "text": "Name a way of preparing food before it's cooked (like chopping, peeling or marinating)",
+   "answers": [
+    [
+     "Chop",
+     "chopping",
+     "chopped"
+    ],
+    [
+     "Peel",
+     "peeling",
+     "peeled",
+     "pare",
+     "paring",
+     "pared"
+    ],
+    [
+     "Slice",
+     "slicing",
+     "sliced"
+    ],
+    [
+     "Dice",
+     "dicing",
+     "diced",
+     "cube",
+     "cubing",
+     "cubed"
+    ],
+    [
+     "Grate",
+     "grating",
+     "grated"
+    ],
+    [
+     "Marinate",
+     "marinating",
+     "marinated",
+     "marinade",
+     "marinading",
+     "marinaded"
+    ],
+    [
+     "Mince",
+     "mincing",
+     "minced"
+    ],
+    [
+     "Wash",
+     "washing",
+     "washed",
+     "rinse",
+     "rinsing",
+     "rinsed"
+    ],
+    [
+     "Mix",
+     "mixing",
+     "mixed"
+    ],
+    [
+     "Whisk",
+     "whisking",
+     "whisked"
+    ],
+    [
+     "Stir",
+     "stirring",
+     "stirred"
+    ],
+    [
+     "Season",
+     "seasoning",
+     "seasoned"
+    ],
+    [
+     "Cut",
+     "cutting"
+    ],
+    [
+     "Crush",
+     "crushing",
+     "crushed",
+     "smash",
+     "smashing",
+     "smashed"
+    ],
+    [
+     "Mash",
+     "mashing",
+     "mashed"
+    ],
+    [
+     "Blend",
+     "blending",
+     "blended",
+     "liquidise",
+     "liquidising",
+     "liquidised",
+     "liquidize"
+    ],
+    [
+     "Beat",
+     "beating",
+     "beaten"
+    ],
+    [
+     "Knead",
+     "kneading",
+     "kneaded"
+    ],
+    [
+     "Roll",
+     "rolling",
+     "rolled",
+     "roll out",
+     "rolling out"
+    ],
+    [
+     "Julienne",
+     "julienned",
+     "julienning",
+     "matchsticks",
+     "cut into matchsticks"
+    ],
+    [
+     "Shred",
+     "shredding",
+     "shredded"
+    ],
+    [
+     "Zest",
+     "zesting",
+     "zested"
+    ],
+    [
+     "Squeeze",
+     "squeezing",
+     "squeezed",
+     "juice",
+     "juicing",
+     "juiced"
+    ],
+    [
+     "Sieve",
+     "sieving",
+     "sieved",
+     "sift",
+     "sifting",
+     "sifted"
+    ],
+    [
+     "Fold",
+     "folding",
+     "folded",
+     "fold in",
+     "folding in"
+    ],
+    [
+     "Cream",
+     "creaming",
+     "creamed"
+    ],
+    [
+     "Rub in",
+     "rubbing in",
+     "rubbed in"
+    ],
+    [
+     "Tenderise",
+     "tenderising",
+     "tenderised",
+     "tenderize",
+     "tenderizing",
+     "tenderized"
+    ],
+    [
+     "Bash",
+     "bashing",
+     "bashed",
+     "pound",
+     "pounding",
+     "pounded",
+     "flatten",
+     "flattening",
+     "flattened"
+    ],
+    [
+     "Butterfly",
+     "butterflying",
+     "butterflied"
+    ],
+    [
+     "Fillet",
+     "filleting",
+     "filleted"
+    ],
+    [
+     "Debone",
+     "deboning",
+     "deboned",
+     "bone",
+     "boning",
+     "boned"
+    ],
+    [
+     "Skin",
+     "skinning",
+     "skinned"
+    ],
+    [
+     "Trim",
+     "trimming",
+     "trimmed"
+    ],
+    [
+     "Score",
+     "scoring",
+     "scored"
+    ],
+    [
+     "Stuff",
+     "stuffing",
+     "stuffed"
+    ],
+    [
+     "Coat",
+     "coating",
+     "coated"
+    ],
+    [
+     "Breadcrumb",
+     "breadcrumbing",
+     "breadcrumbed",
+     "crumb",
+     "crumbing",
+     "crumbed"
+    ],
+    [
+     "Batter",
+     "battering",
+     "battered"
+    ],
+    [
+     "Flour",
+     "flouring",
+     "floured",
+     "dredge",
+     "dredging",
+     "dredged",
+     "dust",
+     "dusting",
+     "dusted"
+    ],
+    [
+     "Egg wash",
+     "egg washing",
+     "glaze with egg"
+    ],
+    [
+     "Baste",
+     "basting",
+     "basted"
+    ],
+    [
+     "Brine",
+     "brining",
+     "brined"
+    ],
+    [
+     "Cure",
+     "curing",
+     "cured"
+    ],
+    [
+     "Salt",
+     "salting",
+     "salted"
+    ],
+    [
+     "Dry rub",
+     "rub",
+     "rubbing",
+     "spice rub"
+    ],
+    [
+     "Pickle",
+     "pickling",
+     "pickled"
+    ],
+    [
+     "Soak",
+     "soaking",
+     "soaked"
+    ],
+    [
+     "Defrost",
+     "defrosting",
+     "defrosted",
+     "thaw",
+     "thawing",
+     "thawed"
+    ],
+    [
+     "Drain",
+     "draining",
+     "drained"
+    ],
+    [
+     "Pat dry",
+     "patting dry"
+    ],
+    [
+     "Core",
+     "coring",
+     "cored"
+    ],
+    [
+     "Deseed",
+     "deseeding",
+     "deseeded",
+     "seed",
+     "seeding",
+     "seeded"
+    ],
+    [
+     "Pit",
+     "pitting",
+     "pitted",
+     "stone",
+     "stoning",
+     "stoned"
+    ],
+    [
+     "Hull",
+     "hulling",
+     "hulled"
+    ],
+    [
+     "Top and tail",
+     "topping and tailing"
+    ],
+    [
+     "Shell",
+     "shelling",
+     "shelled"
+    ],
+    [
+     "Pod",
+     "podding",
+     "podded"
+    ],
+    [
+     "Devein",
+     "deveining",
+     "deveined"
+    ],
+    [
+     "Scale",
+     "scaling",
+     "scaled"
+    ],
+    [
+     "Gut",
+     "gutting",
+     "gutted"
+    ],
+    [
+     "Pluck",
+     "plucking",
+     "plucked"
+    ],
+    [
+     "Joint",
+     "jointing",
+     "jointed",
+     "portion",
+     "portioning",
+     "portioned"
+    ],
+    [
+     "Spatchcock",
+     "spatchcocking",
+     "spatchcocked"
+    ],
+    [
+     "Truss",
+     "trussing",
+     "trussed",
+     "tie",
+     "tying"
+    ],
+    [
+     "Lard",
+     "larding",
+     "larded"
+    ],
+    [
+     "Bard",
+     "barding",
+     "barded"
+    ],
+    [
+     "Carve",
+     "carving",
+     "carved"
+    ],
+    [
+     "Quarter",
+     "quartering",
+     "quartered"
+    ],
+    [
+     "Halve",
+     "halving",
+     "halved"
+    ],
+    [
+     "Wedge",
+     "cut into wedges",
+     "wedges"
+    ],
+    "Chiffonade",
+    "Brunoise",
+    [
+     "Batons",
+     "baton",
+     "batonnet",
+     "cut into batons"
+    ],
+    [
+     "Ribbon",
+     "ribbons",
+     "cut into ribbons",
+     "peel into ribbons"
+    ],
+    [
+     "Spiralise",
+     "spiralising",
+     "spiralised",
+     "spiralize",
+     "spiralizing",
+     "spiralized"
+    ],
+    [
+     "Finely chop",
+     "finely chopping",
+     "finely chopped"
+    ],
+    [
+     "Roughly chop",
+     "roughly chopping",
+     "roughly chopped"
+    ],
+    [
+     "Snip",
+     "snipping",
+     "snipped"
+    ],
+    [
+     "Tear",
+     "tearing",
+     "torn"
+    ],
+    [
+     "Pull",
+     "pulling",
+     "pulled"
+    ],
+    [
+     "Crack",
+     "cracking",
+     "cracked"
+    ],
+    [
+     "Separate",
+     "separating",
+     "separated",
+     "separate the eggs"
+    ],
+    [
+     "Whip",
+     "whipping",
+     "whipped"
+    ],
+    [
+     "Purée",
+     "puree",
+     "pureeing",
+     "pureed",
+     "puréed"
+    ],
+    [
+     "Process",
+     "processing",
+     "processed",
+     "food processor",
+     "blitz",
+     "blitzing",
+     "blitzed"
+    ],
+    [
+     "Pulse",
+     "pulsing",
+     "pulsed"
+    ],
+    [
+     "Grind",
+     "grinding",
+     "ground"
+    ],
+    [
+     "Infuse",
+     "infusing",
+     "infused"
+    ],
+    [
+     "Steep",
+     "steeping",
+     "steeped"
+    ],
+    [
+     "Prove",
+     "proving",
+     "proved",
+     "proof",
+     "proofing",
+     "proofed",
+     "rise",
+     "rising"
+    ],
+    [
+     "Rest",
+     "resting",
+     "rested"
+    ],
+    [
+     "Chill",
+     "chilling",
+     "chilled",
+     "refrigerate",
+     "refrigerating"
+    ],
+    [
+     "Freeze",
+     "freezing",
+     "frozen"
+    ],
+    [
+     "Line",
+     "lining",
+     "lined",
+     "line the tin"
+    ],
+    [
+     "Grease",
+     "greasing",
+     "greased"
+    ],
+    [
+     "Preheat",
+     "preheating",
+     "preheated",
+     "preheat the oven"
+    ],
+    [
+     "Weigh",
+     "weighing",
+     "weighed"
+    ],
+    [
+     "Measure",
+     "measuring",
+     "measured"
+    ],
+    [
+     "Spread",
+     "spreading",
+     "spread out"
+    ],
+    [
+     "Brush",
+     "brushing",
+     "brushed"
+    ],
+    [
+     "Drizzle",
+     "drizzling",
+     "drizzled"
+    ],
+    [
+     "Sprinkle",
+     "sprinkling",
+     "sprinkled"
+    ],
+    [
+     "Skewer",
+     "skewering",
+     "skewered",
+     "thread onto skewers"
+    ],
+    [
+     "Wrap",
+     "wrapping",
+     "wrapped"
+    ],
+    [
+     "Shape",
+     "shaping",
+     "shaped",
+     "form",
+     "forming",
+     "formed",
+     "mould",
+     "moulding",
+     "moulded",
+     "mold"
+    ],
+    [
+     "Pipe",
+     "piping",
+     "piped"
+    ],
+    [
+     "Crimp",
+     "crimping",
+     "crimped"
+    ],
+    [
+     "Prick",
+     "pricking",
+     "pricked",
+     "dock",
+     "docking",
+     "docked"
+    ],
+    [
+     "Cut in",
+     "cutting in"
+    ],
+    [
+     "Temper",
+     "tempering",
+     "tempered"
+    ],
+    [
+     "Emulsify",
+     "emulsifying",
+     "emulsified"
+    ],
+    [
+     "Clarify",
+     "clarifying",
+     "clarified"
+    ],
+    [
+     "Strain",
+     "straining",
+     "strained"
+    ],
+    [
+     "Sprout",
+     "sprouting",
+     "sprouted"
+    ],
+    [
+     "Ferment",
+     "fermenting",
+     "fermented"
+    ],
+    [
+     "Dehydrate",
+     "dehydrating",
+     "dehydrated",
+     "dry",
+     "drying",
+     "dried"
+    ],
+    [
+     "Massage",
+     "massaging",
+     "massaged"
+    ],
+    [
+     "Velvet",
+     "velveting",
+     "velveted"
+    ],
+    [
+     "Cut against the grain",
+     "slice against the grain"
+    ],
+    [
+     "Mise en place",
+     "prep",
+     "prepping",
+     "prepped"
+    ],
+    "Make a well",
+    [
+     "Shuck",
+     "shucking",
+     "shucked"
+    ],
+    [
+     "Bruise",
+     "bruising",
+     "bruised"
+    ],
+    [
+     "Muddle",
+     "muddling",
+     "muddled"
+    ],
+    [
+     "Crumble",
+     "crumbling",
+     "crumbled"
+    ],
+    [
+     "Break",
+     "breaking",
+     "broken"
+    ],
+    [
+     "Hollow out",
+     "hollowing out",
+     "scoop out",
+     "scooping out"
+    ],
+    [
+     "Segment",
+     "segmenting",
+     "segmented",
+     "supreme",
+     "supreming"
+    ],
+    [
+     "Blanch",
+     "blanching",
+     "blanched"
+    ],
+    [
+     "Parboil",
+     "parboiling",
+     "parboiled"
+    ],
+    [
+     "Inject",
+     "injecting",
+     "injected"
+    ],
+    [
+     "Dry age",
+     "dry ageing",
+     "dry aged"
+    ],
+    [
+     "Hang",
+     "hanging",
+     "hung"
+    ],
+    [
+     "Scrub",
+     "scrubbing",
+     "scrubbed"
+    ],
+    [
+     "Shave",
+     "shaving",
+     "shaved"
+    ],
+    [
+     "Dip",
+     "dipping",
+     "dipped"
+    ],
+    [
+     "Toss",
+     "tossing",
+     "tossed"
+    ],
+    [
+     "Dress",
+     "dressing",
+     "dressed"
+    ],
+    [
+     "Destem",
+     "destemming",
+     "destemmed",
+     "de-stem",
+     "remove the stalks"
+    ],
+    [
+     "Glaze",
+     "glazing",
+     "glazed"
+    ],
+    [
+     "Cut out",
+     "cutting out"
+    ],
+    [
+     "Laminate",
+     "laminating",
+     "laminated"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-cooking-fats",
+   "tags": [
+    "food"
+   ],
+   "text": "Name an oil or fat you can cook with (like olive oil or butter)",
+   "answers": [
+    "Olive oil",
+    "Butter",
+    [
+     "Vegetable oil",
+     "veg oil"
+    ],
+    [
+     "Cooking oil",
+     "oil",
+     "oils"
+    ],
+    "Sunflower oil",
+    [
+     "Extra virgin olive oil",
+     "EVOO",
+     "extra-virgin olive oil"
+    ],
+    [
+     "Rapeseed oil",
+     "canola oil",
+     "canola"
+    ],
+    "Coconut oil",
+    "Lard",
+    [
+     "Sesame oil",
+     "toasted sesame oil"
+    ],
+    [
+     "Margarine",
+     "marge"
+    ],
+    [
+     "Ghee",
+     "clarified butter",
+     "butter ghee"
+    ],
+    [
+     "Groundnut oil",
+     "peanut oil",
+     "arachis oil"
+    ],
+    "Goose fat",
+    "Duck fat",
+    [
+     "Dripping",
+     "beef dripping"
+    ],
+    [
+     "Vegetable shortening",
+     "shortening",
+     "white vegetable fat",
+     "white fat"
+    ],
+    "Trex",
+    "Crisco",
+    "Cookeen",
+    [
+     "Suet",
+     "beef suet"
+    ],
+    "Vegetable suet",
+    "Atora",
+    [
+     "Corn oil",
+     "maize oil"
+    ],
+    "Avocado oil",
+    [
+     "Light olive oil",
+     "mild olive oil",
+     "pure olive oil"
+    ],
+    [
+     "Spray oil",
+     "cooking spray",
+     "oil spray",
+     "low-calorie spray",
+     "one cal spray",
+     "olive oil spray"
+    ],
+    [
+     "Frylight",
+     "fry light"
+    ],
+    [
+     "PAM",
+     "pam spray"
+    ],
+    "Palm oil",
+    "Walnut oil",
+    "Hazelnut oil",
+    "Almond oil",
+    [
+     "Flaxseed oil",
+     "linseed oil"
+    ],
+    "Grapeseed oil",
+    "Rice bran oil",
+    "Mustard oil",
+    [
+     "Chilli oil",
+     "chili oil"
+    ],
+    [
+     "Garlic oil",
+     "garlic-infused oil"
+    ],
+    "Truffle oil",
+    [
+     "Soybean oil",
+     "soya oil",
+     "soy oil"
+    ],
+    "Cottonseed oil",
+    "Safflower oil",
+    "Pumpkin seed oil",
+    [
+     "Hemp oil",
+     "hemp seed oil"
+    ],
+    "Macadamia oil",
+    "Pistachio oil",
+    "Argan oil",
+    "Camelina oil",
+    "MCT oil",
+    [
+     "Beef tallow",
+     "tallow",
+     "beef fat"
+    ],
+    [
+     "Bacon fat",
+     "bacon grease"
+    ],
+    [
+     "Chicken fat",
+     "schmaltz"
+    ],
+    [
+     "Pork fat",
+     "back fat",
+     "fatback"
+    ],
+    [
+     "Lamb fat",
+     "mutton fat"
+    ],
+    "Salted butter",
+    "Unsalted butter",
+    [
+     "Brown butter",
+     "beurre noisette"
+    ],
+    [
+     "Spreadable butter",
+     "lurpak spreadable"
+    ],
+    "Lurpak",
+    [
+     "Anchor",
+     "anchor butter"
+    ],
+    "Kerrygold",
+    "Flora",
+    "Stork",
+    "Clover",
+    "Bertolli",
+    "Utterly Butterly",
+    "I Can't Believe It's Not Butter",
+    "Country Life",
+    "Vitalite",
+    [
+     "Pure",
+     "pure spread"
+    ],
+    "Benecol",
+    "Olivio",
+    "Filippo Berio",
+    [
+     "Napolina"
+    ],
+    "KTC",
+    [
+     "Crisp 'n Dry",
+     "crisp and dry"
+    ],
+    "Mazola",
+    [
+     "Dairy-free spread",
+     "vegan butter",
+     "plant butter",
+     "vegan spread"
+    ],
+    "Coconut butter",
+    "Cocoa butter",
+    "Cultured butter",
+    [
+     "Spread",
+     "low fat spread",
+     "margarine spread"
+    ],
+    "Sunflower spread",
+    "Olive spread",
+    [
+     "Frying oil",
+     "deep fat frying oil",
+     "chip fat"
+    ],
+    [
+     "Herb oil",
+     "basil oil",
+     "herb-infused oil"
+    ],
+    [
+     "Red palm oil",
+     "dende oil",
+     "dendê oil"
+    ],
+    [
+     "Pomace oil",
+     "olive pomace oil"
+    ],
+    "Refined coconut oil",
+    [
+     "Vanaspati",
+     "dalda"
+    ],
+    [
+     "Seed oil",
+     "seed oils"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-sour-food",
+   "tags": [
+    "food"
+   ],
+   "text": "Name a food or drink that tastes sour",
+   "answers": [
+    [
+     "Lemon",
+     "lemons"
+    ],
+    [
+     "Lime",
+     "limes"
+    ],
+    [
+     "Grapefruit",
+     "grapefruits",
+     "pink grapefruit"
+    ],
+    [
+     "Citrus fruit",
+     "citrus",
+     "citrus fruits"
+    ],
+    "Vinegar",
+    [
+     "Sour sweets",
+     "sour candy"
+    ],
+    [
+     "Pickles",
+     "pickle",
+     "gherkins",
+     "gherkin",
+     "dill pickle",
+     "pickled gherkins"
+    ],
+    "Lemon juice",
+    "Lime juice",
+    [
+     "Sour cream",
+     "soured cream"
+    ],
+    [
+     "Natural yoghurt",
+     "yoghurt",
+     "yogurt",
+     "plain yoghurt",
+     "greek yoghurt"
+    ],
+    "Sauerkraut",
+    "Kimchi",
+    "Rhubarb",
+    [
+     "Cranberries",
+     "cranberry"
+    ],
+    [
+     "Gooseberries",
+     "gooseberry"
+    ],
+    [
+     "Sourdough",
+     "sourdough bread",
+     "sourdough starter"
+    ],
+    "Tamarind",
+    [
+     "Green apple",
+     "green apples",
+     "sour apple"
+    ],
+    [
+     "Granny Smith",
+     "granny smith apple"
+    ],
+    [
+     "Bramley",
+     "bramley apple",
+     "cooking apple"
+    ],
+    [
+     "Crab apple",
+     "crab apples"
+    ],
+    [
+     "Kiwi",
+     "kiwi fruit"
+    ],
+    [
+     "Sour cherries",
+     "morello cherries",
+     "sour cherry",
+     "morello cherry"
+    ],
+    [
+     "Redcurrants",
+     "redcurrant"
+    ],
+    [
+     "Blackcurrants",
+     "blackcurrant"
+    ],
+    "Cranberry juice",
+    "Kombucha",
+    "Kefir",
+    "Buttermilk",
+    [
+     "Sour beer",
+     "sours"
+    ],
+    "Gose",
+    [
+     "Lambic",
+     "gueuze",
+     "kriek"
+    ],
+    "Berliner Weisse",
+    [
+     "Whiskey sour",
+     "whisky sour"
+    ],
+    "Pisco sour",
+    "Amaretto sour",
+    [
+     "Lemonade",
+     "traditional lemonade",
+     "cloudy lemonade"
+    ],
+    "Sour Patch Kids",
+    [
+     "Haribo Tangfastics",
+     "tangfastics"
+    ],
+    "Warheads",
+    "Toxic Waste",
+    [
+     "Sherbet",
+     "sherbet dip",
+     "dip dab"
+    ],
+    [
+     "Sherbet lemons",
+     "lemon sherbets"
+    ],
+    [
+     "Fizzy Cola Bottles",
+     "sour cola bottles",
+     "fizzy colas"
+    ],
+    [
+     "Sour Skittles",
+     "skittles sour"
+    ],
+    [
+     "Sour Squirms",
+     "squirms"
+    ],
+    [
+     "Sour apple sweets",
+     "apple sours"
+    ],
+    "Acid drops",
+    [
+     "Sour belts",
+     "sour rainbow belts"
+    ],
+    "Lemon curd",
+    [
+     "Lemon drizzle",
+     "lemon drizzle cake"
+    ],
+    [
+     "Lemon tart",
+     "tarte au citron"
+    ],
+    "Key lime pie",
+    [
+     "Lemon sorbet",
+     "sorbet"
+    ],
+    [
+     "Salt and vinegar crisps",
+     "salt & vinegar",
+     "salt and vinegar"
+    ],
+    [
+     "Pickled onions",
+     "pickled onion",
+     "silverskin onions"
+    ],
+    [
+     "Pickled eggs",
+     "pickled egg"
+    ],
+    [
+     "Pickled red cabbage",
+     "pickled cabbage"
+    ],
+    [
+     "Pickled herring",
+     "rollmops",
+     "rollmop"
+    ],
+    "Pickled beetroot",
+    "Capers",
+    [
+     "Branston pickle",
+     "branston"
+    ],
+    "Piccalilli",
+    "Chutney",
+    "Lime pickle",
+    [
+     "Mango pickle",
+     "achaar",
+     "achar"
+    ],
+    "Hot and sour soup",
+    [
+     "Tom yum",
+     "tom yum soup"
+    ],
+    [
+     "Sweet and sour sauce",
+     "sweet and sour"
+    ],
+    "Ceviche",
+    "Sorrel",
+    "Rhubarb crumble",
+    [
+     "Unripe fruit",
+     "green mango",
+     "unripe mango"
+    ],
+    [
+     "Sour plums",
+     "umeboshi",
+     "pickled plums"
+    ],
+    "Yuzu",
+    [
+     "Kumquat",
+     "kumquats"
+    ],
+    [
+     "Calamansi",
+     "kalamansi"
+    ],
+    [
+     "Passion fruit",
+     "passionfruit"
+    ],
+    "Pomegranate molasses",
+    "Sumac",
+    [
+     "Amchur",
+     "amchoor",
+     "mango powder"
+    ],
+    "Citric acid",
+    [
+     "Crème fraîche",
+     "creme fraiche"
+    ],
+    "Labneh",
+    [
+     "Sour milk",
+     "soured milk",
+     "gone-off milk",
+     "off milk"
+    ],
+    [
+     "Cider vinegar",
+     "apple cider vinegar"
+    ],
+    [
+     "Balsamic vinegar",
+     "balsamic"
+    ],
+    "Malt vinegar",
+    "White wine vinegar",
+    "Rice vinegar",
+    "Verjuice",
+    "Lemon water",
+    "Grapefruit juice",
+    [
+     "Sloes",
+     "sloe berries",
+     "sloe"
+    ],
+    [
+     "Damsons",
+     "damson"
+    ],
+    [
+     "Starfruit",
+     "carambola"
+    ],
+    [
+     "Tomatillo",
+     "tomatillos"
+    ],
+    [
+     "Seville oranges",
+     "seville orange",
+     "bitter orange"
+    ],
+    "Lemon meringue pie",
+    [
+     "Lemon posset",
+     "posset"
+    ],
+    [
+     "Lingonberries",
+     "lingonberry"
+    ],
+    [
+     "Barberries",
+     "zereshk"
+    ],
+    "Sea buckthorn",
+    "Sour grapes",
+    [
+     "Sour mix",
+     "sweet and sour mix"
+    ],
+    [
+     "Refreshers",
+     "barratt refreshers"
+    ],
+    [
+     "Lemon bonbons",
+     "lemon bon bons"
+    ],
+    [
+     "Sour worms",
+     "sour gummy worms"
+    ],
+    [
+     "Sour straws",
+     "sour pencils"
+    ],
+    [
+     "Lemon squash",
+     "lemon and lime squash"
+    ],
+    "Kvass",
+    [
+     "Pickle juice",
+     "pickle brine"
+    ],
+    "Vinaigrette",
+    "Avgolemono",
+    [
+     "Kokum"
+    ],
+    [
+     "Black lime",
+     "loomi",
+     "dried lime"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-pickled",
+   "tags": [
+    "food"
+   ],
+   "text": "Name a food that is often pickled",
+   "answers": [
+    [
+     "Onions",
+     "onion",
+     "pickled onions",
+     "pickled onion"
+    ],
+    [
+     "Gherkins",
+     "gherkin",
+     "pickled gherkins",
+     "cornichons",
+     "cornichon"
+    ],
+    [
+     "Cucumber",
+     "cucumbers",
+     "pickled cucumber",
+     "dill pickles",
+     "dill pickle",
+     "pickles"
+    ],
+    [
+     "Beetroot",
+     "beets",
+     "pickled beetroot"
+    ],
+    [
+     "Eggs",
+     "egg",
+     "pickled eggs",
+     "pickled egg"
+    ],
+    [
+     "Red cabbage",
+     "pickled red cabbage",
+     "pickled cabbage"
+    ],
+    [
+     "Silverskin onions",
+     "silverskins",
+     "cocktail onions"
+    ],
+    [
+     "Jalapeños",
+     "jalapeno",
+     "jalapenos",
+     "pickled jalapenos"
+    ],
+    [
+     "Chillies",
+     "chilli",
+     "chili",
+     "chilies",
+     "pickled chillies"
+    ],
+    [
+     "Herring",
+     "pickled herring",
+     "rollmops",
+     "rollmop"
+    ],
+    [
+     "Cabbage",
+     "sauerkraut"
+    ],
+    "Kimchi",
+    [
+     "Ginger",
+     "pickled ginger",
+     "gari",
+     "sushi ginger"
+    ],
+    [
+     "Walnuts",
+     "walnut",
+     "pickled walnuts"
+    ],
+    [
+     "Capers",
+     "caper berries",
+     "caperberries"
+    ],
+    [
+     "Olives",
+     "olive"
+    ],
+    [
+     "Garlic",
+     "pickled garlic"
+    ],
+    [
+     "Carrots",
+     "carrot",
+     "pickled carrots"
+    ],
+    [
+     "Radishes",
+     "radish",
+     "pickled radish",
+     "daikon",
+     "mooli"
+    ],
+    "Cauliflower",
+    [
+     "Shallots",
+     "shallot",
+     "pickled shallots"
+    ],
+    [
+     "Peppers",
+     "pepper",
+     "pickled peppers"
+    ],
+    [
+     "Piquillo peppers",
+     "piquillo"
+    ],
+    [
+     "Peppadews",
+     "peppadew"
+    ],
+    [
+     "Lemons",
+     "lemon",
+     "preserved lemons",
+     "pickled lemons"
+    ],
+    [
+     "Limes",
+     "lime",
+     "lime pickle"
+    ],
+    [
+     "Mango",
+     "mango pickle",
+     "green mango"
+    ],
+    [
+     "Mixed pickle",
+     "mixed pickles",
+     "pickled mixed veg"
+    ],
+    "Piccalilli",
+    [
+     "Turnips",
+     "turnip",
+     "pickled turnips"
+    ],
+    [
+     "Green beans",
+     "beans",
+     "runner beans"
+    ],
+    [
+     "Mushrooms",
+     "mushroom"
+    ],
+    [
+     "Artichokes",
+     "artichoke",
+     "artichoke hearts"
+    ],
+    "Asparagus",
+    [
+     "Cherries",
+     "cherry"
+    ],
+    [
+     "Plums",
+     "plum",
+     "umeboshi"
+    ],
+    [
+     "Grapes",
+     "grape"
+    ],
+    [
+     "Watermelon rind",
+     "watermelon",
+     "pickled watermelon"
+    ],
+    [
+     "Pears",
+     "pear"
+    ],
+    [
+     "Peaches",
+     "peach"
+    ],
+    [
+     "Gooseberries",
+     "gooseberry"
+    ],
+    "Rhubarb",
+    "Fennel",
+    "Celery",
+    [
+     "Courgette",
+     "zucchini"
+    ],
+    "Okra",
+    [
+     "Sweetcorn",
+     "corn",
+     "baby corn"
+    ],
+    [
+     "Tomatoes",
+     "tomato",
+     "green tomatoes"
+    ],
+    [
+     "Aubergine",
+     "eggplant",
+     "brinjal"
+    ],
+    [
+     "Red onion",
+     "pickled red onions",
+     "quick pickled red onions"
+    ],
+    "Banana peppers",
+    "Mackerel",
+    [
+     "Sardines",
+     "sardine"
+    ],
+    [
+     "Anchovies",
+     "anchovy",
+     "boquerones"
+    ],
+    [
+     "Mussels",
+     "mussel"
+    ],
+    [
+     "Cockles",
+     "cockle"
+    ],
+    [
+     "Whelks",
+     "whelk"
+    ],
+    "Octopus",
+    "Squid",
+    [
+     "Pigs' trotters",
+     "pig's feet",
+     "pigs feet"
+    ],
+    [
+     "Tongue",
+     "ox tongue"
+    ],
+    [
+     "Sausages",
+     "pickled sausages"
+    ],
+    [
+     "Pork",
+     "pickled pork"
+    ],
+    [
+     "Beef",
+     "corned beef",
+     "salt beef"
+    ],
+    "Mustard seeds",
+    "Nasturtium seeds",
+    "Samphire",
+    "Seaweed",
+    "Lotus root",
+    "Bamboo shoots",
+    "Burdock",
+    "Cherry tomatoes",
+    [
+     "Crab apples",
+     "crab apple"
+    ],
+    [
+     "Damsons",
+     "damson"
+    ],
+    [
+     "Elderberries",
+     "elderberry"
+    ],
+    "Kohlrabi",
+    [
+     "Pumpkin",
+     "squash"
+    ],
+    [
+     "Brussels sprouts",
+     "sprouts"
+    ],
+    [
+     "Broccoli",
+     "broccoli stems"
+    ],
+    [
+     "Spring onions",
+     "scallions"
+    ],
+    [
+     "Leeks",
+     "leek"
+    ],
+    "Wild garlic",
+    "Chard stems",
+    [
+     "Quail eggs",
+     "quails eggs",
+     "pickled quail eggs"
+    ],
+    [
+     "Tea leaves",
+     "laphet"
+    ],
+    [
+     "Achar",
+     "achaar",
+     "indian pickle"
+    ],
+    [
+     "Torshi",
+     "turshi"
+    ],
+    "Giardiniera",
+    "Escabeche",
+    "Curtido",
+    [
+     "Atchara",
+     "achara"
+    ],
+    "Tsukemono",
+    [
+     "Mustard greens",
+     "pickled mustard greens",
+     "suan cai",
+     "zha cai"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-fermented",
+   "tags": [
+    "food"
+   ],
+   "text": "Name a fermented food or drink",
+   "answers": [
+    "Beer",
+    "Lager",
+    [
+     "Ale",
+     "real ale"
+    ],
+    "Stout",
+    [
+     "IPA",
+     "india pale ale"
+    ],
+    [
+     "Bitter"
+    ],
+    [
+     "Porter"
+    ],
+    "Guinness",
+    [
+     "Wine"
+    ],
+    [
+     "Red wine"
+    ],
+    [
+     "White wine"
+    ],
+    [
+     "Rosé",
+     "rose",
+     "rose wine"
+    ],
+    [
+     "Yoghurt",
+     "yogurt",
+     "natural yoghurt",
+     "greek yoghurt"
+    ],
+    "Cheese",
+    "Kimchi",
+    "Sauerkraut",
+    "Kombucha",
+    [
+     "Kefir",
+     "milk kefir"
+    ],
+    [
+     "Sourdough",
+     "sourdough bread"
+    ],
+    "Bread",
+    [
+     "Soy sauce",
+     "soya sauce"
+    ],
+    [
+     "Miso",
+     "miso paste",
+     "miso soup"
+    ],
+    [
+     "Cider",
+     "hard cider"
+    ],
+    "Vinegar",
+    "Salami",
+    "Tempeh",
+    "Natto",
+    [
+     "Pickles",
+     "pickle",
+     "dill pickles",
+     "gherkins"
+    ],
+    "Champagne",
+    "Prosecco",
+    "Cava",
+    "Sparkling wine",
+    "Mead",
+    [
+     "Sake",
+     "rice wine"
+    ],
+    "Kvass",
+    [
+     "Sour cream",
+     "soured cream"
+    ],
+    [
+     "Crème fraîche",
+     "creme fraiche"
+    ],
+    "Buttermilk",
+    "Skyr",
+    "Quark",
+    [
+     "Fish sauce",
+     "nam pla"
+    ],
+    [
+     "Worcestershire sauce",
+     "worcester sauce",
+     "lea and perrins"
+    ],
+    [
+     "Tabasco",
+     "tabasco sauce"
+    ],
+    "Sriracha",
+    "Gochujang",
+    "Doenjang",
+    "Marmite",
+    "Vegemite",
+    [
+     "Chocolate",
+     "cocoa",
+     "cacao"
+    ],
+    "Coffee",
+    [
+     "Tea",
+     "black tea"
+    ],
+    [
+     "Pu-erh",
+     "pu erh",
+     "puer"
+    ],
+    "Olives",
+    "Chorizo",
+    "Pepperoni",
+    "Blue cheese",
+    "Stilton",
+    "Cheddar",
+    "Brie",
+    "Camembert",
+    "Parmesan",
+    "Feta",
+    [
+     "Gouda"
+    ],
+    [
+     "Edam"
+    ],
+    [
+     "Mozzarella"
+    ],
+    [
+     "Gorgonzola"
+    ],
+    [
+     "Roquefort"
+    ],
+    [
+     "Gruyère",
+     "gruyere"
+    ],
+    [
+     "Emmental"
+    ],
+    [
+     "Manchego"
+    ],
+    [
+     "Pecorino"
+    ],
+    "Lassi",
+    "Ayran",
+    "Labneh",
+    [
+     "Fermented black beans",
+     "douchi"
+    ],
+    [
+     "Fermented tofu",
+     "stinky tofu",
+     "furu"
+    ],
+    [
+     "Shrimp paste",
+     "belacan"
+    ],
+    "Garum",
+    [
+     "Surströmming",
+     "surstromming"
+    ],
+    [
+     "Hákarl",
+     "hakarl",
+     "fermented shark"
+    ],
+    "Idli",
+    "Dosa",
+    "Injera",
+    "Dhokla",
+    "Ginger beer",
+    "Root beer",
+    [
+     "Whisky",
+     "whiskey",
+     "scotch"
+    ],
+    "Vodka",
+    "Rum",
+    "Gin",
+    [
+     "Brandy",
+     "cognac"
+    ],
+    "Port",
+    "Sherry",
+    "Perry",
+    [
+     "Palm wine",
+     "toddy"
+    ],
+    "Pulque",
+    "Chicha",
+    "Makgeolli",
+    "Soju",
+    "Baijiu",
+    "Amazake",
+    [
+     "Shio koji",
+     "koji"
+    ],
+    "Mirin",
+    "Rice vinegar",
+    [
+     "Apple cider vinegar",
+     "cider vinegar"
+    ],
+    [
+     "Balsamic vinegar",
+     "balsamic"
+    ],
+    "Malt vinegar",
+    "Tepache",
+    "Jun",
+    "Water kefir",
+    "Rejuvelac",
+    "Boza",
+    [
+     "Lacto-fermented vegetables",
+     "fermented vegetables",
+     "lacto fermented veg"
+    ],
+    "Fermented hot sauce",
+    "Preserved lemons",
+    "Umeboshi",
+    "Tsukemono",
+    "Nukazuke",
+    [
+     "Garlic honey",
+     "fermented honey"
+    ],
+    "Black garlic",
+    "Sauerkraut juice",
+    "Curtido",
+    "Atchara",
+    "Kefir cheese",
+    "Cultured butter",
+    "Smetana",
+    [
+     "Filmjölk",
+     "filmjolk"
+    ],
+    "Ryazhenka",
+    "Yakult",
+    "Actimel",
+    "Activia",
+    [
+     "Probiotic yoghurt",
+     "probiotic drink"
+    ],
+    "Tarhana",
+    [
+     "Garri",
+     "gari"
+    ],
+    [
+     "Ogi",
+     "pap",
+     "akamu"
+    ],
+    "Kenkey",
+    [
+     "Dawadawa",
+     "iru"
+    ],
+    "Tapai",
+    "Puto",
+    "Appam",
+    [
+     "Fermented sausages",
+     "summer sausage"
+    ],
+    "Lebanon bologna",
+    "Saucisson",
+    [
+     "Nduja",
+     "'nduja"
+    ],
+    [
+     "Sujuk",
+     "sucuk"
+    ],
+    "Soy yoghurt",
+    "Coconut yoghurt",
+    "Oat yoghurt",
+    [
+     "Tamari"
+    ],
+    [
+     "Doubanjiang",
+     "chilli bean paste",
+     "toban djan"
+    ],
+    [
+     "Kumis",
+     "koumiss"
+    ],
+    [
+     "Sour beer"
+    ],
+    [
+     "Lambic"
+    ],
+    [
+     "Vermouth"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-dairy",
+   "tags": [
+    "food"
+   ],
+   "text": "Name a dairy product (something made from milk)",
+   "answers": [
+    "Cheese",
+    "Butter",
+    [
+     "Yoghurt",
+     "yogurt",
+     "yoghurts"
+    ],
+    "Cream",
+    "Ice cream",
+    [
+     "Milk",
+     "cow's milk",
+     "cows milk"
+    ],
+    [
+     "Milkshake",
+     "milk shake"
+    ],
+    "Custard",
+    "Double cream",
+    "Single cream",
+    [
+     "Whipped cream",
+     "squirty cream",
+     "spray cream"
+    ],
+    "Clotted cream",
+    [
+     "Sour cream",
+     "soured cream"
+    ],
+    [
+     "Crème fraîche",
+     "creme fraiche"
+    ],
+    "Cottage cheese",
+    [
+     "Cream cheese",
+     "soft cheese"
+    ],
+    [
+     "Greek yoghurt",
+     "greek yogurt",
+     "greek style yoghurt"
+    ],
+    [
+     "Natural yoghurt",
+     "plain yoghurt"
+    ],
+    "Fromage frais",
+    "Buttermilk",
+    [
+     "Ghee",
+     "clarified butter"
+    ],
+    [
+     "Condensed milk",
+     "sweetened condensed milk"
+    ],
+    "Evaporated milk",
+    [
+     "Milk powder",
+     "powdered milk",
+     "dried milk"
+    ],
+    "Kefir",
+    "Skyr",
+    "Quark",
+    "Mascarpone",
+    "Ricotta",
+    "Paneer",
+    "Halloumi",
+    "Mozzarella",
+    "Cheddar",
+    "Brie",
+    "Camembert",
+    [
+     "Parmesan",
+     "parmigiano reggiano"
+    ],
+    "Feta",
+    "Stilton",
+    "Edam",
+    "Gouda",
+    "Red Leicester",
+    "Wensleydale",
+    "Double Gloucester",
+    "Emmental",
+    [
+     "Gruyère",
+     "gruyere"
+    ],
+    "Blue cheese",
+    [
+     "Goat's cheese",
+     "goat cheese",
+     "goats cheese"
+    ],
+    [
+     "Gorgonzola"
+    ],
+    [
+     "Roquefort"
+    ],
+    [
+     "Manchego"
+    ],
+    [
+     "Pecorino"
+    ],
+    [
+     "Burrata"
+    ],
+    [
+     "Provolone"
+    ],
+    [
+     "Jarlsberg"
+    ],
+    [
+     "Leerdammer"
+    ],
+    [
+     "Lancashire"
+    ],
+    [
+     "Cheshire"
+    ],
+    [
+     "Caerphilly"
+    ],
+    [
+     "Comté",
+     "comte"
+    ],
+    [
+     "Taleggio"
+    ],
+    [
+     "Port Salut"
+    ],
+    [
+     "Boursin"
+    ],
+    [
+     "Monterey Jack"
+    ],
+    [
+     "Processed cheese",
+     "cheese slices",
+     "american cheese",
+     "plastic cheese"
+    ],
+    [
+     "Brunost",
+     "gjetost",
+     "brown cheese"
+    ],
+    "Halloumi fries",
+    "Lassi",
+    "Labneh",
+    [
+     "Curds",
+     "curd",
+     "cheese curds"
+    ],
+    "Whey",
+    [
+     "Semi-skimmed milk",
+     "semi skimmed"
+    ],
+    [
+     "Skimmed milk",
+     "skim milk"
+    ],
+    [
+     "Whole milk",
+     "full fat milk",
+     "blue top"
+    ],
+    "Chocolate milk",
+    "Flavoured milk",
+    "Strawberry milk",
+    "Banana milk",
+    "Frijj",
+    "Yazoo",
+    "Mars Milk",
+    "Hot chocolate",
+    "Latte",
+    "Cappuccino",
+    "Rice pudding",
+    "Panna cotta",
+    [
+     "Crème brûlée",
+     "creme brulee"
+    ],
+    [
+     "Frozen yoghurt",
+     "froyo"
+    ],
+    "Gelato",
+    [
+     "Soft serve",
+     "mr whippy",
+     "whippy"
+    ],
+    "Brandy butter",
+    "Brandy sauce",
+    "Cheese sauce",
+    [
+     "White sauce",
+     "bechamel",
+     "béchamel"
+    ],
+    "Milk chocolate",
+    [
+     "White chocolate"
+    ],
+    [
+     "Dairy Milk",
+     "cadbury dairy milk"
+    ],
+    "Fudge",
+    "Dulce de leche",
+    "Posset",
+    "Syllabub",
+    "Junket",
+    "Blancmange",
+    "Angel Delight",
+    [
+     "Egg custard",
+     "custard tart"
+    ],
+    "Milk tea",
+    [
+     "Eggnog",
+     "egg nog"
+    ],
+    "Malted milk",
+    "Horlicks",
+    "Ovaltine",
+    "Whey protein",
+    "Casein",
+    [
+     "Infant formula",
+     "formula",
+     "baby milk"
+    ],
+    [
+     "Goat's milk",
+     "goats milk"
+    ],
+    [
+     "Sheep's milk",
+     "sheeps milk"
+    ],
+    "Buffalo milk",
+    "Camel milk",
+    [
+     "UHT milk",
+     "long life milk"
+    ],
+    [
+     "Lactose-free milk",
+     "lactofree"
+    ],
+    [
+     "Raw milk",
+     "unpasteurised milk"
+    ],
+    [
+     "Jersey milk",
+     "gold top",
+     "channel island milk"
+    ],
+    "Filtered milk",
+    "Cravendale",
+    "Milk kefir",
+    "Yakult",
+    "Actimel",
+    "Petits filous",
+    [
+     "Müller",
+     "muller",
+     "muller corner",
+     "müller corner",
+     "muller light"
+    ],
+    [
+     "Müller Rice",
+     "muller rice"
+    ],
+    [
+     "Ambrosia",
+     "ambrosia custard",
+     "ambrosia rice pudding"
+    ],
+    "Petit suisse",
+    "Clabber",
+    "Smetana",
+    [
+     "Crème anglaise",
+     "creme anglaise"
+    ],
+    "Ice cream sandwich",
+    "Choc ice",
+    "Cornetto",
+    "Magnum",
+    "Kulfi",
+    "Rasmalai",
+    "Gulab jamun",
+    [
+     "Rasgulla",
+     "rasgolla",
+     "rosogolla"
+    ],
+    "Shrikhand",
+    [
+     "Khoa",
+     "khoya",
+     "mawa"
+    ],
+    "Dahi",
+    "Raita",
+    "Tzatziki",
+    [
+     "Cheese strings",
+     "cheestrings"
+    ],
+    "Babybel",
+    "Dairylea",
+    "Laughing Cow",
+    [
+     "Philadelphia",
+     "philly"
+    ],
+    "Lurpak",
+    "Anchor",
+    "Kerrygold",
+    "Cathedral City",
+    "Country Life",
+    "Spreadable butter",
+    "Salted butter",
+    "Unsalted butter",
+    "Cultured butter",
+    "Brown butter",
+    [
+     "Ice cream float",
+     "coke float"
+    ],
+    "Affogato",
+    [
+     "Frubes",
+     "frube"
+    ],
+    [
+     "Munch Bunch"
+    ],
+    [
+     "Yop"
+    ],
+    [
+     "Onken"
+    ],
+    [
+     "Yeo Valley"
+    ],
+    [
+     "Arla"
+    ],
+    [
+     "Activia"
+    ],
+    [
+     "Ski",
+     "ski yoghurt"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-corn-foods",
+   "tags": [
+    "food"
+   ],
+   "text": "Name a food or drink made from corn (maize)",
+   "answers": [
+    "Popcorn",
+    [
+     "Cornflakes",
+     "corn flakes",
+     "kellogg's corn flakes"
+    ],
+    [
+     "Tortilla chips",
+     "tortilla crisps"
+    ],
+    [
+     "Tortillas",
+     "tortilla",
+     "corn tortillas",
+     "tortilla wraps"
+    ],
+    [
+     "Sweetcorn",
+     "corn",
+     "corn on the cob",
+     "corn kernels"
+    ],
+    "Polenta",
+    [
+     "Cornflour",
+     "cornstarch",
+     "corn flour"
+    ],
+    "Doritos",
+    [
+     "Corn chips",
+     "corn chip"
+    ],
+    [
+     "Tacos",
+     "taco",
+     "taco shells"
+    ],
+    [
+     "Cornbread",
+     "corn bread"
+    ],
+    [
+     "Corn dogs",
+     "corn dog"
+    ],
+    "Grits",
+    "Bourbon",
+    [
+     "Corn syrup",
+     "high fructose corn syrup",
+     "HFCS"
+    ],
+    [
+     "Corn oil",
+     "maize oil"
+    ],
+    [
+     "Frosties",
+     "frosted flakes"
+    ],
+    "Nachos",
+    "Cheetos",
+    "Wotsits",
+    "Monster Munch",
+    "Fritos",
+    [
+     "Tostadas",
+     "tostada"
+    ],
+    "Enchiladas",
+    [
+     "Tamales",
+     "tamale"
+    ],
+    [
+     "Arepas",
+     "arepa"
+    ],
+    [
+     "Pupusas",
+     "pupusa"
+    ],
+    "Corn chowder",
+    [
+     "Creamed corn",
+     "creamed sweetcorn"
+    ],
+    [
+     "Corn fritters",
+     "sweetcorn fritters"
+    ],
+    "Hush puppies",
+    [
+     "Cornmeal",
+     "maize meal",
+     "maize flour",
+     "corn meal"
+    ],
+    [
+     "Masa",
+     "masa harina"
+    ],
+    "Hominy",
+    "Pozole",
+    [
+     "Ugali",
+     "nshima",
+     "sadza",
+     "pap",
+     "mealie meal",
+     "mielie pap",
+     "mealie pap"
+    ],
+    [
+     "Johnny cakes",
+     "johnnycakes",
+     "hoecakes"
+    ],
+    "Corn muffins",
+    [
+     "Elote",
+     "mexican street corn"
+    ],
+    "Esquites",
+    "Corn salsa",
+    "Baby corn",
+    [
+     "Sweetcorn relish",
+     "corn relish"
+    ],
+    [
+     "Corn cakes",
+     "corn thins",
+     "corn crackers"
+    ],
+    [
+     "Caramel popcorn",
+     "toffee popcorn"
+    ],
+    "Butterkist",
+    "Kettle corn",
+    "Propercorn",
+    "Corn Pops",
+    [
+     "Crunchy Nut",
+     "crunchy nut cornflakes"
+    ],
+    "Tortilla soup",
+    "Chilaquiles",
+    "Totopos",
+    [
+     "Corn whiskey",
+     "corn whisky",
+     "moonshine"
+    ],
+    [
+     "Chicha",
+     "chicha morada"
+    ],
+    "Atole",
+    "Champurrado",
+    "Corn beer",
+    [
+     "Custard powder",
+     "bird's custard",
+     "birds custard"
+    ],
+    "Blancmange",
+    "Maize porridge",
+    "Kenkey",
+    "Banku",
+    "Mote",
+    "Cachapas",
+    "Humitas",
+    [
+     "Corn soup",
+     "sweetcorn soup"
+    ],
+    "Corn pudding",
+    "Spoonbread",
+    "Scrapple",
+    "Succotash",
+    [
+     "Polenta chips",
+     "polenta fries"
+    ],
+    "Corn ribs",
+    [
+     "Sweetcorn and tuna",
+     "tuna sweetcorn"
+    ],
+    [
+     "Corn Nuts",
+     "cornnuts"
+    ],
+    "Bugles",
+    "Tostitos",
+    "Takis",
+    "Nik Naks",
+    "Frazzles",
+    [
+     "Cheese puffs",
+     "puffcorn"
+    ],
+    "Corn snacks",
+    [
+     "Grits and shrimp",
+     "shrimp and grits"
+    ],
+    "Corn silk tea",
+    "Polenta cake",
+    [
+     "Space Raiders"
+    ],
+    [
+     "Chicken and sweetcorn soup",
+     "chicken sweetcorn soup"
+    ],
+    [
+     "Cornflake cakes",
+     "chocolate cornflake cakes",
+     "cornflake crispies"
+    ],
+    [
+     "Cornflake tart"
+    ],
+    [
+     "Sopes"
+    ],
+    [
+     "Gorditas"
+    ],
+    [
+     "Taquitos"
+    ],
+    [
+     "Flautas"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-apple-foods",
+   "tags": [
+    "food"
+   ],
+   "text": "Name a food or drink made with apples",
+   "answers": [
+    [
+     "Apple pie",
+     "mcdonald's apple pie"
+    ],
+    [
+     "Apple crumble",
+     "apple crisp"
+    ],
+    [
+     "Cider",
+     "apple cider"
+    ],
+    "Apple juice",
+    [
+     "Apple sauce",
+     "applesauce"
+    ],
+    [
+     "Apple strudel",
+     "strudel",
+     "apfelstrudel"
+    ],
+    [
+     "Toffee apple",
+     "toffee apples",
+     "candy apple",
+     "caramel apple"
+    ],
+    [
+     "Apple turnover",
+     "turnover"
+    ],
+    "Tarte tatin",
+    [
+     "Apple tart",
+     "tarte aux pommes"
+    ],
+    [
+     "Apple cake",
+     "dorset apple cake",
+     "apfelkuchen"
+    ],
+    [
+     "Apple and blackberry crumble",
+     "blackberry and apple crumble"
+    ],
+    [
+     "Apple and blackberry pie",
+     "blackberry and apple pie"
+    ],
+    "Apple charlotte",
+    [
+     "Baked apples",
+     "baked apple"
+    ],
+    "Apple chutney",
+    "Apple jelly",
+    [
+     "Apple cider vinegar",
+     "cider vinegar",
+     "acv",
+     "apple vinegar"
+    ],
+    [
+     "Calvados",
+     "apple brandy"
+    ],
+    "Apple pie filling",
+    [
+     "Apple puree",
+     "apple purée"
+    ],
+    [
+     "Stewed apples",
+     "stewed apple"
+    ],
+    [
+     "Apple fritters",
+     "apple fritter"
+    ],
+    [
+     "Apple rings",
+     "dried apple",
+     "apple crisps",
+     "apple chips"
+    ],
+    "Apple danish",
+    [
+     "Apple doughnut",
+     "apple donut"
+    ],
+    [
+     "Apple muffins",
+     "apple muffin"
+    ],
+    "Apple flapjack",
+    [
+     "Apple sponge",
+     "eve's pudding",
+     "eves pudding"
+    ],
+    [
+     "Apple dumplings",
+     "apple dumpling"
+    ],
+    "Apple cobbler",
+    [
+     "Apple brown betty",
+     "brown betty"
+    ],
+    "Apple butter",
+    [
+     "Apple cinnamon porridge",
+     "apple porridge"
+    ],
+    [
+     "Bircher muesli",
+     "bircher"
+    ],
+    "Waldorf salad",
+    [
+     "Pork and apple sausages",
+     "pork and apple"
+    ],
+    [
+     "Apple stuffing",
+     "sage and apple stuffing"
+    ],
+    [
+     "Apple martini",
+     "appletini"
+    ],
+    [
+     "Apple sourz",
+     "sourz apple"
+    ],
+    "Scrumpy",
+    "Applejack",
+    [
+     "Apple schnapps",
+     "sour apple schnapps"
+    ],
+    "Cloudy apple juice",
+    [
+     "Copella"
+    ],
+    "Appletiser",
+    [
+     "Apple and blackcurrant squash",
+     "apple and blackcurrant",
+     "robinsons apple and blackcurrant"
+    ],
+    "Apple smoothie",
+    "Apple galette",
+    "Apple clafoutis",
+    "Apple jam",
+    "Apple wine",
+    "Mulled cider",
+    [
+     "Hot apple cider",
+     "spiced cider"
+    ],
+    "Wassail",
+    [
+     "Kopparberg",
+     "kopparberg apple"
+    ],
+    "Strongbow",
+    "Magners",
+    [
+     "Thatchers",
+     "thatchers gold"
+    ],
+    "Old Rosie",
+    "Westons",
+    "Bulmers",
+    "Aspall",
+    [
+     "Stowford Press"
+    ],
+    [
+     "Inch's",
+     "inchs"
+    ],
+    [
+     "Orchard Pig"
+    ],
+    [
+     "Kingstone Press"
+    ],
+    "Somersby",
+    "Angry Orchard",
+    "Apple sorbet",
+    "Apple yoghurt",
+    "Apple pancakes",
+    "Apple fool",
+    "Apple snow",
+    "Apple bread",
+    "Apple scones",
+    "Apple flan",
+    "Apple and rhubarb crumble",
+    "Apple and pear crumble",
+    "Apple Jacks",
+    "Apple and walnut salad",
+    [
+     "Red cabbage with apple",
+     "braised red cabbage"
+    ],
+    "Apple compote",
+    [
+     "Apple fruit leather",
+     "fruit leather"
+    ],
+    "Apple Tango",
+    "Sour apple sweets",
+    "Pommeau",
+    "Ice cider",
+    "Sidra"
+   ]
+  },
+  {
+   "id": "fdbc-tree-foods",
+   "tags": [
+    "food"
+   ],
+   "text": "Name a food that grows on a tree",
+   "answers": [
+    [
+     "Apple",
+     "apples"
+    ],
+    [
+     "Orange",
+     "oranges"
+    ],
+    [
+     "Banana",
+     "bananas"
+    ],
+    [
+     "Pear",
+     "pears"
+    ],
+    [
+     "Cherry",
+     "cherries"
+    ],
+    [
+     "Plum",
+     "plums"
+    ],
+    [
+     "Peach",
+     "peaches"
+    ],
+    [
+     "Lemon",
+     "lemons"
+    ],
+    [
+     "Lime",
+     "limes"
+    ],
+    [
+     "Coconut",
+     "coconuts"
+    ],
+    [
+     "Mango",
+     "mangoes",
+     "mangos"
+    ],
+    [
+     "Avocado",
+     "avocados"
+    ],
+    [
+     "Olive",
+     "olives"
+    ],
+    [
+     "Apricot",
+     "apricots"
+    ],
+    [
+     "Nectarine",
+     "nectarines"
+    ],
+    [
+     "Fig",
+     "figs"
+    ],
+    [
+     "Grapefruit",
+     "grapefruits"
+    ],
+    [
+     "Clementine",
+     "clementines"
+    ],
+    [
+     "Satsuma",
+     "satsumas"
+    ],
+    [
+     "Tangerine",
+     "tangerines"
+    ],
+    [
+     "Mandarin",
+     "mandarins"
+    ],
+    [
+     "Walnut",
+     "walnuts"
+    ],
+    [
+     "Almond",
+     "almonds"
+    ],
+    [
+     "Hazelnut",
+     "hazelnuts",
+     "cobnut",
+     "cobnuts",
+     "filbert"
+    ],
+    [
+     "Chestnut",
+     "chestnuts",
+     "sweet chestnut"
+    ],
+    [
+     "Pecan",
+     "pecans"
+    ],
+    [
+     "Cashew",
+     "cashews",
+     "cashew nut"
+    ],
+    [
+     "Pistachio",
+     "pistachios"
+    ],
+    [
+     "Macadamia",
+     "macadamias",
+     "macadamia nut"
+    ],
+    [
+     "Brazil nut",
+     "brazil nuts"
+    ],
+    [
+     "Pine nut",
+     "pine nuts",
+     "pine kernels"
+    ],
+    [
+     "Damson",
+     "damsons"
+    ],
+    [
+     "Greengage",
+     "greengages"
+    ],
+    [
+     "Quince",
+     "quinces"
+    ],
+    [
+     "Medlar",
+     "medlars"
+    ],
+    [
+     "Crab apple",
+     "crab apples"
+    ],
+    [
+     "Mulberry",
+     "mulberries"
+    ],
+    [
+     "Elderberry",
+     "elderberries"
+    ],
+    [
+     "Date",
+     "dates"
+    ],
+    [
+     "Papaya",
+     "papayas",
+     "pawpaw"
+    ],
+    [
+     "Guava",
+     "guavas"
+    ],
+    [
+     "Lychee",
+     "lychees",
+     "litchi"
+    ],
+    [
+     "Persimmon",
+     "persimmons",
+     "sharon fruit",
+     "kaki"
+    ],
+    [
+     "Pomegranate",
+     "pomegranates"
+    ],
+    [
+     "Kumquat",
+     "kumquats"
+    ],
+    [
+     "Loquat",
+     "loquats"
+    ],
+    "Jackfruit",
+    "Breadfruit",
+    "Durian",
+    "Rambutan",
+    "Mangosteen",
+    [
+     "Starfruit",
+     "star fruit",
+     "carambola"
+    ],
+    [
+     "Custard apple",
+     "cherimoya",
+     "sugar apple"
+    ],
+    [
+     "Soursop",
+     "graviola",
+     "guanabana"
+    ],
+    [
+     "Ackee",
+     "akee"
+    ],
+    "Tamarind",
+    [
+     "Cocoa",
+     "cocoa beans",
+     "cacao",
+     "cacao pods",
+     "chocolate"
+    ],
+    [
+     "Coffee",
+     "coffee beans",
+     "coffee cherries"
+    ],
+    [
+     "Maple syrup",
+     "maple sap"
+    ],
+    "Nutmeg",
+    "Mace",
+    "Cinnamon",
+    [
+     "Cloves",
+     "clove"
+    ],
+    [
+     "Allspice",
+     "pimento"
+    ],
+    [
+     "Bay leaves",
+     "bay leaf"
+    ],
+    "Curry leaves",
+    [
+     "Kaffir lime",
+     "makrut lime",
+     "lime leaves"
+    ],
+    "Bergamot",
+    "Yuzu",
+    "Pomelo",
+    [
+     "Ugli fruit",
+     "ugli"
+    ],
+    [
+     "Blood orange",
+     "blood oranges"
+    ],
+    [
+     "Seville orange",
+     "seville oranges"
+    ],
+    [
+     "Calamansi",
+     "kalamansi"
+    ],
+    "Citron",
+    [
+     "Mirabelle",
+     "mirabelle plums"
+    ],
+    [
+     "Sloe",
+     "sloes"
+    ],
+    [
+     "Rowan berries",
+     "rowanberries"
+    ],
+    [
+     "Hawthorn berries",
+     "haws"
+    ],
+    [
+     "Sour cherries",
+     "morello cherries"
+    ],
+    [
+     "Wild cherries",
+     "gean"
+    ],
+    [
+     "Plantain",
+     "plantains"
+    ],
+    "Miracle fruit",
+    "Jabuticaba",
+    [
+     "Longan",
+     "longans"
+    ],
+    [
+     "Salak",
+     "snake fruit"
+    ],
+    [
+     "Sapodilla",
+     "chikoo"
+    ],
+    "Marula",
+    "Baobab",
+    "Moringa",
+    [
+     "Beech nuts",
+     "beechnuts"
+    ],
+    [
+     "Hickory nuts",
+     "hickory"
+    ],
+    "Candlenut",
+    [
+     "Kola nut",
+     "kola nuts",
+     "cola nut"
+    ],
+    [
+     "Ginkgo nuts",
+     "ginkgo"
+    ],
+    [
+     "Juniper berries",
+     "juniper"
+    ],
+    "Carob",
+    [
+     "Palm hearts",
+     "heart of palm"
+    ],
+    [
+     "Palm oil",
+     "palm fruit"
+    ],
+    "Sago",
+    "Star anise",
+    "Feijoa",
+    [
+     "Cherry plum",
+     "myrobalan"
+    ],
+    "Bullace",
+    [
+     "Asian pear",
+     "nashi",
+     "nashi pear"
+    ],
+    [
+     "Bramley",
+     "bramley apple",
+     "cooking apple"
+    ],
+    [
+     "Granny Smith"
+    ],
+    [
+     "Pink Lady"
+    ],
+    [
+     "Gala"
+    ],
+    [
+     "Braeburn"
+    ],
+    [
+     "Golden Delicious"
+    ],
+    [
+     "Cox",
+     "cox's orange pippin",
+     "cox apple"
+    ],
+    [
+     "Conference pear",
+     "conference"
+    ],
+    [
+     "Acorn",
+     "acorns"
+    ],
+    [
+     "Jujube",
+     "jujubes",
+     "red date"
+    ],
+    [
+     "Tamarillo",
+     "tree tomato"
+    ],
+    [
+     "Mamey sapote",
+     "mamey"
+    ],
+    [
+     "Lucuma"
+    ],
+    [
+     "Cassia"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-stir-fry",
+   "tags": [
+    "food"
+   ],
+   "text": "Name something you'd put in a stir fry",
+   "answers": [
+    [
+     "Chicken",
+     "chicken breast",
+     "chicken strips"
+    ],
+    "Noodles",
+    [
+     "Egg noodles",
+     "medium egg noodles",
+     "fine egg noodles"
+    ],
+    [
+     "Soy sauce",
+     "soy",
+     "soya sauce",
+     "light soy sauce",
+     "dark soy sauce"
+    ],
+    [
+     "Peppers",
+     "pepper",
+     "bell pepper",
+     "bell peppers",
+     "red pepper",
+     "green pepper",
+     "yellow pepper",
+     "capsicum"
+    ],
+    [
+     "Beansprouts",
+     "bean sprouts",
+     "beansprout",
+     "bean shoots"
+    ],
+    [
+     "Onion",
+     "onions",
+     "red onion",
+     "white onion"
+    ],
+    [
+     "Spring onion",
+     "spring onions",
+     "scallion",
+     "scallions",
+     "green onion",
+     "green onions",
+     "salad onion"
+    ],
+    "Garlic",
+    [
+     "Ginger",
+     "fresh ginger",
+     "root ginger"
+    ],
+    "Broccoli",
+    [
+     "Carrot",
+     "carrots"
+    ],
+    [
+     "Prawns",
+     "prawn",
+     "king prawns",
+     "shrimp",
+     "tiger prawns"
+    ],
+    [
+     "Beef",
+     "beef strips",
+     "steak",
+     "sirloin strips"
+    ],
+    [
+     "Pork",
+     "pork strips",
+     "pork loin"
+    ],
+    [
+     "Tofu",
+     "bean curd"
+    ],
+    [
+     "Rice",
+     "fried rice",
+     "boiled rice",
+     "steamed rice"
+    ],
+    "Egg fried rice",
+    [
+     "Mushrooms",
+     "mushroom",
+     "button mushrooms"
+    ],
+    [
+     "Mangetout",
+     "mange tout",
+     "snow peas",
+     "snow pea"
+    ],
+    [
+     "Sugar snap peas",
+     "sugar snaps",
+     "sugarsnap peas",
+     "snap peas"
+    ],
+    [
+     "Baby corn",
+     "babycorn",
+     "mini corn",
+     "baby sweetcorn"
+    ],
+    [
+     "Pak choi",
+     "bok choy",
+     "pak choy",
+     "bok choi",
+     "bak choi"
+    ],
+    [
+     "Chilli",
+     "chillies",
+     "chili",
+     "chilies",
+     "red chilli",
+     "fresh chilli",
+     "green chilli"
+    ],
+    "Oyster sauce",
+    [
+     "Sesame oil",
+     "toasted sesame oil"
+    ],
+    [
+     "Vegetable oil",
+     "veg oil",
+     "oil",
+     "cooking oil"
+    ],
+    [
+     "Groundnut oil",
+     "peanut oil"
+    ],
+    "Sunflower oil",
+    "Rapeseed oil",
+    [
+     "Hoisin sauce",
+     "hoisin"
+    ],
+    [
+     "Sweet chilli sauce",
+     "sweet chili sauce",
+     "sweet chilli"
+    ],
+    [
+     "Chilli sauce",
+     "chili sauce",
+     "hot sauce"
+    ],
+    [
+     "Teriyaki sauce",
+     "teriyaki"
+    ],
+    [
+     "Black bean sauce"
+    ],
+    [
+     "Fermented black beans",
+     "black beans",
+     "douchi"
+    ],
+    [
+     "Water chestnuts",
+     "water chestnut"
+    ],
+    [
+     "Bamboo shoots",
+     "bamboo shoot"
+    ],
+    [
+     "Cashew nuts",
+     "cashews",
+     "cashew"
+    ],
+    [
+     "Peanuts",
+     "peanut",
+     "roasted peanuts"
+    ],
+    [
+     "Sesame seeds",
+     "sesame"
+    ],
+    [
+     "Courgette",
+     "zucchini"
+    ],
+    [
+     "Cabbage",
+     "white cabbage",
+     "savoy cabbage"
+    ],
+    [
+     "Chinese leaf",
+     "chinese leaves",
+     "chinese cabbage",
+     "napa cabbage"
+    ],
+    "Red cabbage",
+    "Spinach",
+    [
+     "Green beans",
+     "french beans",
+     "fine beans"
+    ],
+    "Runner beans",
+    "Pineapple",
+    [
+     "Egg",
+     "eggs",
+     "scrambled egg"
+    ],
+    [
+     "Duck",
+     "duck breast"
+    ],
+    "Lamb",
+    [
+     "Squid",
+     "calamari"
+    ],
+    [
+     "Edamame",
+     "edamame beans",
+     "soya beans"
+    ],
+    "Kale",
+    [
+     "Sweetcorn",
+     "corn"
+    ],
+    [
+     "Lime",
+     "lime juice"
+    ],
+    [
+     "Lemongrass",
+     "lemon grass"
+    ],
+    [
+     "Coriander",
+     "cilantro"
+    ],
+    "Basil",
+    [
+     "Thai basil",
+     "holy basil",
+     "thai basil leaves"
+    ],
+    [
+     "Rice vinegar",
+     "rice wine vinegar"
+    ],
+    [
+     "Shaoxing wine",
+     "shaoxing rice wine",
+     "rice wine",
+     "chinese cooking wine"
+    ],
+    "Mirin",
+    [
+     "Fish sauce",
+     "nam pla"
+    ],
+    [
+     "Cornflour",
+     "cornstarch",
+     "corn flour"
+    ],
+    "Honey",
+    [
+     "Sugar",
+     "brown sugar"
+    ],
+    [
+     "Stir fry sauce",
+     "stir-fry sauce"
+    ],
+    [
+     "Five spice",
+     "chinese five spice",
+     "five-spice powder"
+    ],
+    "Sriracha",
+    [
+     "Chilli flakes",
+     "chili flakes",
+     "crushed chillies",
+     "dried chilli"
+    ],
+    [
+     "Szechuan pepper",
+     "sichuan pepper",
+     "szechuan peppercorns",
+     "sichuan peppercorns"
+    ],
+    [
+     "Szechuan sauce",
+     "sichuan sauce"
+    ],
+    "Plum sauce",
+    [
+     "Satay sauce",
+     "satay",
+     "peanut sauce"
+    ],
+    [
+     "Peanut butter"
+    ],
+    [
+     "Sweet and sour sauce",
+     "sweet and sour"
+    ],
+    [
+     "Kung pao sauce",
+     "kung po sauce"
+    ],
+    "Gochujang",
+    [
+     "Curry paste",
+     "thai curry paste",
+     "red curry paste",
+     "green curry paste"
+    ],
+    "Curry powder",
+    "Coconut milk",
+    "Salt",
+    [
+     "Black pepper",
+     "ground pepper"
+    ],
+    [
+     "Mixed veg",
+     "mixed vegetables",
+     "stir fry veg",
+     "stir-fry vegetables",
+     "stir fry vegetable pack",
+     "vegetable stir fry mix",
+     "veg"
+    ],
+    [
+     "Aubergine",
+     "eggplant"
+    ],
+    "Asparagus",
+    [
+     "Leek",
+     "leeks"
+    ],
+    [
+     "Shallots",
+     "shallot"
+    ],
+    "Celery",
+    [
+     "Tenderstem broccoli",
+     "tenderstem",
+     "broccolini"
+    ],
+    "Purple sprouting broccoli",
+    [
+     "Shiitake",
+     "shiitake mushrooms",
+     "shitake"
+    ],
+    "Oyster mushrooms",
+    [
+     "Enoki",
+     "enoki mushrooms"
+    ],
+    "Chestnut mushrooms",
+    [
+     "Chinese broccoli",
+     "gai lan",
+     "kai lan"
+    ],
+    [
+     "Choi sum",
+     "choy sum"
+    ],
+    [
+     "Morning glory",
+     "water spinach",
+     "kangkong"
+    ],
+    [
+     "Rice noodles",
+     "flat rice noodles",
+     "ho fun",
+     "wide rice noodles"
+    ],
+    [
+     "Vermicelli",
+     "rice vermicelli"
+    ],
+    [
+     "Glass noodles",
+     "bean thread noodles",
+     "cellophane noodles"
+    ],
+    [
+     "Udon",
+     "udon noodles"
+    ],
+    [
+     "Ramen noodles",
+     "ramen"
+    ],
+    [
+     "Soba",
+     "soba noodles"
+    ],
+    [
+     "Straight to wok noodles",
+     "straight-to-wok"
+    ],
+    "Instant noodles",
+    "Super Noodles",
+    "Wholewheat noodles",
+    [
+     "Quorn",
+     "quorn pieces"
+    ],
+    "Seitan",
+    "Tempeh",
+    [
+     "Mince",
+     "minced meat"
+    ],
+    [
+     "Pork mince",
+     "minced pork"
+    ],
+    [
+     "Beef mince",
+     "minced beef"
+    ],
+    [
+     "Turkey",
+     "turkey strips"
+    ],
+    [
+     "Chicken thighs",
+     "chicken thigh"
+    ],
+    [
+     "Scallops",
+     "scallop"
+    ],
+    [
+     "Mussels",
+     "mussel"
+    ],
+    [
+     "Crab",
+     "crab meat"
+    ],
+    [
+     "Crab sticks",
+     "seafood sticks"
+    ],
+    [
+     "Fish",
+     "white fish"
+    ],
+    "Salmon",
+    "Cod",
+    "Monkfish",
+    [
+     "Bacon",
+     "lardons"
+    ],
+    "Chorizo",
+    [
+     "Chinese sausage",
+     "lap cheong"
+    ],
+    [
+     "Sausage",
+     "sausages"
+    ],
+    [
+     "Char siu",
+     "char siu pork",
+     "bbq pork",
+     "roast pork"
+    ],
+    "Ham",
+    "Spam",
+    "Cucumber",
+    [
+     "Radish",
+     "daikon",
+     "mooli"
+    ],
+    [
+     "Spiralized veg",
+     "spiralised courgette",
+     "courgetti"
+    ],
+    [
+     "Okra",
+     "ladies fingers"
+    ],
+    [
+     "Butternut squash",
+     "squash"
+    ],
+    "Sweet potato",
+    [
+     "Potato",
+     "potatoes"
+    ],
+    [
+     "Peas",
+     "frozen peas",
+     "garden peas"
+    ],
+    "Kimchi",
+    "Pickled ginger",
+    [
+     "Lemon",
+     "lemon juice"
+    ],
+    [
+     "Orange",
+     "orange juice",
+     "orange zest"
+    ],
+    "Mango",
+    "Apple",
+    [
+     "Spring greens",
+     "greens"
+    ],
+    [
+     "Swiss chard",
+     "chard"
+    ],
+    "Fennel",
+    "Mint",
+    [
+     "Lime leaves",
+     "kaffir lime leaves",
+     "makrut lime leaves"
+    ],
+    "Galangal",
+    "Turmeric",
+    "Cumin",
+    "Garam masala",
+    [
+     "Ketchup",
+     "tomato ketchup"
+    ],
+    [
+     "Worcestershire sauce",
+     "worcester sauce"
+    ],
+    "Tamari",
+    [
+     "Ketjap manis",
+     "kecap manis",
+     "sweet soy sauce"
+    ],
+    [
+     "Miso",
+     "miso paste"
+    ],
+    "Black pepper sauce",
+    "Coconut oil",
+    "Butter",
+    [
+     "Stock",
+     "chicken stock",
+     "vegetable stock",
+     "stock cube"
+    ],
+    [
+     "Msg",
+     "monosodium glutamate",
+     "ajinomoto"
+    ],
+    [
+     "Chilli oil",
+     "chili oil"
+    ],
+    [
+     "Crispy chilli oil",
+     "chilli crisp",
+     "lao gan ma"
+    ],
+    [
+     "Garlic paste",
+     "lazy garlic"
+    ],
+    [
+     "Ginger paste",
+     "lazy ginger"
+    ],
+    "Garlic and ginger paste",
+    [
+     "Almonds",
+     "flaked almonds"
+    ],
+    "Pine nuts",
+    [
+     "Crispy onions",
+     "fried onions",
+     "crispy shallots"
+    ],
+    [
+     "Noodle nests",
+     "egg noodle nests"
+    ],
+    [
+     "Cavolo nero"
+    ],
+    [
+     "XO sauce"
+    ],
+    [
+     "Doubanjiang",
+     "chilli bean paste",
+     "toban djan"
+    ],
+    [
+     "Black vinegar",
+     "chinkiang vinegar"
+    ],
+    [
+     "Sambal",
+     "sambal oelek"
+    ],
+    [
+     "Tamarind",
+     "tamarind paste"
+    ],
+    [
+     "Pad Thai sauce"
+    ],
+    [
+     "Blue Dragon"
+    ],
+    [
+     "Amoy"
+    ],
+    [
+     "Lee Kum Kee"
+    ],
+    [
+     "Kikkoman"
+    ],
+    [
+     "Paneer"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-curry-ingredients",
+   "tags": [
+    "food"
+   ],
+   "text": "Name an ingredient you'd put in a curry",
+   "answers": [
+    [
+     "Chicken",
+     "chicken breast",
+     "chicken thighs"
+    ],
+    [
+     "Onion",
+     "onions",
+     "red onion",
+     "white onion"
+    ],
+    [
+     "Garlic",
+     "garlic cloves",
+     "garlic powder",
+     "garlic granules"
+    ],
+    [
+     "Ginger",
+     "fresh ginger",
+     "root ginger",
+     "ground ginger"
+    ],
+    [
+     "Garlic and ginger paste",
+     "ginger garlic paste",
+     "garlic ginger paste"
+    ],
+    [
+     "Garlic paste"
+    ],
+    [
+     "Ginger paste"
+    ],
+    [
+     "Curry powder",
+     "madras curry powder",
+     "mild curry powder",
+     "hot curry powder"
+    ],
+    [
+     "Chilli",
+     "chillies",
+     "chili",
+     "chilies",
+     "green chilli",
+     "red chilli",
+     "fresh chilli"
+    ],
+    [
+     "Tomatoes",
+     "tomato",
+     "chopped tomatoes",
+     "tinned tomatoes",
+     "canned tomatoes",
+     "plum tomatoes"
+    ],
+    [
+     "Coconut milk",
+     "tinned coconut milk"
+    ],
+    [
+     "Turmeric",
+     "haldi"
+    ],
+    [
+     "Cumin",
+     "cumin seeds",
+     "ground cumin",
+     "jeera"
+    ],
+    "Garam masala",
+    [
+     "Coriander",
+     "cilantro",
+     "fresh coriander",
+     "coriander leaves",
+     "dhania"
+    ],
+    [
+     "Ground coriander",
+     "coriander seeds",
+     "coriander powder"
+    ],
+    "Lamb",
+    "Beef",
+    [
+     "Potatoes",
+     "potato",
+     "aloo"
+    ],
+    "Curry paste",
+    [
+     "Tikka paste",
+     "tikka masala paste"
+    ],
+    "Korma paste",
+    "Balti paste",
+    "Madras paste",
+    "Rogan josh paste",
+    "Jalfrezi paste",
+    "Tandoori paste",
+    [
+     "Chilli powder",
+     "chili powder"
+    ],
+    [
+     "Kashmiri chilli powder",
+     "kashmiri chili powder"
+    ],
+    [
+     "Cayenne pepper",
+     "cayenne"
+    ],
+    [
+     "Paprika",
+     "smoked paprika"
+    ],
+    [
+     "Yoghurt",
+     "yogurt",
+     "natural yoghurt",
+     "greek yoghurt",
+     "plain yoghurt",
+     "curd",
+     "dahi"
+    ],
+    [
+     "Cream",
+     "double cream",
+     "single cream"
+    ],
+    [
+     "Cardamom",
+     "cardamom pods",
+     "green cardamom",
+     "black cardamom",
+     "elaichi"
+    ],
+    [
+     "Cinnamon",
+     "cinnamon stick",
+     "cinnamon sticks"
+    ],
+    [
+     "Cassia bark",
+     "cassia"
+    ],
+    [
+     "Cloves",
+     "clove"
+    ],
+    [
+     "Bay leaves",
+     "bay leaf",
+     "indian bay leaves",
+     "tej patta"
+    ],
+    [
+     "Curry leaves",
+     "curry leaf"
+    ],
+    [
+     "Mustard seeds",
+     "black mustard seeds",
+     "mustard seed",
+     "rai"
+    ],
+    [
+     "Fenugreek",
+     "methi",
+     "fenugreek seeds",
+     "fenugreek leaves",
+     "kasuri methi",
+     "dried fenugreek leaves"
+    ],
+    [
+     "Fennel seeds",
+     "fennel seed",
+     "saunf"
+    ],
+    [
+     "Nigella seeds",
+     "black onion seeds",
+     "kalonji",
+     "nigella"
+    ],
+    "Star anise",
+    "Nutmeg",
+    "Mace",
+    "Saffron",
+    [
+     "Black pepper",
+     "peppercorns",
+     "black peppercorns",
+     "ground black pepper"
+    ],
+    "Salt",
+    [
+     "Sugar",
+     "brown sugar"
+    ],
+    [
+     "Jaggery",
+     "gur"
+    ],
+    [
+     "Lemon juice",
+     "lemon"
+    ],
+    [
+     "Lime juice",
+     "lime"
+    ],
+    [
+     "Tomato puree",
+     "tomato paste"
+    ],
+    "Passata",
+    [
+     "Chickpeas",
+     "chick peas",
+     "garbanzo beans",
+     "chana"
+    ],
+    [
+     "Lentils",
+     "dal",
+     "dhal",
+     "daal",
+     "dahl"
+    ],
+    [
+     "Red lentils",
+     "masoor dal"
+    ],
+    [
+     "Yellow lentils",
+     "toor dal",
+     "toovar dal"
+    ],
+    [
+     "Moong dal",
+     "mung beans",
+     "moong beans"
+    ],
+    [
+     "Urad dal",
+     "black lentils"
+    ],
+    [
+     "Split peas",
+     "yellow split peas"
+    ],
+    [
+     "Chana dal",
+     "chana daal"
+    ],
+    [
+     "Spinach",
+     "saag",
+     "palak"
+    ],
+    [
+     "Cauliflower",
+     "gobi",
+     "gobhi"
+    ],
+    [
+     "Peas",
+     "frozen peas",
+     "garden peas",
+     "matar",
+     "mutter"
+    ],
+    "Paneer",
+    [
+     "Prawns",
+     "prawn",
+     "king prawns",
+     "shrimp",
+     "tiger prawns"
+    ],
+    [
+     "Fish",
+     "white fish"
+    ],
+    "Cod",
+    "Haddock",
+    "Monkfish",
+    [
+     "Basa",
+     "pangasius"
+    ],
+    "Salmon",
+    [
+     "Eggs",
+     "egg",
+     "boiled eggs"
+    ],
+    [
+     "Mushrooms",
+     "mushroom"
+    ],
+    [
+     "Aubergine",
+     "eggplant",
+     "brinjal",
+     "baingan"
+    ],
+    [
+     "Peppers",
+     "pepper",
+     "bell pepper",
+     "green pepper",
+     "red pepper",
+     "capsicum"
+    ],
+    [
+     "Carrots",
+     "carrot"
+    ],
+    [
+     "Sweet potato",
+     "sweet potatoes"
+    ],
+    [
+     "Butternut squash",
+     "squash"
+    ],
+    [
+     "Pumpkin"
+    ],
+    [
+     "Okra",
+     "ladies fingers",
+     "lady's fingers",
+     "bhindi"
+    ],
+    [
+     "Kidney beans",
+     "red kidney beans",
+     "rajma"
+    ],
+    [
+     "Green beans",
+     "french beans"
+    ],
+    "Runner beans",
+    [
+     "Ghee",
+     "clarified butter"
+    ],
+    "Butter",
+    [
+     "Vegetable oil",
+     "oil",
+     "cooking oil"
+    ],
+    "Sunflower oil",
+    "Rapeseed oil",
+    "Mustard oil",
+    "Coconut oil",
+    [
+     "Desiccated coconut"
+    ],
+    [
+     "Coconut",
+     "fresh coconut"
+    ],
+    [
+     "Creamed coconut",
+     "coconut block"
+    ],
+    "Coconut cream",
+    [
+     "Ground almonds",
+     "almonds"
+    ],
+    "Flaked almonds",
+    [
+     "Cashew nuts",
+     "cashews",
+     "cashew"
+    ],
+    [
+     "Peanuts",
+     "peanut"
+    ],
+    "Peanut butter",
+    [
+     "Raisins",
+     "raisin"
+    ],
+    [
+     "Sultanas",
+     "sultana"
+    ],
+    "Mango chutney",
+    [
+     "Mango",
+     "green mango"
+    ],
+    "Pineapple",
+    "Apple",
+    [
+     "Stock",
+     "stock cube",
+     "stock pot",
+     "oxo"
+    ],
+    "Chicken stock",
+    [
+     "Vegetable stock",
+     "veg stock"
+    ],
+    "Beef stock",
+    "Water",
+    [
+     "Tamarind",
+     "tamarind paste"
+    ],
+    [
+     "Fish sauce",
+     "nam pla"
+    ],
+    [
+     "Lemongrass",
+     "lemon grass"
+    ],
+    "Galangal",
+    [
+     "Lime leaves",
+     "kaffir lime leaves",
+     "makrut lime leaves"
+    ],
+    [
+     "Thai basil",
+     "holy basil"
+    ],
+    [
+     "Thai green curry paste",
+     "green curry paste"
+    ],
+    [
+     "Thai red curry paste",
+     "red curry paste"
+    ],
+    [
+     "Massaman curry paste",
+     "massaman paste"
+    ],
+    [
+     "Shrimp paste",
+     "belacan"
+    ],
+    "Bamboo shoots",
+    [
+     "Baby corn",
+     "baby sweetcorn"
+    ],
+    [
+     "Mangetout",
+     "mange tout",
+     "snow peas"
+    ],
+    [
+     "Pak choi",
+     "bok choy"
+    ],
+    [
+     "Courgette",
+     "zucchini"
+    ],
+    [
+     "Leek",
+     "leeks"
+    ],
+    "Celery",
+    [
+     "Shallots",
+     "shallot"
+    ],
+    [
+     "Spring onions",
+     "spring onion",
+     "scallions"
+    ],
+    [
+     "Mint",
+     "mint leaves",
+     "pudina"
+    ],
+    "Pork",
+    "Duck",
+    [
+     "Goat",
+     "goat meat"
+    ],
+    "Mutton",
+    "Venison",
+    "Turkey",
+    "Quorn",
+    "Tofu",
+    "Chicken tikka",
+    [
+     "Mince",
+     "keema",
+     "minced meat"
+    ],
+    [
+     "Lamb mince",
+     "minced lamb"
+    ],
+    [
+     "Beef mince",
+     "minced beef"
+    ],
+    [
+     "Asafoetida",
+     "hing"
+    ],
+    [
+     "Ajwain",
+     "carom seeds"
+    ],
+    [
+     "Amchur",
+     "mango powder",
+     "amchoor"
+    ],
+    "Chaat masala",
+    [
+     "Tandoori masala",
+     "tandoori spice"
+    ],
+    [
+     "Panch phoron",
+     "panch phoran",
+     "bengali five spice"
+    ],
+    "Kashmiri chillies",
+    [
+     "Dried chillies",
+     "dried red chillies",
+     "whole dried chillies"
+    ],
+    [
+     "Chilli flakes",
+     "chili flakes",
+     "crushed chillies"
+    ],
+    "Poppy seeds",
+    "Sesame seeds",
+    "Coconut flour",
+    [
+     "Cornflour",
+     "cornstarch"
+    ],
+    [
+     "Gram flour",
+     "chickpea flour",
+     "besan"
+    ],
+    [
+     "Plain flour",
+     "flour"
+    ],
+    "Vinegar",
+    "White wine vinegar",
+    "Malt vinegar",
+    "Worcestershire sauce",
+    "Soy sauce",
+    "Honey",
+    [
+     "Ketchup",
+     "tomato ketchup"
+    ],
+    [
+     "Jalapeños",
+     "jalapeno",
+     "jalapenos"
+    ],
+    [
+     "Rose water",
+     "rosewater"
+    ],
+    [
+     "Kewra water",
+     "kewra"
+    ],
+    "Evaporated milk",
+    "Condensed milk",
+    "Milk",
+    "Cheese",
+    [
+     "Bananas",
+     "banana"
+    ],
+    [
+     "Plantain",
+     "plantains"
+    ],
+    "Jackfruit",
+    "Cabbage",
+    [
+     "Bitter gourd",
+     "karela",
+     "bitter melon"
+    ],
+    [
+     "Bottle gourd",
+     "lauki",
+     "dudhi"
+    ],
+    [
+     "Drumsticks",
+     "moringa"
+    ],
+    "Sorrel",
+    [
+     "Chayote",
+     "christophene",
+     "cho cho"
+    ],
+    [
+     "Scotch bonnet",
+     "scotch bonnets",
+     "scotch bonnet pepper"
+    ],
+    [
+     "Allspice",
+     "pimento"
+    ],
+    "Thyme",
+    "Jerk seasoning",
+    [
+     "Bisto",
+     "gravy granules"
+    ],
+    [
+     "Curry sauce",
+     "curry sauce granules",
+     "chip shop curry sauce"
+    ],
+    [
+     "Japanese curry roux",
+     "golden curry",
+     "curry roux"
+    ],
+    [
+     "Broccoli"
+    ],
+    [
+     "Sweetcorn",
+     "corn"
+    ],
+    [
+     "Black-eyed beans",
+     "black eyed beans",
+     "black-eyed peas"
+    ],
+    [
+     "Butter beans"
+    ],
+    [
+     "Mixed veg",
+     "mixed vegetables",
+     "veg"
+    ],
+    [
+     "Soya chunks",
+     "soya mince"
+    ],
+    [
+     "Crab"
+    ],
+    [
+     "Squid"
+    ],
+    [
+     "Kale"
+    ],
+    [
+     "Black salt",
+     "kala namak"
+    ],
+    [
+     "Patak's",
+     "pataks"
+    ],
+    [
+     "Sharwood's",
+     "sharwoods"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-spicy-food",
+   "tags": [
+    "food"
+   ],
+   "text": "Name a food, dish or sauce that's spicy (hot)",
+   "answers": [
+    [
+     "Curry",
+     "curries",
+     "hot curry"
+    ],
+    [
+     "Chilli",
+     "chillies",
+     "chili",
+     "chilies",
+     "chilli pepper",
+     "hot pepper"
+    ],
+    [
+     "Chilli con carne",
+     "chili con carne"
+    ],
+    [
+     "Vindaloo",
+     "chicken vindaloo",
+     "lamb vindaloo"
+    ],
+    [
+     "Tindaloo"
+    ],
+    [
+     "Phaal",
+     "phall",
+     "phal"
+    ],
+    [
+     "Madras",
+     "chicken madras",
+     "beef madras"
+    ],
+    [
+     "Jalfrezi",
+     "chicken jalfrezi"
+    ],
+    [
+     "Jalapeños",
+     "jalapeno",
+     "jalapenos",
+     "jalapeño pepper"
+    ],
+    [
+     "Hot sauce",
+     "chilli sauce",
+     "chili sauce"
+    ],
+    [
+     "Tabasco",
+     "tabasco sauce"
+    ],
+    "Sriracha",
+    [
+     "Peri peri",
+     "piri piri",
+     "peri-peri",
+     "peri peri sauce",
+     "piri piri sauce"
+    ],
+    [
+     "Peri peri chicken",
+     "piri piri chicken",
+     "nando's chicken",
+     "nandos"
+    ],
+    [
+     "Hot wings",
+     "spicy wings"
+    ],
+    "Buffalo wings",
+    [
+     "Mustard",
+     "english mustard",
+     "hot mustard"
+    ],
+    [
+     "Horseradish",
+     "horseradish sauce"
+    ],
+    "Wasabi",
+    "Ginger",
+    [
+     "Salsa",
+     "hot salsa"
+    ],
+    "Pepperoni",
+    "Chorizo",
+    [
+     "Nduja",
+     "'nduja"
+    ],
+    [
+     "Jerk chicken",
+     "jerk",
+     "jerk pork"
+    ],
+    "Kimchi",
+    [
+     "Tandoori chicken",
+     "tandoori"
+    ],
+    [
+     "Doritos Chilli Heatwave",
+     "chilli heatwave",
+     "heatwave doritos"
+    ],
+    [
+     "Flamin' Hot Cheetos",
+     "flamin hot cheetos",
+     "hot cheetos"
+    ],
+    [
+     "Bombay Bad Boy",
+     "pot noodle bombay bad boy",
+     "hot pot noodle"
+    ],
+    [
+     "Spicy ramen",
+     "spicy noodles"
+    ],
+    [
+     "Buldak",
+     "fire noodles",
+     "samyang"
+    ],
+    [
+     "Shin Ramyun",
+     "shin ramen"
+    ],
+    [
+     "Szechuan chicken",
+     "sichuan chicken"
+    ],
+    [
+     "Kung pao chicken",
+     "kung po chicken"
+    ],
+    "Mapo tofu",
+    "Dan dan noodles",
+    "Hot and sour soup",
+    [
+     "Tom yum",
+     "tom yum soup",
+     "tom yam"
+    ],
+    [
+     "Thai green curry",
+     "green curry"
+    ],
+    [
+     "Thai red curry",
+     "red curry"
+    ],
+    "Jungle curry",
+    [
+     "Pad kra pao",
+     "pad krapow",
+     "thai basil chicken"
+    ],
+    [
+     "Som tam",
+     "papaya salad",
+     "green papaya salad"
+    ],
+    "Laksa",
+    [
+     "Sambal",
+     "sambal oelek"
+    ],
+    "Harissa",
+    "Gochujang",
+    [
+     "Tteokbokki",
+     "ddukbokki",
+     "spicy rice cakes"
+    ],
+    "Buffalo sauce",
+    [
+     "Frank's RedHot",
+     "franks hot sauce",
+     "franks"
+    ],
+    [
+     "Cajun chicken",
+     "cajun",
+     "cajun spice"
+    ],
+    "Blackened chicken",
+    [
+     "Nashville hot chicken",
+     "nashville chicken"
+    ],
+    [
+     "Arrabbiata",
+     "penne arrabbiata",
+     "arrabiata"
+    ],
+    "Puttanesca",
+    [
+     "Diavola",
+     "pizza diavola",
+     "hot pizza"
+    ],
+    [
+     "American Hot",
+     "american hot pizza"
+    ],
+    "Fra diavolo",
+    "Enchiladas",
+    "Burritos",
+    "Nachos",
+    "Chilli cheese fries",
+    [
+     "Jalapeño poppers",
+     "poppers"
+    ],
+    [
+     "Chilli dog",
+     "chili dog"
+    ],
+    [
+     "Chipotle",
+     "chipotle sauce"
+    ],
+    [
+     "Habanero",
+     "habanero sauce"
+    ],
+    [
+     "Scotch bonnet",
+     "scotch bonnet pepper",
+     "scotch bonnets"
+    ],
+    [
+     "Ghost pepper",
+     "bhut jolokia",
+     "ghost chilli"
+    ],
+    [
+     "Carolina Reaper",
+     "reaper"
+    ],
+    [
+     "Naga",
+     "naga chilli",
+     "naga curry"
+    ],
+    [
+     "Bird's eye chilli",
+     "birds eye chilli",
+     "thai chilli"
+    ],
+    [
+     "Cayenne pepper",
+     "cayenne"
+    ],
+    [
+     "Chilli powder",
+     "chili powder"
+    ],
+    [
+     "Chilli flakes",
+     "chili flakes",
+     "crushed chillies",
+     "red pepper flakes"
+    ],
+    [
+     "Paprika",
+     "hot paprika",
+     "smoked paprika"
+    ],
+    [
+     "Black pepper",
+     "pepper",
+     "peppercorns"
+    ],
+    [
+     "Szechuan pepper",
+     "sichuan pepper"
+    ],
+    "White pepper",
+    [
+     "Chilli oil",
+     "chili oil",
+     "chilli crisp",
+     "crispy chilli oil"
+    ],
+    [
+     "Chilli jam",
+     "chili jam"
+    ],
+    "Sweet chilli sauce",
+    [
+     "Garlic",
+     "raw garlic"
+    ],
+    [
+     "Radish",
+     "radishes"
+    ],
+    "Mustard greens",
+    [
+     "Pickled chillies",
+     "pickled jalapenos"
+    ],
+    "Lime pickle",
+    "Mango pickle",
+    [
+     "Pepper steak",
+     "peppercorn sauce"
+    ],
+    [
+     "Devilled eggs",
+     "deviled eggs"
+    ],
+    "Devilled kidneys",
+    [
+     "Mulligatawny",
+     "mulligatawny soup"
+    ],
+    [
+     "Curried goat",
+     "curry goat"
+    ],
+    "Bunny chow",
+    [
+     "Peri peri fries",
+     "peri salted fries",
+     "spicy fries"
+    ],
+    [
+     "Spicy chicken burger",
+     "zinger",
+     "zinger burger",
+     "kfc zinger"
+    ],
+    [
+     "Spicy bean burger",
+     "spicy bean"
+    ],
+    "Spicy meatballs",
+    [
+     "Hot salami",
+     "spicy salami",
+     "salami piccante"
+    ],
+    "Pepperoni pizza",
+    "Mexican food",
+    "Indian food",
+    "Thai food",
+    [
+     "Szechuan food",
+     "sichuan food",
+     "szechuan",
+     "sichuan"
+    ],
+    "Korean food",
+    [
+     "Jerk sauce",
+     "jerk seasoning",
+     "jerk marinade"
+    ],
+    "Rogan josh",
+    "Bhuna",
+    "Dopiaza",
+    [
+     "Pathia",
+     "patia"
+    ],
+    "Balti",
+    "Chicken 65",
+    "Chilli chicken",
+    "Chilli paneer",
+    [
+     "Pani puri",
+     "golgappa"
+    ],
+    [
+     "Samosas",
+     "samosa"
+    ],
+    "Chaat",
+    "Seekh kebab",
+    [
+     "Lamb keema",
+     "keema"
+    ],
+    "Dhansak",
+    [
+     "Rendang",
+     "beef rendang"
+    ],
+    "Nasi goreng",
+    "Sambal udang",
+    "Mee goreng",
+    "Panang curry",
+    [
+     "Larb",
+     "laab"
+    ],
+    "Tom kha",
+    "Gumbo",
+    "Jambalaya",
+    [
+     "Chilli beef",
+     "crispy chilli beef"
+    ],
+    [
+     "Salt and chilli chicken",
+     "salt and pepper chicken",
+     "salt and chilli"
+    ],
+    [
+     "Salt and chilli chips",
+     "salt and pepper chips"
+    ],
+    [
+     "Schezwan sauce",
+     "szechuan sauce",
+     "sichuan sauce"
+    ],
+    "Firecracker chicken",
+    "Bang bang chicken",
+    [
+     "Hot honey",
+     "hot honey chicken"
+    ],
+    "Chilli chocolate",
+    "Wasabi peas",
+    [
+     "Hot Monster Munch",
+     "flamin' hot monster munch",
+     "flamin hot monster munch"
+    ],
+    [
+     "Chilli crisps",
+     "sweet chilli crisps"
+    ],
+    [
+     "Peperami hot",
+     "peperami"
+    ],
+    "Spicy tuna roll",
+    "Kimchi fried rice",
+    "Shakshuka",
+    "Chakalaka",
+    [
+     "Mole",
+     "mole sauce"
+    ],
+    "Chilaquiles",
+    "Huevos rancheros",
+    [
+     "Tex-Mex",
+     "tex mex"
+    ],
+    [
+     "Chili verde",
+     "chile verde"
+    ],
+    "Chiles rellenos",
+    "Pozole",
+    "Salsa verde",
+    "Pico de gallo",
+    "Berbere",
+    "Doro wat",
+    "Piccalilli",
+    [
+     "Pepper jack",
+     "pepper jack cheese"
+    ],
+    [
+     "Encona"
+    ],
+    [
+     "Cholula"
+    ],
+    [
+     "Valentina"
+    ],
+    [
+     "El Yucateco"
+    ],
+    [
+     "Takis",
+     "takis fuego"
+    ],
+    [
+     "McSpicy"
+    ],
+    [
+     "Chettinad",
+     "chicken chettinad"
+    ],
+    [
+     "Mala",
+     "mala hotpot",
+     "mala xiang guo"
+    ],
+    [
+     "Sichuan hot pot",
+     "szechuan hot pot",
+     "chongqing hot pot"
+    ],
+    [
+     "Gochugaru"
+    ],
+    [
+     "Chilli paste",
+     "chili paste"
+    ],
+    [
+     "Chilli prawns"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-grains-seeds",
+   "tags": [
+    "food"
+   ],
+   "text": "Name a grain or seed you can eat (like oats or quinoa)",
+   "answers": [
+    [
+     "Rice",
+     "white rice",
+     "brown rice"
+    ],
+    [
+     "Oats",
+     "porridge oats",
+     "rolled oats",
+     "oatmeal"
+    ],
+    "Wheat",
+    "Quinoa",
+    [
+     "Barley",
+     "pearl barley"
+    ],
+    [
+     "Corn",
+     "maize",
+     "sweetcorn"
+    ],
+    "Rye",
+    "Sunflower seeds",
+    [
+     "Pumpkin seeds",
+     "pepitas",
+     "squash seeds"
+    ],
+    [
+     "Sesame seeds",
+     "sesame"
+    ],
+    [
+     "Chia seeds",
+     "chia"
+    ],
+    [
+     "Flaxseed",
+     "flax seeds",
+     "linseed",
+     "linseeds"
+    ],
+    "Couscous",
+    [
+     "Bulgur wheat",
+     "bulgur",
+     "bulghur",
+     "cracked wheat",
+     "bulgar wheat"
+    ],
+    "Spelt",
+    "Buckwheat",
+    "Millet",
+    [
+     "Poppy seeds",
+     "poppy seed"
+    ],
+    [
+     "Hemp seeds",
+     "hemp hearts"
+    ],
+    [
+     "Pine nuts",
+     "pine kernels"
+    ],
+    [
+     "Sorghum",
+     "jowar"
+    ],
+    "Amaranth",
+    "Teff",
+    "Freekeh",
+    [
+     "Farro",
+     "emmer"
+    ],
+    "Einkorn",
+    [
+     "Kamut",
+     "khorasan wheat"
+    ],
+    "Durum wheat",
+    "Wild rice",
+    [
+     "Basmati rice",
+     "basmati"
+    ],
+    "Jasmine rice",
+    [
+     "Arborio rice",
+     "risotto rice"
+    ],
+    "Pudding rice",
+    "Popcorn",
+    [
+     "Pearl millet",
+     "bajra"
+    ],
+    [
+     "Finger millet",
+     "ragi"
+    ],
+    "Fonio",
+    "Triticale",
+    "Wheat berries",
+    [
+     "Wheatgerm",
+     "wheat germ"
+    ],
+    [
+     "Bran",
+     "wheat bran",
+     "oat bran"
+    ],
+    "Pomegranate seeds",
+    [
+     "Caraway seeds",
+     "caraway"
+    ],
+    [
+     "Cumin seeds",
+     "cumin"
+    ],
+    [
+     "Fennel seeds",
+     "fennel seed"
+    ],
+    "Coriander seeds",
+    [
+     "Mustard seeds",
+     "mustard seed"
+    ],
+    [
+     "Nigella seeds",
+     "black onion seeds",
+     "kalonji"
+    ],
+    [
+     "Fenugreek seeds",
+     "fenugreek"
+    ],
+    [
+     "Celery seeds",
+     "celery seed"
+    ],
+    "Dill seeds",
+    [
+     "Anise",
+     "aniseed",
+     "anise seeds"
+    ],
+    [
+     "Cardamom",
+     "cardamom seeds"
+    ],
+    "Nutmeg",
+    [
+     "Cocoa beans",
+     "cacao beans",
+     "cacao nibs"
+    ],
+    "Coffee beans",
+    "Watermelon seeds",
+    "Melon seeds",
+    "Lotus seeds",
+    "Chickpeas",
+    "Lentils",
+    "Peas",
+    "Beans",
+    [
+     "Soya beans",
+     "soybeans",
+     "edamame"
+    ],
+    "Sacha inchi",
+    [
+     "Basil seeds",
+     "sabja",
+     "tukmaria"
+    ],
+    "Nettle seeds",
+    [
+     "Psyllium",
+     "psyllium husk"
+    ],
+    [
+     "Black rice",
+     "forbidden rice"
+    ],
+    [
+     "Red rice",
+     "camargue red rice"
+    ],
+    [
+     "Sticky rice",
+     "glutinous rice"
+    ],
+    "Sushi rice",
+    "Long grain rice",
+    "Short grain rice",
+    [
+     "Pearl couscous",
+     "giant couscous",
+     "israeli couscous"
+    ],
+    [
+     "Job's tears",
+     "jobs tears"
+    ],
+    "Canary seed",
+    [
+     "Seeds",
+     "mixed seeds"
+    ]
+   ]
+  },
+  {
+   "id": "fdbc-jar-foods",
+   "tags": [
+    "food"
+   ],
+   "text": "Name a food you'd buy in a jar",
+   "answers": [
+    "Jam",
+    "Peanut butter",
+    "Honey",
+    [
+     "Manuka honey",
+     "manuka"
+    ],
+    "Marmalade",
+    [
+     "Mayonnaise",
+     "mayo"
+    ],
+    "Strawberry jam",
+    "Raspberry jam",
+    "Apricot jam",
+    "Blackcurrant jam",
+    "Cherry jam",
+    "Plum jam",
+    [
+     "Blackberry jam",
+     "bramble jelly"
+    ],
+    "Lime marmalade",
+    [
+     "Hellmann's",
+     "hellmanns"
+    ],
+    "Smooth peanut butter",
+    "Crunchy peanut butter",
+    [
+     "Pickled onions",
+     "pickled onion"
+    ],
+    [
+     "Pasta sauce",
+     "tomato sauce",
+     "tomato and basil sauce"
+    ],
+    [
+     "Bolognese sauce",
+     "bolognese"
+    ],
+    "Dolmio",
+    [
+     "Ragu",
+     "ragù",
+     "ragu sauce"
+    ],
+    [
+     "Pesto",
+     "green pesto",
+     "red pesto"
+    ],
+    [
+     "Mustard",
+     "english mustard"
+    ],
+    [
+     "Dijon mustard",
+     "dijon"
+    ],
+    [
+     "Wholegrain mustard",
+     "grain mustard"
+    ],
+    [
+     "Chocolate spread",
+     "hazelnut spread"
+    ],
+    "Nutella",
+    "Marmite",
+    [
+     "Coffee",
+     "instant coffee"
+    ],
+    [
+     "Nescafé",
+     "nescafe"
+    ],
+    "Kenco",
+    "Olives",
+    [
+     "Gherkins",
+     "gherkin",
+     "pickles",
+     "dill pickles"
+    ],
+    [
+     "Beetroot",
+     "pickled beetroot"
+    ],
+    "Lemon curd",
+    [
+     "Branston pickle",
+     "branston"
+    ],
+    [
+     "Pickle",
+     "brown pickle",
+     "sweet pickle"
+    ],
+    "Chutney",
+    "Mango chutney",
+    [
+     "Caramelised onion chutney",
+     "onion chutney",
+     "onion marmalade"
+    ],
+    [
+     "Curry sauce",
+     "cooking sauce"
+    ],
+    [
+     "Patak's",
+     "pataks"
+    ],
+    [
+     "Sharwood's",
+     "sharwoods"
+    ],
+    "Salsa",
+    "Baby food",
+    "Capers",
+    [
+     "Jalapeños",
+     "jalapeno",
+     "jalapenos"
+    ],
+    [
+     "Sun-dried tomatoes",
+     "sundried tomatoes",
+     "sun dried tomatoes"
+    ],
+    [
+     "Roasted peppers",
+     "roasted red peppers"
+    ],
+    "Piquillo peppers",
+    [
+     "Artichokes",
+     "artichoke hearts"
+    ],
+    [
+     "Anchovies",
+     "anchovy"
+    ],
+    [
+     "Horseradish",
+     "horseradish sauce"
+    ],
+    "Mint sauce",
+    "Cranberry sauce",
+    "Apple sauce",
+    "Tartare sauce",
+    "Piccalilli",
+    [
+     "Pickled eggs",
+     "pickled egg"
+    ],
+    [
+     "Pickled red cabbage",
+     "red cabbage"
+    ],
+    [
+     "Silverskin onions",
+     "cocktail onions"
+    ],
+    "Sauerkraut",
+    "Kimchi",
+    [
+     "Garlic",
+     "lazy garlic",
+     "minced garlic",
+     "garlic puree"
+    ],
+    [
+     "Ginger",
+     "lazy ginger",
+     "ginger paste"
+    ],
+    [
+     "Chillies",
+     "lazy chilli",
+     "chilli paste"
+    ],
+    "Curry paste",
+    [
+     "Thai green curry paste",
+     "green curry paste"
+    ],
+    [
+     "Thai red curry paste",
+     "red curry paste"
+    ],
+    "Tahini",
+    "Almond butter",
+    "Cashew butter",
+    [
+     "Biscoff spread",
+     "lotus spread",
+     "cookie butter",
+     "biscoff"
+    ],
+    "Mincemeat",
+    [
+     "Pâté",
+     "pate"
+    ],
+    "Fish paste",
+    [
+     "Sandwich paste",
+     "meat paste"
+    ],
+    [
+     "Shippam's",
+     "shippams"
+    ],
+    "Bovril",
+    "Gravy granules",
+    "Bisto",
+    [
+     "Bouillon",
+     "bouillon powder"
+    ],
+    [
+     "Marigold",
+     "marigold bouillon"
+    ],
+    [
+     "Herbs",
+     "dried herbs"
+    ],
+    "Spices",
+    "Paprika",
+    "Cinnamon",
+    "Mixed spice",
+    "Garam masala",
+    "Curry powder",
+    "Chilli flakes",
+    "Oregano",
+    "Basil",
+    "Mixed herbs",
+    [
+     "Glacé cherries",
+     "glace cherries"
+    ],
+    [
+     "Cocktail cherries",
+     "maraschino cherries"
+    ],
+    "Stem ginger",
+    "Coconut oil",
+    "Ghee",
+    "Goose fat",
+    "Passata",
+    "Hoisin sauce",
+    "Black bean sauce",
+    "Sweet and sour sauce",
+    "Satay sauce",
+    "Harissa",
+    "Gochujang",
+    "Miso",
+    "Chipotle paste",
+    [
+     "Nduja",
+     "'nduja"
+    ],
+    "Tapenade",
+    "Aioli",
+    "Bearnaise sauce",
+    "Hollandaise sauce",
+    "Cheese sauce",
+    "White sauce",
+    "Lasagne sauce",
+    "Carbonara sauce",
+    "Alfredo sauce",
+    "Arrabbiata sauce",
+    "Puttanesca sauce",
+    "Enchilada sauce",
+    "Fajita sauce",
+    "Chilli con carne sauce",
+    "Tikka masala sauce",
+    "Korma sauce",
+    "Jalfrezi sauce",
+    "Balti sauce",
+    "Rogan josh sauce",
+    "Madras sauce",
+    "Butter chicken sauce",
+    "Lime pickle",
+    "Mango pickle",
+    "Brinjal pickle",
+    "Lemon pickle",
+    "Garlic pickle",
+    "Chilli pickle",
+    "Mixed pickle",
+    "Pickled walnuts",
+    [
+     "Pickled herring",
+     "rollmops"
+    ],
+    "Mussels",
+    "Cockles",
+    "Whelks",
+    "Caviar",
+    [
+     "Lumpfish caviar",
+     "lumpfish roe"
+    ],
+    "Crab paste",
+    "Beef paste",
+    "Chicken paste",
+    "Salmon paste",
+    "Potted shrimps",
+    "Potted beef",
+    "Rillettes",
+    "Foie gras",
+    "Confit duck",
+    "Chickpeas",
+    "Butter beans",
+    [
+     "White asparagus",
+     "asparagus"
+    ],
+    [
+     "Palm hearts",
+     "hearts of palm"
+    ],
+    "Banana peppers",
+    [
+     "Peppadew",
+     "peppadews"
+    ],
+    "Cornichons",
+    "Caperberries",
+    "Fruit compote",
+    "Fruit coulis",
+    [
+     "Caramel sauce",
+     "salted caramel sauce"
+    ],
+    "Dulce de leche",
+    "Toffee sauce",
+    [
+     "Sprinkles",
+     "hundreds and thousands"
+    ],
+    [
+     "Marshmallow fluff",
+     "fluff"
+    ],
+    [
+     "Pistachio cream",
+     "pistachio spread"
+    ],
+    [
+     "Sweets",
+     "sweetie jar",
+     "sweets from a jar"
+    ],
+    "Bonbons",
+    "Pear drops",
+    "Humbugs",
+    "Sherbet lemons",
+    "Cola cubes",
+    "Rhubarb and custards",
+    "Aniseed balls",
+    "Pickled ginger",
+    "Preserved lemons",
+    [
+     "Sandwich spread"
+    ],
+    [
+     "Horlicks"
+    ],
+    [
+     "Ovaltine"
+    ],
+    [
+     "Bonne Maman"
+    ],
+    [
+     "Robertson's",
+     "robertsons"
+    ],
+    [
+     "Hartley's",
+     "hartleys"
+    ],
+    [
+     "Duerr's",
+     "duerrs"
+    ],
+    [
+     "Frank Cooper's",
+     "frank coopers"
+    ],
+    [
+     "Golden Shred"
+    ],
+    [
+     "Sun-Pat",
+     "sunpat"
+    ],
+    [
+     "Skippy"
+    ],
+    [
+     "Whole Earth"
+    ],
+    [
+     "Redcurrant jelly"
+    ],
+    [
+     "Mint jelly"
+    ],
+    [
+     "Colman's",
+     "colmans"
+    ],
+    [
+     "Maille"
+    ],
+    [
+     "Vegemite"
+    ],
+    [
+     "Haywards"
+    ],
+    [
+     "Sacla"
+    ],
+    [
+     "Loyd Grossman"
+    ],
+    [
+     "Homepride"
+    ],
+    [
+     "Ben's Original",
+     "uncle bens",
+     "bens original"
+    ],
+    [
+     "Old El Paso"
+    ],
+    [
+     "Rowse"
+    ],
+    [
+     "Gefilte fish"
+    ],
+    [
+     "Brandy butter"
+    ]
+   ]
+  }
+ ]
+}
