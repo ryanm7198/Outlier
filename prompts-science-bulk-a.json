@@ -63,6 +63,11 @@
      "koala bear"
     ],
     [
+     "Sloth",
+     "two-toed sloth",
+     "three-toed sloth"
+    ],
+    [
      "Bushbaby",
      "bush baby",
      "galago",
@@ -80,8 +85,10 @@
     ],
     "Tarsier",
     "Kiwi",
+    "Kangaroo",
     "Aardvark",
     "Armadillo",
+    "Beaver",
     [
      "Hippo",
      "hippopotamus"
@@ -89,6 +96,12 @@
     "Leopard",
     "Tiger",
     "Lion",
+    [
+     "Wolf",
+     "grey wolf",
+     "gray wolf",
+     "wolves"
+    ],
     [
      "Hyena",
      "spotted hyena",
@@ -145,6 +158,7 @@
     "Newt",
     "Salamander",
     "Gecko",
+    "Leopard gecko",
     [
      "Red-eyed tree frog",
      "tree frog"
@@ -208,12 +222,8 @@
     "Jackal",
     "Caracal",
     "Serval",
-    [
-     "Brown hyena"
-    ],
-    [
-     "Striped hyena"
-    ],
+    "Brown hyena",
+    "Striped hyena",
     "Ocelot",
     "Jaguar",
     "Sand cat",
@@ -223,9 +233,7 @@
      "Scottish wildcat",
      "wild cat"
     ],
-    [
-     "Lynx"
-    ],
+    "Lynx",
     [
      "Honey badger",
      "ratel"
@@ -330,7 +338,69 @@
      "Yellow-necked mouse",
      "Yellow-necked mice"
     ],
-    "Harvestman"
+    "Harvestman",
+    "Coyote",
+    "Gerbil",
+    "Mole",
+    "Shrew",
+    "Bobcat",
+    "Snow leopard",
+    [
+     "Wild boar",
+     "boar"
+    ],
+    [
+     "Black rhino",
+     "black rhinoceros"
+    ],
+    [
+     "Coypu",
+     "nutria"
+    ],
+    "Muskrat",
+    [
+     "Stick insect",
+     "walking stick"
+    ],
+    "Millipede",
+    [
+     "Slow worm",
+     "slow-worm",
+     "slowworm"
+    ],
+    [
+     "Boa constrictor",
+     "boa"
+    ],
+    "Anaconda",
+    "Rattlesnake",
+    "Tuatara",
+    "Fossa",
+    "Hermit crab",
+    "Cuttlefish",
+    "Darkling beetle",
+    [
+     "Ringtail",
+     "ringtail cat"
+    ],
+    "Kit fox",
+    "Margay",
+    "Oncilla",
+    "Tamandua",
+    [
+     "Colugo",
+     "flying lemur"
+    ],
+    [
+     "Naked mole-rat",
+     "naked mole rat"
+    ],
+    "Ringtail possum",
+    "Caiman",
+    [
+     "Tasmanian tiger",
+     "thylacine"
+    ]
    ]
   },
   {
@@ -581,6 +651,10 @@
      "Bison",
      "American bison"
     ],
+    [
+     "European bison",
+     "wisent"
+    ],
     "Antelope",
     [
      "Highland cow",
@@ -699,9 +773,7 @@
      "giant deer",
      "megaloceros"
     ],
-    [
-     "Aurochs"
-    ],
+    "Aurochs",
     "Eland",
     "Sable antelope",
     "Roan antelope",
@@ -818,7 +890,65 @@
      "aoudad"
     ],
     "Steer",
-    "Bullock"
+    "Bullock",
+    "Carnotaurus",
+    "Centrosaurus",
+    "Atlas beetle",
+    [
+     "Horned frog",
+     "Pacman frog",
+     "Argentine horned frog"
+    ],
+    "Horned screamer",
+    "Tufted deer",
+    "Hog deer",
+    [
+     "Rusa deer",
+     "rusa"
+    ],
+    "Pudu",
+    [
+     "Brocket deer",
+     "brocket"
+    ],
+    [
+     "Eld's deer",
+     "brow-antlered deer"
+    ],
+    "Marsh deer",
+    "Grant's gazelle",
+    "Blesbok",
+    "Tsessebe",
+    "Sitatunga",
+    "Oribi",
+    "Grysbok",
+    "Suni",
+    "Royal antelope",
+    [
+     "Four-horned antelope",
+     "chousingha"
+    ],
+    [
+     "Chiru",
+     "Tibetan antelope"
+    ],
+    "Kouprey",
+    [
+     "Gayal",
+     "mithun"
+    ],
+    "Hirola",
+    "Siberian ibex",
+    "Nubian ibex"
+   ],
+   "wrong": [
+    "Narwhal",
+    "Unicorn",
+    "Water deer",
+    "Chinese water deer",
+    "Musk deer",
+    "Elephant",
+    "Walrus"
    ]
   },
   {
@@ -858,6 +988,8 @@
     ],
     "Snail",
     "Insect",
+    "Reptile",
+    "Amphibian",
     [
      "Ant",
      "Ants"
@@ -912,9 +1044,7 @@
      "Prawn",
      "shrimp"
     ],
-    [
-     "Crayfish"
-    ],
+    "Crayfish",
     [
      "Starfish",
      "sea star"
@@ -941,9 +1071,7 @@
      "monitor"
     ],
     "Bearded dragon",
-    [
-     "Leopard gecko"
-    ],
+    "Leopard gecko",
     "Chameleon",
     "Tuatara",
     "Axolotl",
@@ -956,6 +1084,7 @@
      "Dragonflies"
     ],
     "Grasshopper",
+    "Locust",
     "Cricket",
     "Stick insect",
     [
@@ -992,24 +1121,12 @@
     "Trout",
     "Tuna",
     "Herring",
-    [
-     "Mackerel"
-    ],
-    [
-     "Haddock"
-    ],
-    [
-     "Plaice"
-    ],
-    [
-     "Sardine"
-    ],
-    [
-     "Halibut"
-    ],
-    [
-     "Anchovy"
-    ],
+    "Mackerel",
+    "Haddock",
+    "Plaice",
+    "Sardine",
+    "Halibut",
+    "Anchovy",
     "Sturgeon",
     [
      "Clownfish",
@@ -1136,7 +1253,41 @@
      "silk moth"
     ],
     "Centipede",
-    "Millipede"
+    "Millipede",
+    "Crustacean",
+    [
+     "Mollusc",
+     "mollusk"
+    ],
+    [
+     "Hawksbill turtle",
+     "hawksbill"
+    ],
+    "Snapping turtle",
+    "Box turtle",
+    "Mayfly",
+    [
+     "Caddisfly",
+     "caddis fly"
+    ],
+    "Gnat",
+    "Silverfish",
+    "Earwig",
+    "Palmate newt",
+    "Common frog",
+    "Common toad",
+    "Water dragon",
+    "Crested gecko"
+   ],
+   "wrong": [
+    "Adder",
+    "Slow worm",
+    "Common lizard",
+    "Boa constrictor",
+    "Anaconda",
+    "Rattlesnake",
+    "Guppy",
+    "Kangaroo"
    ]
   },
   {
@@ -1200,7 +1351,10 @@
     "Gentoo penguin",
     "Macaroni penguin",
     "Rockhopper penguin",
-    "Leopard seal",
+    [
+     "Leopard seal",
+     "sea leopard"
+    ],
     [
      "Elephant seal",
      "southern elephant seal"
@@ -1244,7 +1398,10 @@
     "Arctic tern",
     "Albatross",
     "Wandering albatross",
-    "Snow petrel",
+    [
+     "Snow petrel",
+     "snowy petrel"
+    ],
     "Skua",
     "South polar skua",
     "Giant petrel",
@@ -1254,12 +1411,8 @@
     ],
     "Gyrfalcon",
     "Snow goose",
-    [
-     "Brent goose"
-    ],
-    [
-     "Barnacle goose"
-    ],
+    "Brent goose",
+    "Barnacle goose",
     [
      "Eider",
      "eider duck"
@@ -1275,16 +1428,15 @@
      "thick-billed murre"
     ],
     "Ivory gull",
-    [
-     "Fulmar"
-    ],
+    "Fulmar",
     "Ross's gull",
     "Kittiwake",
     "Snow bunting",
+    "Raven",
     [
-     "Raven"
+     "Sheathbill",
+     "snowy sheathbill"
     ],
-    "Sheathbill",
     "Arctic char",
     [
      "Arctic cod",
@@ -1299,16 +1451,17 @@
      "toothfish"
     ],
     "Greenland shark",
-    [
-     "Colossal squid"
-    ],
+    "Colossal squid",
     "Wolverine",
     [
      "Stoat",
      "ermine"
     ],
     "Arctic ground squirrel",
-    "Antarctic midge",
+    [
+     "Antarctic midge",
+     "flightless midge"
+    ],
     "Springtail",
     [
      "Tardigrade",
@@ -1321,7 +1474,44 @@
     "Svalbard reindeer",
     "Peary caribou",
     "Long-tailed duck",
-    "Glaucous gull"
+    "Glaucous gull",
+    [
+     "Cape petrel",
+     "pintado petrel"
+    ],
+    "Antarctic petrel",
+    [
+     "Wilson's storm petrel",
+     "storm petrel"
+    ],
+    [
+     "Antarctic prion",
+     "prion"
+    ],
+    [
+     "Blue-eyed shag",
+     "Antarctic shag"
+    ],
+    "Sei whale",
+    "Arctic skua",
+    "Sabine's gull",
+    [
+     "Red-throated diver",
+     "red-throated loon"
+    ],
+    [
+     "Lapland bunting",
+     "Lapland longspur"
+    ],
+    [
+     "Arctic redpoll",
+     "hoary redpoll"
+    ],
+    "Ribbon seal",
+    "Spotted seal"
+   ],
+   "wrong": [
+    "Snow leopard"
    ]
   },
   {
@@ -1356,9 +1546,7 @@
      "Ants"
     ],
     "Fire ant",
-    [
-     "Harvester ant"
-    ],
+    "Harvester ant",
     "Red ant",
     "Bullet ant",
     "Army ant",
@@ -1395,6 +1583,7 @@
      "weever"
     ],
     "Lesser weever",
+    "Greater weever",
     "Lionfish",
     "Stonefish",
     [
@@ -1451,9 +1640,7 @@
      "Africanised bee",
      "Africanized bee"
     ],
-    [
-     "Bald-faced hornet"
-    ],
+    "Bald-faced hornet",
     "Eagle ray",
     "Emperor scorpion",
     [
@@ -1470,6 +1657,12 @@
     ],
     "Puss caterpillar",
     "Saddleback caterpillar"
+   ],
+   "wrong": [
+    "Spider",
+    "Mosquito",
+    "Stinging nettle",
+    "Nettle"
    ]
   },
   {
@@ -1482,7 +1675,9 @@
     "Dandelion",
     [
      "Stinging nettle",
-     "nettle"
+     "nettle",
+     "common stinging nettle",
+     "common nettle"
     ],
     [
      "Daisy",
@@ -1556,7 +1751,10 @@
      "Japanese knotweed",
      "knotweed"
     ],
-    "Chickweed",
+    [
+     "Chickweed",
+     "common chickweed"
+    ],
     "Groundsel",
     [
      "Hairy bittercress",
@@ -1595,6 +1793,10 @@
      "sticky willies"
     ],
     "Herb Robert",
+    [
+     "Enchanter's nightshade",
+     "enchanters nightshade"
+    ],
     [
      "Oxalis",
      "creeping wood sorrel",
@@ -1727,23 +1929,17 @@
      "Jack-by-the-hedge",
      "jack by the hedge"
     ],
-    [
-     "Hedge mustard"
-    ],
+    "Hedge mustard",
     [
      "Forget-me-not",
      "forget me not"
     ],
-    [
-     "Mugwort"
-    ],
+    "Mugwort",
     [
      "Common mallow",
      "mallow"
     ],
-    [
-     "Burdock"
-    ],
+    "Burdock",
     [
      "Ivy-leaved toadflax",
      "ivy leaved toadflax"
@@ -1752,16 +1948,10 @@
      "Pellitory-of-the-wall",
      "pellitory"
     ],
-    [
-     "Mexican fleabane"
-    ],
-    [
-     "Canadian fleabane"
-    ],
+    "Mexican fleabane",
+    "Canadian fleabane",
     "Fleabane",
-    [
-     "Prickly sow thistle"
-    ],
+    "Prickly sow thistle",
     "Sorrel",
     "Sheep's sorrel",
     [
@@ -1900,12 +2090,8 @@
      "painted wolves"
     ],
     "Dingo",
-    [
-     "Coyote"
-    ],
-    [
-     "Jackal"
-    ],
+    "Coyote",
+    "Jackal",
     "Arctic fox",
     "Weasel",
     [
@@ -1927,9 +2113,7 @@
     "Mole",
     "Shrew",
     "Vampire bat",
-    [
-     "Bat"
-    ],
+    "Bat",
     [
      "Anteater",
      "giant anteater"
@@ -1966,14 +2150,10 @@
     "Hawk",
     "Falcon",
     "Kite",
-    [
-     "Red kite"
-    ],
+    "Red kite",
     "Buzzard",
     "Vulture",
-    [
-     "Bird of prey"
-    ],
+    "Bird of prey",
     "Osprey",
     "Kestrel",
     "Sparrowhawk",
@@ -2007,6 +2187,7 @@
     "Gharial",
     "Python",
     "Cobra",
+    "King cobra",
     [
      "Boa constrictor",
      "boa",
@@ -2019,6 +2200,7 @@
     "Monitor lizard",
     "Chameleon",
     "Gecko",
+    "Lizard",
     "Frog",
     "Toad",
     "Newt",
@@ -2061,7 +2243,10 @@
     "Octopus",
     "Squid",
     "Jellyfish",
-    "Starfish",
+    [
+     "Starfish",
+     "sea star"
+    ],
     "Sea anemone",
     [
      "Tyrannosaurus rex",
@@ -2093,7 +2278,37 @@
     "Fossa",
     "Snapping turtle",
     "Lionfish",
-    "Leopard shark"
+    "Leopard shark",
+    "Grass snake",
+    "Viper",
+    [
+     "Black mamba",
+     "mamba"
+    ],
+    "Shoebill",
+    "Eagle owl",
+    "Elephant seal",
+    "Fishing cat",
+    "Jaguarundi",
+    "Margay",
+    "Black-footed ferret",
+    "Red wolf",
+    "Arctic wolf",
+    "Assassin bug",
+    [
+     "Antlion",
+     "ant lion"
+    ]
+   ],
+   "wrong": [
+    "Bear",
+    "Brown bear",
+    "Grizzly bear",
+    "Black bear",
+    "Panda",
+    "Giant panda",
+    "Venus flytrap",
+    "Sundew"
    ]
   },
   {
@@ -2560,9 +2775,7 @@
      "common toad"
     ],
     "Newt",
-    [
-     "Salamander"
-    ],
+    "Salamander",
     [
      "Heron",
      "grey heron"
@@ -2593,17 +2806,14 @@
     ],
     "Crocodile",
     "Alligator",
-    "Salmon",
+    [
+     "Salmon",
+     "Atlantic salmon"
+    ],
     "Trout",
-    [
-     "Brown trout"
-    ],
-    [
-     "Rainbow trout"
-    ],
-    [
-     "Sea trout"
-    ],
+    "Brown trout",
+    "Rainbow trout",
+    "Sea trout",
     "Pike",
     "Goldfish",
     "Carp",
@@ -2614,7 +2824,8 @@
     ],
     [
      "Eel",
-     "Eels"
+     "Eels",
+     "European eel"
     ],
     "Minnow",
     [
@@ -2639,15 +2850,9 @@
     "Grayling",
     "Rudd",
     "Gudgeon",
-    [
-     "Zander"
-    ],
-    [
-     "Dace"
-    ],
-    [
-     "Bleak"
-    ],
+    "Zander",
+    "Dace",
+    "Bleak",
     [
      "Stone loach",
      "loach"
@@ -2676,8 +2881,15 @@
      "Pond skater",
      "water strider"
     ],
-    "Water boatman",
-    "Backswimmer",
+    "Water measurer",
+    [
+     "Water boatman",
+     "lesser water boatman"
+    ],
+    [
+     "Backswimmer",
+     "greater water boatman"
+    ],
     [
      "Great diving beetle",
      "diving beetle",
@@ -2694,13 +2906,15 @@
      "great pond snail"
     ],
     "Water snail",
-    "Ramshorn snail",
+    [
+     "Ramshorn snail",
+     "great ramshorn snail",
+     "ramshorn"
+    ],
     "Freshwater mussel",
     "Swan mussel",
     "Crayfish",
-    [
-     "Signal crayfish"
-    ],
+    "Signal crayfish",
     [
      "White-clawed crayfish",
      "white clawed crayfish"
@@ -2793,9 +3007,21 @@
     [
      "Water louse",
      "hoglouse",
-     "Water lice"
+     "Water lice",
+     "water hoglouse"
     ],
-    "Freshwater sponge"
+    "Freshwater sponge",
+    "Water cricket",
+    "Horse leech",
+    "Azure damselfly",
+    "Common darter",
+    "Brown hawker",
+    [
+     "Drone fly",
+     "rat-tailed maggot"
+    ],
+    "Common sandpiper",
+    "Little ringed plover"
    ]
   },
   {
@@ -2843,7 +3069,8 @@
     [
      "Earwig",
      "earwiggy",
-     "earwiggies"
+     "earwiggies",
+     "common earwig"
     ],
     "Caterpillar",
     [
@@ -2864,15 +3091,11 @@
      "Bumblebee",
      "bumble bee"
     ],
-    [
-     "Buff-tailed bumblebee"
-    ],
-    [
-     "Red-tailed bumblebee"
-    ],
-    [
-     "Tree bumblebee"
-    ],
+    "Buff-tailed bumblebee",
+    "Red-tailed bumblebee",
+    "Garden bumblebee",
+    "White-tailed bumblebee",
+    "Tree bumblebee",
     [
      "Greenfly",
      "Greenflies"
@@ -2887,13 +3110,11 @@
     [
      "Daddy long-legs",
      "daddy longlegs",
-     "daddy long legs"
-    ],
-    [
-     "Crane fly",
+     "daddy long legs",
+     "crane fly",
      "cranefly",
-     "Crane flies",
-     "craneflies"
+     "craneflies",
+     "Crane flies"
     ],
     "Harvestman",
     "Money spider",
@@ -2946,9 +3167,7 @@
     ],
     "Harlequin ladybird",
     "Leatherjacket",
-    [
-     "Cutworm"
-    ],
+    "Cutworm",
     "Wireworm",
     "Chafer grub",
     "Grub",
@@ -3004,12 +3223,8 @@
      "Dragonfly",
      "Dragonflies"
     ],
-    [
-     "Pond skater"
-    ],
-    [
-     "Water boatman"
-    ],
+    "Pond skater",
+    "Water boatman",
     [
      "Damselfly",
      "Damselflies"
@@ -3044,9 +3259,7 @@
     "Mason bee",
     "Red mason bee",
     "Leafcutter bee",
-    [
-     "Wool carder bee"
-    ],
+    "Wool carder bee",
     "Mining bee",
     "Tawny mining bee",
     "Hornet",
@@ -3075,18 +3288,10 @@
     ],
     "Comma",
     "Holly blue",
-    [
-     "Common blue"
-    ],
-    [
-     "Small copper"
-    ],
-    [
-     "Green-veined white"
-    ],
-    [
-     "Ringlet"
-    ],
+    "Common blue",
+    "Small copper",
+    "Green-veined white",
+    "Ringlet",
     "Speckled wood",
     "Meadow brown",
     [
@@ -3109,22 +3314,14 @@
     "Silver Y",
     "Angle shades",
     "Clothes moth",
-    [
-     "Large yellow underwing"
-    ],
+    "Large yellow underwing",
     [
      "Poplar hawk-moth",
      "poplar hawkmoth"
     ],
-    [
-     "Buff-tip"
-    ],
-    [
-     "Magpie moth"
-    ],
-    [
-     "Box tree moth"
-    ],
+    "Buff-tip",
+    "Magpie moth",
+    "Box tree moth",
     "Leopard slug",
     "Black slug",
     "Keel slug",
@@ -3171,6 +3368,44 @@
     [
      "Ichneumon wasp",
      "ichneumon"
+    ],
+    [
+     "Common carder bee",
+     "carder bee"
+    ],
+    [
+     "Cardinal beetle",
+     "red-headed cardinal beetle"
+    ],
+    [
+     "Hawthorn shieldbug",
+     "hawthorn shield bug"
+    ],
+    "Forest bug",
+    "Meadow grasshopper",
+    "Common field grasshopper",
+    [
+     "Oak bush-cricket",
+     "oak bush cricket"
+    ],
+    [
+     "White-legged snake millipede",
+     "snake millipede"
+    ],
+    "Flat-backed millipede",
+    [
+     "Drone fly",
+     "dronefly",
+     "tapered drone fly"
+    ],
+    [
+     "Pseudoscorpion",
+     "false scorpion"
+    ],
+    "Common blue damselfly",
+    [
+     "Wood ant",
+     "southern wood ant"
     ]
    ]
   },
@@ -3224,6 +3459,11 @@
      "Broad bean",
      "fava bean"
     ],
+    [
+     "Edamame",
+     "soya bean",
+     "soybean"
+    ],
     "Cucumber",
     "Rhubarb",
     "Leek",
@@ -3273,9 +3513,7 @@
      "brussel sprout"
     ],
     "Garlic",
-    [
-     "Elephant garlic"
-    ],
+    "Elephant garlic",
     "Parsnip",
     "Turnip",
     [
@@ -3443,9 +3681,7 @@
     ],
     "Red cabbage",
     "Savoy cabbage",
-    [
-     "Spring cabbage"
-    ],
+    "Spring cabbage",
     "Spring greens",
     [
      "Purple sprouting broccoli",
@@ -3519,15 +3755,9 @@
     "Tomatillo",
     "Spaghetti squash",
     "Okra",
-    [
-     "Mushroom"
-    ],
-    [
-     "Lemon"
-    ],
-    [
-     "Watermelon"
-    ],
+    "Mushroom",
+    "Lemon",
+    "Watermelon",
     "Red onion",
     "New potato",
     [
@@ -3570,7 +3800,33 @@
      "Morello cherry",
      "Morello cherries"
     ],
-    "Conference pear"
+    "Conference pear",
+    [
+     "Flower sprouts",
+     "kalettes",
+     "kalette"
+    ],
+    "Asparagus pea",
+    [
+     "Chilean guava",
+     "ugni"
+    ],
+    [
+     "Marsh samphire",
+     "samphire"
+    ],
+    "Tiger nut",
+    "Wonderberry",
+    [
+     "Yardlong bean",
+     "snake bean"
+    ],
+    [
+     "Rat tail radish",
+     "rat's tail radish"
+    ],
+    "Achocha",
+    "American groundnut"
    ]
   },
   {
@@ -3601,7 +3857,8 @@
     "Zebra",
     [
      "Panda",
-     "giant panda"
+     "giant panda",
+     "panda bear"
     ],
     [
      "Hippo",
@@ -3697,9 +3954,7 @@
     "Caterpillar",
     "Grasshopper",
     "Locust",
-    [
-     "Termite"
-    ],
+    "Termite",
     [
      "Aphid",
      "greenfly",
@@ -3862,6 +4117,7 @@
      "Butterfly",
      "Butterflies"
     ],
+    "Hummingbird",
     [
      "Bumblebee",
      "bumble bee"
@@ -3874,7 +4130,22 @@
     [
      "Wood pigeon",
      "woodpigeon"
-    ]
+    ],
+    "Parrotfish",
+    "Surgeonfish",
+    "Oilbird",
+    "Honey possum",
+    "Ruffed lemur",
+    "Weevil",
+    "Leaf beetle",
+    "Sawfly",
+    "White-tailed deer",
+    "Moth"
+   ],
+   "wrong": [
+    "Bear",
+    "Brown bear",
+    "Grizzly bear"
    ]
   }
  ]

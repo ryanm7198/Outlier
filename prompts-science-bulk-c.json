@@ -290,6 +290,12 @@
     ],
     "Lightning",
     [
+     "Electric spark",
+     "spark",
+     "sparks",
+     "electrical spark"
+    ],
+    [
      "Firefly",
      "fireflies",
      "lightning bug"
@@ -397,6 +403,20 @@
     [
      "Gas lamp",
      "gas light"
+    ],
+    [
+     "Tilley lamp",
+     "pressure lamp"
+    ],
+    [
+     "Carbide lamp",
+     "miner's lamp"
+    ],
+    [
+     "Gas mantle"
+    ],
+    [
+     "Limelight"
     ],
     [
      "Fluorescent light",
@@ -736,6 +756,23 @@
      "Fibre-optic lamp",
      "fibre optic"
     ],
+    [
+     "Cathode-ray tube",
+     "CRT",
+     "CRT television"
+    ],
+    [
+     "Electroluminescent wire",
+     "EL wire"
+    ],
+    [
+     "Plasma screen",
+     "plasma TV",
+     "plasma display"
+    ],
+    [
+     "Luminol"
+    ],
     "OLED",
     [
      "LCD screen",
@@ -771,6 +808,13 @@
      "Andromeda"
     ],
     "Milky Way"
+   ],
+   "wrong": [
+    "moon",
+    "the moon",
+    "moonlight",
+    "mirror",
+    "mirrors"
    ]
   },
   {
@@ -3678,10 +3722,7 @@
      "Hydrogen peroxide",
      "peroxide"
     ],
-    [
-     "Ammonia solution",
-     "ammonia"
-    ],
+    "Ammonia solution",
     [
      "Glycerol",
      "glycerine",
@@ -3744,6 +3785,9 @@
     ],
     "Liquid crystal",
     "Ferrofluid",
+    [
+     "Galinstan"
+    ],
     [
      "Saline",
      "saline solution",
@@ -3878,10 +3922,22 @@
     ],
     "Salad cream",
     [
+     "Mayonnaise",
+     "mayo"
+    ],
+    [
      "Brown sauce",
      "HP sauce",
      "HP"
     ]
+   ],
+   "wrong": [
+    "glass",
+    "gallium",
+    "caesium",
+    "cesium",
+    "liquid nitrogen",
+    "ammonia"
    ]
   },
   {
@@ -4904,6 +4960,14 @@
      "sand dunes",
      "dunes"
     ],
+    [
+     "Barchan",
+     "barchan dune"
+    ],
+    [
+     "Erg",
+     "sand sea"
+    ],
     "Peninsula",
     [
      "Headland",
@@ -4921,8 +4985,19 @@
      "river delta"
     ],
     [
+     "Alluvial fan"
+    ],
+    [
      "Meander",
      "meanders"
+    ],
+    [
+     "River cliff",
+     "cut bank"
+    ],
+    [
+     "Slip-off slope",
+     "point bar"
     ],
     [
      "Oxbow lake",
@@ -4950,6 +5025,13 @@
      "Wave-cut platform",
      "wave cut platform"
     ],
+    [
+     "Wave-cut notch",
+     "wave cut notch"
+    ],
+    [
+     "Raised beach"
+    ],
     "Lagoon",
     [
      "Reef",
@@ -4960,7 +5042,20 @@
      "fiord",
      "sea loch"
     ],
+    [
+     "Ria"
+    ],
     "Glen",
+    [
+     "Strath"
+    ],
+    [
+     "Gill",
+     "ghyll"
+    ],
+    [
+     "Clough"
+    ],
     [
      "Gully",
      "gulley"
@@ -4999,9 +5094,32 @@
     ],
     "U-shaped valley",
     "V-shaped valley",
+    [
+     "Interlocking spurs",
+     "interlocking spur"
+    ],
+    [
+     "Truncated spur",
+     "truncated spurs"
+    ],
     "Hanging valley",
     "Moraine",
     "Drumlin",
+    [
+     "Roche moutonnée",
+     "roche moutonnee",
+     "rôche moutonnée"
+    ],
+    [
+     "Crag and tail"
+    ],
+    [
+     "Kame"
+    ],
+    [
+     "Outwash plain",
+     "sandur"
+    ],
     [
      "Erratic",
      "glacial erratic"
@@ -5023,6 +5141,13 @@
     [
      "Escarpment",
      "scarp"
+    ],
+    [
+     "Cuesta"
+    ],
+    [
+     "Hogback",
+     "hog's back"
     ],
     "Butte",
     "Badlands",
@@ -5068,6 +5193,10 @@
      "salt pan",
      "salt flats"
     ],
+    [
+     "Dry lake",
+     "playa"
+    ],
     "Geyser",
     [
      "Hot spring",
@@ -5084,6 +5213,19 @@
     ],
     "Caldera",
     [
+     "Shield volcano"
+    ],
+    [
+     "Stratovolcano",
+     "composite volcano"
+    ],
+    [
+     "Cinder cone"
+    ],
+    [
+     "Lava dome"
+    ],
+    [
      "Lava field",
      "lava flow"
     ],
@@ -5097,6 +5239,9 @@
      "swallow hole",
      "pothole",
      "shakehole"
+    ],
+    [
+     "Cenote"
     ],
     [
      "Limestone pavement",
@@ -5168,6 +5313,24 @@
      "bar"
     ],
     "Tombolo",
+    [
+     "Barrier island"
+    ],
+    [
+     "Bight"
+    ],
+    [
+     "Skerry"
+    ],
+    [
+     "Islet"
+    ],
+    [
+     "Shoal"
+    ],
+    [
+     "Machair"
+    ],
     "Bluff",
     [
      "Knoll",
@@ -5191,6 +5354,14 @@
      "range",
      "mountain chain",
      "chain of mountains"
+    ],
+    [
+     "Massif"
+    ],
+    [
+     "Highlands",
+     "highland",
+     "uplands"
     ],
     [
      "Slope",
@@ -5282,6 +5453,16 @@
      "monadnock"
     ],
     [
+     "Mushroom rock",
+     "pedestal rock"
+    ],
+    [
+     "Nunatak"
+    ],
+    [
+     "Pingo"
+    ],
+    [
      "Kopje",
      "koppie"
     ],
@@ -5298,6 +5479,12 @@
      "Karst",
      "karst landscape"
     ]
+   ],
+   "wrong": [
+    "canal",
+    "reservoir",
+    "dam",
+    "quarry"
    ]
   }
  ]
