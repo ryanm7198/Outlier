@@ -1,0 +1,957 @@
+{
+ "cat": "sport",
+ "prompts": [
+  {
+   "id": "f1c-singapore-gp",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who has won the Singapore Grand Prix as a Formula 1 race (2008 to 2025)",
+   "answers": [
+    [
+     "Lewis Hamilton",
+     "Hamilton",
+     "Sir Lewis Hamilton"
+    ],
+    [
+     "Sebastian Vettel",
+     "Vettel",
+     "Seb Vettel"
+    ],
+    [
+     "Fernando Alonso",
+     "Alonso"
+    ],
+    [
+     "Lando Norris",
+     "Norris",
+     "Lando"
+    ],
+    [
+     "George Russell",
+     "Russell"
+    ],
+    [
+     "Nico Rosberg",
+     "Rosberg"
+    ],
+    [
+     "Carlos Sainz Jr.",
+     "Carlos Sainz",
+     "Sainz",
+     "Carlos Sainz Jr",
+     "Sainz Jr"
+    ],
+    [
+     "Sergio Pérez",
+     "Sergio Perez",
+     "Pérez",
+     "Perez",
+     "Checo",
+     "Checo Perez"
+    ]
+   ]
+  },
+  {
+   "id": "f1c-united-states-gp",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who has won the United States Grand Prix as a Formula 1 race (1959 to 2025, all venues, incl. the Watkins Glen race also called the US Grand Prix East in 1976 to 1980; the Indianapolis 500 and the separate US Grand Prix West (Long Beach), Detroit, Dallas, Caesars Palace, Miami and Las Vegas Grands Prix don't count)",
+   "answers": [
+    [
+     "Lewis Hamilton",
+     "Hamilton",
+     "Sir Lewis Hamilton"
+    ],
+    [
+     "Michael Schumacher",
+     "Schumi",
+     "Schumacher"
+    ],
+    [
+     "Ayrton Senna",
+     "Senna"
+    ],
+    [
+     "Max Verstappen",
+     "Verstappen"
+    ],
+    [
+     "Sebastian Vettel",
+     "Vettel",
+     "Seb Vettel"
+    ],
+    [
+     "Alain Prost",
+     "Prost",
+     "The Professor"
+    ],
+    [
+     "James Hunt",
+     "Hunt"
+    ],
+    [
+     "Niki Lauda",
+     "Lauda",
+     "Nikki Lauda"
+    ],
+    [
+     "Kimi Räikkönen",
+     "Kimi Raikkonen",
+     "Räikkönen",
+     "Raikkonen",
+     "Iceman"
+    ],
+    [
+     "Jackie Stewart",
+     "Sir Jackie Stewart"
+    ],
+    [
+     "Jim Clark",
+     "Clark",
+     "Jimmy Clark"
+    ],
+    "Graham Hill",
+    [
+     "Stirling Moss",
+     "Sir Stirling Moss",
+     "Moss"
+    ],
+    [
+     "Mika Häkkinen",
+     "Mika Hakkinen",
+     "Häkkinen",
+     "Hakkinen"
+    ],
+    [
+     "Charles Leclerc",
+     "Leclerc"
+    ],
+    [
+     "Rubens Barrichello",
+     "Barrichello",
+     "Rubinho"
+    ],
+    [
+     "Valtteri Bottas",
+     "Bottas"
+    ],
+    "Gilles Villeneuve",
+    [
+     "Emerson Fittipaldi",
+     "Fittipaldi",
+     "Emmo"
+    ],
+    "Bruce McLaren",
+    [
+     "Alan Jones",
+     "Jones"
+    ],
+    [
+     "Jochen Rindt",
+     "Rindt"
+    ],
+    [
+     "Ronnie Peterson",
+     "Peterson"
+    ],
+    [
+     "Carlos Reutemann",
+     "Reutemann",
+     "Lole Reutemann"
+    ],
+    [
+     "François Cevert",
+     "Francois Cevert",
+     "Cevert"
+    ],
+    "Innes Ireland"
+   ]
+  },
+  {
+   "id": "f1c-bahrain-gp",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who has won the Bahrain Grand Prix as a Formula 1 race (2004 to 2025)",
+   "answers": [
+    [
+     "Lewis Hamilton",
+     "Hamilton",
+     "Sir Lewis Hamilton"
+    ],
+    [
+     "Michael Schumacher",
+     "Schumi",
+     "Schumacher"
+    ],
+    [
+     "Max Verstappen",
+     "Verstappen"
+    ],
+    [
+     "Sebastian Vettel",
+     "Vettel",
+     "Seb Vettel"
+    ],
+    [
+     "Fernando Alonso",
+     "Alonso"
+    ],
+    [
+     "Jenson Button",
+     "Button"
+    ],
+    [
+     "Charles Leclerc",
+     "Leclerc"
+    ],
+    [
+     "Oscar Piastri",
+     "Piastri"
+    ],
+    [
+     "Nico Rosberg",
+     "Rosberg"
+    ],
+    [
+     "Felipe Massa",
+     "Massa"
+    ]
+   ]
+  },
+  {
+   "id": "f1c-chinese-gp",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who has won the Chinese Grand Prix as a Formula 1 race (2004 to 2025)",
+   "answers": [
+    [
+     "Lewis Hamilton",
+     "Hamilton",
+     "Sir Lewis Hamilton"
+    ],
+    [
+     "Michael Schumacher",
+     "Schumi",
+     "Schumacher"
+    ],
+    [
+     "Max Verstappen",
+     "Verstappen"
+    ],
+    [
+     "Sebastian Vettel",
+     "Vettel",
+     "Seb Vettel"
+    ],
+    [
+     "Fernando Alonso",
+     "Alonso"
+    ],
+    [
+     "Jenson Button",
+     "Button"
+    ],
+    [
+     "Kimi Räikkönen",
+     "Kimi Raikkonen",
+     "Räikkönen",
+     "Raikkonen",
+     "Iceman"
+    ],
+    [
+     "Daniel Ricciardo",
+     "Ricciardo",
+     "Danny Ric"
+    ],
+    [
+     "Oscar Piastri",
+     "Piastri"
+    ],
+    [
+     "Nico Rosberg",
+     "Rosberg"
+    ],
+    [
+     "Rubens Barrichello",
+     "Barrichello",
+     "Rubinho"
+    ]
+   ]
+  },
+  {
+   "id": "f1c-malaysian-gp",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who has won the Malaysian Grand Prix as a Formula 1 race (1999 to 2017, at Sepang)",
+   "answers": [
+    [
+     "Lewis Hamilton",
+     "Hamilton",
+     "Sir Lewis Hamilton"
+    ],
+    [
+     "Michael Schumacher",
+     "Schumi"
+    ],
+    [
+     "Max Verstappen",
+     "Verstappen"
+    ],
+    [
+     "Sebastian Vettel",
+     "Vettel",
+     "Seb Vettel"
+    ],
+    [
+     "Fernando Alonso",
+     "Alonso"
+    ],
+    [
+     "Jenson Button",
+     "Button"
+    ],
+    [
+     "Kimi Räikkönen",
+     "Kimi Raikkonen",
+     "Räikkönen",
+     "Raikkonen",
+     "Iceman"
+    ],
+    [
+     "Daniel Ricciardo",
+     "Ricciardo",
+     "Danny Ric"
+    ],
+    [
+     "Eddie Irvine",
+     "Irvine"
+    ],
+    "Ralf Schumacher",
+    [
+     "Giancarlo Fisichella",
+     "Fisichella",
+     "Fisico"
+    ]
+   ]
+  },
+  {
+   "id": "f1c-european-gp",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who has won the European Grand Prix as a standalone Formula 1 race (1983 to 2016, incl. the 2016 race in Baku; not the honorary 'European Grand Prix' title given to other Grands Prix up to 1977)",
+   "answers": [
+    [
+     "Michael Schumacher",
+     "Schumi"
+    ],
+    [
+     "Ayrton Senna",
+     "Senna"
+    ],
+    [
+     "Nigel Mansell",
+     "Mansell",
+     "Our Nige",
+     "Il Leone"
+    ],
+    [
+     "Alain Prost",
+     "Prost",
+     "The Professor"
+    ],
+    [
+     "Sebastian Vettel",
+     "Vettel",
+     "Seb Vettel"
+    ],
+    [
+     "Fernando Alonso",
+     "Alonso"
+    ],
+    [
+     "Nico Rosberg",
+     "Rosberg"
+    ],
+    [
+     "Mika Häkkinen",
+     "Mika Hakkinen",
+     "Häkkinen",
+     "Hakkinen"
+    ],
+    "Jacques Villeneuve",
+    [
+     "Nelson Piquet",
+     "Piquet",
+     "Nelson Piquet Sr"
+    ],
+    [
+     "Rubens Barrichello",
+     "Barrichello",
+     "Rubinho"
+    ],
+    [
+     "Felipe Massa",
+     "Massa"
+    ],
+    [
+     "Johnny Herbert",
+     "Herbert"
+    ],
+    "Ralf Schumacher"
+   ]
+  },
+  {
+   "id": "f1c-portuguese-gp",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who has won the Portuguese Grand Prix as a Formula 1 race (1958 to 2021)",
+   "answers": [
+    [
+     "Lewis Hamilton",
+     "Hamilton",
+     "Sir Lewis Hamilton"
+    ],
+    [
+     "Ayrton Senna",
+     "Senna"
+    ],
+    [
+     "Michael Schumacher",
+     "Schumi",
+     "Schumacher"
+    ],
+    [
+     "Nigel Mansell",
+     "Mansell",
+     "Our Nige",
+     "Il Leone"
+    ],
+    [
+     "Alain Prost",
+     "Prost",
+     "The Professor"
+    ],
+    "Damon Hill",
+    [
+     "Stirling Moss",
+     "Sir Stirling Moss",
+     "Moss"
+    ],
+    [
+     "David Coulthard",
+     "Coulthard",
+     "DC"
+    ],
+    "Jacques Villeneuve",
+    [
+     "Jack Brabham",
+     "Sir Jack Brabham",
+     "Brabham",
+     "Black Jack"
+    ],
+    [
+     "Gerhard Berger",
+     "Berger"
+    ],
+    [
+     "Riccardo Patrese",
+     "Patrese",
+     "Ricardo Patrese"
+    ]
+   ]
+  },
+  {
+   "id": "f1c-south-african-gp",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who has won the South African Grand Prix as a Formula 1 race (1961 to 1993, incl. the non-championship F1 races of 1961 and 1966)",
+   "answers": [
+    [
+     "Nigel Mansell",
+     "Mansell",
+     "Our Nige",
+     "Il Leone"
+    ],
+    [
+     "Alain Prost",
+     "Prost",
+     "The Professor"
+    ],
+    [
+     "Niki Lauda",
+     "Lauda",
+     "Nikki Lauda"
+    ],
+    [
+     "Jim Clark",
+     "Clark",
+     "Jimmy Clark"
+    ],
+    [
+     "Jackie Stewart",
+     "Sir Jackie Stewart"
+    ],
+    "Graham Hill",
+    [
+     "Jody Scheckter",
+     "Scheckter",
+     "Jody Schecter"
+    ],
+    "Gilles Villeneuve",
+    [
+     "Jack Brabham",
+     "Sir Jack Brabham",
+     "Brabham",
+     "Black Jack"
+    ],
+    [
+     "Mario Andretti",
+     "Andretti"
+    ],
+    [
+     "Ronnie Peterson",
+     "Peterson"
+    ],
+    [
+     "Denny Hulme",
+     "Denis Hulme",
+     "Hulme"
+    ],
+    [
+     "Carlos Reutemann",
+     "Reutemann",
+     "Lole Reutemann"
+    ],
+    [
+     "Riccardo Patrese",
+     "Patrese",
+     "Ricardo Patrese"
+    ],
+    [
+     "René Arnoux",
+     "Rene Arnoux",
+     "Arnoux"
+    ],
+    [
+     "Pedro Rodríguez",
+     "Pedro Rodriguez"
+    ],
+    [
+     "Mike Spence",
+     "Spence"
+    ]
+   ]
+  },
+  {
+   "id": "f1c-winners-1970s",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who won a Formula 1 World Championship Grand Prix in the 1970s (1970 to 1979)",
+   "answers": [
+    [
+     "James Hunt",
+     "Hunt"
+    ],
+    [
+     "Niki Lauda",
+     "Lauda",
+     "Nikki Lauda"
+    ],
+    [
+     "Jackie Stewart",
+     "Sir Jackie Stewart"
+    ],
+    [
+     "Emerson Fittipaldi",
+     "Fittipaldi",
+     "Emmo"
+    ],
+    [
+     "Mario Andretti",
+     "Andretti"
+    ],
+    "Gilles Villeneuve",
+    [
+     "Jody Scheckter",
+     "Scheckter",
+     "Jody Schecter"
+    ],
+    [
+     "Ronnie Peterson",
+     "Peterson"
+    ],
+    [
+     "Jochen Rindt",
+     "Rindt"
+    ],
+    [
+     "Jack Brabham",
+     "Sir Jack Brabham",
+     "Brabham",
+     "Black Jack"
+    ],
+    [
+     "Alan Jones",
+     "Jones"
+    ],
+    [
+     "Carlos Reutemann",
+     "Reutemann",
+     "Lole Reutemann"
+    ],
+    [
+     "Clay Regazzoni",
+     "Gianclaudio Regazzoni",
+     "Regazzoni"
+    ],
+    [
+     "Jacky Ickx",
+     "Ickx"
+    ],
+    [
+     "Denny Hulme",
+     "Denis Hulme",
+     "Hulme"
+    ],
+    [
+     "John Watson",
+     "Watson"
+    ],
+    [
+     "François Cevert",
+     "Francois Cevert",
+     "Cevert"
+    ],
+    [
+     "Jacques Laffite",
+     "Laffite",
+     "Jacques Lafitte"
+    ],
+    [
+     "Patrick Depailler",
+     "Depailler"
+    ],
+    [
+     "Jo Siffert",
+     "Joseph Siffert",
+     "Seppi Siffert",
+     "Siffert"
+    ],
+    [
+     "Pedro Rodríguez",
+     "Pedro Rodriguez"
+    ],
+    [
+     "Peter Revson",
+     "Revson"
+    ],
+    "Jochen Mass",
+    [
+     "Jean-Pierre Jabouille",
+     "Jean Pierre Jabouille",
+     "Jabouille"
+    ],
+    [
+     "Carlos Pace",
+     "José Carlos Pace",
+     "Jose Carlos Pace"
+    ],
+    [
+     "Peter Gethin",
+     "Gethin"
+    ],
+    [
+     "Jean-Pierre Beltoise",
+     "Jean Pierre Beltoise",
+     "Beltoise"
+    ],
+    [
+     "Vittorio Brambilla",
+     "Brambilla"
+    ],
+    [
+     "Gunnar Nilsson",
+     "Nilsson"
+    ]
+   ]
+  },
+  {
+   "id": "f1c-winners-1980s",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who won a Formula 1 World Championship Grand Prix in the 1980s (1980 to 1989)",
+   "answers": [
+    [
+     "Ayrton Senna",
+     "Senna"
+    ],
+    [
+     "Alain Prost",
+     "Prost",
+     "The Professor"
+    ],
+    [
+     "Nigel Mansell",
+     "Mansell",
+     "Our Nige",
+     "Il Leone"
+    ],
+    [
+     "Niki Lauda",
+     "Lauda",
+     "Nikki Lauda"
+    ],
+    [
+     "Nelson Piquet",
+     "Piquet",
+     "Nelson Piquet Sr"
+    ],
+    "Gilles Villeneuve",
+    [
+     "Keke Rosberg",
+     "Keijo Rosberg",
+     "Rosberg"
+    ],
+    [
+     "Alan Jones",
+     "Jones"
+    ],
+    [
+     "Gerhard Berger",
+     "Berger"
+    ],
+    [
+     "John Watson",
+     "Watson"
+    ],
+    [
+     "Riccardo Patrese",
+     "Patrese",
+     "Ricardo Patrese"
+    ],
+    [
+     "René Arnoux",
+     "Rene Arnoux",
+     "Arnoux"
+    ],
+    [
+     "Carlos Reutemann",
+     "Reutemann",
+     "Lole Reutemann"
+    ],
+    [
+     "Michele Alboreto",
+     "Alboreto"
+    ],
+    [
+     "Didier Pironi",
+     "Pironi"
+    ],
+    [
+     "Jacques Laffite",
+     "Laffite",
+     "Jacques Lafitte"
+    ],
+    [
+     "Patrick Tambay",
+     "Tambay"
+    ],
+    [
+     "Elio de Angelis",
+     "De Angelis"
+    ],
+    [
+     "Thierry Boutsen",
+     "Boutsen"
+    ],
+    [
+     "Jean-Pierre Jabouille",
+     "Jean Pierre Jabouille",
+     "Jabouille"
+    ],
+    [
+     "Alessandro Nannini",
+     "Sandro Nannini",
+     "Nannini"
+    ]
+   ]
+  },
+  {
+   "id": "f1c-winners-1990s",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who won a Formula 1 World Championship Grand Prix in the 1990s (1990 to 1999)",
+   "answers": [
+    [
+     "Michael Schumacher",
+     "Schumi",
+     "Schumacher"
+    ],
+    [
+     "Ayrton Senna",
+     "Senna"
+    ],
+    "Damon Hill",
+    [
+     "Nigel Mansell",
+     "Mansell",
+     "Our Nige",
+     "Il Leone"
+    ],
+    [
+     "Alain Prost",
+     "Prost",
+     "The Professor"
+    ],
+    [
+     "Mika Häkkinen",
+     "Mika Hakkinen",
+     "Häkkinen",
+     "Hakkinen"
+    ],
+    [
+     "David Coulthard",
+     "Coulthard",
+     "DC"
+    ],
+    "Jacques Villeneuve",
+    [
+     "Eddie Irvine",
+     "Irvine"
+    ],
+    [
+     "Johnny Herbert",
+     "Herbert"
+    ],
+    [
+     "Gerhard Berger",
+     "Berger"
+    ],
+    [
+     "Nelson Piquet",
+     "Piquet",
+     "Nelson Piquet Sr"
+    ],
+    [
+     "Riccardo Patrese",
+     "Patrese",
+     "Ricardo Patrese"
+    ],
+    [
+     "Jean Alesi",
+     "Alesi"
+    ],
+    [
+     "Heinz-Harald Frentzen",
+     "Heinz Harald Frentzen",
+     "HH Frentzen",
+     "Frentzen"
+    ],
+    [
+     "Olivier Panis",
+     "Panis"
+    ],
+    [
+     "Thierry Boutsen",
+     "Boutsen"
+    ]
+   ]
+  },
+  {
+   "id": "f1c-winners-2000s",
+   "tags": [
+    "f1"
+   ],
+   "text": "Name a driver who won a Formula 1 World Championship Grand Prix in the 2000s (2000 to 2009)",
+   "answers": [
+    [
+     "Lewis Hamilton",
+     "Hamilton",
+     "Sir Lewis Hamilton"
+    ],
+    [
+     "Michael Schumacher",
+     "Schumi"
+    ],
+    [
+     "Fernando Alonso",
+     "Alonso"
+    ],
+    [
+     "Jenson Button",
+     "Button"
+    ],
+    [
+     "Sebastian Vettel",
+     "Vettel",
+     "Seb Vettel"
+    ],
+    [
+     "Kimi Räikkönen",
+     "Kimi Raikkonen",
+     "Räikkönen",
+     "Raikkonen",
+     "Iceman"
+    ],
+    [
+     "David Coulthard",
+     "Coulthard",
+     "DC"
+    ],
+    [
+     "Mika Häkkinen",
+     "Mika Hakkinen",
+     "Häkkinen",
+     "Hakkinen"
+    ],
+    [
+     "Rubens Barrichello",
+     "Barrichello",
+     "Rubinho"
+    ],
+    [
+     "Felipe Massa",
+     "Massa"
+    ],
+    [
+     "Mark Webber",
+     "Webber"
+    ],
+    [
+     "Juan Pablo Montoya",
+     "Montoya",
+     "JPM"
+    ],
+    "Ralf Schumacher",
+    [
+     "Giancarlo Fisichella",
+     "Fisichella",
+     "Fisico"
+    ],
+    [
+     "Jarno Trulli",
+     "Trulli"
+    ],
+    [
+     "Robert Kubica",
+     "Kubica"
+    ],
+    [
+     "Heikki Kovalainen",
+     "Kovalainen"
+    ]
+   ]
+  }
+ ]
+}
