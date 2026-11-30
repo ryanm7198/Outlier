@@ -1586,6 +1586,7 @@ async function startDaily(cat = dailyCat(pick)) {
   const run = { day, key, saved };
   if (saved.done) return dailySummary(run);
   if (saved.results.length) return dailyQuestion(run);
+  if (!await needName()) return;
   intro(`Daily seven · ${day.label}`, `#${day.number} · ${day.prompts.length} prompts · ${Math.round(day.roundMs / 1000)} seconds each`, () => dailyQuestion(run));
 }
 
@@ -1732,9 +1733,9 @@ function dailySummary(run) {
   };
   postDaily(run, store.get('outlier.name', '') || 'Player').then(b => { draw(b); checkBadges(); dailyLeagues(); });
   $('#setname').onclick = async () => {
-    const name = $('#who').value.trim().slice(0, 16);
+    let name = $('#who').value.trim().slice(0, 16);
     if (!name) return toast('Type a name first');
-    store.set('outlier.name', name);
+    try { name = await checkName(name); } catch (e) { return toast(e.message); }
     draw(await postDaily(run, name));
     toast('Saved');
   };
@@ -2095,6 +2096,40 @@ async function dailyLeagues() {
     if (b) return leaguePage(b.dataset.c, 'today');
     if (e.target.closest('[data-new]')) { store.set('outlier.boardView', 'leagues'); leaguesMenu(); }
   };
+}
+
+// The daily's leaderboard wants a real, polite name, so ask before the first prompt. The server checks it (the
+// profanity filter lives there); a name it has passed is remembered so this doesn't ask again.
+async function checkName(name) {
+  const r = await api('/api/name', { name });
+  store.set('outlier.name', r.name);
+  store.set('outlier.nameOk', r.name);
+  return r.name;
+}
+
+async function needName() {
+  const have = store.get('outlier.name', '');
+  if (have && store.get('outlier.nameOk', '') === have) return true;
+  if (have) { try { await checkName(have); return true; } catch (e) { if (!e.status) return true; } }   // offline: don't block the game
+  return new Promise(done => {
+    let ok = false;
+    const close = openSheet('Your name', () => `<form id="nmForm" class="stack">
+      <p class="fine">It goes on today's leaderboard so friends can find you.</p>
+      <div class="field"><label for="nmName">Name</label>
+      <input type="text" id="nmName" maxlength="16" placeholder="What should everyone call you?" autocomplete="nickname"></div>
+      <button class="btn primary">Play</button></form>`, () => {});
+    const form = $('#nmForm'), box = $('#nmName');
+    box.focus();
+    form.onsubmit = async e => {
+      e.preventDefault();
+      if (!box.value.trim()) { box.focus(); return toast('Enter a name first'); }
+      form.querySelector('button').disabled = true;
+      try { await checkName(box.value); ok = true; close(); }
+      catch (err) { toast(err.message); form.querySelector('button').disabled = false; box.select(); }
+    };
+    const watch = new MutationObserver(() => { if (!form.isConnected) { watch.disconnect(); done(ok); } });
+    watch.observe(document.body, { childList: true });
+  });
 }
 
 async function postDaily(run, name) {

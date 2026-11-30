@@ -376,6 +376,9 @@ def open_db():
                "PRIMARY KEY (prompt_id, key))")
     DB.execute("CREATE TABLE IF NOT EXISTS scores (seed TEXT, cid TEXT, name TEXT, total INTEGER, pts TEXT, "
                "ts INTEGER, PRIMARY KEY (seed, cid))")
+    # Who first posted a name on a board from a network (hashed with the seed, never the raw address), so a private
+    # window or cleared browser replaying the same game under the same name doesn't add a second row
+    DB.execute("CREATE TABLE IF NOT EXISTS score_ips (seed TEXT, ip TEXT, name TEXT, cid TEXT, PRIMARY KEY (seed, ip, name))")
     DB.execute("CREATE TABLE IF NOT EXISTS review_seen (prompt_id TEXT, key TEXT, verdict TEXT, ts INTEGER, "
                "PRIMARY KEY (prompt_id, key))")
     DB.execute("CREATE TABLE IF NOT EXISTS daily_pins (cat TEXT, day TEXT, ids TEXT, PRIMARY KEY (cat, day))")
@@ -415,6 +418,10 @@ def open_db():
     DB.execute("CREATE TABLE IF NOT EXISTS leagues (code TEXT PRIMARY KEY, name TEXT, owner_cid TEXT, created INTEGER)")
     DB.execute("CREATE TABLE IF NOT EXISTS league_members (code TEXT, cid TEXT, name TEXT, joined INTEGER, PRIMARY KEY (code, cid))")
     DB.execute("CREATE INDEX IF NOT EXISTS league_members_cid ON league_members (cid)")
+    for table in ("scores", "league_members"):   # names from before the profanity filter
+        rude = [n for (n,) in DB.execute(f"SELECT DISTINCT name FROM {table}") if is_rude(n)]
+        DB.executemany(f"UPDATE {table} SET name = 'Player' WHERE name = ?", [(n,) for n in rude])
+    DB.commit()
     try:   # 1 = an answer approved by hand (python server.py approve), which lives only in the database
         DB.execute("ALTER TABLE answers ADD COLUMN extra INTEGER NOT NULL DEFAULT 0")
     except sqlite3.OperationalError:
@@ -1757,16 +1764,24 @@ def post_score(body):
         raise ApiError(400, "Bad score")
     if seed in past_daily_seeds():   # an archive replay must not land on that day's (or the week's / all-time) board
         raise ApiError(403, "Past dailies don't count for the leaderboard")
-    name = " ".join(str(body.get("name") or "").split())[:16] or "Player"
-    if body.get("name"):   # keep league boards in step with the name on the public one
+    name = clean_text(body.get("name"), 16)
+    if not name or is_rude(name):   # the page asks for a polite name before the daily; this is the backstop
+        name = "Player"
+    if name != "Player":   # keep league boards in step with the name on the public one
         DB.execute("UPDATE league_members SET name = ? WHERE cid = ?", (league_player(name), cid))
     total = sum(pts)
     row = DB.execute("SELECT total FROM scores WHERE seed = ? AND cid = ?", (seed, cid)).fetchone()
     if row is None:
+        ip, key = sha(seed + "|" + str(CURRENT.get("ip") or ""))[:24], name.lower()
+        first = DB.execute("SELECT s.cid FROM score_ips i JOIN scores s ON s.seed = i.seed AND s.cid = i.cid "
+                           "WHERE i.seed = ? AND i.ip = ? AND i.name = ?", (seed, ip, key)).fetchone()
+        if first:   # the same name from the same network on another browser: one row per player, the first score stands
+            return board_out(seed, first[0])
         if DB.execute("SELECT COUNT(*) FROM scores WHERE seed = ?", (seed,)).fetchone()[0] >= BOARD_MAX:
             return board_out(seed, cid)
         DB.execute("INSERT INTO scores VALUES (?, ?, ?, ?, ?, ?)",
                    (seed, cid, name, total, ".".join(map(str, pts)), int(time.time())))
+        DB.execute("INSERT OR IGNORE INTO score_ips VALUES (?, ?, ?, ?)", (seed, ip, key, cid))
     elif total > row[0]:
         DB.execute("UPDATE scores SET name = ?, total = ?, pts = ?, ts = ? WHERE seed = ? AND cid = ?",
                    (name, total, ".".join(map(str, pts)), int(time.time()), seed, cid))
@@ -1959,8 +1974,52 @@ def clean_text(s, n):
     return " ".join(s.split())[:n].strip()
 
 
+# ---- the profanity filter for names people pick (leaderboards, leagues, party rooms). Prompts and answers aren't
+# touched. Words in RUDE_ANYWHERE are caught even inside other letters ("xXfuckXx", "f.u.c.k"); RUDE_WORDS only as a
+# word of their own, so Arsenal, Dickens, Hancock, Essex and therapist stay fine.
+RUDE_ANYWHERE = """fuck fuk fck fcuk phuck cunt kunt cnt nigger nigga niga faggot wanker wank bollock bastard bitch biatch whore shit
+twat motherf cocksuck dickhead bellend paedo hitler retard spastic jizz piss tosser minge penis vagina porn towelhead
+raghead dildo blowjob handjob cumshot""".split()
+RUDE_WORDS = """cock cocks dick dicks prick nonce pedo rape rapist raping nazi kkk clit cum slag slags shag shagger knob knobhead
+arse arsehole ass asshole tit tits titty boob boobs anal anus sex sexy paki chink spic kike coon wog gook tranny fag
+fags poof poofter negro sperm tranny slut slutty horny nobhead bum bumhole""".split()
+RUDE_FINE = ("scunthorpe", "penistone", "cockburn", "shitake", "pissarro")
+RUDE_LEET = str.maketrans("013457@$!8|", "oieastasibi")
+
+
+def rude_pattern(word):   # "fuck" -> f+u+c+k+, so "fuuuck" matches; "ass" -> a+s{2,}, so "as" doesn't
+    return "".join(re.escape(m.group()[0]) + ("+" if len(m.group()) == 1 else "{%d,}" % len(m.group()))
+                   for m in re.finditer(r"(.)\1*", word))
+
+
+RUDE_IN = re.compile("|".join(map(rude_pattern, RUDE_ANYWHERE)))
+RUDE_WORD = re.compile("(?:%s)(?:s|es|ing|ed|er|ers)?" % "|".join(map(rude_pattern, RUDE_WORDS)))
+
+
+def is_rude(name):
+    s = unicodedata.normalize("NFKD", str(name or "")).lower()
+    s = "".join(ch for ch in s if not unicodedata.combining(ch)).translate(RUDE_LEET)
+    if any(RUDE_WORD.fullmatch(w) for w in re.findall(r"[a-z]+", s)):
+        return True
+    letters = re.sub(r"[^a-z]", "", s)
+    for ok in RUDE_FINE:
+        letters = letters.replace(ok, "")
+    return bool(RUDE_IN.search(letters))
+
+
+def polite(name, n=16):
+    """A cleaned name, or a 400 if it's empty or rude."""
+    name = clean_text(name, n)
+    if not name:
+        raise ApiError(400, "Enter a name first")
+    if is_rude(name):
+        raise ApiError(400, "That name isn't allowed. Pick another one.")
+    return name
+
+
 def league_player(name):
-    return clean_text(name, 16) or "Player"
+    name = clean_text(name, 16)
+    return polite(name) if name else "Player"
 
 
 def league_code(code):
@@ -1995,6 +2054,8 @@ def league_create(body):
     name = clean_text(body.get("name"), 30)
     if not name:
         raise ApiError(400, "Give your league a name")
+    if is_rude(name):
+        raise ApiError(400, "That league name isn't allowed. Pick another one.")
     league_room(cid)
     while True:
         code = "".join(secrets.choice(LEAGUE_ALPHABET) for _ in range(6))
@@ -2044,6 +2105,8 @@ def league_rename(body):
     name = clean_text(body.get("name"), 30)
     if not name:
         raise ApiError(400, "Give your league a name")
+    if is_rude(name):
+        raise ApiError(400, "That league name isn't allowed. Pick another one.")
     DB.execute("UPDATE leagues SET name = ? WHERE code = ?", (name, code))
     DB.commit()
     return {"code": code, "name": name}
@@ -2097,10 +2160,7 @@ PLAYER_COLORS = 12   # swatches the page draws (indexes 0-11)
 
 
 def clean_name(name):
-    name = re.sub(r"\s+", " ", str(name or "")).strip()[:16]
-    if not name:
-        raise ApiError(400, "Enter a name first")
-    return name
+    return polite(name)
 
 
 def add_player(room, name, cid=None):
@@ -2893,6 +2953,8 @@ def api_post(path, body):
         return review_done(body)
     if path == "/api/review/retire":
         return retire_override(body)
+    if path == "/api/name":   # the page checks a name before the daily, so leaderboards get real, polite names
+        return {"name": polite(body.get("name"))}
     if path == "/api/league/create":
         return league_create(body)
     if path == "/api/league/join":
@@ -3079,6 +3141,7 @@ class Handler(BaseHTTPRequestHandler):
                 CURRENT["alt"] = jar.get("outlier_session", "")[:80]
                 CURRENT["host"] = (self.headers.get("Host") or "")[:80]
                 CURRENT["review"] = (self.headers.get("X-Review-Key") or "")[:200]
+                CURRENT["ip"] = ((self.headers.get("X-Forwarded-For") or "").split(",")[0].strip() or self.client_address[0])[:64]
                 out = fn(*args)
                 cookie = CURRENT["cookie"]
             self.send_json(out, cookie=cookie)
