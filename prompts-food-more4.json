@@ -4706,7 +4706,13 @@
    ],
    "text": "Name a hot non-alcoholic drink",
    "answers": [
-    "Tea",
+    [
+     "Tea",
+     "Cup of tea",
+     "Cuppa",
+     "cuppa tea",
+     "brew"
+    ],
     "Coffee",
     [
      "Hot Chocolate",
@@ -4876,7 +4882,8 @@
     [
      "Camomile Tea",
      "Chamomile Tea",
-     "Chamomile"
+     "Chamomile",
+     "Camomile"
     ],
     "Mulled Apple Juice",
     "Hot Apple Juice",
@@ -5087,7 +5094,16 @@
     ],
     "Kinderpunsch",
     "Cascara Tea",
-    "Sea Buckthorn Tea"
+    "Sea Buckthorn Tea",
+    [
+     "Honey and lemon",
+     "hot honey and lemon",
+     "hot lemon and honey"
+    ],
+    [
+     "Steamer",
+     "milk steamer"
+    ]
    ]
   },
   {
@@ -5095,7 +5111,7 @@
    "tags": [
     "drinks"
    ],
-   "text": "Name a type of milk",
+   "text": "Name a type or brand of milk",
    "answers": [
     [
      "Whole Milk",
@@ -5193,8 +5209,6 @@
     "Malted milk",
     "Colostrum",
     "Skimmed milk powder",
-    "Whey",
-    "Dulce de leche",
     "Coffee creamer",
     "Half and half",
     [
@@ -5409,7 +5423,10 @@
     "Almond",
     "Date",
     "Avocado",
-    "Chocolate Chip",
+    [
+     "Chocolate Chip",
+     "Choc chip"
+    ],
     "Mint Aero",
     "Shamrock",
     "Sundae",
@@ -5479,11 +5496,17 @@
     "Pear",
     "Pomegranate",
     "Rhubarb",
-    "Rhubarb and Custard",
+    [
+     "Rhubarb and Custard",
+     "Custard and rhubarb"
+    ],
     "Summer Fruits",
     "Forest Fruits",
     "Tropical",
-    "Strawberries and Cream",
+    [
+     "Strawberries and Cream",
+     "Cream and strawberries"
+    ],
     "Açaí",
     [
      "Chikoo",
@@ -5582,7 +5605,28 @@
     "Nutella Banana",
     "Banana Caramel",
     "Strawberry Shortcake",
-    "Apple Crumble"
+    "Apple Crumble",
+    [
+     "Chocolate and banana",
+     "banana and chocolate"
+    ],
+    [
+     "Strawberry and banana",
+     "banana and strawberry"
+    ],
+    "Chocolate and peanut butter",
+    "Peanut butter and banana",
+    [
+     "Strawberry and vanilla",
+     "vanilla and strawberry"
+    ],
+    [
+     "Chocolate and mint",
+     "mint chocolate",
+     "mint and chocolate"
+    ],
+    "Triple chocolate",
+    "Raspberry and white chocolate"
    ]
   },
   {
