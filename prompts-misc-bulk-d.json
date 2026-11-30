@@ -1,0 +1,3343 @@
+{
+ "cat": "misc",
+ "prompts": [
+  {
+   "id": "mbd-famous-models",
+   "tags": [
+    "style"
+   ],
+   "text": "Name a famous model or supermodel (fashion or glamour, any era)",
+   "answers": [
+    [
+     "Kate Moss",
+     "Moss"
+    ],
+    [
+     "Naomi Campbell",
+     "Naomi",
+     "Campbell"
+    ],
+    [
+     "Twiggy",
+     "Lesley Lawson",
+     "Lesley Hornby"
+    ],
+    [
+     "Cindy Crawford",
+     "Cindy",
+     "Crawford"
+    ],
+    [
+     "Claudia Schiffer",
+     "Claudia",
+     "Schiffer"
+    ],
+    [
+     "Elle Macpherson",
+     "Elle",
+     "Macpherson",
+     "Elle McPherson"
+    ],
+    "Jerry Hall",
+    [
+     "Linda Evangelista",
+     "Evangelista"
+    ],
+    [
+     "Christy Turlington",
+     "Christy",
+     "Turlington"
+    ],
+    [
+     "Cara Delevingne",
+     "Cara"
+    ],
+    [
+     "Gigi Hadid",
+     "Gigi"
+    ],
+    [
+     "Bella Hadid",
+     "Bella"
+    ],
+    [
+     "Kendall Jenner",
+     "Kendall"
+    ],
+    [
+     "Heidi Klum",
+     "Heidi",
+     "Klum"
+    ],
+    [
+     "Tyra Banks",
+     "Tyra"
+    ],
+    [
+     "Gisele Bündchen",
+     "Gisele",
+     "Bündchen",
+     "Gisele Bundchen",
+     "Giselle Bundchen",
+     "Giselle"
+    ],
+    "Jodie Kidd",
+    [
+     "Katie Price",
+     "Jordan",
+     "Katie Price (Jordan)"
+    ],
+    "Nell McAndrew",
+    "Sophie Anderton",
+    "Kelly Brook",
+    [
+     "Pamela Anderson",
+     "Pammy",
+     "Pam Anderson"
+    ],
+    [
+     "Emily Ratajkowski",
+     "EmRata",
+     "Emrata"
+    ],
+    [
+     "Caprice",
+     "Caprice Bourret"
+    ],
+    [
+     "Samantha Fox",
+     "Sam Fox"
+    ],
+    "Iman",
+    [
+     "Jean Shrimpton",
+     "Shrimpton",
+     "The Shrimp"
+    ],
+    "Helena Christensen",
+    [
+     "David Gandy",
+     "Gandy"
+    ],
+    [
+     "Linda Lusardi",
+     "Lusardi"
+    ],
+    [
+     "Rosie Huntington-Whiteley",
+     "Rosie Huntington Whiteley"
+    ],
+    "Agyness Deyn",
+    "Lily Cole",
+    "Jourdan Dunn",
+    "Miranda Kerr",
+    "Adriana Lima",
+    "Alessandra Ambrosio",
+    "Karlie Kloss",
+    [
+     "Hailey Bieber",
+     "Hailey Baldwin"
+    ],
+    "Irina Shayk",
+    "Chrissy Teigen",
+    "Melinda Messenger",
+    "Melanie Sykes",
+    "Lucy Pinder",
+    "Abbey Clancy",
+    "Penny Lancaster",
+    "Yasmin Le Bon",
+    "Sophie Dahl",
+    "Karen Elson",
+    "Brooke Shields",
+    "Christie Brinkley",
+    "Tatjana Patitz",
+    "Stephanie Seymour",
+    [
+     "Eva Herzigová",
+     "Eva Herzigova"
+    ],
+    "Laetitia Casta",
+    "Kaia Gerber",
+    [
+     "Karolína Kurková",
+     "Karolina Kurkova"
+    ],
+    "Doutzen Kroes",
+    "Candice Swanepoel",
+    "Behati Prinsloo",
+    "Lily Donaldson",
+    "Lara Stone",
+    "Stella Tennant",
+    "Georgia May Jagger",
+    "Jade Jagger",
+    "Suki Waterhouse",
+    "Poppy Delevingne",
+    "Pattie Boyd",
+    "Keeley Hazell",
+    "Jodie Marsh",
+    "Anna Nicole Smith",
+    "Carmen Electra",
+    "Danielle Lloyd",
+    "Nicola McLean",
+    "Lisa Snowdon",
+    "Caroline Munro",
+    "Jo Guest",
+    "Maria Whittaker",
+    "Debee Ashby",
+    "Rhian Sugden",
+    "Lucy Collett",
+    "Ashley Graham",
+    "Lauren Hutton",
+    "Veruschka",
+    "Cheryl Tiegs",
+    "Janice Dickinson",
+    [
+     "Gia Carangi",
+     "Gia"
+    ],
+    "Pat Cleveland",
+    "Naomi Sims",
+    "Carla Bruni",
+    "Milla Jovovich",
+    "Natalia Vodianova",
+    "Coco Rocha",
+    "Amber Valletta",
+    "Kristen McMenamy",
+    "Nadja Auermann",
+    "Karen Mulder",
+    "Paulina Porizkova",
+    [
+     "Inès de la Fressange",
+     "Ines de la Fressange"
+    ],
+    "Liu Wen",
+    "Chanel Iman",
+    "Winnie Harlow",
+    "Erin O'Connor",
+    "Lisa Butcher",
+    "Gemma Atkinson",
+    "Gail Porter",
+    "Jamelia",
+    "Peaches Geldof",
+    "Iskra Lawrence",
+    "Leomie Anderson",
+    "Alexina Graham",
+    "Stella Maxwell",
+    "Taylor Hill",
+    "Elsa Hosk",
+    "Barbara Palvin",
+    "Jasmine Tookes",
+    "Lily Aldridge",
+    "Martha Hunt",
+    "Joan Smalls",
+    "Tyson Beckford",
+    "Marcus Schenkenberg",
+    "Lucky Blue Smith",
+    "Jon Kortajarena",
+    [
+     "Fabio Lanzoni",
+     "Fabio"
+    ],
+    "Kathy Ireland",
+    "Halima Aden",
+    "Imaan Hammam",
+    "Mona Tougaard",
+    "Vittoria Ceretti",
+    "Anja Rubik",
+    "Natasha Poly",
+    "Sasha Pivovarova",
+    "Raquel Zimmermann",
+    "Isabeli Fontana",
+    "Wilhelmina Cooper",
+    "Lisa Fonssagrives",
+    "Dorian Leigh",
+    "Suzy Parker",
+    "Peggy Moffitt",
+    "Sam Faiers",
+    "Chloe Goodman",
+    "Michelle Marsh",
+    "Kathy Lloyd",
+    "Suzanne Mizzi",
+    "Leilani Dowding"
+   ]
+  },
+  {
+   "id": "mbd-school-uniform",
+   "tags": [
+    "nostalgia",
+    "style"
+   ],
+   "text": "Name an item of school uniform or PE kit",
+   "answers": [
+    [
+     "Tie",
+     "School tie"
+    ],
+    [
+     "Blazer",
+     "School blazer"
+    ],
+    [
+     "Jumper",
+     "School jumper",
+     "V-neck jumper",
+     "Pullover"
+    ],
+    [
+     "Shirt",
+     "School shirt",
+     "White shirt"
+    ],
+    [
+     "Trousers",
+     "School trousers",
+     "Grey trousers"
+    ],
+    [
+     "Skirt",
+     "School skirt",
+     "Pleated skirt"
+    ],
+    [
+     "Cardigan",
+     "Cardi"
+    ],
+    [
+     "Waistcoat",
+     "School waistcoat",
+     "Knitted waistcoat",
+     "Tank top"
+    ],
+    [
+     "Sweatshirt",
+     "School sweatshirt",
+     "Crested sweatshirt"
+    ],
+    [
+     "Polo shirt",
+     "Polo"
+    ],
+    "Blouse",
+    [
+     "School shoes",
+     "Shoes",
+     "Black shoes",
+     "Leather shoes"
+    ],
+    [
+     "Socks",
+     "Grey socks",
+     "White socks"
+    ],
+    "Tights",
+    [
+     "Pinafore",
+     "Pinafore dress",
+     "Pinny"
+    ],
+    [
+     "Summer dress",
+     "Gingham dress",
+     "Checked dress",
+     "School dress"
+    ],
+    [
+     "Knee socks",
+     "Knee-high socks",
+     "Knee length socks"
+    ],
+    [
+     "Plimsolls",
+     "Plimsoll",
+     "Pumps",
+     "Gym shoes",
+     "Sand shoes",
+     "Sannies",
+     "Gutties",
+     "Daps"
+    ],
+    [
+     "Trainers",
+     "Sneakers"
+    ],
+    [
+     "PE shorts",
+     "Shorts",
+     "Gym shorts",
+     "Games shorts"
+    ],
+    [
+     "PE T-shirt",
+     "T-shirt",
+     "PE top",
+     "Gym top"
+    ],
+    [
+     "PE bag",
+     "Gym bag",
+     "Kit bag",
+     "Drawstring bag",
+     "Pump bag"
+    ],
+    [
+     "Tracksuit",
+     "Trackie"
+    ],
+    [
+     "Tracksuit bottoms",
+     "Joggers",
+     "Trackies",
+     "Jogging bottoms",
+     "Jogging pants"
+    ],
+    [
+     "Hoodie",
+     "Hooded top",
+     "PE hoodie",
+     "Leavers hoodie",
+     "Leavers' hoodie"
+    ],
+    [
+     "Football boots",
+     "Footie boots",
+     "Boots"
+    ],
+    [
+     "Shin pads",
+     "Shin guards"
+    ],
+    "Rugby shirt",
+    [
+     "Football shirt",
+     "Games shirt",
+     "Sports shirt"
+    ],
+    [
+     "Football socks",
+     "Sports socks",
+     "Games socks"
+    ],
+    [
+     "Swimming costume",
+     "Swimsuit",
+     "Cozzie",
+     "Swimming cossie"
+    ],
+    [
+     "Swimming trunks",
+     "Trunks"
+    ],
+    [
+     "Swimming cap",
+     "Swim cap"
+    ],
+    [
+     "Leotard",
+     "Gym leotard",
+     "Dance leotard"
+    ],
+    [
+     "Netball bib",
+     "Bib",
+     "Netball pinny",
+     "Sports bib",
+     "Team bib"
+    ],
+    [
+     "Coat",
+     "School coat"
+    ],
+    [
+     "Raincoat",
+     "Waterproof jacket",
+     "Waterproof",
+     "Anorak",
+     "Cagoule",
+     "Cagoul"
+    ],
+    "Fleece",
+    [
+     "Scarf",
+     "School scarf"
+    ],
+    [
+     "Hat",
+     "School hat"
+    ],
+    [
+     "Bobble hat",
+     "Beanie",
+     "Woolly hat"
+    ],
+    [
+     "Cap",
+     "School cap",
+     "Cricket cap"
+    ],
+    "Beret",
+    [
+     "Boater",
+     "Straw boater"
+    ],
+    "Gloves",
+    "Mittens",
+    "Book bag",
+    [
+     "Backpack",
+     "Rucksack"
+    ],
+    "School bag",
+    "Satchel",
+    [
+     "School badge",
+     "Badge",
+     "Crest"
+    ],
+    [
+     "Pin badge",
+     "House badge",
+     "House pin",
+     "Prefect badge",
+     "Lapel badge",
+     "Lapel pin"
+    ],
+    [
+     "Tie pin",
+     "Tie clip",
+     "Tie bar"
+    ],
+    "Belt",
+    "Kilt",
+    "Skort",
+    "Leggings",
+    [
+     "Base layer",
+     "Skins"
+    ],
+    "Gymslip",
+    [
+     "Gym knickers",
+     "PE knickers",
+     "Navy knickers",
+     "Bloomers"
+    ],
+    [
+     "Aertex shirt",
+     "Aertex",
+     "Airtex",
+     "Airtex shirt"
+    ],
+    [
+     "Netball skirt",
+     "Gym skirt",
+     "Games skirt"
+    ],
+    [
+     "Vest",
+     "PE vest"
+    ],
+    "Culottes",
+    [
+     "Mouthguard",
+     "Gum shield"
+    ],
+    [
+     "Hockey boots",
+     "Astro boots",
+     "Astroturf trainers"
+    ],
+    "Rugby boots",
+    "Bow tie",
+    "Eton collar",
+    "Top hat",
+    "Jersey",
+    "Long-sleeved shirt",
+    "Short-sleeved shirt",
+    [
+     "Apron",
+     "Cookery apron"
+    ],
+    [
+     "Lab coat",
+     "Science coat"
+    ],
+    [
+     "Goggles",
+     "Safety goggles",
+     "Safety glasses"
+    ],
+    [
+     "Mid-layer top",
+     "Quarter zip",
+     "Half zip"
+    ]
+   ]
+  },
+  {
+   "id": "mbd-school-subjects",
+   "tags": [
+    "nostalgia"
+   ],
+   "text": "Name a school subject or lesson (past or present)",
+   "answers": [
+    [
+     "Maths",
+     "Mathematics",
+     "Math",
+     "Numeracy"
+    ],
+    [
+     "English",
+     "English Language",
+     "English Lit",
+     "English Literature"
+    ],
+    "Science",
+    "History",
+    [
+     "Geography",
+     "Geog"
+    ],
+    [
+     "PE",
+     "Physical Education",
+     "Gym",
+     "P.E."
+    ],
+    "French",
+    [
+     "Art",
+     "Art and Design"
+    ],
+    "Music",
+    [
+     "RE",
+     "Religious Education",
+     "Religious Studies",
+     "RS",
+     "R.E.",
+     "Scripture",
+     "Divinity",
+     "RI",
+     "Religious Instruction",
+     "RMPS",
+     "Religious, Moral and Philosophical Studies",
+     "RME"
+    ],
+    [
+     "Biology",
+     "Bio"
+    ],
+    "Chemistry",
+    "Physics",
+    "Spanish",
+    "German",
+    "Drama",
+    [
+     "IT",
+     "ICT",
+     "Information Technology",
+     "Information and Communication Technology",
+     "Computers"
+    ],
+    [
+     "Computing",
+     "Computer Science"
+    ],
+    [
+     "DT",
+     "Design and Technology",
+     "Design Technology",
+     "D&T",
+     "CDT",
+     "Craft Design and Technology",
+     "Techy",
+     "Tech"
+    ],
+    [
+     "Home Economics",
+     "Home Ec",
+     "Domestic Science",
+     "Cookery",
+     "Cooking",
+     "Practical Cookery",
+     "Health and Food Technology"
+    ],
+    [
+     "Food Technology",
+     "Food Tech",
+     "Food Preparation and Nutrition"
+    ],
+    [
+     "Woodwork",
+     "Practical Woodworking",
+     "Practical Woodwork"
+    ],
+    [
+     "Metalwork",
+     "Metal work",
+     "Practical Metalworking"
+    ],
+    [
+     "Needlework",
+     "Sewing"
+    ],
+    [
+     "Textiles",
+     "Fashion and Textile Technology",
+     "Fashion and Textiles"
+    ],
+    [
+     "PSHE",
+     "PSE",
+     "PSHCE",
+     "Personal, Social and Health Education",
+     "PSHEE"
+    ],
+    [
+     "Citizenship",
+     "Citizenship Studies"
+    ],
+    [
+     "Modern Studies",
+     "Nuadh-eòlas"
+    ],
+    "Latin",
+    [
+     "Business Studies",
+     "Business",
+     "Business Management"
+    ],
+    "Economics",
+    "Psychology",
+    "Sociology",
+    [
+     "Media Studies",
+     "Media"
+    ],
+    "Dance",
+    "Games",
+    "Swimming",
+    [
+     "Technical Drawing",
+     "TD"
+    ],
+    [
+     "Typing",
+     "Touch typing",
+     "Keyboarding"
+    ],
+    "Shorthand",
+    "Resistant Materials",
+    [
+     "Graphics",
+     "Graphic Communication",
+     "Graphic Products"
+    ],
+    "Photography",
+    [
+     "Further Maths",
+     "Further Mathematics"
+    ],
+    [
+     "Statistics",
+     "Stats"
+    ],
+    [
+     "Combined Science",
+     "Double Science",
+     "Double Award Science"
+    ],
+    [
+     "Triple Science",
+     "Separate Sciences"
+    ],
+    "General Science",
+    "Human Biology",
+    "Physical Science",
+    "Geology",
+    "Astronomy",
+    [
+     "Classics",
+     "Classical Civilisation",
+     "Classical Studies"
+    ],
+    "Ancient History",
+    [
+     "Greek",
+     "Ancient Greek",
+     "Classical Greek"
+    ],
+    "Italian",
+    "Russian",
+    [
+     "Mandarin",
+     "Chinese"
+    ],
+    "Japanese",
+    [
+     "Welsh",
+     "Cymraeg"
+    ],
+    [
+     "Scottish Gaelic",
+     "Gaelic",
+     "Gàidhlig",
+     "Gaidhlig",
+     "Gaelic Learners"
+    ],
+    [
+     "Irish",
+     "Irish Gaelic"
+    ],
+    "Urdu",
+    "Arabic",
+    "Polish",
+    "Portuguese",
+    [
+     "Punjabi",
+     "Panjabi"
+    ],
+    "Bengali",
+    "Gujarati",
+    [
+     "Modern Hebrew",
+     "Hebrew"
+    ],
+    "Turkish",
+    [
+     "Persian",
+     "Farsi"
+    ],
+    [
+     "Modern Languages",
+     "MFL",
+     "Languages",
+     "Modern Foreign Languages"
+    ],
+    "Humanities",
+    [
+     "Politics",
+     "Government and Politics",
+     "British Constitution"
+    ],
+    "Law",
+    [
+     "Philosophy",
+     "Philosophy and Ethics",
+     "Ethics"
+    ],
+    "Criminology",
+    "Product Design",
+    [
+     "Sports Science",
+     "Sport Science"
+    ],
+    "Anthropology",
+    "Archaeology",
+    "Thinking Skills",
+    "Critical Thinking",
+    "General Studies",
+    "Film Studies",
+    [
+     "Art History",
+     "History of Art"
+    ],
+    "Fine Art",
+    "3D Design",
+    [
+     "Engineering",
+     "Engineering Science"
+    ],
+    "Electronics",
+    [
+     "Child Development",
+     "Childcare"
+    ],
+    "Health and Social Care",
+    [
+     "Travel and Tourism",
+     "Leisure and Tourism"
+    ],
+    [
+     "Hospitality",
+     "Catering"
+    ],
+    [
+     "Agriculture",
+     "Rural Science"
+    ],
+    [
+     "Horticulture",
+     "Gardening"
+    ],
+    [
+     "Motor Vehicle Studies",
+     "Motor Vehicle Maintenance",
+     "Car Mechanics"
+    ],
+    "Commerce",
+    "Office Practice",
+    [
+     "Accounting",
+     "Accounts",
+     "Accountancy"
+    ],
+    "Journalism",
+    [
+     "Environmental Science",
+     "Environmental Studies"
+    ],
+    [
+     "Sex Education",
+     "RSE",
+     "Relationships and Sex Education",
+     "Sex Ed"
+    ],
+    [
+     "Careers",
+     "Careers Education",
+     "Careers guidance",
+     "CEIAG"
+    ],
+    [
+     "Handwriting",
+     "Penmanship"
+    ],
+    [
+     "Spelling",
+     "Spellings"
+    ],
+    [
+     "Grammar",
+     "SPaG",
+     "Grammar and punctuation",
+     "Spelling and grammar"
+    ],
+    "Dictation",
+    [
+     "Comprehension",
+     "Reading comprehension"
+    ],
+    "Phonics",
+    [
+     "Topic",
+     "Topic work",
+     "Project work"
+    ],
+    [
+     "Guided Reading",
+     "Reading"
+    ],
+    [
+     "Arithmetic",
+     "Mental arithmetic",
+     "Mental maths",
+     "Times tables"
+    ],
+    "Creative Writing",
+    "Social Studies",
+    "European Studies",
+    "Learning for Life and Work",
+    "Digital Technology",
+    "Construction",
+    [
+     "Contemporary Crafts",
+     "Crafts",
+     "Craft"
+    ],
+    "Embroidery",
+    "Music Technology",
+    [
+     "Administration and IT",
+     "Administration",
+     "Admin and IT"
+    ],
+    [
+     "British Sign Language",
+     "BSL",
+     "Sign language"
+    ],
+    [
+     "ESOL",
+     "EAL",
+     "English as a Second Language"
+    ],
+    "Design and Manufacture",
+    "People and Society",
+    "Health and Wellbeing",
+    [
+     "Lifeskills Maths",
+     "Lifeskills Mathematics",
+     "Applications of Maths"
+    ],
+    [
+     "Additional Maths",
+     "Additional Mathematics",
+     "Add Maths"
+    ],
+    [
+     "Practical Cake Craft",
+     "Cake Craft"
+    ],
+    "Performing Arts",
+    "Hair and Beauty",
+    "Keep Fit",
+    "Gymnastics",
+    "Chess",
+    "Etiquette",
+    "Flower Arranging",
+    "Forest School",
+    [
+     "Nature Study",
+     "Nature study",
+     "Nature"
+    ],
+    [
+     "Object lessons",
+     "Object lesson"
+    ],
+    [
+     "Drill",
+     "Physical drill"
+    ],
+    "Singing",
+    "Drawing",
+    "Hygiene",
+    "Elocution"
+   ]
+  },
+  {
+   "id": "mbd-fashion-accessories",
+   "tags": [
+    "style"
+   ],
+   "text": "Name a fashion accessory (not a main item of clothing or shoes)",
+   "answers": [
+    [
+     "Handbag",
+     "Bag",
+     "Shoulder bag"
+    ],
+    "Scarf",
+    "Belt",
+    [
+     "Sunglasses",
+     "Shades",
+     "Sunnies"
+    ],
+    [
+     "Watch",
+     "Wristwatch"
+    ],
+    "Hat",
+    "Necklace",
+    [
+     "Earrings",
+     "Earring"
+    ],
+    "Bracelet",
+    "Ring",
+    "Gloves",
+    [
+     "Tie",
+     "Necktie"
+    ],
+    [
+     "Jewellery",
+     "Jewelry"
+    ],
+    [
+     "Brooch",
+     "Pin"
+    ],
+    [
+     "Cufflinks",
+     "Cuff links"
+    ],
+    [
+     "Bow tie",
+     "Dicky bow"
+    ],
+    "Wallet",
+    [
+     "Purse",
+     "Coin purse"
+    ],
+    "Bangle",
+    "Locket",
+    "Charm bracelet",
+    "Friendship bracelet",
+    [
+     "Glasses",
+     "Spectacles",
+     "Specs",
+     "Eyeglasses"
+    ],
+    [
+     "Umbrella",
+     "Brolly"
+    ],
+    [
+     "Hair clip",
+     "Hair slide",
+     "Barrette"
+    ],
+    [
+     "Headband",
+     "Alice band"
+    ],
+    [
+     "Headscarf",
+     "Head scarf"
+    ],
+    "Scrunchie",
+    [
+     "Bandana",
+     "Bandanna"
+    ],
+    [
+     "Snood",
+     "Neck warmer",
+     "Neck gaiter"
+    ],
+    [
+     "Keyring",
+     "Key ring",
+     "Keychain",
+     "Key chain"
+    ],
+    "Bag charm",
+    [
+     "Hair bow",
+     "Bow"
+    ],
+    [
+     "Claw clip",
+     "Hair claw",
+     "Jaw clip"
+    ],
+    [
+     "Pocket square",
+     "Pocket handkerchief"
+    ],
+    [
+     "Handkerchief",
+     "Hanky",
+     "Hankie"
+    ],
+    [
+     "Tie clip",
+     "Tie bar",
+     "Tie pin"
+    ],
+    [
+     "Braces",
+     "Suspenders"
+    ],
+    [
+     "Cap",
+     "Baseball cap"
+    ],
+    "Beret",
+    "Fedora",
+    "Trilby",
+    "Bucket hat",
+    "Sun hat",
+    [
+     "Panama hat",
+     "Panama"
+    ],
+    "Flat cap",
+    [
+     "Beanie",
+     "Bobble hat",
+     "Woolly hat"
+    ],
+    [
+     "Shawl",
+     "Pashmina",
+     "Wrap"
+    ],
+    [
+     "Clutch bag",
+     "Clutch"
+    ],
+    [
+     "Anklet",
+     "Ankle bracelet"
+    ],
+    "Pendant",
+    "Choker",
+    [
+     "Nose ring",
+     "Nose stud"
+    ],
+    "Toe ring",
+    [
+     "Cuff",
+     "Cuff bracelet"
+    ],
+    [
+     "Chain",
+     "Gold chain"
+    ],
+    [
+     "Lapel pin",
+     "Badge"
+    ],
+    "Tights",
+    "Stockings",
+    "Socks",
+    "Earmuffs",
+    "Fascinator",
+    [
+     "Feather boa",
+     "Boa"
+    ],
+    "Stole",
+    "Tiara",
+    "Veil",
+    [
+     "Hair band",
+     "Hair tie",
+     "Bobble"
+    ],
+    "Sash",
+    [
+     "Cravat",
+     "Ascot"
+    ],
+    [
+     "Cane",
+     "Walking stick",
+     "Walking cane"
+    ],
+    [
+     "Fan",
+     "Hand fan"
+    ],
+    "Parasol",
+    [
+     "Tote bag",
+     "Tote"
+    ],
+    [
+     "Backpack",
+     "Rucksack"
+    ],
+    [
+     "Bum bag",
+     "Fanny pack",
+     "Belt bag"
+    ],
+    "Money clip",
+    [
+     "Card holder",
+     "Cardholder"
+    ],
+    "Lanyard",
+    "Signet ring",
+    "Engagement ring",
+    [
+     "Dog tag",
+     "Dog tags"
+    ],
+    "Cummerbund",
+    "Pocket watch",
+    "Messenger bag",
+    "Collar pin",
+    [
+     "Wedding ring",
+     "Wedding band"
+    ],
+    [
+     "Body jewellery",
+     "Piercing",
+     "Belly button ring",
+     "Belly bar"
+    ],
+    [
+     "Face mask",
+     "Mask"
+    ],
+    "Muff",
+    [
+     "Turban",
+     "Head wrap",
+     "Headwrap"
+    ],
+    "Bonnet",
+    "Leg warmers",
+    [
+     "Hairpin",
+     "Hair grip",
+     "Kirby grip",
+     "Bobby pin"
+    ],
+    [
+     "Perfume",
+     "Fragrance",
+     "Scent"
+    ],
+    [
+     "Aftershave",
+     "Cologne"
+    ],
+    "Hat badge",
+    "Reticule"
+   ]
+  },
+  {
+   "id": "mbd-hair-colours",
+   "tags": [
+    "style"
+   ],
+   "text": "Name a hair colour or shade (natural or dyed)",
+   "answers": [
+    [
+     "Blonde",
+     "Blond",
+     "Fair",
+     "Blonde hair"
+    ],
+    [
+     "Brown",
+     "Brunette",
+     "Brown hair"
+    ],
+    [
+     "Black",
+     "Black hair"
+    ],
+    [
+     "Ginger",
+     "Red",
+     "Redhead",
+     "Red hair",
+     "Carrot top"
+    ],
+    [
+     "Grey",
+     "Gray",
+     "Grey hair"
+    ],
+    [
+     "White",
+     "White hair"
+    ],
+    "Auburn",
+    [
+     "Strawberry blonde",
+     "Strawberry blond"
+    ],
+    [
+     "Platinum blonde",
+     "Platinum",
+     "Platinum blond"
+    ],
+    [
+     "Peroxide blonde",
+     "Peroxide",
+     "Peroxide blond",
+     "Bleach blonde",
+     "Bleach blond",
+     "Bleached blonde",
+     "Bleached"
+    ],
+    [
+     "Silver",
+     "Silver hair"
+    ],
+    "Dark brown",
+    "Light brown",
+    [
+     "Mousy brown",
+     "Mousy",
+     "Mousey",
+     "Mousey brown"
+    ],
+    [
+     "Chestnut",
+     "Chestnut brown"
+    ],
+    "Jet black",
+    [
+     "Dirty blonde",
+     "Dirty blond"
+    ],
+    [
+     "Pink",
+     "Pink hair"
+    ],
+    [
+     "Blue",
+     "Blue hair"
+    ],
+    [
+     "Purple",
+     "Purple hair"
+    ],
+    [
+     "Green",
+     "Green hair"
+    ],
+    "Copper",
+    "Mahogany",
+    "Burgundy",
+    "Rose gold",
+    [
+     "Ash blonde",
+     "Ash blond"
+    ],
+    [
+     "Honey blonde",
+     "Honey blond"
+    ],
+    [
+     "Golden blonde",
+     "Golden blond",
+     "Golden"
+    ],
+    [
+     "Sandy blonde",
+     "Sandy",
+     "Sandy blond"
+    ],
+    [
+     "Dark blonde",
+     "Dark blond"
+    ],
+    "Bronde",
+    [
+     "Medium blonde",
+     "Medium blond"
+    ],
+    [
+     "Light blonde",
+     "Light blond"
+    ],
+    [
+     "White blonde",
+     "White blond"
+    ],
+    [
+     "Icy blonde",
+     "Ice blonde"
+    ],
+    "Champagne blonde",
+    [
+     "Butter blonde",
+     "Buttery blonde"
+    ],
+    "Beige blonde",
+    "Copper blonde",
+    [
+     "Caramel",
+     "Caramel brown"
+    ],
+    [
+     "Chocolate brown",
+     "Chocolate"
+    ],
+    "Golden brown",
+    "Ash brown",
+    "Honey brown",
+    [
+     "Hazelnut",
+     "Hazelnut brown"
+    ],
+    [
+     "Mocha",
+     "Mocha brown"
+    ],
+    "Mushroom brown",
+    [
+     "Espresso",
+     "Espresso brown"
+    ],
+    [
+     "Cinnamon",
+     "Cinnamon brown"
+    ],
+    "Medium brown",
+    "Titian",
+    "Dark auburn",
+    [
+     "Cherry red",
+     "Cherry"
+    ],
+    "Dark red",
+    [
+     "Bright red",
+     "Pillar box red",
+     "Fire engine red"
+    ],
+    [
+     "Wine red",
+     "Wine"
+    ],
+    "Cinnamon red",
+    "Plum",
+    [
+     "Raven black",
+     "Raven",
+     "Raven-black"
+    ],
+    [
+     "Blue black",
+     "Blue-black"
+    ],
+    "Soft black",
+    "Brown black",
+    [
+     "Salt and pepper",
+     "Salt-and-pepper"
+    ],
+    [
+     "Silver grey",
+     "Silver gray"
+    ],
+    [
+     "Charcoal grey",
+     "Charcoal gray"
+    ],
+    [
+     "Steel grey",
+     "Steel gray"
+    ],
+    "Pearl white",
+    "Pastel pink",
+    "Hot pink",
+    "Lavender",
+    "Lilac",
+    "Violet",
+    "Pastel blue",
+    [
+     "Navy blue",
+     "Navy"
+    ],
+    "Electric blue",
+    "Teal",
+    "Turquoise",
+    [
+     "Mint green",
+     "Mint"
+    ],
+    [
+     "Emerald green",
+     "Emerald"
+    ],
+    "Peach",
+    "Orange",
+    [
+     "Rainbow",
+     "Rainbow hair"
+    ],
+    [
+     "Pastel",
+     "Pastels"
+    ]
+   ]
+  },
+  {
+   "id": "mbd-clothes-fastenings",
+   "tags": [
+    "style"
+   ],
+   "text": "Name something used to fasten or do up clothes, shoes or bags",
+   "answers": [
+    [
+     "Button",
+     "Buttons"
+    ],
+    [
+     "Zip",
+     "Zipper",
+     "Zips",
+     "Zip fastener"
+    ],
+    [
+     "Velcro",
+     "Hook and loop",
+     "Hook-and-loop",
+     "Hook and loop fastener"
+    ],
+    [
+     "Popper",
+     "Poppers",
+     "Press stud",
+     "Press studs",
+     "Snap",
+     "Snaps",
+     "Snap fastener",
+     "Press button",
+     "Dome fastener",
+     "Popper button"
+    ],
+    [
+     "Laces",
+     "Shoelaces",
+     "Shoe laces",
+     "Lace",
+     "Lacing"
+    ],
+    [
+     "Buckle",
+     "Belt buckle"
+    ],
+    [
+     "Hook and eye",
+     "Hooks and eyes",
+     "Hook and eyes",
+     "Bra hook",
+     "Bra hooks",
+     "Bra fastener"
+    ],
+    [
+     "Hook and bar",
+     "Trouser hook",
+     "Trouser hooks and bars",
+     "Skirt hook"
+    ],
+    [
+     "Toggle",
+     "Toggles",
+     "Toggle fastener",
+     "Duffle coat toggle"
+    ],
+    [
+     "Safety pin",
+     "Safety pins",
+     "Nappy pin"
+    ],
+    [
+     "Drawstring",
+     "Draw cord",
+     "Drawcord",
+     "Cord"
+    ],
+    "Clasp",
+    [
+     "Tie",
+     "Ties",
+     "Fabric ties",
+     "Bow"
+    ],
+    [
+     "Ribbon",
+     "Ribbons"
+    ],
+    "Brooch",
+    [
+     "Cufflinks",
+     "Cuff links"
+    ],
+    [
+     "Pin",
+     "Dressmaker's pin"
+    ],
+    [
+     "Stud",
+     "Studs",
+     "Shirt stud",
+     "Collar stud"
+    ],
+    "Belt hook",
+    [
+     "Eyelets",
+     "Eyelet"
+    ],
+    [
+     "Grommets",
+     "Grommet"
+    ],
+    [
+     "Frog fastener",
+     "Frog closure",
+     "Frogging",
+     "Frog"
+    ],
+    [
+     "Magnetic snap",
+     "Magnetic clasp",
+     "Magnet",
+     "Magnetic fastener"
+    ],
+    [
+     "Jeans button",
+     "Rivet button",
+     "Tack button"
+    ],
+    "Shank button",
+    [
+     "Flat button",
+     "Sew-through button"
+    ],
+    [
+     "Cloth button",
+     "Fabric covered button"
+    ],
+    [
+     "Loop",
+     "Button loop",
+     "Rouleau loop"
+    ],
+    [
+     "D-ring",
+     "D-rings"
+    ],
+    [
+     "Snap hook",
+     "Trigger clip"
+    ],
+    [
+     "Cord lock",
+     "Toggle stopper",
+     "Cord stopper"
+    ],
+    [
+     "Squeeze buckle",
+     "Side release buckle",
+     "Clip buckle",
+     "Plastic buckle"
+    ],
+    [
+     "Lobster clasp",
+     "Lobster claw"
+    ],
+    [
+     "Turn lock",
+     "Twist lock"
+    ],
+    [
+     "Kiss lock",
+     "Kiss clasp"
+    ],
+    "G-hook",
+    [
+     "Slider",
+     "Zip slider",
+     "Zip pull"
+    ],
+    [
+     "Concealed zip",
+     "Invisible zip"
+    ],
+    [
+     "Open-ended zip",
+     "Separating zip"
+    ],
+    [
+     "Two-way zip",
+     "Two-way separating zip",
+     "Double zip"
+    ],
+    "Metal zip",
+    [
+     "Coil zip",
+     "Nylon zip"
+    ]
+   ]
+  },
+  {
+   "id": "mbd-makeup-items",
+   "tags": [
+    "style"
+   ],
+   "text": "Name a make-up product or make-up tool (like mascara or a make-up brush)",
+   "answers": [
+    [
+     "Lipstick",
+     "Lippy",
+     "Lip stick"
+    ],
+    "Mascara",
+    [
+     "Foundation",
+     "Foundation cream",
+     "Liquid foundation"
+    ],
+    [
+     "Eyeliner",
+     "Eye liner",
+     "Liquid eyeliner",
+     "Eyeliner pencil",
+     "Eye pencil"
+    ],
+    [
+     "Eyeshadow",
+     "Eye shadow"
+    ],
+    [
+     "Blusher",
+     "Blush",
+     "Rouge"
+    ],
+    [
+     "Lip gloss",
+     "Lipgloss"
+    ],
+    "Concealer",
+    "Bronzer",
+    [
+     "Fake tan",
+     "Self tan",
+     "Self-tan",
+     "Tanning lotion",
+     "Tanning mousse",
+     "Wash-off tan"
+    ],
+    [
+     "Powder",
+     "Face powder",
+     "Pressed powder",
+     "Loose powder",
+     "Compact powder"
+    ],
+    [
+     "Make-up brush",
+     "Makeup brush",
+     "Brush",
+     "Brushes"
+    ],
+    [
+     "Highlighter",
+     "Highlight",
+     "Illuminator",
+     "Strobe cream"
+    ],
+    [
+     "Primer",
+     "Face primer",
+     "Makeup primer"
+    ],
+    [
+     "Lip liner",
+     "Lip pencil",
+     "Lipliner"
+    ],
+    [
+     "Eyelash curler",
+     "Eyelash curlers",
+     "Lash curler",
+     "Lash curlers"
+    ],
+    [
+     "False eyelashes",
+     "False lashes",
+     "Fake eyelashes",
+     "Fake lashes",
+     "Falsies",
+     "Strip lashes"
+    ],
+    [
+     "Lash glue",
+     "Eyelash glue",
+     "Lash adhesive",
+     "False lash glue",
+     "Eyelash adhesive"
+    ],
+    [
+     "Eyebrow pencil",
+     "Brow pencil"
+    ],
+    [
+     "Pencil sharpener",
+     "Make-up sharpener",
+     "Makeup sharpener",
+     "Cosmetic sharpener",
+     "Sharpener"
+    ],
+    [
+     "Make-up sponge",
+     "Makeup sponge",
+     "Sponge",
+     "Beauty blender",
+     "Beautyblender",
+     "Blending sponge",
+     "Make-up blender"
+    ],
+    [
+     "Lip balm",
+     "Lip salve",
+     "Chapstick",
+     "Lip balm stick"
+    ],
+    [
+     "Nail polish",
+     "Nail varnish",
+     "Nail paint",
+     "Varnish"
+    ],
+    [
+     "Nail polish remover",
+     "Nail varnish remover"
+    ],
+    "Top coat",
+    "Base coat",
+    [
+     "False nails",
+     "Fake nails",
+     "Press-on nails",
+     "Stick-on nails"
+    ],
+    [
+     "Make-up remover",
+     "Makeup remover",
+     "Eye make-up remover"
+    ],
+    [
+     "Make-up wipes",
+     "Makeup wipes",
+     "Face wipes",
+     "Cleansing wipes",
+     "Wipes"
+    ],
+    [
+     "Setting spray",
+     "Fixing spray",
+     "Make-up setting spray"
+    ],
+    [
+     "Setting powder",
+     "Translucent powder"
+    ],
+    [
+     "Contour",
+     "Contour stick",
+     "Contour palette",
+     "Contour kit",
+     "Contouring"
+    ],
+    [
+     "Eyeshadow palette",
+     "Palette",
+     "Make-up palette",
+     "Eye palette"
+    ],
+    [
+     "Tinted moisturiser",
+     "Tinted moisturizer"
+    ],
+    [
+     "BB cream",
+     "Beauty balm"
+    ],
+    [
+     "CC cream",
+     "Colour correcting cream"
+    ],
+    [
+     "Colour corrector",
+     "Color corrector",
+     "Colour correcting concealer"
+    ],
+    [
+     "Lip stain",
+     "Lip tint"
+    ],
+    "Liquid lipstick",
+    [
+     "Eyebrow pen",
+     "Brow pen"
+    ],
+    "Lip oil",
+    [
+     "Glitter",
+     "Body glitter",
+     "Face glitter"
+    ],
+    [
+     "Kohl",
+     "Kohl pencil",
+     "Kajal",
+     "Kohl eyeliner"
+    ],
+    [
+     "Eyebrow gel",
+     "Brow gel"
+    ],
+    [
+     "Brow pomade",
+     "Eyebrow pomade",
+     "Pomade"
+    ],
+    [
+     "Brow powder",
+     "Eyebrow powder",
+     "Brow palette",
+     "Eyebrow palette"
+    ],
+    [
+     "Brow wax",
+     "Eyebrow wax",
+     "Brow soap",
+     "Brow balm"
+    ],
+    [
+     "Spoolie",
+     "Spoolie brush",
+     "Mascara wand",
+     "Mascara brush"
+    ],
+    [
+     "Tweezers",
+     "Eyebrow tweezers"
+    ],
+    [
+     "Compact",
+     "Compact mirror",
+     "Powder compact"
+    ],
+    [
+     "Powder puff",
+     "Puff"
+    ],
+    [
+     "Cotton pads",
+     "Cotton pad",
+     "Cotton wool pads",
+     "Cotton wool",
+     "Cotton wool balls"
+    ],
+    "Micellar water",
+    [
+     "Make-up bag",
+     "Makeup bag",
+     "Cosmetic bag"
+    ],
+    [
+     "Make-up mirror",
+     "Makeup mirror",
+     "Vanity mirror",
+     "Light-up mirror"
+    ],
+    [
+     "Cotton buds",
+     "Cotton bud",
+     "Q-tips",
+     "Q-tip"
+    ],
+    [
+     "Make-up applicator",
+     "Eyeshadow applicator",
+     "Applicator"
+    ],
+    "Foundation brush",
+    "Powder brush",
+    [
+     "Blusher brush",
+     "Blush brush"
+    ],
+    [
+     "Kabuki brush",
+     "Kabuki"
+    ],
+    [
+     "Eyeshadow brush",
+     "Eye shadow brush",
+     "Blending brush",
+     "Blender brush"
+    ],
+    "Contour brush",
+    "Fan brush",
+    "Concealer brush",
+    "Lip brush",
+    "Stippling brush",
+    "Buffing brush",
+    [
+     "Angled brush",
+     "Angled brow brush"
+    ],
+    [
+     "Eyeshadow primer",
+     "Eye primer",
+     "Eye base",
+     "Eyeshadow base"
+    ],
+    [
+     "Lip plumper",
+     "Lip plumping gloss"
+    ],
+    "Lip kit",
+    "Lip scrub",
+    "Lip mask",
+    [
+     "Lip base",
+     "Lip primer"
+    ],
+    [
+     "Face paint",
+     "Face paints",
+     "Cosmetic paint"
+    ],
+    [
+     "Loose pigment",
+     "Pigment",
+     "Eye pigment"
+    ],
+    [
+     "Cream blush",
+     "Cream blusher"
+    ],
+    [
+     "Mineral make-up",
+     "Mineral makeup",
+     "Mineral foundation"
+    ],
+    [
+     "Magnetic eyelashes",
+     "Magnetic lashes"
+    ],
+    [
+     "Eyelash extensions",
+     "Lash extensions"
+    ],
+    [
+     "Blotting paper",
+     "Blotting papers",
+     "Oil blotting sheets"
+    ],
+    [
+     "Gel eyeliner",
+     "Gel liner"
+    ],
+    [
+     "Eyebrow brush",
+     "Brow brush"
+    ],
+    "Oshiroi"
+   ]
+  },
+  {
+   "id": "mbd-hair-products-tools",
+   "tags": [
+    "style"
+   ],
+   "text": "Name a hair product or hair styling tool (like gel or straighteners)",
+   "answers": [
+    [
+     "Hairdryer",
+     "Hair dryer",
+     "Blow dryer",
+     "Blowdryer",
+     "Hairdrier",
+     "Dryer"
+    ],
+    [
+     "Straighteners",
+     "Hair straighteners",
+     "GHDs",
+     "GHD",
+     "Flat iron",
+     "Hair iron",
+     "Straightening iron"
+    ],
+    [
+     "Hairspray",
+     "Hair spray",
+     "Hair lacquer",
+     "Lacquer"
+    ],
+    [
+     "Gel",
+     "Hair gel"
+    ],
+    "Shampoo",
+    [
+     "Conditioner",
+     "Hair conditioner"
+    ],
+    [
+     "Hairbrush",
+     "Brush",
+     "Hair brush"
+    ],
+    [
+     "Comb",
+     "Hair comb"
+    ],
+    [
+     "Tail comb",
+     "Rat-tail comb",
+     "Rat tail comb",
+     "Pin tail comb"
+    ],
+    [
+     "Wide-tooth comb",
+     "Wide tooth comb"
+    ],
+    [
+     "Mousse",
+     "Hair mousse"
+    ],
+    [
+     "Wax",
+     "Hair wax"
+    ],
+    [
+     "Curling tongs",
+     "Tongs",
+     "Curling iron",
+     "Curling wand",
+     "Wand"
+    ],
+    [
+     "Dry shampoo",
+     "Batiste"
+    ],
+    [
+     "Hair dye",
+     "Dye",
+     "Hair colour",
+     "Hair color",
+     "Hair tint",
+     "Colourant"
+    ],
+    [
+     "Bleach",
+     "Hair bleach",
+     "Bleach powder",
+     "Lightener"
+    ],
+    [
+     "Toner",
+     "Hair toner"
+    ],
+    [
+     "Purple shampoo",
+     "Silver shampoo",
+     "Toning shampoo"
+    ],
+    [
+     "Developer",
+     "Peroxide",
+     "Hydrogen peroxide"
+    ],
+    "Henna",
+    [
+     "Root touch-up spray",
+     "Root spray",
+     "Root touch up"
+    ],
+    [
+     "Hair clippers",
+     "Clippers"
+    ],
+    [
+     "Scissors",
+     "Hairdressing scissors",
+     "Shears"
+    ],
+    [
+     "Rollers",
+     "Curlers",
+     "Hair rollers",
+     "Hair curlers",
+     "Heated rollers",
+     "Velcro rollers"
+    ],
+    [
+     "Crimpers",
+     "Crimping iron",
+     "Crimper"
+    ],
+    [
+     "Hot brush",
+     "Hot air brush",
+     "Blow-dry brush",
+     "Revlon One-Step"
+    ],
+    [
+     "Air styler",
+     "Airwrap",
+     "Dyson Airwrap",
+     "Multi-styler",
+     "Multistyler"
+    ],
+    [
+     "Waver",
+     "Hair waver"
+    ],
+    [
+     "Heatless curlers",
+     "Heatless curls",
+     "Heatless curl ribbon"
+    ],
+    [
+     "Hair serum",
+     "Serum",
+     "Frizz serum"
+    ],
+    "Hair oil",
+    "Pomade",
+    "Diffuser",
+    [
+     "Round brush",
+     "Radial brush",
+     "Barrel brush"
+    ],
+    "Paddle brush",
+    [
+     "Heat protection spray",
+     "Heat protector",
+     "Heat protectant",
+     "Heat spray"
+    ],
+    [
+     "Leave-in conditioner",
+     "Leave in conditioner"
+    ],
+    [
+     "Hair mask",
+     "Deep conditioner",
+     "Hair treatment"
+    ],
+    [
+     "Clay",
+     "Hair clay",
+     "Styling clay"
+    ],
+    [
+     "Putty",
+     "Hair putty",
+     "Styling putty"
+    ],
+    [
+     "Paste",
+     "Styling paste",
+     "Hair paste",
+     "Fibre"
+    ],
+    [
+     "Texturising spray",
+     "Texture spray",
+     "Texturizing spray"
+    ],
+    [
+     "Sea salt spray",
+     "Salt spray"
+    ],
+    [
+     "Volumiser",
+     "Volumizer",
+     "Volumising spray",
+     "Root lift spray"
+    ],
+    [
+     "Hair tonic",
+     "Tonic"
+    ],
+    "Brylcreem",
+    "Brilliantine",
+    [
+     "Hair glue",
+     "Glue"
+    ],
+    [
+     "Curl cream",
+     "Curling cream"
+    ],
+    [
+     "Styling cream",
+     "Hair cream"
+    ],
+    [
+     "Hair lotion",
+     "Lotion"
+    ],
+    [
+     "Texture powder",
+     "Hair powder",
+     "Volume powder"
+    ],
+    [
+     "Relaxer",
+     "Chemical relaxer",
+     "Hair relaxer"
+    ],
+    [
+     "Perm lotion",
+     "Perm solution",
+     "Perming lotion"
+    ],
+    "Edge control",
+    [
+     "Curl defining cream",
+     "Curl definer",
+     "Curl custard"
+    ],
+    [
+     "Argan oil",
+     "Moroccanoil"
+    ],
+    "Shine spray",
+    "Hair primer",
+    [
+     "Afro comb",
+     "Afro pick",
+     "Hair pick",
+     "Pick"
+    ],
+    "Twist sponge",
+    [
+     "Durag",
+     "Du-rag"
+    ],
+    [
+     "Thinning scissors",
+     "Thinning shears"
+    ],
+    [
+     "Detangling brush",
+     "Tangle Teezer",
+     "Detangler"
+    ],
+    [
+     "Hair clips",
+     "Sectioning clips",
+     "Hair clip"
+    ],
+    [
+     "Hair grips",
+     "Kirby grips",
+     "Bobby pins",
+     "Grips"
+    ],
+    [
+     "Hairpins",
+     "Hair pins"
+    ],
+    [
+     "Hair ties",
+     "Hair bobbles",
+     "Bobbles",
+     "Hair elastics"
+    ],
+    [
+     "Scrunchie",
+     "Scrunchies"
+    ],
+    [
+     "Claw clip",
+     "Hair claw",
+     "Jaw clip"
+    ],
+    [
+     "Hair doughnut",
+     "Doughnut",
+     "Donut",
+     "Bun maker",
+     "Bun ring"
+    ],
+    [
+     "Hairnet",
+     "Hair net"
+    ],
+    [
+     "Headband",
+     "Alice band"
+    ],
+    [
+     "Hair slide",
+     "Barrette"
+    ],
+    "Macassar oil",
+    "Bear's grease",
+    [
+     "Tint brush",
+     "Colour brush",
+     "Dye brush"
+    ],
+    [
+     "Foils",
+     "Highlighting foils"
+    ],
+    "Highlighting cap",
+    [
+     "Spray bottle",
+     "Water spray"
+    ]
+   ]
+  },
+  {
+   "id": "mbd-beauty-treatments",
+   "tags": [
+    "style"
+   ],
+   "text": "Name a beauty treatment you could have at a salon or clinic",
+   "answers": [
+    [
+     "Manicure",
+     "Mani"
+    ],
+    [
+     "Pedicure",
+     "Pedi"
+    ],
+    "Facial",
+    [
+     "Waxing",
+     "Wax"
+    ],
+    [
+     "Massage",
+     "Body massage"
+    ],
+    [
+     "Eyelash extensions",
+     "Lash extensions",
+     "Lashes"
+    ],
+    [
+     "Spray tan",
+     "Tan"
+    ],
+    [
+     "Sunbed",
+     "Sunbeds",
+     "Tanning bed",
+     "Sunbed session",
+     "Tanning booth",
+     "Stand-up sunbed"
+    ],
+    [
+     "Gel nails",
+     "Gel manicure",
+     "Gel polish",
+     "Gels"
+    ],
+    [
+     "Acrylic nails",
+     "Acrylics",
+     "Acrylic extensions"
+    ],
+    [
+     "False nails",
+     "Fake nails",
+     "Artificial nails",
+     "Nail extensions"
+    ],
+    [
+     "Eyebrow threading",
+     "Threading"
+    ],
+    "Botox",
+    [
+     "Fillers",
+     "Dermal filler",
+     "Filler"
+    ],
+    [
+     "Lip fillers",
+     "Lip filler",
+     "Lip injections"
+    ],
+    [
+     "Brow lamination",
+     "Eyebrow lamination"
+    ],
+    [
+     "Lash lift",
+     "Eyelash lift",
+     "Lash perm",
+     "Eyelash perm"
+    ],
+    [
+     "Eyebrow tint",
+     "Brow tint"
+    ],
+    [
+     "Eyelash tint",
+     "Lash tint"
+    ],
+    [
+     "Eyebrow shaping",
+     "Brow shaping",
+     "Eyebrow wax",
+     "Brow wax"
+    ],
+    "Microblading",
+    [
+     "Shellac",
+     "Shellac nails"
+    ],
+    "Nail art",
+    [
+     "Brazilian wax",
+     "Brazilian"
+    ],
+    [
+     "Bikini wax",
+     "Bikini line"
+    ],
+    [
+     "Leg wax",
+     "Leg waxing"
+    ],
+    "Fake tan",
+    [
+     "Hollywood wax",
+     "Hollywood"
+    ],
+    [
+     "Laser hair removal",
+     "Laser"
+    ],
+    [
+     "Hot stone massage",
+     "Hot stones",
+     "Hot stone therapy"
+    ],
+    [
+     "Chemical peel",
+     "Peel",
+     "Skin peel"
+    ],
+    "Microdermabrasion",
+    [
+     "Microneedling",
+     "Micro-needling",
+     "Dermal roller",
+     "Dermarolling"
+    ],
+    "Dermaplaning",
+    "HD brows",
+    [
+     "Builder gel",
+     "BIAB",
+     "Biab nails"
+    ],
+    [
+     "Henna brows",
+     "Henna brow"
+    ],
+    [
+     "Semi-permanent make-up",
+     "Semi permanent makeup",
+     "Permanent make-up",
+     "Permanent makeup",
+     "SPMU"
+    ],
+    "Lip blush",
+    "Electrolysis",
+    "Hydrafacial",
+    [
+     "LED facial",
+     "LED therapy",
+     "LED light therapy"
+    ],
+    "Body wrap",
+    [
+     "Body scrub",
+     "Body polish",
+     "Exfoliation"
+    ],
+    [
+     "Make-up application",
+     "Make-up",
+     "Makeover",
+     "Bridal make-up"
+    ],
+    [
+     "Haircut",
+     "Cut",
+     "Trim"
+    ],
+    [
+     "Blow-dry",
+     "Blow dry",
+     "Blowout"
+    ],
+    [
+     "Hair colouring",
+     "Hair dye",
+     "Colour"
+    ],
+    "Highlights",
+    "Balayage",
+    [
+     "Perm",
+     "Permanent wave"
+    ],
+    "Hair straightening",
+    [
+     "Keratin treatment",
+     "Keratin",
+     "Brazilian blow-dry",
+     "Brazilian blowout",
+     "Brazilian blow dry",
+     "Keratin blow-dry"
+    ],
+    [
+     "Hair extensions",
+     "Weave",
+     "Sew-in weave"
+    ],
+    [
+     "Ear piercing",
+     "Piercing"
+    ],
+    "Cheek filler",
+    "Chin filler",
+    [
+     "Under-eye filler",
+     "Tear trough filler"
+    ],
+    [
+     "Thread lift",
+     "Thread lifts"
+    ],
+    [
+     "Fat-dissolving injections",
+     "Fat dissolving"
+    ],
+    "Vampire facial",
+    "Morpheus8",
+    [
+     "IPL",
+     "Intense pulsed light"
+    ],
+    [
+     "Microcurrent facial",
+     "Microcurrent"
+    ],
+    "Oxygen facial",
+    [
+     "Aromatherapy",
+     "Aromatherapy massage"
+    ],
+    "Indian head massage",
+    "Reflexology",
+    [
+     "Hopi ear candling",
+     "Ear candling",
+     "Hopi ear candles"
+    ],
+    "Sugaring",
+    [
+     "Paraffin wax",
+     "Paraffin wax treatment",
+     "Paraffin dip"
+    ],
+    "Teeth whitening",
+    "Cryotherapy",
+    [
+     "Anti-cellulite treatment",
+     "Cellulite treatment"
+    ],
+    "Non-surgical facelift",
+    "Skin tightening",
+    [
+     "Milia extraction",
+     "Extractions"
+    ],
+    [
+     "Eyelash infill",
+     "Lash infill",
+     "Infills"
+    ],
+    [
+     "Tanning",
+     "Sun tanning"
+    ],
+    "Skin lightening",
+    "Hand treatment",
+    [
+     "Foot treatment",
+     "Foot spa"
+    ],
+    "File and polish"
+   ]
+  },
+  {
+   "id": "mbd-fancy-dress",
+   "tags": [
+    "style",
+    "nostalgia"
+   ],
+   "text": "Name a type of fancy dress costume (like a pirate or a witch, not a named character)",
+   "answers": [
+    [
+     "Pirate",
+     "Pirates",
+     "Buccaneer"
+    ],
+    "Witch",
+    "Superhero",
+    "Cartoon character",
+    "Disney princess",
+    [
+     "Film character",
+     "Movie character"
+    ],
+    [
+     "TV character",
+     "Television character"
+    ],
+    [
+     "Book character",
+     "Storybook character"
+    ],
+    [
+     "Video game character",
+     "Game character"
+    ],
+    [
+     "Celebrity",
+     "Celebrity lookalike",
+     "Lookalike"
+    ],
+    "Vampire",
+    "Ghost",
+    "Zombie",
+    [
+     "Cowboy",
+     "Cowgirl"
+    ],
+    "Nurse",
+    [
+     "Police officer",
+     "Policeman",
+     "Policewoman",
+     "Cop",
+     "Bobby",
+     "Police"
+    ],
+    "Clown",
+    "Fairy",
+    "Princess",
+    "Devil",
+    "Angel",
+    "Skeleton",
+    [
+     "Mummy",
+     "Egyptian mummy"
+    ],
+    [
+     "Cat",
+     "Black cat"
+    ],
+    [
+     "Caveman",
+     "Cavewoman",
+     "Cave man"
+    ],
+    [
+     "Hippie",
+     "Hippy"
+    ],
+    "Doctor",
+    [
+     "Firefighter",
+     "Fireman",
+     "Firewoman"
+    ],
+    [
+     "Astronaut",
+     "Spaceman"
+    ],
+    "Nun",
+    "Monk",
+    "Knight",
+    [
+     "Roman",
+     "Roman soldier",
+     "Centurion"
+    ],
+    "Gladiator",
+    "Viking",
+    [
+     "Egyptian",
+     "Pharaoh"
+    ],
+    [
+     "Flapper",
+     "Flapper girl",
+     "1920s"
+    ],
+    [
+     "Gangster",
+     "1920s gangster"
+    ],
+    [
+     "Toga",
+     "Greek"
+    ],
+    [
+     "Goddess",
+     "God",
+     "Greek goddess",
+     "Greek god"
+    ],
+    "Ninja",
+    [
+     "Schoolgirl",
+     "Schoolboy",
+     "School uniform",
+     "St Trinian's"
+    ],
+    [
+     "Prisoner",
+     "Convict",
+     "Inmate",
+     "Jailbird"
+    ],
+    "Sailor",
+    "Chef",
+    "Mermaid",
+    "Alien",
+    [
+     "Robot",
+     "Cardboard robot"
+    ],
+    [
+     "Santa",
+     "Father Christmas",
+     "Santa Claus"
+    ],
+    [
+     "Mrs Claus",
+     "Mrs Christmas"
+    ],
+    "Elf",
+    "Snowman",
+    "Christmas tree",
+    "Shepherd",
+    [
+     "Wise man",
+     "Three wise men",
+     "Wise men"
+    ],
+    "Wizard",
+    "Werewolf",
+    [
+     "Grim Reaper",
+     "Death",
+     "Reaper"
+    ],
+    [
+     "Day of the Dead",
+     "Sugar skull"
+    ],
+    [
+     "Goth",
+     "Gothic"
+    ],
+    "Leprechaun",
+    "Scarecrow",
+    [
+     "Rock star",
+     "Rockstar",
+     "Pop star",
+     "Popstar"
+    ],
+    "Lumberjack",
+    [
+     "Mad scientist",
+     "Scientist"
+    ],
+    "Pumpkin",
+    "Fortune teller",
+    "Ghost bride",
+    "Bride",
+    [
+     "Groom",
+     "Bridegroom"
+    ],
+    [
+     "French maid",
+     "Maid"
+    ],
+    [
+     "Medieval maiden",
+     "Maiden",
+     "Damsel"
+    ],
+    [
+     "Bumble bee",
+     "Bee",
+     "Bumblebee"
+    ],
+    [
+     "Animal onesie",
+     "Onesie"
+    ],
+    "Animal",
+    "Banana",
+    [
+     "Beer bottle",
+     "Pint of beer",
+     "Beer"
+    ],
+    "Bacon and egg",
+    [
+     "Gnome",
+     "Garden gnome"
+    ],
+    "Plague doctor",
+    [
+     "Old person",
+     "Old man",
+     "Old lady",
+     "Granny",
+     "Grandad"
+    ],
+    [
+     "Doll",
+     "Rag doll"
+    ],
+    "Cheerleader",
+    [
+     "Athlete",
+     "Sports star",
+     "Footballer"
+    ],
+    [
+     "Frankenstein",
+     "Frankenstein's monster"
+    ],
+    [
+     "Dinosaur",
+     "T-Rex",
+     "Inflatable dinosaur"
+    ],
+    "Gorilla",
+    "Unicorn",
+    "Chicken",
+    "Lion",
+    "Tiger",
+    "Shark",
+    "Cow",
+    "Pig",
+    "Monkey",
+    "Frog",
+    "Bear",
+    "Panda",
+    "Penguin",
+    "Reindeer",
+    "Dog",
+    "Dalmatian",
+    "Spider",
+    "Bat",
+    [
+     "Soldier",
+     "Army",
+     "Military"
+    ],
+    [
+     "Air force",
+     "Pilot",
+     "Fighter pilot"
+    ],
+    "Navy",
+    [
+     "Flight attendant",
+     "Air hostess",
+     "Air stewardess",
+     "Trolley dolly"
+    ],
+    "Ballerina",
+    "Referee",
+    "Ringmaster",
+    [
+     "Burglar",
+     "Robber",
+     "Cops and robbers"
+    ],
+    "Detective",
+    "Zookeeper",
+    "Butler",
+    "Saloon girl",
+    "Mountie",
+    "Explorer",
+    "King",
+    "Queen",
+    "Emperor",
+    "Tudor",
+    "Victorian",
+    "Medieval",
+    "Hawaiian",
+    "Mascot",
+    "National dress",
+    [
+     "Disco",
+     "Disco diva"
+    ],
+    [
+     "80s",
+     "1980s",
+     "Shell suit"
+    ],
+    [
+     "70s",
+     "1970s"
+    ],
+    [
+     "60s",
+     "1960s"
+    ],
+    [
+     "50s",
+     "1950s",
+     "Poodle skirt"
+    ]
+   ]
+  },
+  {
+   "id": "mbd-underwear-nightwear",
+   "tags": [
+    "style"
+   ],
+   "text": "Name an item of underwear or nightwear",
+   "answers": [
+    [
+     "Pants",
+     "Underpants",
+     "Undies",
+     "Drawers",
+     "Smalls"
+    ],
+    [
+     "Knickers",
+     "Panties"
+    ],
+    [
+     "Bra",
+     "Brassiere"
+    ],
+    [
+     "Boxer shorts",
+     "Boxers"
+    ],
+    [
+     "Pyjamas",
+     "PJs",
+     "Pajamas",
+     "Jammies",
+     "Jim-jams",
+     "Jimjams",
+     "Pyjama set"
+    ],
+    "Socks",
+    "Thong",
+    [
+     "Vest",
+     "Undershirt",
+     "Singlet",
+     "A-shirt",
+     "Wife beater"
+    ],
+    "Briefs",
+    [
+     "Nightie",
+     "Nightdress",
+     "Nightgown",
+     "Night dress"
+    ],
+    [
+     "Dressing gown",
+     "Robe",
+     "Bathrobe",
+     "Housecoat"
+    ],
+    "Slippers",
+    "Tights",
+    "Stockings",
+    [
+     "Y-fronts",
+     "Jockey shorts",
+     "Jockeys",
+     "Tighty-whities",
+     "Tighty whities"
+    ],
+    [
+     "Boxer briefs",
+     "Trunks"
+    ],
+    "G-string",
+    "Sports bra",
+    "T-shirt bra",
+    "Plunge bra",
+    [
+     "Minimiser bra",
+     "Minimizer bra"
+    ],
+    [
+     "Nursing bra",
+     "Maternity bra"
+    ],
+    [
+     "Bandeau",
+     "Bandeau bra"
+    ],
+    [
+     "Demi bra",
+     "Demi cup bra"
+    ],
+    [
+     "Training bra",
+     "First bra"
+    ],
+    [
+     "Long johns",
+     "Long underwear"
+    ],
+    "String vest",
+    [
+     "Thermals",
+     "Thermal underwear",
+     "Thermal vest"
+    ],
+    [
+     "Onesie",
+     "Adult onesie"
+    ],
+    [
+     "Camisole",
+     "Cami"
+    ],
+    [
+     "Slip",
+     "Petticoat",
+     "Underskirt"
+    ],
+    "Corset",
+    "Basque",
+    "Bustier",
+    "Teddy",
+    [
+     "Suspenders",
+     "Suspender belt",
+     "Garter belt"
+    ],
+    [
+     "Push-up bra",
+     "Wonderbra"
+    ],
+    [
+     "Bodysuit",
+     "Body"
+    ],
+    [
+     "Shapewear",
+     "Spanx",
+     "Control pants",
+     "Shaping knickers"
+    ],
+    "Girdle",
+    [
+     "Nightshirt",
+     "Sleep shirt"
+    ],
+    [
+     "Babydoll",
+     "Babydoll nightie"
+    ],
+    "Negligee",
+    "Bralette",
+    "Strapless bra",
+    "Padded bra",
+    [
+     "Balcony bra",
+     "Balconette bra",
+     "Balconette"
+    ],
+    "Lingerie",
+    [
+     "Jockstrap",
+     "Jock strap",
+     "Athletic support"
+    ],
+    "Bloomers",
+    [
+     "Boy shorts",
+     "Boyshorts"
+    ],
+    [
+     "French knickers",
+     "Tap pants"
+    ],
+    [
+     "Hipsters",
+     "Hipster knickers"
+    ],
+    "Bikini briefs",
+    [
+     "Full briefs",
+     "Big knickers",
+     "Granny pants",
+     "High-waisted knickers",
+     "High waisted knickers"
+    ],
+    [
+     "Brazilian briefs",
+     "Brazilians"
+    ],
+    "Tanga",
+    [
+     "High-leg knickers",
+     "High leg briefs"
+    ],
+    "Midi knickers",
+    [
+     "Period pants",
+     "Period knickers"
+    ],
+    [
+     "Waspie",
+     "Waist cincher"
+    ],
+    "Chemise",
+    "Peignoir",
+    "Nightcap",
+    "Bed socks",
+    [
+     "Sleep mask",
+     "Eye mask",
+     "Sleeping mask"
+    ],
+    [
+     "Pyjama shorts",
+     "Shortie pyjamas",
+     "Short pyjamas"
+    ],
+    [
+     "Footed pyjamas",
+     "Footie pyjamas"
+    ],
+    [
+     "Kimono",
+     "Kimono robe"
+    ],
+    "Bed jacket",
+    [
+     "Loungewear",
+     "Lounge set"
+    ],
+    "Liberty bodice",
+    [
+     "Pantaloons",
+     "Pantalettes"
+    ],
+    "Stays",
+    "Crinoline",
+    [
+     "Combinations",
+     "Union suit"
+    ],
+    "Codpiece",
+    "Loincloth",
+    [
+     "Babygrow",
+     "Sleepsuit"
+    ],
+    [
+     "Nappy",
+     "Diaper"
+    ]
+   ]
+  }
+ ]
+}

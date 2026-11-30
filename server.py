@@ -276,6 +276,9 @@ def match_detail(pid, raw):
         hit = table.get(one)
         if hit:
             return hit, True
+    for tail in (" emoji", " emojis"):   # "skull emoji", "fire emoji": the word emoji isn't part of the name
+        if n.endswith(tail) and len(n) > len(tail):
+            return match_detail(pid, n[:-len(tail)])
     cap = 0 if len(n) < 5 else 1 if len(n) < 9 else 2
     if not cap:
         return None, False
