@@ -1,0 +1,5792 @@
+{
+ "cat": "history",
+ "prompts": [
+  {
+   "id": "hbb-military-ranks",
+   "tags": [
+    "events"
+   ],
+   "text": "Name a military rank (army, navy or air force; any country, past or present)",
+   "answers": [
+    [
+     "Sergeant",
+     "Sgt",
+     "Sarge",
+     "Serjeant"
+    ],
+    [
+     "Private",
+     "Pte",
+     "Pvt"
+    ],
+    [
+     "Corporal",
+     "Cpl"
+    ],
+    [
+     "Captain",
+     "Capt"
+    ],
+    [
+     "General",
+     "Gen"
+    ],
+    [
+     "Major",
+     "Maj"
+    ],
+    [
+     "Colonel",
+     "Col"
+    ],
+    [
+     "Lieutenant",
+     "Lt",
+     "Lieut",
+     "Leftenant",
+     "Lootenant"
+    ],
+    "Admiral",
+    [
+     "Brigadier",
+     "Brig"
+    ],
+    [
+     "Field marshal",
+     "Field-marshal"
+    ],
+    [
+     "Lance corporal",
+     "L/Cpl",
+     "Lance-corporal",
+     "Lance jack"
+    ],
+    "Sergeant major",
+    "Commander",
+    [
+     "Lieutenant colonel",
+     "Lt Col",
+     "Lieutenant-colonel",
+     "Light colonel"
+    ],
+    [
+     "Second lieutenant",
+     "2nd lieutenant",
+     "2nd Lt",
+     "2Lt"
+    ],
+    [
+     "Major general",
+     "Major-general",
+     "Maj Gen"
+    ],
+    [
+     "Lieutenant general",
+     "Lieutenant-general",
+     "Lt Gen"
+    ],
+    [
+     "Brigadier general",
+     "Brigadier-general"
+    ],
+    "Commodore",
+    [
+     "Vice admiral",
+     "Vice-admiral"
+    ],
+    [
+     "Rear admiral",
+     "Rear-admiral"
+    ],
+    "Admiral of the Fleet",
+    "Fleet admiral",
+    [
+     "Lieutenant commander",
+     "Lieutenant-commander",
+     "Lt Cdr"
+    ],
+    [
+     "Wing commander",
+     "Wing Co",
+     "Wingco"
+    ],
+    "Squadron leader",
+    "Group captain",
+    "Flight lieutenant",
+    "Pilot officer",
+    "Flying officer",
+    "Air commodore",
+    "Air marshal",
+    [
+     "Air vice-marshal",
+     "Air vice marshal"
+    ],
+    "Air chief marshal",
+    [
+     "Marshal of the Royal Air Force",
+     "Marshal of the RAF",
+     "Marshal of the Air Force"
+    ],
+    "Staff sergeant",
+    [
+     "Colour sergeant",
+     "Color sergeant"
+    ],
+    [
+     "Regimental sergeant major",
+     "RSM"
+    ],
+    [
+     "Company sergeant major",
+     "CSM"
+    ],
+    [
+     "Warrant officer",
+     "WO"
+    ],
+    [
+     "Warrant officer class 1",
+     "WO1"
+    ],
+    [
+     "Warrant officer class 2",
+     "WO2"
+    ],
+    "Chief warrant officer",
+    "Petty officer",
+    "Chief petty officer",
+    [
+     "Able seaman",
+     "AB",
+     "Able-bodied seaman"
+    ],
+    "Ordinary seaman",
+    "Leading seaman",
+    "Seaman",
+    [
+     "Midshipman",
+     "Middy"
+    ],
+    [
+     "Officer cadet",
+     "OCdt"
+    ],
+    "Cadet",
+    [
+     "Sub-lieutenant",
+     "Sub lieutenant",
+     "Subbie"
+    ],
+    "Ensign",
+    [
+     "First lieutenant",
+     "1st lieutenant"
+    ],
+    "Lance sergeant",
+    "Lance bombardier",
+    "Bombardier",
+    "Gunner",
+    "Trooper",
+    "Sapper",
+    "Guardsman",
+    "Rifleman",
+    "Fusilier",
+    "Signalman",
+    "Craftsman",
+    "Marine",
+    [
+     "Aircraftman",
+     "Aircraftsman"
+    ],
+    [
+     "Leading aircraftman",
+     "LAC"
+    ],
+    [
+     "Senior aircraftman",
+     "SAC"
+    ],
+    [
+     "Flight sergeant",
+     "Chiefy"
+    ],
+    "Chief technician",
+    "Master aircrew",
+    "Airman",
+    "Senior airman",
+    "Airman first class",
+    "Corporal of Horse",
+    "Corporal major",
+    "Lance corporal of horse",
+    "Staff corporal",
+    "Quartermaster sergeant",
+    [
+     "Company quartermaster sergeant",
+     "CQMS"
+    ],
+    [
+     "Regimental quartermaster sergeant",
+     "RQMS"
+    ],
+    "Quartermaster",
+    [
+     "Boatswain",
+     "Bosun",
+     "Bo'sun"
+    ],
+    "Master-at-arms",
+    "Coxswain",
+    "Conductor",
+    "Cornet",
+    "Subaltern",
+    [
+     "Private first class",
+     "PFC"
+    ],
+    "Specialist",
+    "First sergeant",
+    "Master sergeant",
+    "Sergeant first class",
+    [
+     "Gunnery sergeant",
+     "Gunny"
+    ],
+    "Master gunnery sergeant",
+    "Command sergeant major",
+    "Technical sergeant",
+    "Senior master sergeant",
+    "Chief master sergeant",
+    "Lieutenant junior grade",
+    "Seaman recruit",
+    "Seaman apprentice",
+    "Senior chief petty officer",
+    "Master chief petty officer",
+    "Petty officer first class",
+    "Petty officer second class",
+    "Petty officer third class",
+    "Airman basic",
+    "Sergeant major of the Army",
+    "General of the Army",
+    "General of the Air Force",
+    [
+     "Five-star general",
+     "5-star general"
+    ],
+    [
+     "Four-star general",
+     "4-star general"
+    ],
+    "Generalissimo",
+    "Marshal",
+    "Marshal of France",
+    "Marshal of the Soviet Union",
+    "Colonel general",
+    "Commandant",
+    "Captain general",
+    "Generalfeldmarschall",
+    "Generaloberst",
+    "Generalleutnant",
+    "Generalmajor",
+    "Oberst",
+    "Oberstleutnant",
+    "Hauptmann",
+    "Rittmeister",
+    "Oberleutnant",
+    "Leutnant",
+    "Feldwebel",
+    "Oberfeldwebel",
+    "Hauptfeldwebel",
+    "Unteroffizier",
+    "Gefreiter",
+    "Obergefreiter",
+    "Soldat",
+    [
+     "Fähnrich",
+     "Fahnrich"
+    ],
+    "Kapitän zur See",
+    "Korvettenkapitän",
+    "Fregattenkapitän",
+    "Kapitänleutnant",
+    [
+     "Obergruppenführer",
+     "Obergruppenfuhrer"
+    ],
+    [
+     "Gruppenführer",
+     "Gruppenfuhrer"
+    ],
+    [
+     "Standartenführer",
+     "Standartenfuhrer"
+    ],
+    [
+     "Obersturmbannführer",
+     "Obersturmbannfuhrer"
+    ],
+    [
+     "Sturmbannführer",
+     "Sturmbannfuhrer"
+    ],
+    [
+     "Hauptsturmführer",
+     "Hauptsturmfuhrer"
+    ],
+    [
+     "Obersturmführer",
+     "Obersturmfuhrer"
+    ],
+    [
+     "Untersturmführer",
+     "Untersturmfuhrer"
+    ],
+    [
+     "Reichsführer",
+     "Reichsfuhrer",
+     "Reichsführer-SS"
+    ],
+    "Reichsmarschall",
+    "Sepoy",
+    "Sowar",
+    "Naik",
+    "Lance naik",
+    "Havildar",
+    "Havildar major",
+    "Daffadar",
+    "Jemadar",
+    "Subedar",
+    "Subedar major",
+    "Risaldar",
+    "Naib subedar",
+    "Centurion",
+    "Optio",
+    [
+     "Legate",
+     "Legatus"
+    ],
+    [
+     "Military tribune",
+     "Tribune"
+    ],
+    "Decurion",
+    "Primus pilus"
+   ]
+  },
+  {
+   "id": "hbb-world-war-weapons",
+   "tags": [
+    "events"
+   ],
+   "text": "Name a weapon used in the First or Second World War (not an aircraft, tank or warship)",
+   "answers": [
+    [
+     "Rifle",
+     "Rifles"
+    ],
+    [
+     "Machine gun",
+     "Machine guns"
+    ],
+    [
+     "Atomic bomb",
+     "Atom bomb",
+     "Nuclear bomb",
+     "Nuke",
+     "Nuclear weapon"
+    ],
+    [
+     "Hand grenade",
+     "Grenade",
+     "Grenades",
+     "Hand grenades"
+    ],
+    [
+     "Bayonet",
+     "Bayonets"
+    ],
+    [
+     "Poison gas",
+     "Gas",
+     "Chemical weapons"
+    ],
+    "Mustard gas",
+    [
+     "Flamethrower",
+     "Flamethrowers",
+     "Flame thrower"
+    ],
+    [
+     "Tommy gun",
+     "Thompson",
+     "Thompson submachine gun",
+     "Chicago typewriter"
+    ],
+    [
+     "Sten gun",
+     "Sten"
+    ],
+    [
+     "Bren gun",
+     "Bren"
+    ],
+    [
+     "Lee-Enfield",
+     "Lee Enfield",
+     "SMLE",
+     "Enfield rifle",
+     "Short Magazine Lee-Enfield"
+    ],
+    [
+     "Luger",
+     "Luger P08",
+     "P08"
+    ],
+    "Bazooka",
+    [
+     "Doodlebug",
+     "V-1",
+     "V1",
+     "Buzz bomb",
+     "Flying bomb",
+     "V-1 flying bomb"
+    ],
+    [
+     "V-2",
+     "V2",
+     "V-2 rocket"
+    ],
+    [
+     "Bouncing bomb",
+     "Upkeep"
+    ],
+    [
+     "Pistol",
+     "Pistols",
+     "Handgun"
+    ],
+    [
+     "Revolver",
+     "Revolvers"
+    ],
+    [
+     "Webley revolver",
+     "Webley"
+    ],
+    [
+     "Colt M1911",
+     "Colt 45",
+     "Colt .45",
+     "M1911",
+     "Colt 1911"
+    ],
+    [
+     "Submachine gun",
+     "Sub-machine gun",
+     "SMG"
+    ],
+    [
+     "Sniper rifle",
+     "Sniper rifles"
+    ],
+    [
+     "Mortar",
+     "Mortars"
+    ],
+    [
+     "Artillery",
+     "Big guns",
+     "Field guns",
+     "Field gun",
+     "Cannon"
+    ],
+    [
+     "Howitzer",
+     "Howitzers"
+    ],
+    [
+     "Shells",
+     "Shell",
+     "Artillery shells"
+    ],
+    "Shrapnel",
+    [
+     "Landmine",
+     "Land mine",
+     "Mines",
+     "Mine",
+     "Landmines"
+    ],
+    [
+     "Sea mine",
+     "Naval mine"
+    ],
+    [
+     "Torpedo",
+     "Torpedoes"
+    ],
+    [
+     "Depth charge",
+     "Depth charges"
+    ],
+    [
+     "Bombs",
+     "Bomb"
+    ],
+    [
+     "Incendiary bomb",
+     "Incendiaries",
+     "Firebomb",
+     "Incendiary"
+    ],
+    "Napalm",
+    [
+     "Molotov cocktail",
+     "Petrol bomb"
+    ],
+    "Sticky bomb",
+    "Limpet mine",
+    "Mills bomb",
+    [
+     "Stick grenade",
+     "Potato masher",
+     "Stielhandgranate"
+    ],
+    [
+     "Pineapple grenade",
+     "Mk 2 grenade"
+    ],
+    "Gammon bomb",
+    "Rifle grenade",
+    [
+     "Vickers machine gun",
+     "Vickers"
+    ],
+    [
+     "Lewis gun",
+     "Lewis"
+    ],
+    [
+     "Maxim gun",
+     "Maxim",
+     "MG 08",
+     "MG08"
+    ],
+    [
+     "MG 42",
+     "MG42",
+     "Hitler's buzzsaw"
+    ],
+    [
+     "MG 34",
+     "MG34"
+    ],
+    [
+     "MP 40",
+     "MP40",
+     "Schmeisser"
+    ],
+    [
+     "StG 44",
+     "Sturmgewehr",
+     "STG44"
+    ],
+    [
+     "Karabiner 98k",
+     "Kar98",
+     "Kar98k",
+     "K98",
+     "Mauser",
+     "Mauser rifle"
+    ],
+    [
+     "Gewehr 98",
+     "G98"
+    ],
+    [
+     "Gewehr 43",
+     "G43"
+    ],
+    [
+     "FG 42",
+     "FG42"
+    ],
+    [
+     "Walther P38",
+     "P38"
+    ],
+    [
+     "Walther PPK",
+     "PPK"
+    ],
+    "Panzerfaust",
+    "Panzerschreck",
+    "PIAT",
+    [
+     "Boys anti-tank rifle",
+     "Boys rifle"
+    ],
+    [
+     "Anti-tank gun",
+     "Anti-tank guns"
+    ],
+    [
+     "Anti-tank rifle",
+     "Anti-tank rifles"
+    ],
+    [
+     "88",
+     "88mm",
+     "Eighty-eight",
+     "Flak 88",
+     "88 mm gun"
+    ],
+    [
+     "Anti-aircraft gun",
+     "Anti-aircraft guns",
+     "Ack-ack",
+     "Flak",
+     "AA gun"
+    ],
+    [
+     "Bofors gun",
+     "Bofors"
+    ],
+    [
+     "25-pounder",
+     "25 pounder"
+    ],
+    [
+     "6-pounder",
+     "6 pounder"
+    ],
+    [
+     "17-pounder",
+     "17 pounder"
+    ],
+    [
+     "2-pounder",
+     "2 pounder",
+     "Pom-pom"
+    ],
+    [
+     "18-pounder",
+     "18 pounder"
+    ],
+    "Big Bertha",
+    "Paris Gun",
+    [
+     "Schwerer Gustav",
+     "Gustav gun",
+     "Dora"
+    ],
+    [
+     "Railway gun",
+     "Railway guns"
+    ],
+    [
+     "Nebelwerfer",
+     "Moaning Minnie"
+    ],
+    [
+     "Katyusha",
+     "Katyusha rocket",
+     "Stalin's organ"
+    ],
+    [
+     "Rockets",
+     "Rocket"
+    ],
+    [
+     "M1 Garand",
+     "Garand"
+    ],
+    "M1 carbine",
+    [
+     "Browning Automatic Rifle",
+     "BAR"
+    ],
+    [
+     "Springfield rifle",
+     "Springfield",
+     "M1903"
+    ],
+    [
+     "M3 grease gun",
+     "Grease gun"
+    ],
+    [
+     "Browning machine gun",
+     "M1919"
+    ],
+    [
+     "M2 Browning",
+     "Browning .50 cal",
+     "Fifty cal",
+     "Ma Deuce"
+    ],
+    [
+     "Mosin-Nagant",
+     "Mosin Nagant",
+     "Mosin"
+    ],
+    [
+     "PPSh-41",
+     "PPSh",
+     "Papasha"
+    ],
+    [
+     "Tokarev",
+     "TT-33"
+    ],
+    [
+     "Degtyaryov",
+     "DP-27",
+     "DP"
+    ],
+    [
+     "Arisaka",
+     "Arisaka rifle"
+    ],
+    [
+     "Nambu",
+     "Nambu pistol"
+    ],
+    [
+     "Katana",
+     "Samurai sword",
+     "Shin gunto"
+    ],
+    [
+     "Sword",
+     "Swords",
+     "Cavalry sabre",
+     "Sabre"
+    ],
+    [
+     "Lance",
+     "Lances"
+    ],
+    [
+     "Lebel rifle",
+     "Lebel"
+    ],
+    "Chauchat",
+    [
+     "Hotchkiss machine gun",
+     "Hotchkiss"
+    ],
+    "Beretta",
+    "Stokes mortar",
+    "Livens projector",
+    [
+     "Jam tin bomb",
+     "Jam-tin bomb"
+    ],
+    "Leach catapult",
+    [
+     "Trench club",
+     "Trench clubs",
+     "Club",
+     "Cudgel"
+    ],
+    [
+     "Knuckle duster",
+     "Knuckle dusters",
+     "Brass knuckles"
+    ],
+    "Trench knife",
+    "Morning star",
+    [
+     "Fighting knife",
+     "Knife",
+     "Dagger"
+    ],
+    [
+     "Fairbairn-Sykes fighting knife",
+     "Fairbairn-Sykes",
+     "Commando dagger",
+     "Commando knife"
+    ],
+    [
+     "Shotgun",
+     "Trench gun",
+     "Trench shotgun"
+    ],
+    [
+     "Chlorine gas",
+     "Chlorine"
+    ],
+    "Phosgene",
+    "Tear gas",
+    "Bangalore torpedo",
+    "Hedgehog",
+    "Grand Slam",
+    "Tallboy",
+    [
+     "Blockbuster bomb",
+     "Blockbuster",
+     "Cookie"
+    ],
+    "Little Boy",
+    "Fat Man",
+    "Welrod",
+    [
+     "De Lisle carbine",
+     "De Lisle"
+    ],
+    [
+     "Liberator pistol",
+     "FP-45"
+    ],
+    [
+     "Enfield revolver",
+     "Enfield No. 2"
+    ],
+    [
+     "Lanchester submachine gun",
+     "Lanchester"
+    ],
+    "Owen gun",
+    [
+     "Booby trap",
+     "Booby traps"
+    ],
+    [
+     "Glider bomb",
+     "Fritz X"
+    ],
+    [
+     "Goliath tracked mine",
+     "Goliath"
+    ],
+    "Northover Projector",
+    "Blacker Bombard",
+    "Smith Gun",
+    [
+     "Mauser C96",
+     "Broomhandle Mauser",
+     "C96"
+    ],
+    "SVT-40",
+    [
+     "Reising gun",
+     "Reising"
+    ],
+    [
+     "MP 18",
+     "MP18",
+     "Bergmann MP 18"
+    ],
+    "Ross rifle",
+    [
+     "Madsen machine gun",
+     "Madsen"
+    ],
+    [
+     "Carcano",
+     "Carcano rifle"
+    ],
+    [
+     "Breda machine gun",
+     "Breda"
+    ],
+    [
+     "Nagant revolver",
+     "Nagant M1895"
+    ],
+    [
+     "Type 99 light machine gun",
+     "Type 99"
+    ],
+    "Butterfly bomb",
+    "Carbine",
+    "Assault rifle"
+   ],
+   "wrong": [
+    "Barbed wire"
+   ]
+  },
+  {
+   "id": "hbb-military-vehicle-types",
+   "tags": [
+    "events"
+   ],
+   "text": "Name a type of military vehicle, warship or aircraft (a general type, like a tank or a submarine)",
+   "answers": [
+    [
+     "Tank",
+     "Tanks"
+    ],
+    [
+     "Submarine",
+     "Submarines",
+     "Sub"
+    ],
+    [
+     "U-boat",
+     "U-boats"
+    ],
+    [
+     "Aircraft carrier",
+     "Carrier",
+     "Aircraft carriers"
+    ],
+    [
+     "Warship",
+     "Warships"
+    ],
+    [
+     "Battleship",
+     "Battleships"
+    ],
+    [
+     "Fighter jet",
+     "Fighter",
+     "Fighter plane",
+     "Jet fighter",
+     "Fighter aircraft",
+     "Fighters"
+    ],
+    [
+     "Bomber",
+     "Bombers",
+     "Bomber plane"
+    ],
+    [
+     "Helicopter",
+     "Helicopters",
+     "Chopper"
+    ],
+    [
+     "Jeep",
+     "Jeeps"
+    ],
+    [
+     "Destroyer",
+     "Destroyers"
+    ],
+    [
+     "Frigate",
+     "Frigates"
+    ],
+    [
+     "Cruiser",
+     "Cruisers"
+    ],
+    [
+     "Drone",
+     "Drones",
+     "UAV",
+     "Unmanned aerial vehicle"
+    ],
+    [
+     "Armoured car",
+     "Armored car",
+     "Armoured cars"
+    ],
+    [
+     "Armoured personnel carrier",
+     "APC",
+     "Armored personnel carrier",
+     "Troop carrier"
+    ],
+    [
+     "Armoured fighting vehicle",
+     "AFV",
+     "Armored fighting vehicle"
+    ],
+    [
+     "Armoured vehicle",
+     "Armored vehicle"
+    ],
+    [
+     "Truck",
+     "Army truck",
+     "Lorry",
+     "Military truck",
+     "Army lorry",
+     "Trucks"
+    ],
+    [
+     "Humvee",
+     "Humvees",
+     "HMMWV"
+    ],
+    [
+     "Landing craft",
+     "Landing boat"
+    ],
+    "Higgins boat",
+    [
+     "Gunship",
+     "Helicopter gunship",
+     "Attack helicopter"
+    ],
+    [
+     "Corvette",
+     "Corvettes"
+    ],
+    [
+     "Minesweeper",
+     "Minesweepers"
+    ],
+    [
+     "Half-track",
+     "Halftrack",
+     "Half track"
+    ],
+    [
+     "Spy plane",
+     "Reconnaissance aircraft",
+     "Recon plane"
+    ],
+    [
+     "Transport plane",
+     "Transport aircraft",
+     "Cargo plane"
+    ],
+    [
+     "Tanker aircraft",
+     "Refuelling aircraft",
+     "Air tanker",
+     "Aerial refuelling tanker"
+    ],
+    [
+     "Dreadnought",
+     "Dreadnoughts"
+    ],
+    [
+     "Gunboat",
+     "Gunboats"
+    ],
+    [
+     "Torpedo boat",
+     "Torpedo boats",
+     "MTB",
+     "Motor torpedo boat"
+    ],
+    [
+     "E-boat",
+     "E-boats"
+    ],
+    [
+     "Patrol boat",
+     "Patrol boats",
+     "Patrol vessel"
+    ],
+    [
+     "Battlecruiser",
+     "Battle cruiser"
+    ],
+    [
+     "Dive bomber",
+     "Dive bombers"
+    ],
+    "Torpedo bomber",
+    "Heavy bomber",
+    "Light bomber",
+    "Strategic bomber",
+    "Night fighter",
+    [
+     "Jet",
+     "Military jet"
+    ],
+    [
+     "Fighter-bomber",
+     "Fighter bomber"
+    ],
+    "Stealth bomber",
+    "Stealth fighter",
+    [
+     "Glider",
+     "Gliders"
+    ],
+    [
+     "Airship",
+     "Airships"
+    ],
+    [
+     "Zeppelin",
+     "Zeppelins"
+    ],
+    [
+     "Blimp",
+     "Blimps"
+    ],
+    [
+     "Barrage balloon",
+     "Barrage balloons"
+    ],
+    [
+     "Observation balloon",
+     "Balloon"
+    ],
+    [
+     "Seaplane",
+     "Floatplane"
+    ],
+    "Flying boat",
+    [
+     "Biplane",
+     "Biplanes"
+    ],
+    [
+     "Ambulance",
+     "Army ambulance",
+     "Field ambulance"
+    ],
+    [
+     "Motorcycle",
+     "Motorbike",
+     "Military motorcycle"
+    ],
+    [
+     "Armoured train",
+     "Armored train"
+    ],
+    [
+     "Self-propelled gun",
+     "Self-propelled artillery",
+     "SPG"
+    ],
+    "Assault gun",
+    [
+     "Self-propelled anti-aircraft gun",
+     "Flak tank",
+     "SPAAG"
+    ],
+    [
+     "Flame tank",
+     "Flamethrower tank"
+    ],
+    [
+     "Tank destroyer",
+     "Tank destroyers"
+    ],
+    [
+     "Infantry fighting vehicle",
+     "IFV"
+    ],
+    [
+     "Mine-resistant vehicle",
+     "MRAP"
+    ],
+    [
+     "Reconnaissance vehicle",
+     "Scout car",
+     "Recce vehicle"
+    ],
+    [
+     "Amphibious vehicle",
+     "Amphibious tank"
+    ],
+    [
+     "DUKW",
+     "Duck"
+    ],
+    "Hovercraft",
+    "Light tank",
+    "Heavy tank",
+    [
+     "Main battle tank",
+     "MBT"
+    ],
+    "Tankette",
+    [
+     "Rocket launcher",
+     "Multiple rocket launcher",
+     "Rocket artillery",
+     "MLRS"
+    ],
+    [
+     "Missile launcher",
+     "Mobile missile launcher",
+     "Transporter erector launcher",
+     "TEL"
+    ],
+    [
+     "Recovery vehicle",
+     "Armoured recovery vehicle",
+     "Tow truck"
+    ],
+    [
+     "Bridge-layer",
+     "Bridgelayer",
+     "Bridge layer"
+    ],
+    [
+     "Bulldozer",
+     "Armoured bulldozer"
+    ],
+    [
+     "Land Rover",
+     "Landie"
+    ],
+    "Staff car",
+    "Technical",
+    [
+     "Snowmobile",
+     "Snowcat"
+    ],
+    [
+     "Military bicycle",
+     "Bicycle",
+     "Bike"
+    ],
+    "Destroyer escort",
+    "Escort carrier",
+    [
+     "Helicopter carrier",
+     "Commando carrier"
+    ],
+    [
+     "Amphibious assault ship",
+     "Assault ship"
+    ],
+    [
+     "Landing ship",
+     "LST",
+     "Tank landing ship"
+    ],
+    "Monitor",
+    "Minelayer",
+    "Minehunter",
+    [
+     "Submarine chaser",
+     "Sub chaser"
+    ],
+    "Nuclear submarine",
+    [
+     "Ballistic missile submarine",
+     "SSBN"
+    ],
+    [
+     "Hunter-killer submarine",
+     "Attack submarine"
+    ],
+    [
+     "Midget submarine",
+     "X-craft",
+     "Mini submarine"
+    ],
+    "Hospital ship",
+    [
+     "Troopship",
+     "Troop ship",
+     "Troop transport"
+    ],
+    [
+     "Supply ship",
+     "Replenishment ship",
+     "Oiler",
+     "Fleet tanker"
+    ],
+    "Icebreaker",
+    [
+     "Tug",
+     "Tugboat"
+    ],
+    "Sloop",
+    [
+     "Man-of-war",
+     "Man o' war"
+    ],
+    [
+     "Ship of the line",
+     "Ships of the line"
+    ],
+    [
+     "Galley",
+     "War galley"
+    ],
+    [
+     "Longship",
+     "Viking longship"
+    ],
+    "Brig",
+    "Privateer",
+    [
+     "Bomb vessel",
+     "Bomb ketch"
+    ],
+    "Galleon",
+    "Trireme",
+    "Ironclad",
+    [
+     "Fireship",
+     "Fire ship"
+    ],
+    "Q-ship",
+    "Pocket battleship",
+    "Heavy cruiser",
+    "Light cruiser",
+    "Guided missile destroyer",
+    [
+     "Fast attack craft",
+     "Missile boat"
+    ],
+    "Interceptor",
+    [
+     "Trainer aircraft",
+     "Training aircraft",
+     "Trainer"
+    ],
+    [
+     "Early warning aircraft",
+     "AWACS",
+     "Airborne early warning"
+    ],
+    [
+     "Maritime patrol aircraft",
+     "Patrol aircraft"
+    ],
+    [
+     "Ground attack aircraft",
+     "Attack aircraft",
+     "Close air support aircraft"
+    ],
+    [
+     "Jump jet",
+     "VTOL"
+    ],
+    "Tiltrotor",
+    [
+     "Air ambulance",
+     "Medevac helicopter"
+    ],
+    [
+     "Search and rescue helicopter",
+     "Rescue helicopter"
+    ],
+    "Electronic warfare aircraft",
+    [
+     "Chariot",
+     "War chariot",
+     "Chariots"
+    ],
+    "Siege tower",
+    [
+     "Gun carriage",
+     "Limber"
+    ],
+    [
+     "Command vehicle",
+     "Command car"
+    ],
+    [
+     "Fuel tanker",
+     "Bowser"
+    ],
+    [
+     "Quad bike",
+     "ATV"
+    ],
+    "Dune buggy",
+    "Scout helicopter",
+    "Heavy lift helicopter",
+    "Kamikaze plane",
+    "Supercarrier",
+    [
+     "Light aircraft carrier",
+     "Light carrier"
+    ],
+    "Seaplane tender",
+    [
+     "Submarine tender",
+     "Depot ship"
+    ],
+    [
+     "Rigid inflatable boat",
+     "RIB"
+    ],
+    "Assault boat",
+    "Tank transporter",
+    [
+     "Transport helicopter",
+     "Utility helicopter",
+     "Troop-carrying helicopter"
+    ],
+    [
+     "Autogyro",
+     "Gyrocopter"
+    ],
+    "War wagon",
+    "Littoral combat ship"
+   ]
+  },
+  {
+   "id": "hbb-remembrance",
+   "tags": [
+    "events"
+   ],
+   "text": "Name something associated with Remembrance Day or Remembrance Sunday in the UK",
+   "answers": [
+    [
+     "Poppies",
+     "Poppy",
+     "Red poppy",
+     "Red poppies",
+     "Remembrance poppy",
+     "Paper poppy"
+    ],
+    [
+     "Two-minute silence",
+     "Two minutes' silence",
+     "Silence",
+     "Minute's silence",
+     "Two minute silence",
+     "One minute silence"
+    ],
+    [
+     "The Cenotaph",
+     "Cenotaph"
+    ],
+    [
+     "Wreaths",
+     "Wreath",
+     "Poppy wreath",
+     "Poppy wreaths",
+     "Laying wreaths",
+     "Wreath laying"
+    ],
+    [
+     "The Last Post",
+     "Last Post"
+    ],
+    [
+     "Bugle",
+     "Bugler"
+    ],
+    [
+     "11 o'clock",
+     "11am",
+     "Eleven o'clock",
+     "The eleventh hour",
+     "11th hour"
+    ],
+    [
+     "11 November",
+     "11th November",
+     "Eleventh of November",
+     "November 11th",
+     "11/11"
+    ],
+    [
+     "Big Ben",
+     "Chimes of Big Ben"
+    ],
+    [
+     "Horse Guards Parade",
+     "Horse Guards"
+    ],
+    [
+     "Armistice Day",
+     "Armistice"
+    ],
+    [
+     "Soldiers",
+     "Soldier",
+     "Troops"
+    ],
+    [
+     "Veterans",
+     "Veteran",
+     "Old soldiers",
+     "Ex-servicemen"
+    ],
+    [
+     "Medals",
+     "Medal",
+     "Wearing medals"
+    ],
+    [
+     "Parade",
+     "Parades",
+     "March past",
+     "Marching",
+     "Remembrance parade"
+    ],
+    [
+     "Royal British Legion",
+     "British Legion",
+     "The Legion",
+     "RBL"
+    ],
+    [
+     "Poppy Appeal",
+     "Selling poppies",
+     "Poppy sellers",
+     "Poppy tins",
+     "Collection tins"
+    ],
+    [
+     "The King",
+     "King",
+     "King Charles",
+     "Monarch",
+     "King Charles III"
+    ],
+    [
+     "The Queen",
+     "Queen"
+    ],
+    [
+     "Queen Elizabeth II",
+     "Queen Elizabeth",
+     "The late Queen"
+    ],
+    [
+     "Queen Camilla",
+     "Camilla"
+    ],
+    [
+     "Royal family",
+     "Royals",
+     "The royals"
+    ],
+    [
+     "Prince William",
+     "William",
+     "Prince of Wales"
+    ],
+    [
+     "Prime Minister",
+     "PM"
+    ],
+    "Whitehall",
+    [
+     "War memorials",
+     "War memorial",
+     "Memorial",
+     "Village war memorial"
+    ],
+    [
+     "Church service",
+     "Church",
+     "Remembrance service",
+     "Service of Remembrance",
+     "National Service of Remembrance"
+    ],
+    [
+     "Prayers",
+     "Prayer"
+    ],
+    [
+     "Hymns",
+     "Hymn"
+    ],
+    "O Valiant Hearts",
+    [
+     "I Vow to Thee, My Country",
+     "I Vow to Thee My Country"
+    ],
+    "Jerusalem",
+    "Abide with Me",
+    "O God Our Help in Ages Past",
+    "Nimrod",
+    [
+     "National Anthem",
+     "God Save the King",
+     "God Save the Queen"
+    ],
+    [
+     "Reveille",
+     "The Rouse",
+     "Rouse"
+    ],
+    "Flowers of the Forest",
+    [
+     "Bagpipes",
+     "Piper",
+     "Pipes"
+    ],
+    [
+     "Military bands",
+     "Military band",
+     "Massed bands",
+     "Band"
+    ],
+    [
+     "Drums",
+     "Muffled drums"
+    ],
+    "Lament",
+    [
+     "For the Fallen",
+     "Ode of Remembrance"
+    ],
+    [
+     "They shall grow not old",
+     "They shall not grow old",
+     "At the going down of the sun",
+     "We will remember them",
+     "The Exhortation",
+     "Exhortation"
+    ],
+    "Lest we forget",
+    "In Flanders Fields",
+    [
+     "Kohima Epitaph",
+     "When you go home, tell them of us and say"
+    ],
+    [
+     "First World War",
+     "World War One",
+     "World War 1",
+     "WW1",
+     "WWI",
+     "The Great War",
+     "Great War"
+    ],
+    [
+     "Second World War",
+     "World War Two",
+     "World War 2",
+     "WW2",
+     "WWII"
+    ],
+    [
+     "The fallen",
+     "The dead",
+     "The war dead",
+     "Fallen soldiers"
+    ],
+    [
+     "Armed forces",
+     "Military",
+     "Servicemen",
+     "Forces",
+     "Servicewomen"
+    ],
+    [
+     "Army",
+     "British Army"
+    ],
+    [
+     "Royal Navy",
+     "Navy"
+    ],
+    [
+     "Royal Air Force",
+     "RAF",
+     "Air force"
+    ],
+    "Royal Marines",
+    "Remembrance Sunday",
+    "Poppy Day",
+    "Festival of Remembrance",
+    [
+     "Royal Albert Hall",
+     "Albert Hall"
+    ],
+    [
+     "Poppy petals",
+     "Falling poppy petals"
+    ],
+    [
+     "Field of Remembrance",
+     "Westminster Abbey Field of Remembrance"
+    ],
+    [
+     "Tomb of the Unknown Warrior",
+     "Unknown Warrior",
+     "Unknown Soldier",
+     "Grave of the Unknown Warrior"
+    ],
+    "Westminster Abbey",
+    [
+     "Tower of London poppies",
+     "Blood Swept Lands and Seas of Red",
+     "Ceramic poppies"
+    ],
+    [
+     "White poppies",
+     "White poppy"
+    ],
+    "Peace Pledge Union",
+    [
+     "Purple poppies",
+     "Purple poppy"
+    ],
+    [
+     "Black poppies",
+     "Black poppy"
+    ],
+    [
+     "Poppy pins",
+     "Poppy badge",
+     "Enamel poppy",
+     "Poppy brooch"
+    ],
+    [
+     "Crosses",
+     "Cross",
+     "Remembrance crosses",
+     "Wooden crosses",
+     "Field of crosses"
+    ],
+    [
+     "War graves",
+     "War cemeteries",
+     "War cemetery",
+     "Commonwealth War Graves Commission",
+     "CWGC"
+    ],
+    [
+     "Flanders",
+     "Flanders Fields"
+    ],
+    "Menin Gate",
+    "Ypres",
+    [
+     "The Somme",
+     "Somme"
+    ],
+    "Tyne Cot",
+    [
+     "Thiepval Memorial",
+     "Thiepval"
+    ],
+    "National Memorial Arboretum",
+    [
+     "Flags at half-mast",
+     "Half-mast",
+     "Flags"
+    ],
+    [
+     "Standards",
+     "Standard bearers",
+     "Legion standards"
+    ],
+    [
+     "Gun salute",
+     "Artillery salute",
+     "Guns firing"
+    ],
+    [
+     "King's Troop",
+     "King's Troop Royal Horse Artillery"
+    ],
+    [
+     "Church bells",
+     "Muffled bells",
+     "Bells"
+    ],
+    [
+     "Scouts",
+     "Boy Scouts"
+    ],
+    [
+     "Cubs",
+     "Cub Scouts"
+    ],
+    "Brownies",
+    [
+     "Girl Guides",
+     "Guides"
+    ],
+    [
+     "Boys' Brigade",
+     "Boys Brigade"
+    ],
+    "Cadets",
+    "Sea Cadets",
+    "Army Cadets",
+    [
+     "Air Cadets",
+     "Air Training Corps"
+    ],
+    [
+     "Uniforms",
+     "Uniform"
+    ],
+    [
+     "Black clothing",
+     "Black",
+     "Wearing black"
+    ],
+    [
+     "Berets",
+     "Beret"
+    ],
+    [
+     "Salute",
+     "Saluting"
+    ],
+    "Chelsea Pensioners",
+    "Gurkhas",
+    "Bomber Command",
+    "Battle of Britain",
+    "D-Day",
+    "VE Day",
+    "VJ Day",
+    [
+     "Falklands War",
+     "Falklands"
+    ],
+    [
+     "Korean War",
+     "Korea"
+    ],
+    "Gulf War",
+    "Afghanistan",
+    "Iraq",
+    [
+     "Northern Ireland",
+     "The Troubles"
+    ],
+    [
+     "Enniskillen bombing",
+     "Enniskillen",
+     "Remembrance Day bombing"
+    ],
+    "Peace",
+    "Sacrifice",
+    [
+     "Courage",
+     "Bravery"
+    ],
+    [
+     "Heroes",
+     "Hero"
+    ],
+    [
+     "Grief",
+     "Mourning",
+     "Sadness"
+    ],
+    [
+     "Wilfred Owen",
+     "Owen"
+    ],
+    [
+     "John McCrae",
+     "McCrae"
+    ],
+    [
+     "Laurence Binyon",
+     "Binyon"
+    ],
+    [
+     "Field Marshal Haig",
+     "Earl Haig",
+     "Haig",
+     "Douglas Haig"
+    ],
+    "Haig Fund",
+    "Moina Michael",
+    [
+     "Anna Guérin",
+     "Anna Guerin"
+    ],
+    [
+     "Silhouettes",
+     "Tommy silhouettes",
+     "There But Not There",
+     "Tommy statues"
+    ],
+    [
+     "Knitted poppies",
+     "Poppy cascades",
+     "Crocheted poppies"
+    ],
+    [
+     "Poppy Factory",
+     "Lady Haig Poppy Factory"
+    ],
+    [
+     "Poppyscotland",
+     "Poppy Scotland"
+    ],
+    "Lady Haig",
+    [
+     "Edwin Lutyens",
+     "Lutyens"
+    ],
+    [
+     "Poppies on football shirts",
+     "Poppy shirts",
+     "Football poppies"
+    ],
+    "Anzac Day",
+    "Veterans Day",
+    "Memorial Day",
+    "Armed Forces Day",
+    "Royal Hospital Chelsea",
+    [
+     "Commemoration",
+     "Commemorations"
+    ],
+    [
+     "Candles",
+     "Candle",
+     "Vigil"
+    ],
+    [
+     "Beacons",
+     "Battle's Over beacons"
+    ],
+    "Scottish National War Memorial",
+    "Belfast Cenotaph",
+    "Welsh National War Memorial",
+    [
+     "Remembering",
+     "Remember",
+     "Remembrance"
+    ]
+   ]
+  },
+  {
+   "id": "hbb-wartime-songs",
+   "tags": [
+    "events"
+   ],
+   "text": "Name a song that was popular or widely sung in Britain or America during the First or Second World War",
+   "answers": [
+    "We'll Meet Again",
+    [
+     "The White Cliffs of Dover",
+     "White Cliffs of Dover",
+     "There'll Be Bluebirds Over the White Cliffs of Dover"
+    ],
+    [
+     "It's a Long Way to Tipperary",
+     "Tipperary",
+     "It's a Long, Long Way to Tipperary"
+    ],
+    [
+     "Pack Up Your Troubles",
+     "Pack Up Your Troubles in Your Old Kit-Bag"
+    ],
+    [
+     "Run, Rabbit, Run",
+     "Run Rabbit Run",
+     "Run Rabbit"
+    ],
+    [
+     "Lili Marlene",
+     "Lili Marleen",
+     "Lilli Marlene",
+     "Lily Marlene"
+    ],
+    "Keep the Home Fires Burning",
+    "Boogie Woogie Bugle Boy",
+    "In the Mood",
+    [
+     "We're Going to Hang Out the Washing on the Siegfried Line",
+     "Hang Out the Washing on the Siegfried Line",
+     "Siegfried Line"
+    ],
+    "There'll Always Be an England",
+    [
+     "Colonel Bogey",
+     "Colonel Bogey March"
+    ],
+    [
+     "Hitler Has Only Got One Ball",
+     "Hitler Has Only Got One"
+    ],
+    "Over There",
+    "Land of Hope and Glory",
+    "Underneath the Arches",
+    "Sally",
+    [
+     "The Biggest Aspidistra in the World",
+     "Biggest Aspidistra in the World",
+     "Biggest Aspidistra"
+    ],
+    [
+     "Bless 'Em All",
+     "Bless Them All"
+    ],
+    [
+     "A Nightingale Sang in Berkeley Square",
+     "Nightingale Sang in Berkeley Square"
+    ],
+    [
+     "Kiss Me Goodnight, Sergeant Major",
+     "Kiss Me Goodnight Sergeant Major"
+    ],
+    "Chattanooga Choo Choo",
+    "Moonlight Serenade",
+    "Don't Sit Under the Apple Tree",
+    "White Christmas",
+    [
+     "Roll Out the Barrel",
+     "Beer Barrel Polka"
+    ],
+    [
+     "Wish Me Luck as You Wave Me Goodbye",
+     "Wish Me Luck"
+    ],
+    [
+     "Goodbye-ee",
+     "Good-byee",
+     "Goodbyee"
+    ],
+    [
+     "Hello, Hello, Who's Your Lady Friend?",
+     "Hello Hello Who's Your Lady Friend",
+     "Who's Your Lady Friend"
+    ],
+    "Till We Meet Again",
+    "Smiles",
+    [
+     "Sister Susie's Sewing Shirts for Soldiers",
+     "Sister Susie's Sewing Shirts"
+    ],
+    "I Didn't Raise My Boy to Be a Soldier",
+    [
+     "Oh! How I Hate to Get Up in the Morning",
+     "Oh How I Hate to Get Up in the Morning",
+     "How I Hate to Get Up in the Morning"
+    ],
+    [
+     "Good-bye Broadway, Hello France",
+     "Goodbye Broadway Hello France"
+    ],
+    "We're Here Because We're Here",
+    [
+     "Mademoiselle from Armentières",
+     "Mademoiselle from Armentieres",
+     "Hinky Dinky Parlez-vous"
+    ],
+    [
+     "Take Me Back to Dear Old Blighty",
+     "Dear Old Blighty"
+    ],
+    [
+     "When This Lousy War Is Over",
+     "When This Bloody War Is Over"
+    ],
+    [
+     "Oh! It's a Lovely War",
+     "Oh It's a Lovely War",
+     "It's a Lovely War"
+    ],
+    "I Don't Want to Join the Army",
+    [
+     "The Bells of Hell Go Ting-a-ling-a-ling",
+     "Bells of Hell"
+    ],
+    [
+     "Hanging on the Old Barbed Wire",
+     "The Old Barbed Wire"
+    ],
+    "I Want to Go Home",
+    "Roses of Picardy",
+    "If You Were the Only Girl in the World",
+    [
+     "There's a Long, Long Trail",
+     "A Long, Long Trail",
+     "There's a Long Long Trail A-Winding"
+    ],
+    [
+     "Your King and Country Want You",
+     "Your King and Country Need You"
+    ],
+    [
+     "Hold Your Hand Out, Naughty Boy",
+     "Hold Your Hand Out Naughty Boy"
+    ],
+    "Fred Karno's Army",
+    [
+     "Goodbye Dolly Gray",
+     "Goodbye Dolly Grey"
+    ],
+    "Jerusalem",
+    "Praise the Lord and Pass the Ammunition",
+    [
+     "Comin' In on a Wing and a Prayer",
+     "Coming In on a Wing and a Prayer",
+     "Wing and a Prayer"
+    ],
+    "I'll Be Seeing You",
+    "I'll Walk Alone",
+    "Sentimental Journey",
+    "We'll Gather Lilacs",
+    "I'll Never Smile Again",
+    [
+     "(I've Got a Gal In) Kalamazoo",
+     "I've Got a Gal in Kalamazoo",
+     "Kalamazoo"
+    ],
+    "You'll Never Know",
+    [
+     "Oh, What a Beautiful Mornin'",
+     "Oh What a Beautiful Morning"
+    ],
+    "Is You Is or Is You Ain't My Baby",
+    "Straighten Up and Fly Right",
+    "Opus One",
+    "Don't Fence Me In",
+    [
+     "Der Fuehrer's Face",
+     "Der Fuhrer's Face"
+    ],
+    "Yours",
+    [
+     "When the Lights Go On Again",
+     "When the Lights Go On Again All Over the World"
+    ],
+    "Pennsylvania 6-5000",
+    [
+     "A String of Pearls",
+     "String of Pearls"
+    ],
+    "Tuxedo Junction",
+    "Little Brown Jug",
+    "American Patrol",
+    "Don't Get Around Much Anymore",
+    "You'd Be So Nice to Come Home To",
+    "I Don't Want to Walk Without You",
+    "It's Been a Long, Long Time",
+    "Till Then",
+    "Long Ago and Far Away",
+    [
+     "Ac-Cent-Tchu-Ate the Positive",
+     "Accentuate the Positive"
+    ],
+    "Swinging on a Star",
+    "Mairzy Doats",
+    "Rum and Coca-Cola",
+    "Pistol Packin' Mama",
+    [
+     "Bésame Mucho",
+     "Besame Mucho"
+    ],
+    "As Time Goes By",
+    "Kiss the Boys Goodbye",
+    "God Bless America",
+    "Don't Let's Be Beastly to the Germans",
+    [
+     "Le Chant des Partisans",
+     "Song of the Partisans"
+    ],
+    "Stalin Wasn't Stallin'",
+    "Remember Pearl Harbor",
+    [
+     "G.I. Jive",
+     "GI Jive"
+    ],
+    [
+     "I'll Get By",
+     "I'll Get By (As Long As I Have You)"
+    ],
+    [
+     "Ev'ry Time We Say Goodbye",
+     "Every Time We Say Goodbye"
+    ],
+    "Warsaw Concerto",
+    [
+     "Over the Rainbow",
+     "Somewhere Over the Rainbow"
+    ],
+    [
+     "The Lambeth Walk",
+     "Lambeth Walk"
+    ],
+    "I've Got Sixpence",
+    "The Army, the Navy and the Air Force",
+    [
+     "K-K-K-Katy",
+     "Katy"
+    ],
+    [
+     "Rule, Britannia!",
+     "Rule Britannia"
+    ],
+    "Abide with Me",
+    "Loch Lomond",
+    [
+     "Hush! Here Comes a Whizz-Bang",
+     "Here Comes a Whizz-Bang"
+    ],
+    "Here We Are Again",
+    "I'll Make a Man of You",
+    [
+     "Ma, I Miss Your Apple Pie",
+     "Ma I Miss Your Apple Pie"
+    ],
+    "Lay That Pistol Down",
+    [
+     "Sing, Sing, Sing",
+     "Sing Sing Sing"
+    ],
+    [
+     "Take the 'A' Train",
+     "Take the A Train"
+    ],
+    "Blues in the Night",
+    "That Old Black Magic",
+    "Paper Doll",
+    "Shoo-Shoo Baby",
+    "Elmer's Tune",
+    "Deep in the Heart of Texas",
+    "Jingle Jangle Jingle",
+    "I've Heard That Song Before",
+    "Whispering Grass",
+    "Tangerine",
+    "Amapola",
+    "Thanks for the Memory"
+   ],
+   "wrong": [
+    "My Old Man's a Dustman",
+    "Bella Ciao"
+   ]
+  },
+  {
+   "id": "hbb-wartime-slang",
+   "tags": [
+    "events"
+   ],
+   "text": "Name a piece of soldiers' or wartime slang from the First or Second World War (like Blighty or Tommy)",
+   "answers": [
+    "Blighty",
+    [
+     "Tommy",
+     "Tommies",
+     "Tommy Atkins"
+    ],
+    [
+     "Jerry",
+     "Jerries"
+    ],
+    [
+     "Hun",
+     "Huns",
+     "The Hun"
+    ],
+    [
+     "Gone for a Burton",
+     "Gone for a burton",
+     "Burton"
+    ],
+    "Piece of cake",
+    [
+     "Doodlebug",
+     "Doodlebugs"
+    ],
+    [
+     "Over the top",
+     "Going over the top"
+    ],
+    [
+     "Whizz-bang",
+     "Whizz-bangs",
+     "Whizzbang"
+    ],
+    "Fritz",
+    [
+     "Boche",
+     "Bosche"
+    ],
+    [
+     "Kraut",
+     "Krauts"
+    ],
+    "Cushy",
+    [
+     "Skive",
+     "Skiving",
+     "Skiver"
+    ],
+    [
+     "Kip",
+     "Kipping"
+    ],
+    "Scramble",
+    "Chocks away",
+    [
+     "Tally-ho",
+     "Tally ho"
+    ],
+    [
+     "Bandit",
+     "Bandits"
+    ],
+    [
+     "Bogey",
+     "Bogeys",
+     "Bogie"
+    ],
+    "Tail-end Charlie",
+    "Prang",
+    "Wizard prang",
+    "Wizard",
+    "Kite",
+    "Erk",
+    [
+     "Gen",
+     "Pukka gen",
+     "Duff gen"
+    ],
+    [
+     "Bang on",
+     "Bang-on"
+    ],
+    [
+     "Ropey",
+     "Ropy"
+    ],
+    [
+     "Flap",
+     "In a flap"
+    ],
+    [
+     "Boffin",
+     "Boffins"
+    ],
+    [
+     "Bumf",
+     "Bumph"
+    ],
+    "Buckshee",
+    "Clot",
+    [
+     "Bale out",
+     "Bail out"
+    ],
+    [
+     "Ditch",
+     "Ditched",
+     "Ditching"
+    ],
+    "Mae West",
+    [
+     "Gremlin",
+     "Gremlins"
+    ],
+    "Fruit salad",
+    "Scrambled egg",
+    "Milk run",
+    "Oppo",
+    [
+     "Wingco",
+     "Winco"
+    ],
+    [
+     "Bought it",
+     "Bought the farm"
+    ],
+    "Brolly",
+    [
+     "Char",
+     "Cup of char"
+    ],
+    "Dhobi",
+    "Tin fish",
+    "Tin hat",
+    "Battle bowler",
+    [
+     "Brass",
+     "Top brass",
+     "Brass hat",
+     "Brass hats"
+    ],
+    [
+     "Ack-ack",
+     "Ack ack"
+    ],
+    "Moaning Minnie",
+    [
+     "Jerrycan",
+     "Jerry can"
+    ],
+    "Pukka",
+    [
+     "Wind-up",
+     "Got the wind up",
+     "Put the wind up"
+    ],
+    [
+     "Swinging the lead",
+     "Lead swinger",
+     "Swing the lead"
+    ],
+    [
+     "Dug-out",
+     "Dugout"
+    ],
+    "Funk hole",
+    "Rob All My Comrades",
+    "No man's land",
+    [
+     "Dud",
+     "Duds"
+    ],
+    [
+     "Strafe",
+     "Strafing"
+    ],
+    "Binge",
+    [
+     "Scrounge",
+     "Scrounger",
+     "Scrounging"
+    ],
+    [
+     "Barrack-room lawyer",
+     "Barrack room lawyer"
+    ],
+    [
+     "Fizzer",
+     "On a fizzer"
+    ],
+    [
+     "Bluey",
+     "Blueys"
+    ],
+    [
+     "Napoo",
+     "Na poo"
+    ],
+    [
+     "Gone west",
+     "Go west",
+     "Went west"
+    ],
+    [
+     "Archie",
+     "Archies"
+    ],
+    [
+     "Crump",
+     "Crumps"
+    ],
+    [
+     "Minnie",
+     "Minnies",
+     "Minenwerfer"
+    ],
+    [
+     "Jack Johnson",
+     "Jack Johnsons"
+    ],
+    [
+     "Hush-hush",
+     "Hush hush"
+    ],
+    [
+     "Zigzag",
+     "Zig-zag"
+    ],
+    [
+     "Ack emma",
+     "Pip emma"
+    ],
+    [
+     "Pozzy",
+     "Possy"
+    ],
+    "Wangle",
+    [
+     "Washout",
+     "Wash-out"
+    ],
+    "No bon",
+    [
+     "San fairy ann",
+     "San fairy Ann",
+     "Ca ne fait rien"
+    ],
+    [
+     "Toot sweet",
+     "Tout de suite"
+    ],
+    "Plonk",
+    [
+     "Blimp",
+     "Colonel Blimp"
+    ],
+    [
+     "Chats",
+     "Chatting"
+    ],
+    "Crummy",
+    "Lousy",
+    [
+     "Blighty one",
+     "Blighty wound"
+    ],
+    "Bully beef",
+    "Iron rations",
+    [
+     "Conchie",
+     "Conchies"
+    ],
+    [
+     "Old sweat",
+     "Old sweats"
+    ],
+    [
+     "Doolally",
+     "Doolally tap"
+    ],
+    [
+     "Shufti",
+     "Shufty"
+    ],
+    "Dekko",
+    "Jankers",
+    [
+     "Snafu",
+     "SNAFU"
+    ],
+    [
+     "Fubar",
+     "FUBAR"
+    ],
+    [
+     "Kilroy was here",
+     "Kilroy"
+    ],
+    [
+     "Chad",
+     "Wot no"
+    ],
+    [
+     "Spiv",
+     "Spivs"
+    ],
+    [
+     "Doughboy",
+     "Doughboys"
+    ],
+    [
+     "GI",
+     "GIs",
+     "G.I."
+    ],
+    [
+     "Yanks",
+     "Yank"
+    ],
+    [
+     "Overpaid, oversexed and over here",
+     "Overpaid oversexed and over here"
+    ],
+    [
+     "Eyeties",
+     "Eyetie"
+    ],
+    [
+     "Kriegie",
+     "Kriegies"
+    ],
+    [
+     "Goon",
+     "Goons"
+    ],
+    [
+     "Gongs",
+     "Gong"
+    ],
+    "Angels",
+    "Flak",
+    [
+     "Digger",
+     "Diggers"
+    ],
+    [
+     "Poilu",
+     "Poilus"
+    ],
+    [
+     "Jock",
+     "Jocks"
+    ],
+    "Sprog",
+    [
+     "Square-bashing",
+     "Square bashing"
+    ],
+    [
+     "Civvy street",
+     "Civvies",
+     "Civvy"
+    ],
+    [
+     "Demob",
+     "Demob suit",
+     "Demobbed"
+    ],
+    "Blanket drill",
+    "Glamour boys",
+    "Backroom boys",
+    "Brylcreem boys",
+    "Bomb happy",
+    "Shell shock",
+    "Gash",
+    "Sparks",
+    "Belt up",
+    "Blower",
+    [
+     "Type",
+     "Good type"
+    ],
+    [
+     "Prune",
+     "Pilot Officer Prune"
+    ],
+    "Cooties",
+    "Basket case"
+   ],
+   "wrong": [
+    "Squander Bug"
+   ]
+  },
+  {
+   "id": "hbb-battle-of-britain",
+   "tags": [
+    "events"
+   ],
+   "text": "Name something or someone associated with the Battle of Britain (1940)",
+   "answers": [
+    [
+     "Spitfire",
+     "Spitfires",
+     "Supermarine Spitfire"
+    ],
+    [
+     "Hurricane",
+     "Hurricanes",
+     "Hawker Hurricane"
+    ],
+    [
+     "RAF",
+     "Royal Air Force"
+    ],
+    "Luftwaffe",
+    [
+     "Churchill",
+     "Winston Churchill"
+    ],
+    [
+     "The Few",
+     "Few"
+    ],
+    [
+     "Never was so much owed",
+     "So much owed by so many to so few",
+     "Never in the field of human conflict"
+    ],
+    [
+     "Pilots",
+     "Pilot",
+     "Fighter pilots",
+     "Fighter pilot"
+    ],
+    [
+     "Dogfights",
+     "Dogfight",
+     "Air battles"
+    ],
+    [
+     "Radar",
+     "RDF",
+     "Radio Direction Finding"
+    ],
+    [
+     "Robert Watson-Watt",
+     "Watson-Watt"
+    ],
+    [
+     "Henry Tizard",
+     "Tizard"
+    ],
+    [
+     "Chain Home",
+     "Chain Home stations",
+     "Radar stations",
+     "Radar towers"
+    ],
+    "Chain Home Low",
+    [
+     "Messerschmitt",
+     "Messerschmitts"
+    ],
+    [
+     "Messerschmitt Bf 109",
+     "Me 109",
+     "Bf 109",
+     "109"
+    ],
+    [
+     "Messerschmitt Bf 110",
+     "Me 110",
+     "Bf 110",
+     "110"
+    ],
+    [
+     "Stuka",
+     "Ju 87",
+     "Junkers Ju 87"
+    ],
+    [
+     "Heinkel",
+     "Heinkel He 111",
+     "He 111"
+    ],
+    [
+     "Dornier",
+     "Dornier Do 17",
+     "Do 17",
+     "Flying pencil"
+    ],
+    [
+     "Junkers Ju 88",
+     "Ju 88"
+    ],
+    [
+     "Boulton Paul Defiant",
+     "Defiant"
+    ],
+    [
+     "Bristol Blenheim",
+     "Blenheim"
+    ],
+    [
+     "Rolls-Royce Merlin",
+     "Merlin engine",
+     "Merlin"
+    ],
+    [
+     "Hitler",
+     "Adolf Hitler"
+    ],
+    [
+     "Göring",
+     "Goering",
+     "Hermann Göring",
+     "Hermann Goering"
+    ],
+    [
+     "Hugh Dowding",
+     "Dowding",
+     "Stuffy Dowding",
+     "Lord Dowding"
+    ],
+    [
+     "Keith Park",
+     "Park"
+    ],
+    [
+     "Leigh-Mallory",
+     "Trafford Leigh-Mallory"
+    ],
+    [
+     "Douglas Bader",
+     "Bader"
+    ],
+    "Big Wing",
+    "Dowding system",
+    "Fighter Command",
+    "Bomber Command",
+    "Coastal Command",
+    [
+     "No. 11 Group",
+     "11 Group"
+    ],
+    [
+     "No. 12 Group",
+     "12 Group"
+    ],
+    [
+     "No. 10 Group",
+     "10 Group"
+    ],
+    [
+     "No. 13 Group",
+     "13 Group"
+    ],
+    "Bentley Priory",
+    [
+     "Uxbridge",
+     "Battle of Britain Bunker",
+     "Bunker"
+    ],
+    [
+     "Operations rooms",
+     "Ops room",
+     "Operations room"
+    ],
+    [
+     "Plotting table",
+     "Plotters",
+     "Plotting"
+    ],
+    "Filter room",
+    [
+     "WAAFs",
+     "WAAF",
+     "Women's Auxiliary Air Force"
+    ],
+    [
+     "Royal Observer Corps",
+     "Observer Corps",
+     "Observers"
+    ],
+    "Biggin Hill",
+    "Hawkinge",
+    "Manston",
+    "Tangmere",
+    "Duxford",
+    "Hornchurch",
+    "Kenley",
+    "North Weald",
+    "West Malling",
+    "Croydon",
+    "Detling",
+    "Eastchurch",
+    "Martlesham Heath",
+    "Gravesend",
+    "Rochford",
+    [
+     "Sector stations",
+     "Sector station"
+    ],
+    "Northolt",
+    "Debden",
+    "Middle Wallop",
+    [
+     "Airfields",
+     "Airfield",
+     "Aerodromes",
+     "Aerodrome"
+    ],
+    "Kent",
+    "Sussex",
+    [
+     "English Channel",
+     "Channel",
+     "The Channel"
+    ],
+    [
+     "White cliffs of Dover",
+     "Dover"
+    ],
+    "London",
+    [
+     "The Blitz",
+     "Blitz"
+    ],
+    [
+     "Bombing",
+     "Bombs",
+     "Air raids"
+    ],
+    [
+     "Eagle Day",
+     "Adlertag",
+     "Adlerangriff",
+     "Operation Eagle Attack"
+    ],
+    [
+     "Battle of Britain Day",
+     "15 September",
+     "15th September"
+    ],
+    "Black Thursday",
+    [
+     "The Hardest Day",
+     "Hardest Day"
+    ],
+    [
+     "Kanalkampf",
+     "Channel battles"
+    ],
+    [
+     "Operation Sea Lion",
+     "Sea Lion",
+     "Seelöwe",
+     "Seelowe"
+    ],
+    [
+     "Invasion",
+     "Threatened invasion"
+    ],
+    "Dunkirk",
+    [
+     "1940",
+     "Summer 1940"
+    ],
+    [
+     "Their finest hour",
+     "Finest hour"
+    ],
+    "Scramble",
+    [
+     "Bandits",
+     "Bandit"
+    ],
+    "Angels",
+    [
+     "Tally-ho",
+     "Tally ho"
+    ],
+    "Tail-end Charlie",
+    [
+     "Bale out",
+     "Bail out",
+     "Baling out"
+    ],
+    [
+     "Parachutes",
+     "Parachute"
+    ],
+    [
+     "Mae West",
+     "Life jacket"
+    ],
+    [
+     "Flying jackets",
+     "Flying jacket",
+     "Sheepskin jacket",
+     "Irvin jacket"
+    ],
+    [
+     "Goggles",
+     "Flying goggles"
+    ],
+    [
+     "Squadrons",
+     "Squadron"
+    ],
+    [
+     "303 Squadron",
+     "No. 303 Squadron",
+     "Polish squadron",
+     "Kościuszko Squadron"
+    ],
+    [
+     "Polish pilots",
+     "Poles"
+    ],
+    [
+     "Czech pilots",
+     "310 Squadron"
+    ],
+    [
+     "Canadian pilots",
+     "Canadians"
+    ],
+    [
+     "New Zealand pilots",
+     "New Zealanders"
+    ],
+    [
+     "Australian pilots",
+     "Australians"
+    ],
+    [
+     "South African pilots",
+     "South Africans"
+    ],
+    [
+     "Belgian pilots",
+     "Belgians"
+    ],
+    "Free French pilots",
+    [
+     "American pilots",
+     "Americans"
+    ],
+    "Eagle Squadrons",
+    [
+     "Aces",
+     "Ace",
+     "Flying aces"
+    ],
+    [
+     "Sailor Malan",
+     "Malan"
+    ],
+    [
+     "Ginger Lacey",
+     "Lacey"
+    ],
+    [
+     "Bob Stanford Tuck",
+     "Stanford Tuck"
+    ],
+    [
+     "Al Deere",
+     "Deere"
+    ],
+    "Peter Townsend",
+    [
+     "Geoffrey Wellum",
+     "Wellum"
+    ],
+    "First Light",
+    [
+     "Josef František",
+     "Josef Frantisek",
+     "František",
+     "Frantisek"
+    ],
+    [
+     "Billy Fiske",
+     "Fiske"
+    ],
+    "Eric Lock",
+    "Brian Lane",
+    [
+     "Archie McKellar",
+     "McKellar"
+    ],
+    [
+     "Richard Hillary",
+     "Hillary"
+    ],
+    "The Last Enemy",
+    [
+     "James Nicolson",
+     "Nicolson"
+    ],
+    [
+     "Adolf Galland",
+     "Galland"
+    ],
+    [
+     "Werner Mölders",
+     "Molders"
+    ],
+    [
+     "Kesselring",
+     "Albert Kesselring"
+    ],
+    "Sperrle",
+    [
+     "Barrage balloons",
+     "Barrage balloon"
+    ],
+    [
+     "Anti-aircraft guns",
+     "Ack-ack",
+     "Flak",
+     "AA guns"
+    ],
+    [
+     "Searchlights",
+     "Searchlight"
+    ],
+    [
+     "Spitfire Fund",
+     "Spitfire funds"
+    ],
+    [
+     "Pots and pans",
+     "Saucepans for Spitfires",
+     "Aluminium collection"
+    ],
+    [
+     "Beaverbrook",
+     "Lord Beaverbrook"
+    ],
+    "Ministry of Aircraft Production",
+    "Castle Bromwich",
+    [
+     "R. J. Mitchell",
+     "RJ Mitchell",
+     "Mitchell",
+     "Reginald Mitchell"
+    ],
+    [
+     "Sydney Camm",
+     "Camm"
+    ],
+    "Supermarine",
+    "Hawker",
+    [
+     "Battle of Britain Memorial Flight",
+     "BBMF"
+    ],
+    [
+     "Battle of Britain Monument",
+     "Battle of Britain Memorial",
+     "Capel-le-Ferne"
+    ],
+    [
+     "Battle of Britain film",
+     "Battle of Britain (1969 film)"
+    ],
+    "Reach for the Sky",
+    [
+     "The First of the Few",
+     "First of the Few"
+    ],
+    "Dark Blue World",
+    "Piece of cake",
+    [
+     "Ground crew",
+     "Groundcrew"
+    ],
+    [
+     "Erks",
+     "Erk"
+    ],
+    [
+     "Fitters",
+     "Riggers",
+     "Mechanics"
+    ],
+    [
+     "Dispersal",
+     "Dispersal hut"
+    ],
+    [
+     "Telephones",
+     "Telephone"
+    ],
+    [
+     "Clasp",
+     "Battle of Britain clasp"
+    ],
+    [
+     "Victoria Cross",
+     "VC"
+    ],
+    [
+     "Distinguished Flying Cross",
+     "DFC"
+    ],
+    "Battle of France",
+    [
+     "Knickebein",
+     "Battle of the Beams"
+    ],
+    [
+     "Air superiority",
+     "Air supremacy"
+    ],
+    [
+     "Victory",
+     "British victory"
+    ]
+   ],
+   "wrong": [
+    "Blitzkrieg",
+    "Phoney War"
+   ]
+  },
+  {
+   "id": "hbb-ww1-things",
+   "tags": [
+    "events"
+   ],
+   "text": "Name something associated with the First World War (not a person)",
+   "answers": [
+    [
+     "Trenches",
+     "Trench",
+     "Trench warfare"
+    ],
+    [
+     "Poppies",
+     "Poppy",
+     "Remembrance poppy"
+    ],
+    [
+     "No man's land",
+     "No mans land",
+     "Nomansland"
+    ],
+    [
+     "Barbed wire",
+     "Barbwire"
+    ],
+    [
+     "Going over the top",
+     "Over the top"
+    ],
+    "Mustard gas",
+    [
+     "Poison gas",
+     "Gas",
+     "Gas attacks",
+     "Gas attack",
+     "Chemical weapons"
+    ],
+    [
+     "Gas masks",
+     "Gas mask",
+     "Respirator"
+    ],
+    [
+     "Chlorine gas",
+     "Chlorine"
+    ],
+    "Phosgene",
+    [
+     "Trench foot",
+     "Trenchfoot"
+    ],
+    [
+     "Rats",
+     "Rat",
+     "Trench rats"
+    ],
+    [
+     "Lice",
+     "Louse",
+     "Chats"
+    ],
+    "Mud",
+    [
+     "Shell shock",
+     "Shell-shock",
+     "Shellshock"
+    ],
+    [
+     "Machine guns",
+     "Machine gun"
+    ],
+    [
+     "Tanks",
+     "Tank"
+    ],
+    [
+     "Mark I tank",
+     "Mark I"
+    ],
+    "Little Willie",
+    [
+     "Artillery",
+     "Big guns"
+    ],
+    [
+     "Shells",
+     "Shell",
+     "Shellfire"
+    ],
+    "Shrapnel",
+    [
+     "Bombardment",
+     "Barrage",
+     "Creeping barrage"
+    ],
+    [
+     "Mines",
+     "Mine",
+     "Tunnelling",
+     "Tunnellers"
+    ],
+    [
+     "Bayonets",
+     "Bayonet"
+    ],
+    [
+     "Rifles",
+     "Rifle"
+    ],
+    [
+     "Lee-Enfield",
+     "Lee Enfield",
+     "SMLE"
+    ],
+    [
+     "Hand grenades",
+     "Hand grenade",
+     "Grenades",
+     "Grenade"
+    ],
+    [
+     "Mills bomb",
+     "Mills bombs"
+    ],
+    [
+     "Flamethrowers",
+     "Flamethrower",
+     "Flammenwerfer"
+    ],
+    [
+     "Zeppelins",
+     "Zeppelin",
+     "Airships",
+     "Airship"
+    ],
+    [
+     "Biplanes",
+     "Biplane"
+    ],
+    [
+     "Dogfights",
+     "Dogfight"
+    ],
+    "Sopwith Camel",
+    "Fokker",
+    [
+     "U-boats",
+     "U-boat",
+     "Submarines",
+     "Submarine"
+    ],
+    [
+     "Convoys",
+     "Convoy system"
+    ],
+    [
+     "Q-ships",
+     "Q-ship"
+    ],
+    [
+     "Zeebrugge Raid",
+     "Zeebrugge"
+    ],
+    [
+     "Scuttling at Scapa Flow",
+     "Scapa Flow"
+    ],
+    "Battle of the Falkland Islands",
+    [
+     "Sinking of the Lusitania",
+     "Lusitania"
+    ],
+    [
+     "Dreadnoughts",
+     "Dreadnought"
+    ],
+    [
+     "Battleships",
+     "Battleship"
+    ],
+    "HMS Dreadnought",
+    "Western Front",
+    "Eastern Front",
+    [
+     "Battle of the Somme",
+     "Somme",
+     "The Somme"
+    ],
+    [
+     "Passchendaele",
+     "Third Battle of Ypres",
+     "Third Ypres"
+    ],
+    [
+     "Ypres",
+     "Wipers"
+    ],
+    [
+     "Gallipoli",
+     "Dardanelles"
+    ],
+    [
+     "Verdun",
+     "Battle of Verdun"
+    ],
+    [
+     "Battle of Jutland",
+     "Jutland"
+    ],
+    [
+     "Battle of Mons",
+     "Mons",
+     "Retreat from Mons"
+    ],
+    [
+     "Angel of Mons",
+     "Angels of Mons"
+    ],
+    [
+     "Battle of the Marne",
+     "Marne"
+    ],
+    [
+     "Battle of Cambrai",
+     "Cambrai"
+    ],
+    [
+     "Vimy Ridge",
+     "Battle of Vimy Ridge",
+     "Vimy"
+    ],
+    [
+     "Battle of Loos",
+     "Loos"
+    ],
+    [
+     "Battle of Arras",
+     "Arras"
+    ],
+    [
+     "Messines",
+     "Battle of Messines",
+     "Messines Ridge"
+    ],
+    [
+     "Battle of Amiens",
+     "Amiens"
+    ],
+    "Neuve Chapelle",
+    [
+     "Tannenberg",
+     "Battle of Tannenberg"
+    ],
+    [
+     "Lochnagar Crater",
+     "Lochnagar mine"
+    ],
+    [
+     "Flanders",
+     "Flanders Fields"
+    ],
+    [
+     "Christmas truce",
+     "Christmas Day football match",
+     "Football in no man's land"
+    ],
+    [
+     "Assassination of Franz Ferdinand",
+     "Assassination of the Archduke",
+     "Assassination of Archduke Franz Ferdinand"
+    ],
+    "Sarajevo",
+    "Black Hand",
+    [
+     "Armistice",
+     "Armistice Day",
+     "Eleventh hour of the eleventh day of the eleventh month",
+     "11th of November",
+     "11 November 1918"
+    ],
+    [
+     "Treaty of Versailles",
+     "Versailles"
+    ],
+    "Paris Peace Conference",
+    "Fourteen Points",
+    "Reparations",
+    [
+     "War guilt clause",
+     "Article 231",
+     "War guilt"
+    ],
+    [
+     "Compiègne",
+     "Compiegne",
+     "Armistice railway carriage"
+    ],
+    "July Crisis",
+    [
+     "Blank cheque",
+     "Blank check"
+    ],
+    [
+     "Mobilisation",
+     "Mobilization"
+    ],
+    "League of Nations",
+    [
+     "Remembrance Day",
+     "Remembrance Sunday"
+    ],
+    "Poppy Day",
+    [
+     "The Cenotaph",
+     "Cenotaph"
+    ],
+    [
+     "Tomb of the Unknown Warrior",
+     "Unknown Warrior",
+     "Unknown Soldier"
+    ],
+    [
+     "War memorials",
+     "War memorial"
+    ],
+    "Menin Gate",
+    "Tyne Cot",
+    [
+     "Thiepval Memorial",
+     "Thiepval"
+    ],
+    [
+     "War graves",
+     "War cemeteries",
+     "CWGC"
+    ],
+    [
+     "The Great War",
+     "Great War"
+    ],
+    [
+     "The war to end all wars",
+     "War to end all wars"
+    ],
+    "Lions led by donkeys",
+    [
+     "Tommies",
+     "Tommy",
+     "Tommy Atkins"
+    ],
+    [
+     "British Expeditionary Force",
+     "BEF",
+     "Old Contemptibles"
+    ],
+    [
+     "Kitchener's Army",
+     "New Army"
+    ],
+    [
+     "Royal Flying Corps",
+     "RFC"
+    ],
+    [
+     "Bantams",
+     "Bantam battalions"
+    ],
+    [
+     "Women's Army Auxiliary Corps",
+     "WAAC"
+    ],
+    [
+     "FANY",
+     "First Aid Nursing Yeomanry"
+    ],
+    [
+     "Doughboys",
+     "Doughboy"
+    ],
+    [
+     "Anzacs",
+     "Anzac",
+     "ANZAC"
+    ],
+    "Anzac Day",
+    [
+     "Poilus",
+     "Poilu"
+    ],
+    [
+     "Your Country Needs You",
+     "Kitchener poster",
+     "Lord Kitchener Wants You"
+    ],
+    [
+     "Pals battalions",
+     "Pals battalion",
+     "Pals"
+    ],
+    [
+     "Conscription",
+     "Military Service Act",
+     "Call-up"
+    ],
+    [
+     "Volunteers",
+     "Volunteering",
+     "Enlisting",
+     "Recruitment"
+    ],
+    [
+     "Conscientious objectors",
+     "Conscientious objector",
+     "Conchies",
+     "Conchie"
+    ],
+    [
+     "White feathers",
+     "White feather"
+    ],
+    [
+     "Propaganda",
+     "Recruitment posters",
+     "Propaganda posters"
+    ],
+    [
+     "War poets",
+     "War poetry",
+     "War poems"
+    ],
+    "In Flanders Fields",
+    "Dulce et Decorum Est",
+    [
+     "For the Fallen",
+     "They shall grow not old"
+    ],
+    [
+     "Blackadder Goes Forth",
+     "Blackadder"
+    ],
+    "War Horse",
+    "1917",
+    [
+     "Oh! What a Lovely War",
+     "Oh What a Lovely War"
+    ],
+    "All Quiet on the Western Front",
+    "Birdsong",
+    [
+     "Journey's End",
+     "Journeys End"
+    ],
+    "Private Peaceful",
+    "Regeneration",
+    "Testament of Youth",
+    "Goodbye to All That",
+    [
+     "They Shall Not Grow Old (film)",
+     "They Shall Not Grow Old documentary"
+    ],
+    [
+     "The Wipers Times",
+     "Wipers Times"
+    ],
+    [
+     "Horses",
+     "Horse",
+     "War horses",
+     "Cavalry"
+    ],
+    [
+     "Pigeons",
+     "Carrier pigeons",
+     "Pigeon",
+     "Carrier pigeon"
+    ],
+    [
+     "Messenger dogs",
+     "Dogs"
+    ],
+    [
+     "Bully beef",
+     "Corned beef"
+    ],
+    [
+     "Hardtack",
+     "Army biscuits",
+     "Biscuits"
+    ],
+    [
+     "Plum and apple jam",
+     "Jam",
+     "Tickler's jam"
+    ],
+    [
+     "Rum ration",
+     "Rum"
+    ],
+    "Tea",
+    [
+     "Cigarettes",
+     "Woodbines",
+     "Woodbine"
+    ],
+    [
+     "Princess Mary gift box",
+     "Princess Mary tin",
+     "Christmas gift tin"
+    ],
+    [
+     "Letters home",
+     "Letters"
+    ],
+    [
+     "Field Service Postcard",
+     "Whizz-bang postcard",
+     "Field postcard"
+    ],
+    [
+     "Brodie helmet",
+     "Tin hat",
+     "Steel helmet",
+     "Helmets",
+     "Helmet",
+     "Battle bowler"
+    ],
+    "Pickelhaube",
+    "Puttees",
+    "Khaki",
+    [
+     "Greatcoats",
+     "Greatcoat"
+    ],
+    [
+     "Trench coats",
+     "Trench coat"
+    ],
+    [
+     "Wristwatches",
+     "Wristwatch",
+     "Trench watch"
+    ],
+    [
+     "Whistles",
+     "Whistle",
+     "Officer's whistle"
+    ],
+    [
+     "Duckboards",
+     "Duckboard"
+    ],
+    [
+     "Sandbags",
+     "Sandbag"
+    ],
+    [
+     "Dugouts",
+     "Dugout"
+    ],
+    [
+     "Fire step",
+     "Firestep"
+    ],
+    [
+     "Periscopes",
+     "Periscope",
+     "Trench periscope"
+    ],
+    [
+     "Communication trenches",
+     "Communication trench"
+    ],
+    [
+     "Snipers",
+     "Sniper"
+    ],
+    [
+     "Stretcher bearers",
+     "Stretcher bearer"
+    ],
+    "Trench fever",
+    [
+     "Gas rattles",
+     "Gas rattle"
+    ],
+    [
+     "Trench raids",
+     "Trench raid"
+    ],
+    [
+     "Stalemate",
+     "Deadlock",
+     "War of attrition",
+     "Attrition"
+    ],
+    "Schlieffen Plan",
+    "Race to the Sea",
+    "Hindenburg Line",
+    [
+     "Spring Offensive",
+     "Kaiserschlacht",
+     "Ludendorff Offensive"
+    ],
+    [
+     "Hundred Days Offensive",
+     "Hundred Days"
+    ],
+    "Central Powers",
+    [
+     "Allies",
+     "Allied Powers",
+     "The Allies"
+    ],
+    [
+     "Triple Entente",
+     "Entente"
+    ],
+    "Triple Alliance",
+    [
+     "Alliances",
+     "Alliance system"
+    ],
+    "Militarism",
+    "Imperialism",
+    "Nationalism",
+    [
+     "Arms race",
+     "Naval arms race"
+    ],
+    [
+     "Belgium",
+     "Invasion of Belgium",
+     "Poor little Belgium"
+    ],
+    [
+     "Scrap of paper",
+     "Treaty of London"
+    ],
+    "Russian Revolution",
+    "Balfour Declaration",
+    [
+     "Sykes-Picot Agreement",
+     "Sykes-Picot"
+    ],
+    "Zimmermann Telegram",
+    [
+     "America joining the war",
+     "US entry into the war"
+    ],
+    [
+     "Field hospitals",
+     "Field hospital",
+     "Casualty clearing stations"
+    ],
+    [
+     "Nurses",
+     "Nursing",
+     "VADs",
+     "VAD"
+    ],
+    [
+     "Amputations",
+     "Amputation"
+    ],
+    [
+     "Spanish flu",
+     "Spanish influenza",
+     "Influenza pandemic",
+     "Flu pandemic"
+    ],
+    [
+     "Munitionettes",
+     "Munitions factories",
+     "Munitions",
+     "Munitions workers"
+    ],
+    [
+     "Canaries",
+     "Canary girls"
+    ],
+    [
+     "Women's Land Army",
+     "Land girls"
+    ],
+    [
+     "Women's work",
+     "Women working"
+    ],
+    [
+     "Votes for women",
+     "Suffrage",
+     "Representation of the People Act"
+    ],
+    "Rationing",
+    [
+     "Shell crisis",
+     "Shell scandal"
+    ],
+    "Ministry of Munitions",
+    "Derby Scheme",
+    [
+     "Gotha bombers",
+     "Gotha"
+    ],
+    [
+     "DORA",
+     "Defence of the Realm Act"
+    ],
+    [
+     "British Summer Time",
+     "Daylight saving time",
+     "Daylight saving"
+    ],
+    [
+     "Pub opening hours",
+     "Licensing hours"
+    ],
+    [
+     "Air raids",
+     "Bombing raids",
+     "Gotha raids"
+    ],
+    [
+     "Bombardment of Scarborough",
+     "Scarborough raid",
+     "Hartlepool"
+    ],
+    [
+     "Shot at dawn",
+     "Executions for cowardice",
+     "Deserters"
+    ],
+    [
+     "Court martial",
+     "Court-martial"
+    ],
+    [
+     "Victoria Cross",
+     "VC"
+    ],
+    [
+     "Medals",
+     "Medal"
+    ],
+    "Pip, Squeak and Wilfred",
+    [
+     "Death penny",
+     "Memorial plaque",
+     "Dead Man's Penny"
+    ],
+    [
+     "Telegrams",
+     "Telegram"
+    ],
+    [
+     "Widows",
+     "War widows"
+    ],
+    "Lost generation",
+    "Homes fit for heroes",
+    "Trench art",
+    [
+     "Field telephones",
+     "Field telephone",
+     "Telephones"
+    ],
+    "Morse code",
+    "Camouflage",
+    [
+     "Observation balloons",
+     "Observation balloon",
+     "Balloons"
+    ],
+    [
+     "Aerial reconnaissance",
+     "Reconnaissance"
+    ],
+    [
+     "It's a Long Way to Tipperary",
+     "Tipperary",
+     "It's a Long, Long Way to Tipperary"
+    ],
+    [
+     "Pack Up Your Troubles",
+     "Pack Up Your Troubles in Your Old Kit-Bag"
+    ],
+    "Keep the Home Fires Burning",
+    [
+     "Mademoiselle from Armentières",
+     "Mademoiselle from Armentieres",
+     "Hinky Dinky Parlez-vous"
+    ],
+    "Blighty",
+    "Blighty wound",
+    [
+     "Whizz-bangs",
+     "Whizz-bang",
+     "Whizzbang"
+    ],
+    [
+     "Jerry",
+     "Jerries"
+    ],
+    [
+     "Huns",
+     "Hun",
+     "The Hun"
+    ],
+    "Fritz",
+    [
+     "Boche",
+     "Bosche"
+    ],
+    "Big Bertha",
+    "Paris Gun",
+    [
+     "Quintinshill rail disaster",
+     "Quintinshill"
+    ],
+    [
+     "Sinking of HMS Hampshire",
+     "HMS Hampshire"
+    ],
+    "Easter Rising",
+    [
+     "Ottoman Empire",
+     "Turks"
+    ],
+    "Arab Revolt",
+    "Mesopotamia",
+    "Salonika",
+    [
+     "Italian Front",
+     "Isonzo"
+    ],
+    [
+     "Treaty of Brest-Litovsk",
+     "Brest-Litovsk"
+    ],
+    [
+     "Two-minute silence",
+     "Two minutes' silence",
+     "Silence"
+    ],
+    [
+     "The Last Post",
+     "Last Post"
+    ],
+    [
+     "White crosses",
+     "Crosses",
+     "War graves crosses"
+    ]
+   ]
+  },
+  {
+   "id": "hbb-soldier-kit",
+   "tags": [
+    "events"
+   ],
+   "text": "Name something in a soldier's uniform or kit",
+   "answers": [
+    [
+     "Helmet",
+     "Helmets",
+     "Combat helmet",
+     "Tin hat",
+     "Steel helmet"
+    ],
+    [
+     "Boots",
+     "Boot",
+     "Army boots",
+     "Combat boots",
+     "Military boots"
+    ],
+    "Jungle boots",
+    "Desert boots",
+    [
+     "Rifle",
+     "Rifles",
+     "Gun",
+     "Guns"
+    ],
+    [
+     "Uniform",
+     "Uniforms"
+    ],
+    [
+     "Camouflage",
+     "Camo",
+     "Camouflage uniform",
+     "DPM",
+     "MTP",
+     "Multi-Terrain Pattern",
+     "Camouflage gear"
+    ],
+    "Fatigues",
+    [
+     "Beret",
+     "Berets"
+    ],
+    [
+     "Dog tags",
+     "Dog tag",
+     "Identity discs",
+     "ID tags",
+     "ID discs"
+    ],
+    [
+     "Backpack",
+     "Rucksack",
+     "Pack"
+    ],
+    "Bergen",
+    [
+     "Kit bag",
+     "Kitbag"
+    ],
+    [
+     "Daysack",
+     "Day sack"
+    ],
+    "Haversack",
+    [
+     "Body armour",
+     "Body armor",
+     "Bulletproof vest",
+     "Kevlar vest",
+     "Bulletproof jacket"
+    ],
+    [
+     "Flak jacket",
+     "Flak vest"
+    ],
+    [
+     "Osprey body armour",
+     "Osprey"
+    ],
+    [
+     "Webbing",
+     "Belt kit"
+    ],
+    [
+     "Chest rig",
+     "Assault vest"
+    ],
+    [
+     "Bayonet",
+     "Bayonets"
+    ],
+    [
+     "Knife",
+     "Combat knife",
+     "Army knife"
+    ],
+    [
+     "Ammunition",
+     "Ammo",
+     "Bullets",
+     "Rounds"
+    ],
+    [
+     "Magazine",
+     "Magazines",
+     "Mags",
+     "Clip"
+    ],
+    [
+     "Pouches",
+     "Pouch",
+     "Ammunition pouch",
+     "Ammo pouch"
+    ],
+    [
+     "Belt",
+     "Belts",
+     "Utility belt"
+    ],
+    [
+     "Water bottle",
+     "Canteen",
+     "Water canteen"
+    ],
+    [
+     "Hydration pack",
+     "Camelbak",
+     "CamelBak"
+    ],
+    [
+     "Ration pack",
+     "Rations",
+     "Ration packs",
+     "MRE",
+     "Meal ready to eat",
+     "Ration box",
+     "Compo",
+     "Compo rations",
+     "Ration"
+    ],
+    [
+     "Mess tin",
+     "Mess tins",
+     "Mess kit"
+    ],
+    [
+     "Knife, fork and spoon",
+     "Cutlery",
+     "KFS",
+     "Eating irons"
+    ],
+    "Spork",
+    [
+     "Gas mask",
+     "Respirator",
+     "Gas masks"
+    ],
+    [
+     "Grenade",
+     "Grenades",
+     "Hand grenade"
+    ],
+    [
+     "Pistol",
+     "Sidearm",
+     "Handgun"
+    ],
+    "Holster",
+    [
+     "Entrenching tool",
+     "Shovel",
+     "Spade",
+     "E-tool",
+     "Trenching tool"
+    ],
+    [
+     "Sleeping bag",
+     "Doss bag"
+    ],
+    [
+     "Bivvy bag",
+     "Bivi bag",
+     "Bivvy",
+     "Bivouac bag"
+    ],
+    [
+     "Basha",
+     "Tarp"
+    ],
+    [
+     "Poncho",
+     "Ponchos"
+    ],
+    [
+     "Tent",
+     "Shelter half"
+    ],
+    [
+     "Roll mat",
+     "Sleeping mat",
+     "Ground mat",
+     "Karrimat"
+    ],
+    [
+     "Blanket",
+     "Blankets"
+    ],
+    [
+     "Greatcoat",
+     "Greatcoats",
+     "Overcoat"
+    ],
+    [
+     "Jacket",
+     "Combat jacket",
+     "Smock",
+     "Windproof smock"
+    ],
+    [
+     "Waterproofs",
+     "Waterproof jacket",
+     "Goretex",
+     "Gore-Tex",
+     "Rain jacket"
+    ],
+    [
+     "Trousers",
+     "Combat trousers",
+     "Combats"
+    ],
+    [
+     "Shirt",
+     "Shirts"
+    ],
+    [
+     "T-shirt",
+     "T-shirts"
+    ],
+    [
+     "Jumper",
+     "Woolly pully",
+     "Pullover"
+    ],
+    "Fleece",
+    [
+     "Socks",
+     "Sock",
+     "Spare socks",
+     "Woolly socks"
+    ],
+    [
+     "Gloves",
+     "Glove"
+    ],
+    [
+     "Hat",
+     "Hats"
+    ],
+    [
+     "Bush hat",
+     "Boonie hat",
+     "Boonie"
+    ],
+    [
+     "Cap",
+     "Caps"
+    ],
+    [
+     "Forage cap",
+     "Side cap"
+    ],
+    "Peaked cap",
+    "Slouch hat",
+    [
+     "Balaclava",
+     "Balaclavas"
+    ],
+    [
+     "Scarf",
+     "Scarves"
+    ],
+    [
+     "Shemagh",
+     "Keffiyeh"
+    ],
+    [
+     "Snood",
+     "Neck gaiter"
+    ],
+    "Sweat rag",
+    "Puttees",
+    "Gaiters",
+    "Spats",
+    [
+     "Khaki",
+     "Khaki uniform"
+    ],
+    [
+     "Tunic",
+     "Tunics"
+    ],
+    "Battledress",
+    "Service dress",
+    [
+     "Dress uniform",
+     "Number ones",
+     "No. 1 dress",
+     "Parade uniform",
+     "Ceremonial uniform"
+    ],
+    "Mess dress",
+    [
+     "Bearskin",
+     "Bearskins"
+    ],
+    "Busby",
+    "Kilt",
+    [
+     "Tam o' shanter",
+     "Tam o shanter",
+     "Tam"
+    ],
+    "Glengarry",
+    "Sporran",
+    [
+     "Badges",
+     "Badge",
+     "Cap badge",
+     "Insignia"
+    ],
+    [
+     "Rank insignia",
+     "Stripes",
+     "Chevrons",
+     "Pips"
+    ],
+    [
+     "Medals",
+     "Medal",
+     "Medal ribbons"
+    ],
+    "Lanyard",
+    [
+     "Epaulettes",
+     "Epaulets",
+     "Shoulder boards"
+    ],
+    [
+     "Buttons",
+     "Brass buttons"
+    ],
+    [
+     "Sam Browne belt",
+     "Sam Browne"
+    ],
+    [
+     "Sword",
+     "Swords",
+     "Sabre"
+    ],
+    [
+     "Night vision goggles",
+     "NVGs",
+     "Night vision"
+    ],
+    [
+     "Goggles",
+     "Sand goggles"
+    ],
+    [
+     "Ballistic glasses",
+     "Eye protection",
+     "Safety glasses"
+    ],
+    [
+     "Ear defenders",
+     "Ear protection"
+    ],
+    [
+     "Earplugs",
+     "Ear plugs"
+    ],
+    "Binoculars",
+    [
+     "Radio",
+     "Radios",
+     "Personal role radio"
+    ],
+    "Walkie-talkie",
+    [
+     "Map",
+     "Maps"
+    ],
+    "Compass",
+    [
+     "Torch",
+     "Headtorch",
+     "Flashlight",
+     "Head torch"
+    ],
+    "GPS",
+    [
+     "Watch",
+     "Wristwatch"
+    ],
+    [
+     "First aid kit",
+     "First aid",
+     "Medical kit",
+     "Medkit"
+    ],
+    [
+     "Field dressing",
+     "Shell dressing",
+     "First field dressing"
+    ],
+    [
+     "Bandage",
+     "Bandages"
+    ],
+    "Tourniquet",
+    "Morphine",
+    [
+     "Face paint",
+     "Cam cream",
+     "Camouflage cream",
+     "Camo paint",
+     "Cam paint"
+    ],
+    [
+     "Ghillie suit",
+     "Gilly suit"
+    ],
+    [
+     "Sniper scope",
+     "Scope",
+     "Sight",
+     "Rifle sight"
+    ],
+    [
+     "Rifle sling",
+     "Sling"
+    ],
+    [
+     "Cleaning kit",
+     "Rifle cleaning kit",
+     "Pull-through",
+     "Gun oil"
+    ],
+    [
+     "Wash kit",
+     "Washbag",
+     "Toiletries"
+    ],
+    [
+     "Razor",
+     "Shaving kit"
+    ],
+    "Soap",
+    "Toothbrush",
+    "Towel",
+    [
+     "Sewing kit",
+     "Housewife",
+     "Hussif"
+    ],
+    [
+     "Boot polish",
+     "Shoe polish",
+     "Polish",
+     "Kiwi"
+    ],
+    [
+     "Bootlaces",
+     "Laces"
+    ],
+    [
+     "Underwear",
+     "Pants",
+     "Boxers",
+     "Underpants"
+    ],
+    [
+     "Thermals",
+     "Long johns",
+     "Base layer"
+    ],
+    [
+     "Hexamine stove",
+     "Hexi stove",
+     "Hexi",
+     "Hexamine",
+     "Hexi blocks"
+    ],
+    [
+     "Stove",
+     "Cooker",
+     "Camping stove"
+    ],
+    "Jetboil",
+    "Lighter",
+    "Matches",
+    [
+     "Paracord",
+     "Para cord"
+    ],
+    "Rope",
+    [
+     "Bungees",
+     "Bungee"
+    ],
+    [
+     "Multi-tool",
+     "Multitool"
+    ],
+    "Leatherman",
+    [
+     "Penknife",
+     "Pocket knife",
+     "Swiss Army knife"
+    ],
+    "Machete",
+    "Wire cutters",
+    "Parachute",
+    [
+     "Notebook",
+     "Notebook and pencil"
+    ],
+    [
+     "Pay book",
+     "Paybook"
+    ],
+    [
+     "ID card",
+     "Military ID",
+     "Identity card"
+    ],
+    "Whistle",
+    [
+     "Mosquito net",
+     "Mozzie net"
+    ],
+    [
+     "Insect repellent",
+     "Mosquito repellent",
+     "Bug spray"
+    ],
+    [
+     "Sun cream",
+     "Suncream",
+     "Sunscreen"
+    ],
+    "Sunglasses",
+    [
+     "NBC suit",
+     "CBRN suit",
+     "Chemical suit",
+     "Noddy suit"
+    ],
+    [
+     "Helmet camera",
+     "Helmet cam"
+    ],
+    [
+     "Grenade launcher",
+     "Underslung grenade launcher",
+     "UGL"
+    ],
+    [
+     "Rocket launcher",
+     "Anti-tank weapon",
+     "Anti-tank launcher"
+    ],
+    "NLAW",
+    [
+     "Javelin missile",
+     "Javelin"
+    ],
+    [
+     "LAW",
+     "Light anti-armour weapon"
+    ],
+    [
+     "Machine gun",
+     "Machine guns"
+    ],
+    [
+     "Light machine gun",
+     "LMG"
+    ],
+    "Minimi",
+    [
+     "GPMG",
+     "Gimpy",
+     "General purpose machine gun"
+    ],
+    [
+     "SA80",
+     "L85",
+     "SA-80"
+    ],
+    [
+     "Smoke grenade",
+     "Smoke grenades"
+    ],
+    [
+     "Flare",
+     "Flares"
+    ],
+    [
+     "Snow suit",
+     "Arctic clothing",
+     "Snow camouflage"
+    ],
+    [
+     "Wellies",
+     "Wellington boots"
+    ],
+    [
+     "Knee pads",
+     "Kneepads"
+    ],
+    "Elbow pads",
+    [
+     "Chest plate",
+     "Plates",
+     "Armour plates",
+     "Ballistic plates"
+    ],
+    "Plate carrier",
+    [
+     "Bandolier",
+     "Ammo belt",
+     "Ammunition belt"
+    ],
+    [
+     "Combat shirt",
+     "UBACS"
+    ],
+    [
+     "Scrim",
+     "Hessian scrim"
+    ],
+    [
+     "Camouflage net",
+     "Cam net"
+    ],
+    [
+     "Headset",
+     "Earpiece"
+    ],
+    "SUSAT",
+    [
+     "Glow stick",
+     "Cyalume",
+     "Light stick"
+    ],
+    [
+     "Ration heater",
+     "Flameless ration heater",
+     "FRH"
+    ],
+    [
+     "Water purification tablets",
+     "Puritabs",
+     "Purification tablets"
+    ],
+    "Foot powder",
+    [
+     "Blister plasters",
+     "Compeed"
+    ],
+    [
+     "Cable ties",
+     "Zip ties"
+    ],
+    [
+     "Gaffer tape",
+     "Black nasty",
+     "Duct tape",
+     "Black maskers"
+    ],
+    [
+     "PT kit",
+     "Trainers",
+     "Running shoes"
+    ],
+    "Stable belt",
+    [
+     "Tactical recognition flash",
+     "TRF"
+    ],
+    [
+     "Union Jack patch",
+     "Union flag patch",
+     "Flag patch"
+    ],
+    [
+     "Name tape",
+     "Name tag"
+    ],
+    [
+     "Woolly hat",
+     "Beanie",
+     "Watch cap"
+    ],
+    "Gas cape"
+   ]
+  },
+  {
+   "id": "hbb-d-day",
+   "tags": [
+    "events"
+   ],
+   "text": "Name something or someone associated with D-Day (6 June 1944)",
+   "answers": [
+    [
+     "Normandy",
+     "Normandy landings",
+     "Normandy beaches"
+    ],
+    [
+     "Beaches",
+     "Beach",
+     "Beach landings"
+    ],
+    [
+     "Omaha Beach",
+     "Omaha"
+    ],
+    [
+     "Sword Beach",
+     "Sword"
+    ],
+    [
+     "Gold Beach",
+     "Gold"
+    ],
+    [
+     "Juno Beach",
+     "Juno"
+    ],
+    [
+     "Utah Beach",
+     "Utah"
+    ],
+    [
+     "6 June 1944",
+     "6th June 1944",
+     "June 6th",
+     "6th June",
+     "June 1944",
+     "1944",
+     "6 June"
+    ],
+    [
+     "Operation Overlord",
+     "Overlord"
+    ],
+    [
+     "Operation Neptune",
+     "Neptune"
+    ],
+    [
+     "Eisenhower",
+     "Dwight Eisenhower",
+     "Ike",
+     "General Eisenhower"
+    ],
+    [
+     "Montgomery",
+     "Monty",
+     "Bernard Montgomery",
+     "Field Marshal Montgomery"
+    ],
+    [
+     "Churchill",
+     "Winston Churchill"
+    ],
+    [
+     "Rommel",
+     "Erwin Rommel",
+     "Desert Fox"
+    ],
+    [
+     "Hitler",
+     "Adolf Hitler"
+    ],
+    [
+     "Roosevelt",
+     "Franklin D. Roosevelt",
+     "FDR"
+    ],
+    [
+     "King George VI",
+     "George VI",
+     "The King"
+    ],
+    [
+     "Bradley",
+     "Omar Bradley"
+    ],
+    [
+     "Bertram Ramsay",
+     "Ramsay",
+     "Admiral Ramsay"
+    ],
+    [
+     "Leigh-Mallory",
+     "Trafford Leigh-Mallory"
+    ],
+    [
+     "Tedder",
+     "Arthur Tedder"
+    ],
+    [
+     "Patton",
+     "George Patton"
+    ],
+    [
+     "Gerd von Rundstedt",
+     "Von Rundstedt",
+     "Rundstedt"
+    ],
+    [
+     "Theodore Roosevelt Jr.",
+     "Ted Roosevelt",
+     "Theodore Roosevelt Jr"
+    ],
+    "John Steele",
+    [
+     "Robert Capa",
+     "Magnificent Eleven"
+    ],
+    [
+     "Weather",
+     "Bad weather",
+     "Weather forecast",
+     "Storm"
+    ],
+    [
+     "James Stagg",
+     "Stagg",
+     "Group Captain Stagg"
+    ],
+    [
+     "Percy Hobart",
+     "Hobart"
+    ],
+    [
+     "Landing craft",
+     "Landing crafts",
+     "Landing boats",
+     "LCA",
+     "Assault landing craft"
+    ],
+    [
+     "Higgins boats",
+     "Higgins boat",
+     "LCVP"
+    ],
+    [
+     "Landing ships",
+     "LST",
+     "Landing ship tank"
+    ],
+    [
+     "Paratroopers",
+     "Paratrooper",
+     "Paras",
+     "Parachutists",
+     "Airborne troops"
+    ],
+    [
+     "Parachutes",
+     "Parachute"
+    ],
+    [
+     "Gliders",
+     "Glider"
+    ],
+    [
+     "Horsa glider",
+     "Horsa gliders",
+     "Horsa"
+    ],
+    [
+     "Hamilcar glider",
+     "Hamilcar"
+    ],
+    [
+     "Pegasus Bridge",
+     "Bénouville Bridge",
+     "Benouville Bridge",
+     "Caen Canal bridge"
+    ],
+    [
+     "John Howard",
+     "Major John Howard",
+     "Major Howard"
+    ],
+    [
+     "Operation Deadstick",
+     "Deadstick"
+    ],
+    "Operation Tonga",
+    [
+     "Longues-sur-Mer battery",
+     "Longues-sur-Mer"
+    ],
+    "Horsa Bridge",
+    [
+     "Merville Battery",
+     "Merville"
+    ],
+    "Pointe du Hoc",
+    [
+     "Sainte-Mère-Église",
+     "Sainte Mere Eglise",
+     "St Mere Eglise"
+    ],
+    "Arromanches",
+    "Bayeux",
+    "Caen",
+    "Cherbourg",
+    "Carentan",
+    "Ouistreham",
+    [
+     "Mulberry harbours",
+     "Mulberry harbour",
+     "Mulberries",
+     "Mulberry"
+    ],
+    [
+     "PLUTO",
+     "Pipe-Line Under The Ocean",
+     "Pipeline under the ocean",
+     "Pipe Line Under the Ocean"
+    ],
+    [
+     "Hobart's Funnies",
+     "Funnies"
+    ],
+    [
+     "DD tanks",
+     "DD tank",
+     "Duplex Drive tank",
+     "Swimming tanks",
+     "Floating tanks"
+    ],
+    [
+     "Flail tank",
+     "Crab",
+     "Sherman Crab",
+     "Mine-clearing tank"
+    ],
+    [
+     "Crocodile",
+     "Churchill Crocodile",
+     "Flamethrower tank"
+    ],
+    [
+     "AVRE",
+     "Petard"
+    ],
+    [
+     "Bobbin",
+     "Bobbin tank",
+     "Carpet-laying tank"
+    ],
+    [
+     "Sherman tank",
+     "Sherman",
+     "Shermans"
+    ],
+    [
+     "Tanks",
+     "Tank"
+    ],
+    "Atlantic Wall",
+    [
+     "Bunkers",
+     "Bunker",
+     "Pillboxes",
+     "Pillbox"
+    ],
+    [
+     "Rommel's asparagus",
+     "Rommelspargel"
+    ],
+    [
+     "Beach obstacles",
+     "Obstacles"
+    ],
+    [
+     "Czech hedgehogs",
+     "Hedgehogs"
+    ],
+    "Tank traps",
+    [
+     "Mines",
+     "Landmines",
+     "Mines on the beach"
+    ],
+    [
+     "Teller mines",
+     "Teller mine"
+    ],
+    "Barbed wire",
+    [
+     "Machine guns",
+     "Machine gun",
+     "MG42"
+    ],
+    [
+     "Operation Fortitude",
+     "Fortitude"
+    ],
+    [
+     "Operation Bodyguard",
+     "Bodyguard"
+    ],
+    [
+     "Ghost Army",
+     "Fake army",
+     "Dummy army"
+    ],
+    [
+     "First US Army Group",
+     "FUSAG"
+    ],
+    [
+     "Inflatable tanks",
+     "Dummy tanks",
+     "Fake tanks",
+     "Rubber tanks",
+     "Inflatable Sherman"
+    ],
+    [
+     "Garbo",
+     "Juan Pujol García",
+     "Juan Pujol Garcia",
+     "Agent Garbo"
+    ],
+    [
+     "Double Cross System",
+     "Double agents",
+     "Double-Cross"
+    ],
+    [
+     "Pas-de-Calais",
+     "Calais"
+    ],
+    [
+     "Paratrooper dummies",
+     "Paragons",
+     "Rupert",
+     "Ruperts",
+     "Dummy paratroopers",
+     "Operation Titanic"
+    ],
+    [
+     "Window",
+     "Chaff"
+    ],
+    "Bletchley Park",
+    [
+     "Codebreakers",
+     "Code breaking",
+     "Codebreaking"
+    ],
+    [
+     "Enigma",
+     "Enigma machine"
+    ],
+    [
+     "French Resistance",
+     "Resistance",
+     "Maquis"
+    ],
+    [
+     "BBC messages",
+     "Coded messages",
+     "Verlaine poem"
+    ],
+    "Southwick House",
+    "Portsmouth",
+    "Southampton",
+    "Weymouth",
+    "Poole",
+    "Plymouth",
+    [
+     "Marshalling camps",
+     "Sausage camps",
+     "Embarkation camps"
+    ],
+    "Isle of Wight",
+    "Exercise Tiger",
+    "Slapton Sands",
+    [
+     "English Channel",
+     "The Channel",
+     "Channel crossing"
+    ],
+    [
+     "Invasion",
+     "Invasion of France",
+     "Invasion of Normandy"
+    ],
+    "Second front",
+    [
+     "Liberation of France",
+     "Liberation"
+    ],
+    "Liberation of Paris",
+    "Battle of Normandy",
+    [
+     "Allies",
+     "Allied forces",
+     "The Allies"
+    ],
+    [
+     "Americans",
+     "American troops",
+     "GIs",
+     "US Army"
+    ],
+    [
+     "British troops",
+     "British",
+     "British Army",
+     "Tommies"
+    ],
+    [
+     "Canadians",
+     "Canadian troops",
+     "Canada"
+    ],
+    [
+     "Free French",
+     "French commandos",
+     "Kieffer commandos"
+    ],
+    [
+     "Germans",
+     "German army",
+     "Wehrmacht",
+     "Nazis"
+    ],
+    [
+     "Panzers",
+     "Panzer",
+     "Panzer divisions"
+    ],
+    [
+     "21st Panzer Division",
+     "21st Panzer"
+    ],
+    "Luftwaffe",
+    [
+     "Royal Navy",
+     "Navy"
+    ],
+    [
+     "Warships",
+     "Warship",
+     "Ships",
+     "Fleet",
+     "Armada"
+    ],
+    [
+     "Battleships",
+     "Battleship"
+    ],
+    [
+     "Naval bombardment",
+     "Bombardment",
+     "Shelling"
+    ],
+    [
+     "RAF",
+     "Royal Air Force"
+    ],
+    [
+     "Bombers",
+     "Bomber",
+     "Bombing",
+     "Air raids"
+    ],
+    [
+     "Spitfires",
+     "Spitfire"
+    ],
+    [
+     "Hawker Typhoon",
+     "Typhoons",
+     "Typhoon"
+    ],
+    [
+     "Dakota",
+     "C-47",
+     "C-47 Skytrain",
+     "Dakotas"
+    ],
+    [
+     "HMS Warspite",
+     "Warspite"
+    ],
+    "USS Texas",
+    [
+     "Carrier pigeons",
+     "Pigeons",
+     "Pigeon"
+    ],
+    [
+     "Invasion stripes",
+     "D-Day stripes",
+     "Black and white stripes"
+    ],
+    [
+     "Clickers",
+     "Cricket clickers",
+     "Crickets"
+    ],
+    [
+     "Commandos",
+     "Commando",
+     "Royal Marine Commandos"
+    ],
+    [
+     "Lord Lovat",
+     "Lovat"
+    ],
+    [
+     "Bill Millin",
+     "Piper Bill Millin",
+     "Mad Piper"
+    ],
+    [
+     "Bagpipes",
+     "Piper"
+    ],
+    "Royal Marines",
+    [
+     "Army Rangers",
+     "Rangers",
+     "US Rangers"
+    ],
+    [
+     "101st Airborne",
+     "Screaming Eagles",
+     "101st Airborne Division"
+    ],
+    [
+     "82nd Airborne",
+     "82nd Airborne Division",
+     "All American"
+    ],
+    [
+     "6th Airborne Division",
+     "6th Airborne",
+     "Red Devils"
+    ],
+    "Band of Brothers",
+    [
+     "Easy Company",
+     "E Company"
+    ],
+    [
+     "Dick Winters",
+     "Winters",
+     "Major Winters"
+    ],
+    "Saving Private Ryan",
+    "The Longest Day",
+    "Overlord Embroidery",
+    [
+     "The D-Day Story",
+     "D-Day Museum"
+    ],
+    [
+     "H-Hour",
+     "H Hour"
+    ],
+    [
+     "D-Day landings",
+     "Landings"
+    ],
+    [
+     "Seasickness",
+     "Sea sick",
+     "Seasick"
+    ],
+    [
+     "Casualties",
+     "Dead",
+     "Deaths",
+     "Killed"
+    ],
+    [
+     "War graves",
+     "War cemeteries",
+     "Cemeteries"
+    ],
+    [
+     "Normandy American Cemetery",
+     "Colleville-sur-Mer",
+     "American Cemetery"
+    ],
+    "Bayeux War Cemetery",
+    [
+     "British Normandy Memorial",
+     "Ver-sur-Mer"
+    ],
+    [
+     "Veterans",
+     "D-Day veterans"
+    ],
+    [
+     "D-Day anniversary",
+     "Commemorations",
+     "D-Day 80",
+     "D-Day 75"
+    ],
+    [
+     "Tide",
+     "Tides",
+     "Low tide"
+    ],
+    [
+     "Moon",
+     "Full moon"
+    ],
+    [
+     "Code names",
+     "Codenames",
+     "Code words"
+    ],
+    "Bigot",
+    [
+     "Crossword",
+     "Daily Telegraph crossword",
+     "Crossword scare"
+    ],
+    [
+     "Rations",
+     "Ration packs"
+    ],
+    [
+     "Life jackets",
+     "Mae West",
+     "Lifebelts"
+    ],
+    [
+     "Rifles",
+     "Rifle"
+    ],
+    [
+     "Helmets",
+     "Helmet"
+    ],
+    "Field hospitals",
+    [
+     "Medics",
+     "Medic",
+     "Combat medics"
+    ],
+    [
+     "Gooseberries",
+     "Blockships"
+    ],
+    [
+     "Phoenix caissons",
+     "Phoenix",
+     "Phoenixes"
+    ],
+    [
+     "Bocage",
+     "Hedgerows"
+    ],
+    [
+     "Dieppe Raid",
+     "Dieppe"
+    ],
+    "SHAEF",
+    [
+     "Order of the Day",
+     "Great Crusade",
+     "Eisenhower's message"
+    ],
+    [
+     "In case of failure note",
+     "Eisenhower's failure note",
+     "In Case of Failure message"
+    ],
+    [
+     "Weather delay",
+     "5 June",
+     "Postponement"
+    ]
+   ]
+  },
+  {
+   "id": "hbb-britain-fought-against",
+   "tags": [
+    "events"
+   ],
+   "text": "Name a country, kingdom or nation that England or Britain has fought a war against (any era)",
+   "answers": [
+    [
+     "Germany",
+     "Nazi Germany",
+     "German Empire",
+     "Third Reich"
+    ],
+    [
+     "France",
+     "Kingdom of France",
+     "French Empire",
+     "Napoleonic France"
+    ],
+    [
+     "Spain",
+     "Spanish Empire"
+    ],
+    "Argentina",
+    [
+     "Scotland",
+     "Kingdom of Scotland"
+    ],
+    [
+     "United States",
+     "USA",
+     "America",
+     "United States of America",
+     "US"
+    ],
+    [
+     "Italy",
+     "Kingdom of Italy",
+     "Fascist Italy"
+    ],
+    [
+     "Japan",
+     "Empire of Japan",
+     "Imperial Japan"
+    ],
+    [
+     "Russia",
+     "Russian Empire",
+     "Tsarist Russia"
+    ],
+    [
+     "Soviet Union",
+     "USSR",
+     "Soviets",
+     "Bolshevik Russia",
+     "Soviet Russia"
+    ],
+    "Iraq",
+    [
+     "Afghanistan",
+     "Emirate of Afghanistan"
+    ],
+    [
+     "Netherlands",
+     "Holland",
+     "Dutch Republic",
+     "The Dutch"
+    ],
+    [
+     "Ireland",
+     "Irish Republic"
+    ],
+    [
+     "Wales",
+     "Welsh kingdoms",
+     "Gwynedd"
+    ],
+    [
+     "China",
+     "Qing China",
+     "Qing dynasty"
+    ],
+    [
+     "Zulu Kingdom",
+     "Zulus",
+     "Zululand",
+     "Zulu"
+    ],
+    [
+     "Ottoman Empire",
+     "Ottomans"
+    ],
+    "Turkey",
+    [
+     "Austria-Hungary",
+     "Austro-Hungarian Empire"
+    ],
+    "Austria",
+    "Hungary",
+    "Bulgaria",
+    "Romania",
+    "Finland",
+    [
+     "Thailand",
+     "Siam"
+    ],
+    "Egypt",
+    "Iceland",
+    "Libya",
+    "North Korea",
+    "Serbia",
+    "Yugoslavia",
+    "Indonesia",
+    [
+     "Iran",
+     "Persia",
+     "Qajar Iran"
+    ],
+    [
+     "Burma",
+     "Myanmar",
+     "Burmese Empire",
+     "Konbaung"
+    ],
+    [
+     "Nepal",
+     "Gorkha Kingdom",
+     "Kingdom of Nepal"
+    ],
+    "Bhutan",
+    "Tibet",
+    [
+     "Ethiopia",
+     "Abyssinia",
+     "Ethiopian Empire"
+    ],
+    [
+     "Zanzibar",
+     "Sultanate of Zanzibar"
+    ],
+    [
+     "Ashanti Empire",
+     "Ashanti",
+     "Asante"
+    ],
+    [
+     "Kingdom of Benin",
+     "Benin Empire"
+    ],
+    [
+     "Sokoto Caliphate",
+     "Sokoto"
+    ],
+    [
+     "Mahdist Sudan",
+     "Sudan",
+     "Mahdist State"
+    ],
+    [
+     "Dervish State",
+     "Somaliland Dervishes"
+    ],
+    [
+     "Transvaal",
+     "South African Republic",
+     "ZAR"
+    ],
+    "Orange Free State",
+    [
+     "Boer republics",
+     "Boers",
+     "The Boers"
+    ],
+    [
+     "Denmark",
+     "Denmark-Norway"
+    ],
+    [
+     "Norway",
+     "Kingdom of Norway"
+    ],
+    [
+     "Vikings",
+     "Danes",
+     "Danelaw"
+    ],
+    "Sweden",
+    "Prussia",
+    "Bavaria",
+    [
+     "Mughal Empire",
+     "Mughals"
+    ],
+    [
+     "Maratha Empire",
+     "Marathas",
+     "Maratha Confederacy"
+    ],
+    [
+     "Kingdom of Mysore",
+     "Mysore"
+    ],
+    [
+     "Sikh Empire",
+     "Sikhs",
+     "Punjab"
+    ],
+    [
+     "Sindh",
+     "Talpur Amirs",
+     "Amirs of Sindh"
+    ],
+    [
+     "Nawab of Bengal",
+     "Bengal",
+     "Bengal Subah"
+    ],
+    [
+     "Kingdom of Coorg",
+     "Coorg"
+    ],
+    [
+     "Bharatpur",
+     "Bharatpur State"
+    ],
+    [
+     "Sikkim",
+     "Kingdom of Sikkim"
+    ],
+    [
+     "Kingdom of Kandy",
+     "Kandy"
+    ],
+    [
+     "Normandy",
+     "Duchy of Normandy",
+     "Normans"
+    ],
+    [
+     "Brittany",
+     "Duchy of Brittany"
+    ],
+    [
+     "Flanders",
+     "County of Flanders"
+    ],
+    [
+     "Castile",
+     "Kingdom of Castile"
+    ],
+    "Vichy France",
+    "Syria",
+    [
+     "Yemen",
+     "South Yemen"
+    ],
+    "Oman",
+    "Honduras",
+    [
+     "Algiers",
+     "Algeria",
+     "Regency of Algiers"
+    ],
+    [
+     "Brunei",
+     "Sultanate of Brunei"
+    ],
+    [
+     "Perak",
+     "Sultanate of Perak"
+    ],
+    [
+     "Ijebu",
+     "Ijebu Kingdom"
+    ],
+    [
+     "Natalia Republic",
+     "Natalia"
+    ],
+    "Croatia",
+    "Slovakia",
+    [
+     "Kingdom of Naples",
+     "Naples",
+     "Two Sicilies"
+    ],
+    [
+     "Genoa",
+     "Ligurian Republic",
+     "Republic of Genoa"
+    ],
+    [
+     "Württemberg",
+     "Wurttemberg"
+    ],
+    "Batavian Republic",
+    [
+     "Matabele",
+     "Ndebele Kingdom",
+     "Ndebele",
+     "Matabeleland"
+    ],
+    [
+     "Xhosa",
+     "Xhosa Kingdom"
+    ],
+    [
+     "Basotho",
+     "Basuto",
+     "Basutoland"
+    ],
+    [
+     "Pedi Kingdom",
+     "Pedi"
+    ],
+    [
+     "Māori",
+     "Maori"
+    ],
+    "Cherokee",
+    "Shawnee",
+    "Seneca",
+    "Buganda",
+    [
+     "Kingdom of Manipur",
+     "Manipur"
+    ],
+    "Hunza",
+    [
+     "Awadh",
+     "Oudh"
+    ],
+    "Gwalior",
+    "Lagos",
+    [
+     "Taiping Heavenly Kingdom",
+     "Taiping"
+    ],
+    "Picts",
+    [
+     "Dál Riata",
+     "Dal Riata"
+    ],
+    "Strathclyde",
+    [
+     "Cornwall",
+     "Cornish"
+    ],
+    [
+     "Mi'kmaq",
+     "Mikmaq"
+    ]
+   ]
+  }
+ ]
+}
