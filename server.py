@@ -11,6 +11,7 @@ import glob
 import gzip
 import hashlib
 import hmac
+import itertools
 import json
 import math
 import os
@@ -276,6 +277,10 @@ def match_detail(pid, raw):
         hit = table.get(one)
         if hit:
             return hit, True
+    for v in abbrev_forms(n):   # "Bond St", "Abbey Rd", "Mt Everest", "Saint Pauls" / "St Pauls"
+        hit = table.get(v)
+        if hit:
+            return hit, True
     for tail in (" emoji", " emojis"):   # "skull emoji", "fire emoji": the word emoji isn't part of the name
         if n.endswith(tail) and len(n) > len(tail):
             return match_detail(pid, n[:-len(tail)])
@@ -320,6 +325,24 @@ def match(pid, raw):
 
 
 HINT_STOP = {"the", "and", "of", "in", "on", "to", "for", "a", "an", "mr", "mrs", "dr"}
+
+
+ABBREV = {"st": ("street", "saint"), "street": ("st",), "saint": ("st",), "rd": ("road",), "road": ("rd",),
+          "ave": ("avenue",), "avenue": ("ave",), "ln": ("lane",), "lane": ("ln",), "mt": ("mount",), "mount": ("mt",)}
+
+
+def abbrev_forms(n):
+    """Other spellings of n with common abbreviations swapped in or out: "bond st" -> "bond street"."""
+    words = n.split()
+    if not any(w in ABBREV for w in words):
+        return []
+    opts = [(w,) + ABBREV.get(w, ()) for w in words]
+    out = []
+    for combo in itertools.islice(itertools.product(*opts), 64):
+        v = " ".join(combo)
+        if v != n:
+            out.append(v)
+    return out
 
 
 def singulars(n):

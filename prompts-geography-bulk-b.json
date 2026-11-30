@@ -1,0 +1,8518 @@
+{
+ "cat": "geography",
+ "prompts": [
+  {
+   "id": "gbb-paris-sights",
+   "tags": [
+    "world",
+    "europe"
+   ],
+   "text": "Name a landmark, attraction or district in or near Paris (day trips like Versailles count)",
+   "answers": [
+    [
+     "Eiffel Tower",
+     "Tour Eiffel",
+     "La Tour Eiffel"
+    ],
+    [
+     "Louvre",
+     "Musée du Louvre",
+     "Louvre Museum"
+    ],
+    [
+     "Arc de Triomphe",
+     "Arc de Triomphe de l'Étoile"
+    ],
+    [
+     "Notre-Dame",
+     "Notre Dame Cathedral",
+     "Notre-Dame de Paris",
+     "Cathédrale Notre-Dame"
+    ],
+    [
+     "Champs-Élysées",
+     "Champs Elysees",
+     "Avenue des Champs-Élysées"
+    ],
+    [
+     "Sacré-Cœur",
+     "Sacre Coeur",
+     "Sacré-Cœur Basilica",
+     "Basilica of the Sacred Heart"
+    ],
+    [
+     "Montmartre"
+    ],
+    [
+     "Moulin Rouge"
+    ],
+    [
+     "River Seine",
+     "Seine"
+    ],
+    [
+     "Disneyland Paris",
+     "Euro Disney",
+     "EuroDisney",
+     "Disneyland"
+    ],
+    [
+     "Palace of Versailles",
+     "Versailles",
+     "Château de Versailles"
+    ],
+    [
+     "Louvre Pyramid",
+     "Pyramide du Louvre",
+     "glass pyramid"
+    ],
+    [
+     "Musée d'Orsay",
+     "Orsay",
+     "Orsay Museum"
+    ],
+    [
+     "Pompidou Centre",
+     "Centre Pompidou",
+     "Centre Georges-Pompidou",
+     "Beaubourg"
+    ],
+    [
+     "Catacombs",
+     "Catacombes",
+     "Catacombs of Paris",
+     "Les Catacombes"
+    ],
+    [
+     "Latin Quarter",
+     "Quartier Latin"
+    ],
+    [
+     "Le Marais",
+     "Marais"
+    ],
+    [
+     "Père Lachaise Cemetery",
+     "Père Lachaise",
+     "Pere Lachaise",
+     "Cimetière du Père-Lachaise"
+    ],
+    [
+     "Place de la Concorde",
+     "Concorde"
+    ],
+    [
+     "Jardin des Tuileries",
+     "Tuileries",
+     "Tuileries Garden",
+     "Tuileries Gardens"
+    ],
+    [
+     "Jardin du Luxembourg",
+     "Luxembourg Gardens",
+     "Luxembourg Garden"
+    ],
+    [
+     "Palais Garnier",
+     "Opéra Garnier",
+     "Paris Opera",
+     "Paris Opera House",
+     "Opera Garnier"
+    ],
+    [
+     "Sainte-Chapelle",
+     "Sainte Chapelle",
+     "Saint Chapelle"
+    ],
+    [
+     "Les Invalides",
+     "Invalides",
+     "Hôtel des Invalides"
+    ],
+    [
+     "Napoleon's Tomb",
+     "Tomb of Napoleon"
+    ],
+    [
+     "Panthéon",
+     "Pantheon"
+    ],
+    [
+     "Pont Neuf"
+    ],
+    [
+     "Pont des Arts",
+     "love lock bridge",
+     "lovelock bridge"
+    ],
+    [
+     "Pont Alexandre III",
+     "Alexandre III bridge"
+    ],
+    [
+     "Montparnasse Tower",
+     "Tour Montparnasse"
+    ],
+    [
+     "Montparnasse"
+    ],
+    [
+     "Trocadéro",
+     "Trocadero",
+     "Jardins du Trocadéro",
+     "Trocadéro Gardens"
+    ],
+    [
+     "Palais de Chaillot",
+     "Chaillot"
+    ],
+    [
+     "Champ de Mars",
+     "Champs de Mars"
+    ],
+    [
+     "Galeries Lafayette"
+    ],
+    [
+     "Printemps"
+    ],
+    [
+     "Place des Vosges"
+    ],
+    [
+     "Place Vendôme",
+     "Place Vendome"
+    ],
+    [
+     "Place de la Bastille",
+     "Bastille"
+    ],
+    [
+     "Place du Tertre"
+    ],
+    [
+     "Pigalle",
+     "Place Pigalle"
+    ],
+    [
+     "Saint-Germain-des-Prés",
+     "Saint-Germain",
+     "St Germain",
+     "St-Germain-des-Prés",
+     "Saint Germain des Pres"
+    ],
+    [
+     "Île de la Cité",
+     "Ile de la Cite"
+    ],
+    [
+     "Île Saint-Louis",
+     "Ile Saint Louis",
+     "Ile St Louis"
+    ],
+    [
+     "Bateaux Mouches",
+     "Bateaux-Mouches",
+     "Seine river cruise",
+     "Seine cruise"
+    ],
+    [
+     "La Défense",
+     "La Defense"
+    ],
+    [
+     "Grande Arche",
+     "Grande Arche de la Défense",
+     "La Grande Arche"
+    ],
+    [
+     "Musée Rodin",
+     "Rodin Museum"
+    ],
+    [
+     "Musée de l'Orangerie",
+     "Orangerie"
+    ],
+    [
+     "Musée Picasso",
+     "Picasso Museum"
+    ],
+    [
+     "Grand Palais"
+    ],
+    [
+     "Petit Palais"
+    ],
+    [
+     "Hôtel de Ville",
+     "Hotel de Ville",
+     "Paris City Hall"
+    ],
+    [
+     "Shakespeare and Company",
+     "Shakespeare & Company"
+    ],
+    [
+     "Sorbonne"
+    ],
+    [
+     "Canal Saint-Martin",
+     "Canal St Martin"
+    ],
+    [
+     "Gare du Nord"
+    ],
+    [
+     "Gare de Lyon"
+    ],
+    [
+     "Gare de l'Est"
+    ],
+    [
+     "Gare Saint-Lazare",
+     "Saint-Lazare",
+     "St Lazare"
+    ],
+    [
+     "Gare Montparnasse"
+    ],
+    [
+     "Gare d'Austerlitz",
+     "Austerlitz"
+    ],
+    [
+     "Stade de France"
+    ],
+    [
+     "Parc des Princes"
+    ],
+    [
+     "Roland Garros",
+     "Stade Roland Garros"
+    ],
+    [
+     "Bois de Boulogne"
+    ],
+    [
+     "Bois de Vincennes"
+    ],
+    [
+     "Château de Vincennes"
+    ],
+    [
+     "Parc des Buttes-Chaumont",
+     "Buttes Chaumont",
+     "Buttes-Chaumont"
+    ],
+    [
+     "Jardin des Plantes"
+    ],
+    [
+     "Parc Monceau"
+    ],
+    [
+     "Parc de la Villette",
+     "La Villette"
+    ],
+    [
+     "Cité des Sciences",
+     "Cité des Sciences et de l'Industrie",
+     "Cite des Sciences"
+    ],
+    [
+     "La Géode",
+     "Geode"
+    ],
+    [
+     "Musée du Quai Branly",
+     "Quai Branly",
+     "Musée du Quai Branly – Jacques Chirac"
+    ],
+    [
+     "Fondation Louis Vuitton",
+     "Louis Vuitton Foundation"
+    ],
+    [
+     "Palais de Tokyo"
+    ],
+    [
+     "Musée Grévin",
+     "Grevin",
+     "Grévin wax museum"
+    ],
+    [
+     "Musée Carnavalet",
+     "Carnavalet"
+    ],
+    [
+     "Musée de Cluny",
+     "Cluny",
+     "Cluny Museum"
+    ],
+    [
+     "Musée Marmottan Monet",
+     "Marmottan",
+     "Musée Marmottan"
+    ],
+    [
+     "Musée de l'Armée",
+     "Army Museum"
+    ],
+    [
+     "Natural History Museum",
+     "Muséum national d'histoire naturelle",
+     "Grande Galerie de l'Évolution"
+    ],
+    [
+     "Musée Jacquemart-André",
+     "Jacquemart-André"
+    ],
+    [
+     "Musée de Montmartre"
+    ],
+    [
+     "Musée de la Vie Romantique"
+    ],
+    [
+     "Musée d'Art Moderne de Paris",
+     "Musée d'Art Moderne"
+    ],
+    [
+     "Musée des Arts Décoratifs",
+     "Arts Décoratifs"
+    ],
+    [
+     "Musée des Arts et Métiers",
+     "Arts et Métiers"
+    ],
+    [
+     "Musée Guimet",
+     "Guimet"
+    ],
+    [
+     "Victor Hugo's House",
+     "Maison de Victor Hugo",
+     "Victor Hugo house"
+    ],
+    [
+     "Arab World Institute",
+     "Institut du Monde Arabe"
+    ],
+    [
+     "Grand Mosque of Paris",
+     "Grande Mosquée de Paris",
+     "Paris Mosque"
+    ],
+    [
+     "Bibliothèque nationale de France",
+     "BnF",
+     "National Library of France"
+    ],
+    [
+     "Philharmonie de Paris",
+     "Philharmonie"
+    ],
+    [
+     "Opéra Bastille",
+     "Bastille Opera"
+    ],
+    [
+     "Palais Royal",
+     "Palais-Royal"
+    ],
+    [
+     "Luxembourg Palace",
+     "Palais du Luxembourg"
+    ],
+    [
+     "Élysée Palace",
+     "Elysee Palace",
+     "Palais de l'Élysée"
+    ],
+    [
+     "Palais Bourbon",
+     "National Assembly",
+     "Assemblée nationale"
+    ],
+    [
+     "Conciergerie"
+    ],
+    [
+     "Palais de Justice"
+    ],
+    [
+     "La Madeleine",
+     "Madeleine",
+     "Église de la Madeleine"
+    ],
+    [
+     "Saint-Sulpice",
+     "Church of Saint-Sulpice"
+    ],
+    [
+     "Saint-Eustache",
+     "Church of St Eustache"
+    ],
+    [
+     "Saint-Germain-l'Auxerrois"
+    ],
+    [
+     "Saint-Étienne-du-Mont"
+    ],
+    [
+     "Tour Saint-Jacques",
+     "Saint-Jacques Tower"
+    ],
+    [
+     "Val-de-Grâce",
+     "Val de Grace"
+    ],
+    [
+     "Basilica of Saint-Denis",
+     "Saint-Denis Basilica",
+     "Basilique de Saint-Denis"
+    ],
+    [
+     "Saint-Denis"
+    ],
+    [
+     "Arc de Triomphe du Carrousel",
+     "Carrousel arch"
+    ],
+    [
+     "Luxor Obelisk",
+     "Obelisk of Luxor",
+     "Concorde obelisk"
+    ],
+    [
+     "Flame of Liberty",
+     "Flamme de la Liberté"
+    ],
+    [
+     "Statue of Liberty replica",
+     "Paris Statue of Liberty"
+    ],
+    [
+     "Île aux Cygnes",
+     "Ile aux Cygnes"
+    ],
+    [
+     "Arènes de Lutèce",
+     "Arenes de Lutece"
+    ],
+    [
+     "Porte Saint-Denis"
+    ],
+    [
+     "Porte Saint-Martin"
+    ],
+    [
+     "Les Halles",
+     "Forum des Halles"
+    ],
+    [
+     "Belleville"
+    ],
+    [
+     "Ménilmontant",
+     "Menilmontant"
+    ],
+    [
+     "Oberkampf"
+    ],
+    [
+     "Batignolles"
+    ],
+    [
+     "Bercy"
+    ],
+    [
+     "Accor Arena",
+     "Bercy Arena",
+     "AccorHotels Arena",
+     "Palais Omnisports de Paris-Bercy"
+    ],
+    [
+     "Passy"
+    ],
+    [
+     "Auteuil"
+    ],
+    [
+     "Rue de Rivoli",
+     "Rivoli"
+    ],
+    [
+     "Rue du Faubourg Saint-Honoré",
+     "Faubourg Saint-Honoré"
+    ],
+    [
+     "Rue Saint-Honoré"
+    ],
+    [
+     "Rue de la Paix"
+    ],
+    [
+     "Rue des Rosiers"
+    ],
+    [
+     "Rue Montorgueil"
+    ],
+    [
+     "Avenue Montaigne"
+    ],
+    [
+     "Avenue Foch"
+    ],
+    [
+     "Avenue de l'Opéra"
+    ],
+    [
+     "Boulevard Saint-Germain"
+    ],
+    [
+     "Boulevard Haussmann"
+    ],
+    [
+     "Boulevard Saint-Michel",
+     "Boul Mich"
+    ],
+    [
+     "Place Saint-Michel"
+    ],
+    [
+     "Fontaine Saint-Michel",
+     "Saint-Michel fountain"
+    ],
+    [
+     "Place de la République",
+     "République"
+    ],
+    [
+     "Place de la Nation"
+    ],
+    [
+     "Place Dauphine"
+    ],
+    [
+     "Place des Victoires"
+    ],
+    [
+     "Covered passages",
+     "Passages couverts"
+    ],
+    [
+     "Galerie Vivienne"
+    ],
+    [
+     "Passage des Panoramas"
+    ],
+    [
+     "Passage Jouffroy"
+    ],
+    [
+     "Le Bon Marché",
+     "Bon Marché"
+    ],
+    [
+     "La Samaritaine",
+     "Samaritaine"
+    ],
+    [
+     "Saint-Ouen flea market",
+     "Marché aux Puces",
+     "Puces de Saint-Ouen",
+     "Paris flea market"
+    ],
+    [
+     "Marché des Enfants Rouges"
+    ],
+    [
+     "Marché d'Aligre"
+    ],
+    [
+     "Crazy Horse",
+     "Le Crazy Horse"
+    ],
+    [
+     "Lido",
+     "Le Lido"
+    ],
+    [
+     "Café de Flore"
+    ],
+    [
+     "Les Deux Magots",
+     "Deux Magots"
+    ],
+    [
+     "Maxim's"
+    ],
+    [
+     "Ritz Paris",
+     "Hôtel Ritz"
+    ],
+    [
+     "Hôtel de Crillon",
+     "Crillon"
+    ],
+    [
+     "Montmartre Cemetery",
+     "Cimetière de Montmartre"
+    ],
+    [
+     "Montparnasse Cemetery"
+    ],
+    [
+     "Pont de Bir-Hakeim",
+     "Bir-Hakeim bridge"
+    ],
+    [
+     "Pont d'Iéna"
+    ],
+    [
+     "Pont Mirabeau"
+    ],
+    [
+     "Pont Royal"
+    ],
+    [
+     "Pont au Change"
+    ],
+    [
+     "Petit Pont"
+    ],
+    [
+     "Pont de l'Alma",
+     "Alma bridge"
+    ],
+    [
+     "Coulée Verte",
+     "Promenade Plantée",
+     "Coulée verte René-Dumont"
+    ],
+    [
+     "Petite Ceinture",
+     "La Petite Ceinture"
+    ],
+    [
+     "Canal de l'Ourcq"
+    ],
+    [
+     "Paris Plages"
+    ],
+    [
+     "Parc Astérix",
+     "Asterix Park"
+    ],
+    [
+     "Château de Fontainebleau",
+     "Fontainebleau"
+    ],
+    [
+     "Chartres",
+     "Chartres Cathedral",
+     "Cathédrale de Chartres"
+    ],
+    [
+     "Reims",
+     "Rheims"
+    ],
+    [
+     "Rouen"
+    ],
+    [
+     "Mont-Saint-Michel",
+     "Mont Saint Michel",
+     "Mont St Michel"
+    ],
+    [
+     "Provins"
+    ],
+    [
+     "Barbizon"
+    ],
+    [
+     "Giverny",
+     "Monet's garden",
+     "Monet's house"
+    ],
+    [
+     "Château de Chantilly",
+     "Chantilly"
+    ],
+    [
+     "Vaux-le-Vicomte",
+     "Château de Vaux-le-Vicomte"
+    ],
+    [
+     "Château de Malmaison",
+     "Malmaison"
+    ],
+    [
+     "Saint-Germain-en-Laye"
+    ],
+    [
+     "Gardens of Versailles",
+     "Versailles gardens"
+    ],
+    [
+     "Grand Trianon"
+    ],
+    [
+     "Petit Trianon"
+    ],
+    [
+     "Hall of Mirrors",
+     "Galerie des Glaces"
+    ],
+    [
+     "Paris Zoo",
+     "Zoo de Vincennes",
+     "Parc Zoologique de Paris"
+    ],
+    [
+     "Ménagerie du Jardin des Plantes",
+     "Ménagerie"
+    ],
+    [
+     "Aquarium de Paris",
+     "Cinéaqua"
+    ],
+    [
+     "Jardin d'Acclimatation"
+    ],
+    [
+     "Parc André Citroën",
+     "Parc Andre Citroen"
+    ],
+    [
+     "Parc Montsouris"
+    ],
+    [
+     "Parc de Belleville"
+    ],
+    [
+     "Parc de Bercy"
+    ],
+    [
+     "Parc Georges-Brassens"
+    ],
+    [
+     "Montmartre funicular",
+     "Funiculaire de Montmartre"
+    ],
+    [
+     "Oscar Wilde's tomb",
+     "Oscar Wilde's grave"
+    ],
+    [
+     "Jim Morrison's grave",
+     "Jim Morrison's tomb"
+    ],
+    [
+     "Wall of Love",
+     "Le Mur des Je t'aime",
+     "I love you wall"
+    ],
+    [
+     "Musée de l'Homme"
+    ],
+    [
+     "Cinémathèque Française",
+     "Cinematheque"
+    ],
+    [
+     "Institut de France"
+    ],
+    [
+     "Paris Bourse",
+     "Palais Brongniart"
+    ],
+    [
+     "Bourse de Commerce",
+     "Pinault Collection"
+    ],
+    [
+     "Jeu de Paume"
+    ],
+    [
+     "Musée Yves Saint Laurent"
+    ],
+    [
+     "Musée de la Légion d'honneur"
+    ],
+    [
+     "Musée de l'Air et de l'Espace",
+     "Air and Space Museum"
+    ],
+    [
+     "Longchamp",
+     "Longchamp Racecourse",
+     "Hippodrome de Longchamp"
+    ],
+    [
+     "Auteuil Hippodrome"
+    ],
+    [
+     "Hippodrome de Vincennes"
+    ],
+    [
+     "Charles de Gaulle Airport",
+     "CDG",
+     "Roissy",
+     "Paris CDG"
+    ],
+    [
+     "Orly Airport",
+     "Orly"
+    ],
+    [
+     "Paris Métro",
+     "Paris Metro"
+    ],
+    [
+     "American Cathedral in Paris"
+    ],
+    [
+     "Alexander Nevsky Cathedral"
+    ],
+    [
+     "Chapelle Expiatoire"
+    ],
+    [
+     "Notre-Dame-de-Lorette"
+    ],
+    [
+     "Saint-Roch",
+     "Church of Saint-Roch"
+    ],
+    [
+     "La Trinité",
+     "Sainte-Trinité"
+    ],
+    [
+     "Pasteur Institute",
+     "Institut Pasteur",
+     "Musée Pasteur"
+    ],
+    [
+     "Mémorial de la Shoah",
+     "Shoah Memorial"
+    ],
+    [
+     "UNESCO headquarters",
+     "UNESCO"
+    ],
+    [
+     "Cité Universitaire",
+     "Cité internationale universitaire"
+    ],
+    [
+     "Bateau-Lavoir"
+    ],
+    [
+     "Lapin Agile",
+     "Au Lapin Agile"
+    ],
+    [
+     "Wall of the Federates",
+     "Mur des Fédérés"
+    ],
+    [
+     "Pont Saint-Michel"
+    ],
+    [
+     "Fondation Cartier",
+     "Fondation Cartier pour l'art contemporain"
+    ],
+    [
+     "Palais de la Porte Dorée",
+     "Porte Dorée"
+    ],
+    [
+     "Parc de Sceaux",
+     "Château de Sceaux"
+    ],
+    [
+     "Cité de la Musique"
+    ]
+   ]
+  },
+  {
+   "id": "gbb-metro-cities",
+   "tags": [
+    "world"
+   ],
+   "text": "Name a city outside the UK with a metro, subway or underground railway (as of 2025)",
+   "answers": [
+    [
+     "Paris"
+    ],
+    [
+     "New York City",
+     "New York",
+     "NYC"
+    ],
+    [
+     "Tokyo"
+    ],
+    [
+     "Moscow",
+     "Moskva"
+    ],
+    [
+     "Berlin"
+    ],
+    [
+     "Madrid"
+    ],
+    [
+     "Barcelona"
+    ],
+    [
+     "Rome",
+     "Roma"
+    ],
+    [
+     "Milan",
+     "Milano"
+    ],
+    [
+     "Vienna",
+     "Wien"
+    ],
+    [
+     "Prague",
+     "Praha"
+    ],
+    [
+     "Budapest"
+    ],
+    [
+     "Amsterdam"
+    ],
+    [
+     "Brussels",
+     "Bruxelles",
+     "Brussel"
+    ],
+    [
+     "Lisbon",
+     "Lisboa"
+    ],
+    [
+     "Athens",
+     "Athina"
+    ],
+    [
+     "Stockholm"
+    ],
+    [
+     "Copenhagen",
+     "Kobenhavn"
+    ],
+    [
+     "Oslo"
+    ],
+    [
+     "Helsinki"
+    ],
+    [
+     "Munich",
+     "München",
+     "Muenchen"
+    ],
+    [
+     "Hamburg"
+    ],
+    [
+     "Washington DC",
+     "Washington",
+     "Washington D.C."
+    ],
+    [
+     "Boston"
+    ],
+    [
+     "Chicago"
+    ],
+    [
+     "San Francisco"
+    ],
+    [
+     "Los Angeles",
+     "LA"
+    ],
+    [
+     "Montreal",
+     "Montréal"
+    ],
+    [
+     "Toronto"
+    ],
+    [
+     "Hong Kong"
+    ],
+    [
+     "Singapore"
+    ],
+    [
+     "Dubai"
+    ],
+    [
+     "Istanbul"
+    ],
+    [
+     "Seoul"
+    ],
+    [
+     "Beijing",
+     "Peking"
+    ],
+    [
+     "Shanghai"
+    ],
+    [
+     "Delhi",
+     "New Delhi"
+    ],
+    [
+     "Mumbai",
+     "Bombay"
+    ],
+    [
+     "Kolkata",
+     "Calcutta"
+    ],
+    [
+     "Cairo"
+    ],
+    [
+     "Mexico City"
+    ],
+    [
+     "Buenos Aires"
+    ],
+    [
+     "Santiago"
+    ],
+    [
+     "São Paulo",
+     "Sao Paulo"
+    ],
+    [
+     "Rio de Janeiro",
+     "Rio"
+    ],
+    [
+     "Sydney"
+    ],
+    [
+     "Melbourne"
+    ],
+    [
+     "Lyon",
+     "Lyons"
+    ],
+    [
+     "Marseille",
+     "Marseilles"
+    ],
+    [
+     "Lille"
+    ],
+    [
+     "Toulouse"
+    ],
+    [
+     "Rennes"
+    ],
+    [
+     "Naples",
+     "Napoli"
+    ],
+    [
+     "Turin",
+     "Torino"
+    ],
+    [
+     "Genoa",
+     "Genova"
+    ],
+    [
+     "Catania"
+    ],
+    [
+     "Brescia"
+    ],
+    [
+     "Perugia"
+    ],
+    [
+     "Warsaw",
+     "Warszawa"
+    ],
+    [
+     "Bucharest",
+     "Bucuresti"
+    ],
+    [
+     "Sofia"
+    ],
+    [
+     "Thessaloniki",
+     "Salonica"
+    ],
+    [
+     "Kyiv",
+     "Kiev"
+    ],
+    [
+     "Kharkiv",
+     "Kharkov"
+    ],
+    [
+     "Dnipro",
+     "Dnipropetrovsk"
+    ],
+    [
+     "Minsk"
+    ],
+    [
+     "Saint Petersburg",
+     "St Petersburg",
+     "Leningrad"
+    ],
+    [
+     "Kazan"
+    ],
+    [
+     "Samara"
+    ],
+    [
+     "Novosibirsk"
+    ],
+    [
+     "Yekaterinburg",
+     "Ekaterinburg"
+    ],
+    [
+     "Nizhny Novgorod"
+    ],
+    [
+     "Rotterdam"
+    ],
+    [
+     "Lausanne"
+    ],
+    [
+     "Bilbao"
+    ],
+    [
+     "Valencia"
+    ],
+    [
+     "Seville",
+     "Sevilla"
+    ],
+    [
+     "Málaga",
+     "Malaga"
+    ],
+    [
+     "Palma",
+     "Palma de Mallorca"
+    ],
+    [
+     "Granada"
+    ],
+    [
+     "Porto",
+     "Oporto"
+    ],
+    [
+     "Frankfurt",
+     "Frankfurt am Main"
+    ],
+    [
+     "Nuremberg",
+     "Nürnberg",
+     "Nurnberg"
+    ],
+    [
+     "Cologne",
+     "Köln",
+     "Koln"
+    ],
+    [
+     "Stuttgart"
+    ],
+    [
+     "Düsseldorf",
+     "Dusseldorf"
+    ],
+    [
+     "Hanover",
+     "Hannover"
+    ],
+    [
+     "Dortmund"
+    ],
+    [
+     "Essen"
+    ],
+    [
+     "Bochum"
+    ],
+    [
+     "Bonn"
+    ],
+    [
+     "Duisburg"
+    ],
+    [
+     "Gelsenkirchen"
+    ],
+    [
+     "Mülheim an der Ruhr",
+     "Mülheim",
+     "Mulheim"
+    ],
+    [
+     "Herne"
+    ],
+    [
+     "Bielefeld"
+    ],
+    [
+     "Ludwigshafen"
+    ],
+    [
+     "Ankara"
+    ],
+    [
+     "İzmir",
+     "Izmir",
+     "Smyrna"
+    ],
+    [
+     "Bursa"
+    ],
+    [
+     "Adana"
+    ],
+    [
+     "Baku"
+    ],
+    [
+     "Tbilisi"
+    ],
+    [
+     "Yerevan"
+    ],
+    [
+     "Tashkent"
+    ],
+    [
+     "Almaty",
+     "Alma-Ata",
+     "Alma Ata"
+    ],
+    [
+     "Astana",
+     "Nur-Sultan"
+    ],
+    [
+     "Tehran",
+     "Teheran"
+    ],
+    [
+     "Mashhad"
+    ],
+    [
+     "Isfahan",
+     "Esfahan"
+    ],
+    [
+     "Shiraz"
+    ],
+    [
+     "Tabriz"
+    ],
+    [
+     "Karaj"
+    ],
+    [
+     "Tel Aviv"
+    ],
+    [
+     "Doha"
+    ],
+    [
+     "Riyadh"
+    ],
+    [
+     "Mecca",
+     "Makkah"
+    ],
+    [
+     "Lahore"
+    ],
+    [
+     "Dhaka"
+    ],
+    [
+     "Bengaluru",
+     "Bangalore"
+    ],
+    [
+     "Chennai",
+     "Madras"
+    ],
+    [
+     "Hyderabad"
+    ],
+    [
+     "Ahmedabad"
+    ],
+    [
+     "Pune",
+     "Poona"
+    ],
+    [
+     "Jaipur"
+    ],
+    [
+     "Lucknow"
+    ],
+    [
+     "Kochi",
+     "Cochin"
+    ],
+    [
+     "Nagpur"
+    ],
+    [
+     "Kanpur"
+    ],
+    [
+     "Agra"
+    ],
+    [
+     "Bhopal"
+    ],
+    [
+     "Indore"
+    ],
+    [
+     "Patna"
+    ],
+    [
+     "Meerut"
+    ],
+    [
+     "Gurgaon",
+     "Gurugram"
+    ],
+    [
+     "Noida"
+    ],
+    [
+     "Navi Mumbai"
+    ],
+    [
+     "Bangkok"
+    ],
+    [
+     "Kuala Lumpur",
+     "KL"
+    ],
+    [
+     "Jakarta"
+    ],
+    [
+     "Palembang"
+    ],
+    [
+     "Manila"
+    ],
+    [
+     "Hanoi"
+    ],
+    [
+     "Ho Chi Minh City",
+     "Saigon"
+    ],
+    [
+     "Taipei"
+    ],
+    [
+     "New Taipei"
+    ],
+    [
+     "Kaohsiung"
+    ],
+    [
+     "Taichung"
+    ],
+    [
+     "Taoyuan"
+    ],
+    [
+     "Osaka"
+    ],
+    [
+     "Kyoto"
+    ],
+    [
+     "Kobe"
+    ],
+    [
+     "Nagoya"
+    ],
+    [
+     "Yokohama"
+    ],
+    [
+     "Sapporo"
+    ],
+    [
+     "Sendai"
+    ],
+    [
+     "Fukuoka"
+    ],
+    [
+     "Hiroshima"
+    ],
+    [
+     "Saitama"
+    ],
+    [
+     "Chiba"
+    ],
+    [
+     "Busan",
+     "Pusan"
+    ],
+    [
+     "Daegu"
+    ],
+    [
+     "Daejeon"
+    ],
+    [
+     "Gwangju"
+    ],
+    [
+     "Incheon"
+    ],
+    [
+     "Gimpo"
+    ],
+    [
+     "Uijeongbu"
+    ],
+    [
+     "Yongin"
+    ],
+    [
+     "Pyongyang"
+    ],
+    [
+     "Guangzhou",
+     "Canton"
+    ],
+    [
+     "Shenzhen"
+    ],
+    [
+     "Chengdu"
+    ],
+    [
+     "Chongqing",
+     "Chungking"
+    ],
+    [
+     "Wuhan"
+    ],
+    [
+     "Nanjing",
+     "Nanking"
+    ],
+    [
+     "Tianjin",
+     "Tientsin"
+    ],
+    [
+     "Hangzhou"
+    ],
+    [
+     "Xi'an",
+     "Xian"
+    ],
+    [
+     "Suzhou"
+    ],
+    [
+     "Dalian"
+    ],
+    [
+     "Shenyang"
+    ],
+    [
+     "Qingdao"
+    ],
+    [
+     "Harbin"
+    ],
+    [
+     "Changchun"
+    ],
+    [
+     "Changsha"
+    ],
+    [
+     "Changzhou"
+    ],
+    [
+     "Dongguan"
+    ],
+    [
+     "Foshan"
+    ],
+    [
+     "Fuzhou"
+    ],
+    [
+     "Guiyang"
+    ],
+    [
+     "Hefei"
+    ],
+    [
+     "Hohhot"
+    ],
+    [
+     "Jinan"
+    ],
+    [
+     "Jinhua"
+    ],
+    [
+     "Kunming"
+    ],
+    [
+     "Lanzhou"
+    ],
+    [
+     "Luoyang"
+    ],
+    [
+     "Nanchang"
+    ],
+    [
+     "Nanning"
+    ],
+    [
+     "Nantong"
+    ],
+    [
+     "Ningbo"
+    ],
+    [
+     "Shaoxing"
+    ],
+    [
+     "Shijiazhuang"
+    ],
+    [
+     "Taiyuan"
+    ],
+    [
+     "Taizhou"
+    ],
+    [
+     "Ürümqi",
+     "Urumqi"
+    ],
+    [
+     "Wenzhou"
+    ],
+    [
+     "Wuhu"
+    ],
+    [
+     "Wuxi"
+    ],
+    [
+     "Xiamen"
+    ],
+    [
+     "Xuzhou"
+    ],
+    [
+     "Zhengzhou"
+    ],
+    [
+     "Macau",
+     "Macao"
+    ],
+    [
+     "Atlanta"
+    ],
+    [
+     "Philadelphia"
+    ],
+    [
+     "Miami"
+    ],
+    [
+     "Baltimore"
+    ],
+    [
+     "Cleveland"
+    ],
+    [
+     "Honolulu"
+    ],
+    [
+     "San Juan"
+    ],
+    [
+     "Vancouver"
+    ],
+    [
+     "Ottawa"
+    ],
+    [
+     "Guadalajara"
+    ],
+    [
+     "Monterrey"
+    ],
+    [
+     "Panama City"
+    ],
+    [
+     "Santo Domingo"
+    ],
+    [
+     "Medellín",
+     "Medellin"
+    ],
+    [
+     "Quito"
+    ],
+    [
+     "Lima"
+    ],
+    [
+     "Caracas"
+    ],
+    [
+     "Maracaibo"
+    ],
+    [
+     "Brasília",
+     "Brasilia"
+    ],
+    [
+     "Belo Horizonte"
+    ],
+    [
+     "Porto Alegre"
+    ],
+    [
+     "Recife"
+    ],
+    [
+     "Salvador"
+    ],
+    [
+     "Fortaleza"
+    ],
+    [
+     "Algiers",
+     "Alger"
+    ],
+    [
+     "Lagos"
+    ]
+   ],
+   "wrong": [
+    "London",
+    "Glasgow",
+    "Newcastle",
+    "Dublin",
+    "Bogotá",
+    "Bogota"
+   ]
+  },
+  {
+   "id": "gbb-famous-streets",
+   "tags": [
+    "world"
+   ],
+   "text": "Name a famous street, avenue or road outside the UK and Ireland",
+   "answers": [
+    [
+     "Champs-Élysées",
+     "Champs Elysees",
+     "Avenue des Champs-Élysées"
+    ],
+    [
+     "Broadway"
+    ],
+    [
+     "Fifth Avenue",
+     "5th Avenue"
+    ],
+    [
+     "Wall Street"
+    ],
+    [
+     "Las Ramblas",
+     "La Rambla",
+     "Les Rambles",
+     "The Ramblas"
+    ],
+    [
+     "Hollywood Boulevard",
+     "Hollywood Walk of Fame",
+     "Walk of Fame"
+    ],
+    [
+     "Lombard Street"
+    ],
+    [
+     "Las Vegas Strip",
+     "The Strip",
+     "Las Vegas Boulevard",
+     "Vegas Strip"
+    ],
+    [
+     "Route 66",
+     "Route Sixty-Six",
+     "US Route 66"
+    ],
+    [
+     "Sunset Boulevard",
+     "Sunset Strip",
+     "Sunset Blvd"
+    ],
+    [
+     "Rodeo Drive"
+    ],
+    [
+     "Bourbon Street"
+    ],
+    [
+     "Park Avenue"
+    ],
+    [
+     "Madison Avenue"
+    ],
+    [
+     "Pennsylvania Avenue"
+    ],
+    [
+     "Ocean Drive"
+    ],
+    [
+     "Pacific Coast Highway",
+     "PCH",
+     "Highway 1"
+    ],
+    [
+     "Michigan Avenue",
+     "Magnificent Mile",
+     "Mag Mile"
+    ],
+    [
+     "Beale Street"
+    ],
+    [
+     "Haight Street",
+     "Haight-Ashbury"
+    ],
+    [
+     "Khao San Road",
+     "Khaosan Road"
+    ],
+    [
+     "Orchard Road"
+    ],
+    [
+     "Gran Vía",
+     "Gran Via"
+    ],
+    [
+     "Via Dolorosa"
+    ],
+    [
+     "Appian Way",
+     "Via Appia",
+     "Appia Antica"
+    ],
+    [
+     "Via del Corso"
+    ],
+    [
+     "Via Condotti",
+     "Via dei Condotti"
+    ],
+    [
+     "Via Monte Napoleone",
+     "Via Montenapoleone"
+    ],
+    [
+     "Rue de Rivoli"
+    ],
+    [
+     "Avenue Montaigne"
+    ],
+    [
+     "Rue du Faubourg Saint-Honoré",
+     "Faubourg Saint-Honoré"
+    ],
+    [
+     "Rue de la Paix"
+    ],
+    [
+     "Unter den Linden"
+    ],
+    [
+     "Kurfürstendamm",
+     "Ku'damm",
+     "Kudamm",
+     "Kurfurstendamm"
+    ],
+    [
+     "Friedrichstraße",
+     "Friedrichstrasse"
+    ],
+    [
+     "Königsallee",
+     "Konigsallee"
+    ],
+    [
+     "Bahnhofstrasse",
+     "Bahnhofstraße"
+    ],
+    [
+     "Strøget",
+     "Stroget"
+    ],
+    [
+     "Karl Johans gate",
+     "Karl Johan Street",
+     "Karl Johans Street",
+     "Karl Johan"
+    ],
+    [
+     "Nyhavn"
+    ],
+    [
+     "Graben"
+    ],
+    [
+     "Ringstraße",
+     "Ringstrasse"
+    ],
+    [
+     "Mariahilfer Straße",
+     "Mariahilfer Strasse"
+    ],
+    [
+     "Váci utca",
+     "Váci Street",
+     "Vaci Street"
+    ],
+    [
+     "Andrássy Avenue",
+     "Andrássy út",
+     "Andrassy Avenue"
+    ],
+    [
+     "Nevsky Prospekt",
+     "Nevsky Prospect"
+    ],
+    [
+     "Tverskaya Street",
+     "Tverskaya"
+    ],
+    [
+     "Arbat",
+     "Arbat Street",
+     "Old Arbat",
+     "Stary Arbat"
+    ],
+    [
+     "Istiklal Avenue",
+     "İstiklal Caddesi",
+     "Istiklal Street"
+    ],
+    [
+     "Stradun",
+     "Placa"
+    ],
+    [
+     "Calle de Alcalá",
+     "Calle Alcala"
+    ],
+    [
+     "Calle Serrano",
+     "Serrano"
+    ],
+    [
+     "P.C. Hooftstraat",
+     "PC Hooftstraat"
+    ],
+    [
+     "Damrak"
+    ],
+    [
+     "Spuistraat"
+    ],
+    [
+     "Krakowskie Przedmieście"
+    ],
+    [
+     "Via dei Fori Imperiali"
+    ],
+    [
+     "Via del Babuino"
+    ],
+    [
+     "Via Borgognona"
+    ],
+    [
+     "Via Veneto",
+     "Via Vittorio Veneto"
+    ],
+    [
+     "Schildergasse"
+    ],
+    [
+     "Kaufingerstraße",
+     "Kaufingerstrasse"
+    ],
+    [
+     "Neuhauser Straße",
+     "Neuhauser Strasse"
+    ],
+    [
+     "Avenida 9 de Julio",
+     "9 de Julio Avenue",
+     "Nueve de Julio"
+    ],
+    [
+     "Avenida Corrientes",
+     "Corrientes"
+    ],
+    [
+     "Florida Street",
+     "Calle Florida"
+    ],
+    [
+     "Avenida Santa Fe"
+    ],
+    [
+     "Avenida Paulista",
+     "Paulista Avenue"
+    ],
+    [
+     "Rua Oscar Freire"
+    ],
+    [
+     "Avenida Atlântica",
+     "Avenida Atlantica"
+    ],
+    [
+     "Paseo de la Reforma",
+     "Reforma"
+    ],
+    [
+     "Avenida Presidente Masaryk",
+     "Masaryk"
+    ],
+    [
+     "Monumental Axis",
+     "Eixo Monumental"
+    ],
+    [
+     "Hollywood Road"
+    ],
+    [
+     "Nathan Road"
+    ],
+    [
+     "Lan Kwai Fong"
+    ],
+    [
+     "Nanjing Road",
+     "Nanjing Street",
+     "Nanjing Lu"
+    ],
+    [
+     "The Bund",
+     "Zhongshan Road"
+    ],
+    [
+     "Wangfujing"
+    ],
+    [
+     "Ginza",
+     "Ginza Chuo Dori"
+    ],
+    [
+     "Omotesandō",
+     "Omotesando"
+    ],
+    [
+     "Chandni Chowk"
+    ],
+    [
+     "Rajpath",
+     "Kartavya Path"
+    ],
+    [
+     "Dalal Street"
+    ],
+    [
+     "Marine Drive"
+    ],
+    [
+     "Sheikh Zayed Road"
+    ],
+    [
+     "Valiasr Street"
+    ],
+    [
+     "Long Street"
+    ],
+    [
+     "Wale Street"
+    ],
+    [
+     "George Street"
+    ],
+    [
+     "Collins Street"
+    ],
+    [
+     "Bourke Street",
+     "Bourke Street Mall"
+    ],
+    [
+     "Swanston Street"
+    ],
+    [
+     "Degraves Street"
+    ],
+    [
+     "Hay Street"
+    ],
+    [
+     "Yonge Street"
+    ],
+    [
+     "Bloor Street"
+    ],
+    [
+     "Bay Street"
+    ],
+    [
+     "Robson Street"
+    ],
+    [
+     "Saint Catherine Street",
+     "Sainte-Catherine Street",
+     "Rue Sainte-Catherine"
+    ],
+    [
+     "Boulevard Saint-Laurent",
+     "Saint Laurent Boulevard"
+    ],
+    [
+     "Wellington Street"
+    ],
+    [
+     "42nd Street",
+     "Forty-Second Street"
+    ],
+    [
+     "34th Street",
+     "Thirty-Fourth Street"
+    ],
+    [
+     "Seventh Avenue",
+     "7th Avenue"
+    ],
+    [
+     "Canal Street"
+    ],
+    [
+     "Christopher Street"
+    ],
+    [
+     "South Street"
+    ],
+    [
+     "Fremont Street"
+    ],
+    [
+     "Mulholland Drive"
+    ],
+    [
+     "Santa Monica Boulevard"
+    ],
+    [
+     "Wilshire Boulevard"
+    ],
+    [
+     "Ventura Boulevard"
+    ],
+    [
+     "Olvera Street"
+    ],
+    [
+     "Venice Beach Boardwalk",
+     "Venice Boardwalk"
+    ],
+    [
+     "Market Street"
+    ],
+    [
+     "Castro Street"
+    ],
+    [
+     "Vermont Street"
+    ],
+    [
+     "Lake Shore Drive"
+    ],
+    [
+     "Wacker Drive"
+    ],
+    [
+     "Oak Street"
+    ],
+    [
+     "Newbury Street"
+    ],
+    [
+     "Peachtree Street"
+    ],
+    [
+     "Auburn Avenue"
+    ],
+    [
+     "Benjamin Franklin Parkway"
+    ],
+    [
+     "Biscayne Boulevard"
+    ],
+    [
+     "Brickell Avenue"
+    ],
+    [
+     "Calle Ocho"
+    ],
+    [
+     "Duval Street"
+    ],
+    [
+     "Worth Avenue"
+    ],
+    [
+     "Royal Street"
+    ],
+    [
+     "Esplanade Avenue"
+    ],
+    [
+     "Sixth Street",
+     "6th Street"
+    ],
+    [
+     "K Street"
+    ],
+    [
+     "Constitution Avenue"
+    ],
+    [
+     "8 Mile Road",
+     "Eight Mile",
+     "8 Mile"
+    ],
+    [
+     "Sand Hill Road"
+    ],
+    [
+     "Snake Alley"
+    ],
+    [
+     "Pingjiang Road"
+    ],
+    [
+     "Jonker Street"
+    ]
+   ],
+   "wrong": [
+    "Abbey Road",
+    "Oxford Street",
+    "Royal Mile",
+    "Downing Street",
+    "Grafton Street",
+    "O'Connell Street",
+    "Princes Street",
+    "Carnaby Street",
+    "Regent Street"
+   ]
+  },
+  {
+   "id": "gbb-famous-beaches",
+   "tags": [
+    "world"
+   ],
+   "text": "Name a famous beach outside the UK and Ireland",
+   "answers": [
+    [
+     "Copacabana",
+     "Copacabana Beach",
+     "Copa Cabana"
+    ],
+    [
+     "Bondi Beach",
+     "Bondi"
+    ],
+    [
+     "Waikiki Beach",
+     "Waikiki"
+    ],
+    [
+     "Ipanema",
+     "Ipanema Beach"
+    ],
+    [
+     "Miami Beach"
+    ],
+    [
+     "South Beach",
+     "South Beach Miami"
+    ],
+    [
+     "Venice Beach"
+    ],
+    [
+     "Coney Island",
+     "Coney Island Beach"
+    ],
+    [
+     "Santa Monica Beach",
+     "Santa Monica"
+    ],
+    [
+     "Maya Bay"
+    ],
+    [
+     "Navagio",
+     "Navagio Beach",
+     "Shipwreck Beach",
+     "Smuggler's Cove"
+    ],
+    [
+     "Whitehaven Beach",
+     "Whitehaven"
+    ],
+    [
+     "Seven Mile Beach",
+     "7 Mile Beach"
+    ],
+    [
+     "Grace Bay",
+     "Grace Bay Beach"
+    ],
+    [
+     "Levante Beach",
+     "Playa de Levante",
+     "Levante"
+    ],
+    [
+     "Barceloneta",
+     "Barceloneta Beach",
+     "Platja de la Barceloneta"
+    ],
+    [
+     "Varadero",
+     "Playa Varadero",
+     "Varadero Beach"
+    ],
+    [
+     "Daytona Beach",
+     "Daytona"
+    ],
+    [
+     "Myrtle Beach"
+    ],
+    [
+     "Clearwater Beach",
+     "Clearwater"
+    ],
+    [
+     "Siesta Key",
+     "Siesta Beach",
+     "Siesta Key Beach"
+    ],
+    [
+     "Manly Beach",
+     "Manly"
+    ],
+    [
+     "Surfers Paradise"
+    ],
+    [
+     "Patong Beach",
+     "Patong"
+    ],
+    [
+     "Kata Beach",
+     "Kata"
+    ],
+    [
+     "Chaweng Beach",
+     "Chaweng"
+    ],
+    [
+     "Calangute Beach",
+     "Calangute"
+    ],
+    [
+     "Baga Beach",
+     "Baga"
+    ],
+    [
+     "Paradise Beach",
+     "Paradise Beach Mykonos"
+    ],
+    [
+     "Lamai Beach",
+     "Lamai"
+    ],
+    [
+     "Karon Beach",
+     "Karon"
+    ],
+    [
+     "Railay Beach",
+     "Railay",
+     "Railey Beach"
+    ],
+    [
+     "Banana Beach"
+    ],
+    [
+     "Elafonisi",
+     "Elafonissi",
+     "Elafonisi Beach",
+     "Elafonissi Beach"
+    ],
+    [
+     "Sarakiniko",
+     "Sarakiniko Beach"
+    ],
+    [
+     "Red Beach",
+     "Kokkini Beach",
+     "Red Beach Santorini"
+    ],
+    [
+     "Kamari Beach",
+     "Kamari"
+    ],
+    [
+     "Super Paradise Beach",
+     "Super Paradise"
+    ],
+    [
+     "Balos",
+     "Balos Lagoon",
+     "Balos Beach"
+    ],
+    [
+     "Myrtos Beach",
+     "Myrtos"
+    ],
+    [
+     "Nissi Beach",
+     "Nissi Bay"
+    ],
+    [
+     "Fig Tree Bay"
+    ],
+    [
+     "Coral Bay"
+    ],
+    [
+     "Golden Bay"
+    ],
+    [
+     "Blue Lagoon (Malta)",
+     "Blue Lagoon",
+     "Comino Blue Lagoon"
+    ],
+    [
+     "Paradise Bay"
+    ],
+    [
+     "Praia da Falésia",
+     "Falesia Beach",
+     "Praia da Falesia"
+    ],
+    [
+     "Praia da Rocha"
+    ],
+    [
+     "Praia da Marinha",
+     "Marinha Beach"
+    ],
+    [
+     "Praia do Norte",
+     "Nazaré",
+     "Nazare",
+     "Praia do Norte Nazaré"
+    ],
+    [
+     "La Concha",
+     "Playa de la Concha",
+     "La Concha Beach"
+    ],
+    [
+     "Playa de Muro",
+     "Muro Beach"
+    ],
+    [
+     "Cala Llombards"
+    ],
+    [
+     "Cala Comte",
+     "Cala Conta"
+    ],
+    [
+     "Ses Illetes",
+     "Illetes Beach"
+    ],
+    [
+     "Las Canteras",
+     "Playa de las Canteras",
+     "Las Canteras Beach"
+    ],
+    [
+     "Playa de Mónsul",
+     "Monsul"
+    ],
+    [
+     "Beach of the Cathedrals",
+     "Playa de las Catedrales",
+     "Praia das Catedrais"
+    ],
+    [
+     "Plage de Pampelonne",
+     "Pampelonne"
+    ],
+    [
+     "Spiaggia Grande",
+     "Positano beach"
+    ],
+    [
+     "Spiaggia La Cinta",
+     "La Cinta"
+    ],
+    [
+     "Zlatni Rat"
+    ],
+    [
+     "Zrće",
+     "Zrce",
+     "Zrce Beach"
+    ],
+    [
+     "Sunny Beach",
+     "Slanchev Bryag"
+    ],
+    [
+     "Golden Sands",
+     "Zlatni Pyasatsi"
+    ],
+    [
+     "Patara Beach",
+     "Patara"
+    ],
+    [
+     "İztuzu Beach",
+     "Iztuzu",
+     "Turtle Beach Dalyan"
+    ],
+    [
+     "Ölüdeniz",
+     "Oludeniz",
+     "Blue Lagoon Oludeniz"
+    ],
+    [
+     "Eagle Beach"
+    ],
+    [
+     "Palm Beach"
+    ],
+    [
+     "Bavaro Beach",
+     "Bávaro",
+     "Bavaro",
+     "Punta Cana beach"
+    ],
+    [
+     "Negril",
+     "Negril Beach"
+    ],
+    [
+     "Tulum Beach",
+     "Tulum"
+    ],
+    [
+     "Playa del Carmen"
+    ],
+    [
+     "Maho Beach"
+    ],
+    [
+     "The Baths",
+     "The Baths Virgin Gorda"
+    ],
+    [
+     "Cable Beach"
+    ],
+    [
+     "Pink Sand Beach",
+     "Harbour Island pink sands"
+    ],
+    [
+     "Anse Source d'Argent"
+    ],
+    [
+     "Shoal Bay",
+     "Shoal Bay Anguilla"
+    ],
+    [
+     "Magens Bay",
+     "Magens Bay Beach"
+    ],
+    [
+     "Trunk Bay"
+    ],
+    [
+     "Doctor's Cave Beach",
+     "Doctors Cave Beach",
+     "Doctor's Cave"
+    ],
+    [
+     "Rendezvous Bay"
+    ],
+    [
+     "Anse Lazio"
+    ],
+    [
+     "Anse Chastanet"
+    ],
+    [
+     "Reduit Beach"
+    ],
+    [
+     "Pigeon Point"
+    ],
+    [
+     "Maracas Beach",
+     "Maracas Bay"
+    ],
+    [
+     "Flamenco Beach",
+     "Playa Flamenco"
+    ],
+    [
+     "Luquillo Beach"
+    ],
+    [
+     "Tropic of Cancer Beach"
+    ],
+    [
+     "Boulders Beach",
+     "Boulders"
+    ],
+    [
+     "Clifton Beach"
+    ],
+    [
+     "Camps Bay"
+    ],
+    [
+     "Llandudno Beach"
+    ],
+    [
+     "Diani Beach",
+     "Diani"
+    ],
+    [
+     "Kendwa Beach",
+     "Kendwa"
+    ],
+    [
+     "Flic en Flac"
+    ],
+    [
+     "Trou-aux-Biches",
+     "Trou aux Biches"
+    ],
+    [
+     "Grand Baie"
+    ],
+    [
+     "Essaouira Beach"
+    ],
+    [
+     "Agadir Beach"
+    ],
+    [
+     "Labadi Beach"
+    ],
+    [
+     "Kelingking Beach",
+     "Kelingking"
+    ],
+    [
+     "Kuta Beach",
+     "Kuta"
+    ],
+    [
+     "Seminyak Beach",
+     "Seminyak"
+    ],
+    [
+     "Pink Beach"
+    ],
+    [
+     "Boracay",
+     "White Beach",
+     "White Beach Boracay"
+    ],
+    [
+     "Puka Beach"
+    ],
+    [
+     "Marimegmeg Beach",
+     "Las Cabanas Beach"
+    ],
+    [
+     "Radhanagar Beach",
+     "Radhanagar"
+    ],
+    [
+     "Palolem Beach",
+     "Palolem"
+    ],
+    [
+     "Anjuna Beach",
+     "Anjuna"
+    ],
+    [
+     "Candolim Beach",
+     "Candolim"
+    ],
+    [
+     "Arambol Beach",
+     "Arambol"
+    ],
+    [
+     "Varkala Beach",
+     "Varkala"
+    ],
+    [
+     "Weligama Beach",
+     "Weligama"
+    ],
+    [
+     "Batu Ferringhi"
+    ],
+    [
+     "Pantai Cenang",
+     "Cenang Beach"
+    ],
+    [
+     "Turtle Beach"
+    ],
+    [
+     "Sok San Beach"
+    ],
+    [
+     "Haeundae Beach",
+     "Haeundae"
+    ],
+    [
+     "Yalong Bay"
+    ],
+    [
+     "Siloso Beach"
+    ],
+    [
+     "Hyams Beach"
+    ],
+    [
+     "Coogee Beach",
+     "Coogee"
+    ],
+    [
+     "Bronte Beach",
+     "Bronte"
+    ],
+    [
+     "Cottesloe Beach",
+     "Cottesloe"
+    ],
+    [
+     "Bells Beach"
+    ],
+    [
+     "Four Mile Beach"
+    ],
+    [
+     "Ninety Mile Beach",
+     "90 Mile Beach"
+    ],
+    [
+     "Rainbow Beach"
+    ],
+    [
+     "Byron Bay",
+     "Main Beach Byron Bay"
+    ],
+    [
+     "Wineglass Bay"
+    ],
+    [
+     "Piha",
+     "Piha Beach"
+    ],
+    [
+     "Hot Water Beach"
+    ],
+    [
+     "Hanalei Bay",
+     "Hanalei"
+    ],
+    [
+     "Ka'anapali Beach",
+     "Kaanapali"
+    ],
+    [
+     "Poipu Beach",
+     "Poipu"
+    ],
+    [
+     "Punalu'u Black Sand Beach",
+     "Punaluu"
+    ],
+    [
+     "Ho'okipa",
+     "Hookipa Beach"
+    ],
+    [
+     "Sunset Beach"
+    ],
+    [
+     "Malibu",
+     "Malibu Beach"
+    ],
+    [
+     "El Matador Beach",
+     "El Matador State Beach"
+    ],
+    [
+     "Laguna Beach"
+    ],
+    [
+     "La Jolla Cove",
+     "La Jolla"
+    ],
+    [
+     "Huntington Beach"
+    ],
+    [
+     "Pfeiffer Beach"
+    ],
+    [
+     "Montauk"
+    ],
+    [
+     "Cape May"
+    ],
+    [
+     "Ocean City"
+    ],
+    [
+     "Outer Banks",
+     "Cape Hatteras"
+    ],
+    [
+     "Driftwood Beach"
+    ],
+    [
+     "Hilton Head"
+    ],
+    [
+     "Key West"
+    ],
+    [
+     "Bahia Honda"
+    ],
+    [
+     "Fort Lauderdale Beach",
+     "Fort Lauderdale"
+    ],
+    [
+     "Long Beach"
+    ],
+    [
+     "Rockaway Beach",
+     "The Rockaways"
+    ],
+    [
+     "Omaha Beach"
+    ],
+    [
+     "Juno Beach"
+    ],
+    [
+     "Gold Beach"
+    ],
+    [
+     "Sword Beach"
+    ],
+    [
+     "Utah Beach"
+    ],
+    [
+     "Deauville"
+    ],
+    [
+     "Biarritz",
+     "Grande Plage Biarritz"
+    ],
+    [
+     "Hossegor"
+    ],
+    [
+     "Scheveningen"
+    ],
+    [
+     "Zandvoort"
+    ],
+    [
+     "Praia do Sancho",
+     "Baía do Sancho",
+     "Sancho Bay"
+    ],
+    [
+     "Punta del Este"
+    ],
+    [
+     "Playa Manuel Antonio",
+     "Manuel Antonio"
+    ],
+    [
+     "Playa Tamarindo",
+     "Tamarindo"
+    ],
+    [
+     "Tortuga Bay"
+    ],
+    [
+     "Playa La Piscina"
+    ],
+    [
+     "Hidden Beach",
+     "Playa del Amor",
+     "Marieta Islands"
+    ],
+    [
+     "Isla Pasión"
+    ],
+    [
+     "Mancora",
+     "Máncora"
+    ],
+    [
+     "Acapulco"
+    ],
+    [
+     "Stokksnes"
+    ],
+    [
+     "Reynisfjara",
+     "Black sand beach Iceland"
+    ],
+    [
+     "Long Beach Tofino"
+    ],
+    [
+     "Metsitsim Beach"
+    ],
+    [
+     "Ostend Beach",
+     "Ostend"
+    ],
+    [
+     "Sylt"
+    ],
+    [
+     "Mamaia"
+    ],
+    [
+     "Ada Bojana"
+    ],
+    [
+     "Sveti Stefan"
+    ],
+    [
+     "Jaz Beach"
+    ],
+    [
+     "Arco Magno"
+    ],
+    [
+     "Englishman's Bay"
+    ],
+    [
+     "Dahab"
+    ]
+   ],
+   "wrong": [
+    "Fistral Beach",
+    "Porthcurno",
+    "Woolacombe",
+    "Bournemouth Beach"
+   ]
+  },
+  {
+   "id": "gbb-australia-places",
+   "tags": [
+    "world"
+   ],
+   "text": "Name a city or town in Australia",
+   "answers": [
+    [
+     "Sydney"
+    ],
+    [
+     "Melbourne"
+    ],
+    [
+     "Brisbane"
+    ],
+    [
+     "Perth"
+    ],
+    [
+     "Adelaide"
+    ],
+    [
+     "Canberra"
+    ],
+    [
+     "Darwin"
+    ],
+    [
+     "Hobart"
+    ],
+    [
+     "Gold Coast"
+    ],
+    [
+     "Cairns"
+    ],
+    [
+     "Alice Springs"
+    ],
+    [
+     "Yulara",
+     "Ayers Rock Resort"
+    ],
+    [
+     "Newcastle"
+    ],
+    [
+     "Byron Bay"
+    ],
+    [
+     "Surfers Paradise"
+    ],
+    [
+     "Townsville"
+    ],
+    [
+     "Wollongong"
+    ],
+    [
+     "Geelong"
+    ],
+    [
+     "Fremantle"
+    ],
+    [
+     "Sunshine Coast"
+    ],
+    [
+     "Noosa",
+     "Noosa Heads"
+    ],
+    [
+     "Port Douglas"
+    ],
+    [
+     "Broome"
+    ],
+    [
+     "Launceston"
+    ],
+    [
+     "Ballarat"
+    ],
+    [
+     "Bendigo"
+    ],
+    [
+     "Kalgoorlie",
+     "Kalgoorlie-Boulder",
+     "Kalgoorlie–Boulder"
+    ],
+    [
+     "Toowoomba"
+    ],
+    [
+     "Coober Pedy"
+    ],
+    [
+     "Bondi"
+    ],
+    [
+     "Manly"
+    ],
+    [
+     "Parramatta"
+    ],
+    [
+     "Mackay"
+    ],
+    [
+     "Rockhampton"
+    ],
+    [
+     "Bundaberg"
+    ],
+    [
+     "Coffs Harbour"
+    ],
+    [
+     "Hervey Bay"
+    ],
+    [
+     "Wagga Wagga",
+     "Wagga"
+    ],
+    [
+     "Mildura"
+    ],
+    [
+     "Port Macquarie"
+    ],
+    [
+     "Airlie Beach"
+    ],
+    [
+     "Hamilton Island"
+    ],
+    [
+     "Margaret River"
+    ],
+    [
+     "Albury"
+    ],
+    [
+     "Wodonga"
+    ],
+    [
+     "Ipswich"
+    ],
+    [
+     "Logan",
+     "Logan City"
+    ],
+    [
+     "Central Coast"
+    ],
+    [
+     "Gosford"
+    ],
+    [
+     "Penrith"
+    ],
+    [
+     "Liverpool"
+    ],
+    [
+     "Blacktown"
+    ],
+    [
+     "Campbelltown"
+    ],
+    [
+     "Maitland"
+    ],
+    [
+     "Lake Macquarie"
+    ],
+    [
+     "Shellharbour"
+    ],
+    [
+     "Queanbeyan"
+    ],
+    [
+     "Tweed Heads"
+    ],
+    [
+     "Coolangatta"
+    ],
+    [
+     "Mooloolaba"
+    ],
+    [
+     "Maroochydore"
+    ],
+    [
+     "Caloundra"
+    ],
+    [
+     "Redcliffe"
+    ],
+    [
+     "Palm Cove"
+    ],
+    [
+     "Mission Beach"
+    ],
+    [
+     "Rainbow Beach"
+    ],
+    [
+     "Tin Can Bay"
+    ],
+    [
+     "Gladstone"
+    ],
+    [
+     "Maryborough"
+    ],
+    [
+     "Gympie"
+    ],
+    [
+     "Kingaroy"
+    ],
+    [
+     "Warwick"
+    ],
+    [
+     "Emerald"
+    ],
+    [
+     "Mount Isa"
+    ],
+    [
+     "Charters Towers"
+    ],
+    [
+     "Longreach"
+    ],
+    [
+     "Winton"
+    ],
+    [
+     "Birdsville"
+    ],
+    [
+     "Shepparton"
+    ],
+    [
+     "Mooroopna"
+    ],
+    [
+     "Warrnambool"
+    ],
+    [
+     "Port Fairy"
+    ],
+    [
+     "Apollo Bay"
+    ],
+    [
+     "Lorne"
+    ],
+    [
+     "Torquay"
+    ],
+    [
+     "Lakes Entrance"
+    ],
+    [
+     "Bairnsdale"
+    ],
+    [
+     "Sale"
+    ],
+    [
+     "Traralgon"
+    ],
+    [
+     "Morwell"
+    ],
+    [
+     "Moe"
+    ],
+    [
+     "Warragul"
+    ],
+    [
+     "Drouin"
+    ],
+    [
+     "Horsham"
+    ],
+    [
+     "Swan Hill"
+    ],
+    [
+     "Echuca"
+    ],
+    [
+     "Moama"
+    ],
+    [
+     "Wangaratta"
+    ],
+    [
+     "Beechworth"
+    ],
+    [
+     "Benalla"
+    ],
+    [
+     "Castlemaine"
+    ],
+    [
+     "Colac"
+    ],
+    [
+     "Portland"
+    ],
+    [
+     "Hamilton"
+    ],
+    [
+     "Ararat"
+    ],
+    [
+     "Stawell"
+    ],
+    [
+     "Seymour"
+    ],
+    [
+     "Gisborne"
+    ],
+    [
+     "Bacchus Marsh"
+    ],
+    [
+     "Melton"
+    ],
+    [
+     "Frankston"
+    ],
+    [
+     "Dandenong"
+    ],
+    [
+     "Orange"
+    ],
+    [
+     "Bathurst"
+    ],
+    [
+     "Dubbo"
+    ],
+    [
+     "Tamworth"
+    ],
+    [
+     "Armidale"
+    ],
+    [
+     "Lismore"
+    ],
+    [
+     "Ballina"
+    ],
+    [
+     "Grafton"
+    ],
+    [
+     "Yamba"
+    ],
+    [
+     "Taree"
+    ],
+    [
+     "Forster"
+    ],
+    [
+     "Tuncurry"
+    ],
+    [
+     "Kempsey"
+    ],
+    [
+     "Goulburn"
+    ],
+    [
+     "Bowral"
+    ],
+    [
+     "Mittagong"
+    ],
+    [
+     "Nowra"
+    ],
+    [
+     "Bomaderry"
+    ],
+    [
+     "Batemans Bay"
+    ],
+    [
+     "Ulladulla"
+    ],
+    [
+     "Merimbula"
+    ],
+    [
+     "Lithgow"
+    ],
+    [
+     "Mudgee"
+    ],
+    [
+     "Griffith"
+    ],
+    [
+     "Broken Hill"
+    ],
+    [
+     "Singleton"
+    ],
+    [
+     "Muswellbrook"
+    ],
+    [
+     "Cessnock"
+    ],
+    [
+     "Nelson Bay"
+    ],
+    [
+     "Medowie"
+    ],
+    [
+     "Morisset"
+    ],
+    [
+     "Cooranbong"
+    ],
+    [
+     "Blue Mountains"
+    ],
+    [
+     "Bunbury"
+    ],
+    [
+     "Busselton"
+    ],
+    [
+     "Dunsborough"
+    ],
+    [
+     "Augusta"
+    ],
+    [
+     "Geraldton"
+    ],
+    [
+     "Albany"
+    ],
+    [
+     "Esperance"
+    ],
+    [
+     "Mandurah"
+    ],
+    [
+     "Rockingham"
+    ],
+    [
+     "Joondalup"
+    ],
+    [
+     "Armadale"
+    ],
+    [
+     "Kwinana"
+    ],
+    [
+     "Karratha"
+    ],
+    [
+     "Port Hedland"
+    ],
+    [
+     "Exmouth"
+    ],
+    [
+     "Mount Gambier"
+    ],
+    [
+     "Victor Harbor"
+    ],
+    [
+     "Goolwa"
+    ],
+    [
+     "Port Elliot"
+    ],
+    [
+     "Murray Bridge"
+    ],
+    [
+     "Mount Barker"
+    ],
+    [
+     "Whyalla"
+    ],
+    [
+     "Port Augusta"
+    ],
+    [
+     "Port Pirie"
+    ],
+    [
+     "Port Lincoln"
+    ],
+    [
+     "Port Adelaide"
+    ],
+    [
+     "Gawler"
+    ],
+    [
+     "Tanunda"
+    ],
+    [
+     "Angaston"
+    ],
+    [
+     "Hahndorf"
+    ],
+    [
+     "Devonport"
+    ],
+    [
+     "Burnie"
+    ],
+    [
+     "Ulverstone"
+    ],
+    [
+     "Cygnet"
+    ],
+    [
+     "Strahan"
+    ],
+    [
+     "Palmerston"
+    ],
+    [
+     "Tennant Creek"
+    ],
+    [
+     "Yeppoon"
+    ],
+    [
+     "Katherine"
+    ],
+    [
+     "Kununurra"
+    ],
+    [
+     "Kuranda"
+    ],
+    [
+     "Cooktown"
+    ],
+    [
+     "Sunbury"
+    ],
+    [
+     "Boulder"
+    ],
+    [
+     "Buronga"
+    ]
+   ],
+   "wrong": [
+    "Auckland"
+   ]
+  },
+  {
+   "id": "gbb-canary-places",
+   "tags": [
+    "europe"
+   ],
+   "text": "Name a town or resort in the Canary Islands (not the islands themselves)",
+   "answers": [
+    [
+     "Playa de las Américas",
+     "Playa de las Americas",
+     "Las Americas",
+     "Las Américas"
+    ],
+    [
+     "Los Cristianos"
+    ],
+    [
+     "Costa Adeje"
+    ],
+    [
+     "Fañabé",
+     "Fanabe",
+     "Playa de Fañabé"
+    ],
+    [
+     "La Caleta"
+    ],
+    [
+     "Playa del Inglés",
+     "Playa del Ingles"
+    ],
+    [
+     "Maspalomas"
+    ],
+    [
+     "Puerto del Carmen"
+    ],
+    [
+     "Playa Blanca"
+    ],
+    [
+     "Costa Teguise"
+    ],
+    [
+     "Corralejo"
+    ],
+    [
+     "Puerto Rico"
+    ],
+    [
+     "Caleta de Fuste",
+     "Costa Caleta"
+    ],
+    [
+     "Las Palmas",
+     "Las Palmas de Gran Canaria"
+    ],
+    [
+     "Santa Cruz de Tenerife",
+     "Santa Cruz"
+    ],
+    [
+     "Puerto de la Cruz"
+    ],
+    [
+     "Los Gigantes"
+    ],
+    [
+     "Arrecife"
+    ],
+    [
+     "Puerto de Mogán",
+     "Puerto Mogan"
+    ],
+    [
+     "Meloneras"
+    ],
+    [
+     "Costa Calma"
+    ],
+    [
+     "Morro Jable"
+    ],
+    [
+     "Jandía",
+     "Jandia"
+    ],
+    [
+     "El Médano",
+     "El Medano"
+    ],
+    [
+     "Golf del Sur"
+    ],
+    [
+     "Puerto de Santiago"
+    ],
+    [
+     "Callao Salvaje"
+    ],
+    [
+     "Playa Paraíso",
+     "Playa Paraiso"
+    ],
+    [
+     "Costa del Silencio"
+    ],
+    [
+     "Adeje"
+    ],
+    [
+     "Arona"
+    ],
+    [
+     "La Orotava",
+     "Orotava"
+    ],
+    [
+     "San Cristóbal de La Laguna",
+     "La Laguna",
+     "San Cristobal de la Laguna"
+    ],
+    [
+     "Garachico"
+    ],
+    [
+     "Icod de los Vinos",
+     "Icod"
+    ],
+    [
+     "Puerto Calero"
+    ],
+    [
+     "Playa de los Pocillos",
+     "Los Pocillos"
+    ],
+    [
+     "Matagorda"
+    ],
+    [
+     "Teguise"
+    ],
+    [
+     "Yaiza"
+    ],
+    [
+     "Haría",
+     "Haria"
+    ],
+    [
+     "Tías",
+     "Tias"
+    ],
+    [
+     "Tinajo"
+    ],
+    [
+     "San Bartolomé"
+    ],
+    [
+     "El Cotillo"
+    ],
+    [
+     "Esquinzo"
+    ],
+    [
+     "Nuevo Horizonte"
+    ],
+    [
+     "La Oliva"
+    ],
+    [
+     "Puerto del Rosario"
+    ],
+    [
+     "Antigua"
+    ],
+    [
+     "Betancuria"
+    ],
+    [
+     "Pájara",
+     "Pajara"
+    ],
+    [
+     "Tuineje"
+    ],
+    [
+     "Amadores"
+    ],
+    [
+     "Arguineguín",
+     "Arguineguin"
+    ],
+    [
+     "Patalavaca"
+    ],
+    [
+     "Taurito",
+     "Playa Taurito"
+    ],
+    [
+     "Playa del Cura"
+    ],
+    [
+     "San Agustín",
+     "San Agustin"
+    ],
+    [
+     "Bahía Feliz",
+     "Bahia Feliz"
+    ],
+    [
+     "El Salobre"
+    ],
+    [
+     "Mogán",
+     "Mogan"
+    ],
+    [
+     "San Bartolomé de Tirajana"
+    ],
+    [
+     "Santa Lucía de Tirajana"
+    ],
+    [
+     "Telde"
+    ],
+    [
+     "Agaete"
+    ],
+    [
+     "Agüimes",
+     "Aguimes"
+    ],
+    [
+     "Arucas"
+    ],
+    [
+     "Gáldar",
+     "Galdar"
+    ],
+    [
+     "Teror"
+    ],
+    [
+     "Tejeda"
+    ],
+    [
+     "Artenara"
+    ],
+    [
+     "Firgas"
+    ],
+    [
+     "Ingenio"
+    ],
+    [
+     "Moya"
+    ],
+    [
+     "La Aldea de San Nicolás",
+     "La Aldea"
+    ],
+    [
+     "Santa Brígida",
+     "Santa Brigida"
+    ],
+    [
+     "Santa María de Guía",
+     "Guía"
+    ],
+    [
+     "Valleseco"
+    ],
+    [
+     "Valsequillo"
+    ],
+    [
+     "Vega de San Mateo",
+     "San Mateo"
+    ],
+    [
+     "Chayofa"
+    ],
+    [
+     "Playa de la Arena"
+    ],
+    [
+     "Las Caletillas"
+    ],
+    [
+     "Candelaria"
+    ],
+    [
+     "Güímar",
+     "Guimar"
+    ],
+    [
+     "Granadilla de Abona",
+     "Granadilla"
+    ],
+    [
+     "San Miguel de Abona",
+     "San Miguel"
+    ],
+    [
+     "Guía de Isora",
+     "Guia de Isora"
+    ],
+    [
+     "Santiago del Teide"
+    ],
+    [
+     "Vilaflor",
+     "Vilaflor de Chasna"
+    ],
+    [
+     "Buenavista del Norte",
+     "Buenavista"
+    ],
+    [
+     "Los Realejos"
+    ],
+    [
+     "Tacoronte"
+    ],
+    [
+     "El Sauzal"
+    ],
+    [
+     "Santa Úrsula",
+     "Santa Ursula"
+    ],
+    [
+     "La Matanza de Acentejo",
+     "La Matanza"
+    ],
+    [
+     "La Victoria de Acentejo",
+     "La Victoria"
+    ],
+    [
+     "Tegueste"
+    ],
+    [
+     "El Rosario"
+    ],
+    [
+     "Arafo"
+    ],
+    [
+     "Arico"
+    ],
+    [
+     "Fasnia"
+    ],
+    [
+     "La Guancha"
+    ],
+    [
+     "Los Silos"
+    ],
+    [
+     "El Tanque"
+    ],
+    [
+     "San Juan de la Rambla"
+    ],
+    [
+     "Santa Cruz de la Palma"
+    ],
+    [
+     "Los Llanos de Aridane",
+     "Los Llanos"
+    ],
+    [
+     "Tazacorte"
+    ],
+    [
+     "Puerto Naos"
+    ],
+    [
+     "Los Cancajos"
+    ],
+    [
+     "Fuencaliente"
+    ],
+    [
+     "El Paso"
+    ],
+    [
+     "Breña Baja",
+     "Brena Baja"
+    ],
+    [
+     "Breña Alta",
+     "Brena Alta"
+    ],
+    [
+     "Barlovento"
+    ],
+    [
+     "Garafía",
+     "Garafia"
+    ],
+    [
+     "Puntagorda"
+    ],
+    [
+     "Puntallana"
+    ],
+    [
+     "San Andrés y Sauces"
+    ],
+    [
+     "Tijarafe"
+    ],
+    [
+     "Villa de Mazo",
+     "Mazo"
+    ],
+    [
+     "San Sebastián de la Gomera",
+     "San Sebastian de la Gomera"
+    ],
+    [
+     "Valle Gran Rey"
+    ],
+    [
+     "Playa de Santiago"
+    ],
+    [
+     "Vallehermoso"
+    ],
+    [
+     "Hermigua"
+    ],
+    [
+     "Agulo"
+    ],
+    [
+     "Alajeró",
+     "Alajero"
+    ],
+    [
+     "Valverde"
+    ],
+    [
+     "Frontera"
+    ],
+    [
+     "El Pinar"
+    ],
+    [
+     "Los Abrigos"
+    ],
+    [
+     "Caleta de Famara",
+     "Famara"
+    ],
+    [
+     "El Golfo"
+    ],
+    [
+     "Playa Honda"
+    ],
+    [
+     "Órzola",
+     "Orzola"
+    ],
+    [
+     "Las Playitas"
+    ]
+   ],
+   "wrong": [
+    "Tenerife",
+    "Gran Canaria",
+    "Lanzarote",
+    "Fuerteventura",
+    "La Gomera",
+    "El Hierro",
+    "La Graciosa",
+    "Benidorm",
+    "Magaluf"
+   ]
+  },
+  {
+   "id": "gbb-cyprus-malta-places",
+   "tags": [
+    "europe"
+   ],
+   "text": "Name a city, town, village or resort in Cyprus or Malta (Northern Cyprus and Gozo count)",
+   "answers": [
+    [
+     "Ayia Napa",
+     "Agia Napa",
+     "Aya Napa",
+     "Ayia Nappa"
+    ],
+    [
+     "Paphos",
+     "Pafos",
+     "Baf"
+    ],
+    [
+     "Limassol",
+     "Lemesos",
+     "Limasol"
+    ],
+    [
+     "Larnaca",
+     "Larnaka"
+    ],
+    [
+     "Protaras"
+    ],
+    [
+     "Nicosia",
+     "Lefkosia",
+     "Lefkoşa",
+     "Lefkosa"
+    ],
+    [
+     "Valletta",
+     "Valetta"
+    ],
+    [
+     "Sliema"
+    ],
+    [
+     "St Julian's",
+     "Saint Julian's",
+     "San Ġiljan",
+     "San Giljan",
+     "St Julians"
+    ],
+    [
+     "Coral Bay"
+    ],
+    [
+     "Kyrenia",
+     "Girne"
+    ],
+    [
+     "Famagusta",
+     "Gazimağusa",
+     "Gazimagusa",
+     "Ammochostos",
+     "Magusa"
+    ],
+    [
+     "Varosha",
+     "Maraş",
+     "Maras"
+    ],
+    [
+     "Bugibba",
+     "Buġibba"
+    ],
+    [
+     "Qawra"
+    ],
+    [
+     "St Paul's Bay",
+     "Saint Paul's Bay",
+     "San Pawl il-Baħar"
+    ],
+    [
+     "Mellieħa",
+     "Mellieha"
+    ],
+    [
+     "Paceville"
+    ],
+    [
+     "Mdina",
+     "Imdina"
+    ],
+    [
+     "Kato Paphos",
+     "Kato Pafos"
+    ],
+    [
+     "Polis",
+     "Polis Chrysochous"
+    ],
+    [
+     "Latchi",
+     "Latsi"
+    ],
+    [
+     "Pissouri"
+    ],
+    [
+     "Marsalforn"
+    ],
+    [
+     "Xlendi"
+    ],
+    [
+     "Victoria",
+     "Rabat Gozo"
+    ],
+    [
+     "Rabat"
+    ],
+    [
+     "Marsaxlokk"
+    ],
+    [
+     "Peyia",
+     "Pegeia"
+    ],
+    [
+     "Kissonerga"
+    ],
+    [
+     "Chlorakas",
+     "Chloraka"
+    ],
+    [
+     "Tala"
+    ],
+    [
+     "Kathikas"
+    ],
+    [
+     "Sea Caves"
+    ],
+    [
+     "Agios Georgios"
+    ],
+    [
+     "Argaka"
+    ],
+    [
+     "Pomos"
+    ],
+    [
+     "Goudi"
+    ],
+    [
+     "Neo Chorio"
+    ],
+    [
+     "Lefkara",
+     "Kato Lefkara",
+     "Pano Lefkara"
+    ],
+    [
+     "Platres"
+    ],
+    [
+     "Kakopetria"
+    ],
+    [
+     "Omodos"
+    ],
+    [
+     "Pedoulas"
+    ],
+    [
+     "Troodos"
+    ],
+    [
+     "Tochni"
+    ],
+    [
+     "Kalavasos"
+    ],
+    [
+     "Choirokoitia",
+     "Chirokitia",
+     "Khirokitia"
+    ],
+    [
+     "Kiti"
+    ],
+    [
+     "Pyla"
+    ],
+    [
+     "Oroklini"
+    ],
+    [
+     "Xylofagou",
+     "Xylophagou"
+    ],
+    [
+     "Paralimni"
+    ],
+    [
+     "Deryneia"
+    ],
+    [
+     "Aradippou"
+    ],
+    [
+     "Athienou"
+    ],
+    [
+     "Dromolaxia"
+    ],
+    [
+     "Kouklia"
+    ],
+    [
+     "Episkopi"
+    ],
+    [
+     "Kourion",
+     "Curium"
+    ],
+    [
+     "Strovolos"
+    ],
+    [
+     "Lakatamia",
+     "Lakatameia"
+    ],
+    [
+     "Latsia"
+    ],
+    [
+     "Polemidia"
+    ],
+    [
+     "Amathus",
+     "Amathounta"
+    ],
+    [
+     "Germasogeia"
+    ],
+    [
+     "Ierokipia",
+     "Geroskipou",
+     "Yeroskipou"
+    ],
+    [
+     "Morphou",
+     "Güzelyurt"
+    ],
+    [
+     "Lefka",
+     "Lefke"
+    ],
+    [
+     "Trikomo",
+     "İskele",
+     "Iskele"
+    ],
+    [
+     "Bellapais",
+     "Beylerbeyi"
+    ],
+    [
+     "Lapithos",
+     "Lapta"
+    ],
+    [
+     "Karavas",
+     "Alsancak"
+    ],
+    [
+     "Agios Epiktitos",
+     "Çatalköy",
+     "Catalkoy"
+    ],
+    [
+     "Agios Amvrosios",
+     "Esentepe"
+    ],
+    [
+     "Rizokarpaso",
+     "Dipkarpaz"
+    ],
+    [
+     "Yialousa",
+     "Yeni Erenköy"
+    ],
+    [
+     "Kythrea",
+     "Değirmenlik"
+    ],
+    [
+     "Gönyeli",
+     "Gonyeli"
+    ],
+    [
+     "Lysi",
+     "Akdoğan"
+    ],
+    [
+     "Lefkoniko",
+     "Geçitkale"
+    ],
+    [
+     "Akanthou",
+     "Tatlısu"
+    ],
+    [
+     "Birkirkara"
+    ],
+    [
+     "Mosta"
+    ],
+    [
+     "Qormi"
+    ],
+    [
+     "Żabbar",
+     "Zabbar"
+    ],
+    [
+     "Żejtun",
+     "Zejtun"
+    ],
+    [
+     "Żurrieq",
+     "Zurrieq"
+    ],
+    [
+     "Żebbuġ",
+     "Zebbug"
+    ],
+    [
+     "Naxxar"
+    ],
+    [
+     "Attard"
+    ],
+    [
+     "Balzan"
+    ],
+    [
+     "Lija"
+    ],
+    [
+     "Gżira",
+     "Gzira"
+    ],
+    [
+     "Msida"
+    ],
+    [
+     "Ta' Xbiex"
+    ],
+    [
+     "Pietà",
+     "Pieta"
+    ],
+    [
+     "Floriana",
+     "Furjana"
+    ],
+    [
+     "Ħamrun",
+     "Hamrun"
+    ],
+    [
+     "Marsa"
+    ],
+    [
+     "Paola",
+     "Raħal Ġdid"
+    ],
+    [
+     "Tarxien"
+    ],
+    [
+     "Fgura"
+    ],
+    [
+     "Birgu",
+     "Vittoriosa"
+    ],
+    [
+     "Senglea",
+     "L-Isla",
+     "Isla"
+    ],
+    [
+     "Cospicua",
+     "Bormla"
+    ],
+    [
+     "Kalkara"
+    ],
+    [
+     "Xgħajra",
+     "Xghajra"
+    ],
+    [
+     "Marsaskala",
+     "Marsascala",
+     "Wied il-Għajn"
+    ],
+    [
+     "Birżebbuġa",
+     "Birzebbuga"
+    ],
+    [
+     "Għaxaq",
+     "Ghaxaq"
+    ],
+    [
+     "Gudja"
+    ],
+    [
+     "Luqa"
+    ],
+    [
+     "Kirkop"
+    ],
+    [
+     "Mqabba"
+    ],
+    [
+     "Qrendi"
+    ],
+    [
+     "Safi"
+    ],
+    [
+     "Siġġiewi",
+     "Siggiewi"
+    ],
+    [
+     "Dingli"
+    ],
+    [
+     "Mtarfa"
+    ],
+    [
+     "Mġarr",
+     "Mgarr"
+    ],
+    [
+     "Għargħur",
+     "Gharghur"
+    ],
+    [
+     "Iklin"
+    ],
+    [
+     "San Ġwann",
+     "San Gwann"
+    ],
+    [
+     "Swieqi"
+    ],
+    [
+     "Pembroke"
+    ],
+    [
+     "Santa Venera"
+    ],
+    [
+     "Santa Luċija",
+     "Santa Lucija"
+    ],
+    [
+     "Xagħra",
+     "Xaghra"
+    ],
+    [
+     "Nadur"
+    ],
+    [
+     "Għajnsielem",
+     "Ghajnsielem"
+    ],
+    [
+     "Xewkija"
+    ],
+    [
+     "Qala"
+    ],
+    [
+     "Sannat"
+    ],
+    [
+     "Munxar"
+    ],
+    [
+     "Fontana"
+    ],
+    [
+     "Kerċem",
+     "Kercem"
+    ],
+    [
+     "San Lawrenz"
+    ],
+    [
+     "Għarb",
+     "Gharb"
+    ],
+    [
+     "Għasri",
+     "Ghasri"
+    ]
+   ]
+  },
+  {
+   "id": "gbb-famous-towers",
+   "tags": [
+    "world"
+   ],
+   "text": "Name a famous skyscraper or tower outside the UK",
+   "answers": [
+    [
+     "Eiffel Tower",
+     "Tour Eiffel"
+    ],
+    [
+     "Burj Khalifa",
+     "Burj Dubai"
+    ],
+    [
+     "Empire State Building",
+     "Empire State"
+    ],
+    [
+     "Leaning Tower of Pisa",
+     "Tower of Pisa",
+     "Pisa Tower"
+    ],
+    [
+     "CN Tower"
+    ],
+    [
+     "Chrysler Building"
+    ],
+    [
+     "One World Trade Center",
+     "Freedom Tower",
+     "1 World Trade Center",
+     "One WTC"
+    ],
+    [
+     "Twin Towers",
+     "World Trade Center",
+     "WTC"
+    ],
+    [
+     "North Tower",
+     "1 WTC North Tower"
+    ],
+    [
+     "South Tower",
+     "2 WTC South Tower"
+    ],
+    [
+     "Petronas Towers",
+     "Petronas Twin Towers",
+     "Petronas"
+    ],
+    [
+     "Willis Tower",
+     "Sears Tower"
+    ],
+    [
+     "Burj Al Arab"
+    ],
+    [
+     "Space Needle"
+    ],
+    [
+     "Taipei 101"
+    ],
+    [
+     "Sydney Tower",
+     "Sydney Tower Eye",
+     "Centrepoint Tower",
+     "AMP Tower"
+    ],
+    [
+     "Q1",
+     "Q1 Tower",
+     "SkyPoint"
+    ],
+    [
+     "Shanghai Tower"
+    ],
+    [
+     "Tokyo Tower"
+    ],
+    [
+     "Tokyo Skytree",
+     "Skytree",
+     "Sky Tree"
+    ],
+    [
+     "Marina Bay Sands"
+    ],
+    [
+     "Flatiron Building",
+     "Flatiron"
+    ],
+    [
+     "Rockefeller Center",
+     "30 Rockefeller Plaza",
+     "30 Rock",
+     "Top of the Rock",
+     "Comcast Building"
+    ],
+    [
+     "Trump Tower",
+     "Trump Tower New York"
+    ],
+    [
+     "Transamerica Pyramid"
+    ],
+    [
+     "Oriental Pearl Tower",
+     "Oriental Pearl"
+    ],
+    [
+     "Fernsehturm",
+     "Berlin TV Tower",
+     "Berliner Fernsehturm",
+     "Berlin TV tower"
+    ],
+    [
+     "Stratosphere",
+     "The STRAT",
+     "Stratosphere Tower",
+     "Strat"
+    ],
+    [
+     "Sky Tower",
+     "Auckland Sky Tower"
+    ],
+    [
+     "Lotus Tower",
+     "Colombo Lotus Tower",
+     "Nelum Kuluna"
+    ],
+    [
+     "Canton Tower",
+     "Guangzhou Tower"
+    ],
+    [
+     "Ostankino Tower",
+     "Ostankino"
+    ],
+    [
+     "Shanghai World Financial Center",
+     "SWFC",
+     "bottle opener building"
+    ],
+    [
+     "Jin Mao Tower",
+     "Jin Mao"
+    ],
+    [
+     "Bank of China Tower"
+    ],
+    [
+     "International Commerce Centre",
+     "ICC",
+     "Sky100"
+    ],
+    [
+     "International Finance Centre",
+     "IFC",
+     "Two IFC"
+    ],
+    [
+     "Lotte World Tower"
+    ],
+    [
+     "Mecca Royal Clock Tower",
+     "Abraj Al Bait",
+     "Makkah Clock Tower",
+     "Clock Tower Mecca"
+    ],
+    [
+     "Merdeka 118",
+     "Merdeka Maybank Tower",
+     "Merdeka PNB118"
+    ],
+    [
+     "Kuala Lumpur Tower",
+     "KL Tower",
+     "Menara Kuala Lumpur",
+     "Menara KL"
+    ],
+    [
+     "Woolworth Building"
+    ],
+    [
+     "Seagram Building"
+    ],
+    [
+     "One Vanderbilt",
+     "Summit One Vanderbilt"
+    ],
+    [
+     "30 Hudson Yards",
+     "The Edge"
+    ],
+    [
+     "Central Park Tower"
+    ],
+    [
+     "432 Park Avenue"
+    ],
+    [
+     "111 West 57th Street",
+     "Steinway Tower"
+    ],
+    [
+     "John Hancock Center",
+     "875 North Michigan Avenue",
+     "360 Chicago"
+    ],
+    [
+     "Trump International Hotel and Tower",
+     "Trump Tower Chicago"
+    ],
+    [
+     "Home Insurance Building"
+    ],
+    [
+     "Prudential Tower",
+     "Prudential Center",
+     "View Boston"
+    ],
+    [
+     "Reunion Tower"
+    ],
+    [
+     "Coit Tower"
+    ],
+    [
+     "Torre Latinoamericana"
+    ],
+    [
+     "Gran Torre Santiago",
+     "Costanera Center"
+    ],
+    [
+     "CCTV Headquarters",
+     "China Central Television Headquarters",
+     "CCTV building"
+    ],
+    [
+     "Ping An Finance Centre",
+     "Ping An Finance Center"
+    ],
+    [
+     "Guangzhou CTF Finance Centre"
+    ],
+    [
+     "CITIC Tower",
+     "China Zun"
+    ],
+    [
+     "Landmark 81"
+    ],
+    [
+     "Lakhta Center",
+     "Lakhta Centre"
+    ],
+    [
+     "Palace of Culture and Science",
+     "Pałac Kultury i Nauki",
+     "Palac Kultury",
+     "PKiN"
+    ],
+    [
+     "Varso Tower",
+     "Varso"
+    ],
+    [
+     "Federation Tower"
+    ],
+    [
+     "Evolution Tower"
+    ],
+    [
+     "Shukhov Tower"
+    ],
+    [
+     "Torre Glòries",
+     "Torre Agbar",
+     "Agbar Tower",
+     "Glories Tower"
+    ],
+    [
+     "Turning Torso",
+     "HSB Turning Torso"
+    ],
+    [
+     "Montparnasse Tower",
+     "Tour Montparnasse"
+    ],
+    [
+     "Grande Arche"
+    ],
+    [
+     "Euromast"
+    ],
+    [
+     "Donauturm",
+     "Danube Tower"
+    ],
+    [
+     "Žižkov Television Tower",
+     "Zizkov TV Tower",
+     "Prague TV Tower"
+    ],
+    [
+     "UFO Tower",
+     "UFO"
+    ],
+    [
+     "Tallinn TV Tower"
+    ],
+    [
+     "Stuttgart TV Tower",
+     "Fernsehturm Stuttgart"
+    ],
+    [
+     "Henninger Turm",
+     "Henninger Tower"
+    ],
+    [
+     "Torre de Collserola",
+     "Collserola Tower"
+    ],
+    [
+     "SkyTower Bucharest",
+     "Bucharest SkyTower"
+    ],
+    [
+     "Al Hamra Tower"
+    ],
+    [
+     "Kingdom Centre",
+     "Kingdom Center"
+    ],
+    [
+     "Kuwait Towers"
+    ],
+    [
+     "Jeddah Tower",
+     "Kingdom Tower"
+    ],
+    [
+     "Bahrain World Trade Center",
+     "Bahrain WTC"
+    ],
+    [
+     "Istanbul Sapphire"
+    ],
+    [
+     "Galata Tower"
+    ],
+    [
+     "Etihad Towers",
+     "Jumeirah Etihad Towers"
+    ],
+    [
+     "ADNOC Headquarters"
+    ],
+    [
+     "Burj Mohammed bin Rashid"
+    ],
+    [
+     "Princess Tower"
+    ],
+    [
+     "Marina 101"
+    ],
+    [
+     "Almas Tower"
+    ],
+    [
+     "Iconic Tower",
+     "Egypt Iconic Tower"
+    ],
+    [
+     "Milad Tower"
+    ],
+    [
+     "N Seoul Tower",
+     "Namsan Tower",
+     "YTN Seoul Tower",
+     "Seoul Tower"
+    ],
+    [
+     "Busan Tower"
+    ],
+    [
+     "Haeundae LCT The Sharp",
+     "LCT Landmark Tower"
+    ],
+    [
+     "Ryugyong Hotel"
+    ],
+    [
+     "Macau Tower",
+     "Macao Tower"
+    ],
+    [
+     "Grand Lisboa"
+    ],
+    [
+     "Mode Gakuen Cocoon Tower",
+     "Cocoon Tower"
+    ],
+    [
+     "Goryokaku Tower"
+    ],
+    [
+     "Beijing Central Radio and TV Tower"
+    ],
+    [
+     "Tianjin Radio and TV Tower",
+     "Tianjin Tower"
+    ],
+    [
+     "Qingdao TV Tower"
+    ],
+    [
+     "Loong Tower",
+     "Dragon Tower Harbin"
+    ],
+    [
+     "Raffles City Chongqing"
+    ],
+    [
+     "Tashkent Tower",
+     "Tashkent TV Tower"
+    ],
+    [
+     "Qutub Minar",
+     "Qutb Minar"
+    ],
+    [
+     "Belém Tower",
+     "Belem Tower",
+     "Torre de Belém"
+    ],
+    [
+     "La Giralda",
+     "Giralda"
+    ],
+    [
+     "Tower of Hercules",
+     "Torre de Hércules"
+    ],
+    [
+     "Hassan Tower"
+    ],
+    [
+     "St Mark's Campanile",
+     "Campanile di San Marco"
+    ],
+    [
+     "Torre del Mangia"
+    ],
+    [
+     "Asinelli Tower",
+     "Two Towers of Bologna"
+    ],
+    [
+     "Garisenda Tower",
+     "Garisenda"
+    ],
+    [
+     "Towers of San Gimignano",
+     "San Gimignano towers"
+    ],
+    [
+     "Belfry of Bruges",
+     "Bruges Belfry",
+     "Belfort"
+    ],
+    [
+     "Zytglogge"
+    ],
+    [
+     "Spiral Minaret",
+     "Malwiya",
+     "Great Mosque of Samarra minaret"
+    ],
+    [
+     "Minaret of Jam"
+    ],
+    [
+     "Svan towers",
+     "Svaneti towers"
+    ],
+    [
+     "Three Pagodas"
+    ],
+    [
+     "Axum Stelae",
+     "Aksum obelisk"
+    ],
+    [
+     "Calgary Tower"
+    ],
+    [
+     "Skylon Tower"
+    ],
+    [
+     "Vancouver Lookout",
+     "Harbour Centre"
+    ],
+    [
+     "Montreal Tower",
+     "Tour de Montréal",
+     "Olympic Stadium tower"
+    ],
+    [
+     "Eureka Tower"
+    ],
+    [
+     "Swan Bells"
+    ],
+    [
+     "Autograph Tower"
+    ],
+    [
+     "The Exchange 106",
+     "Exchange 106"
+    ],
+    [
+     "Wuhan Greenland Center"
+    ]
+   ],
+   "wrong": [
+    "Big Ben",
+    "Elizabeth Tower",
+    "The Shard",
+    "Shard",
+    "BT Tower",
+    "Blackpool Tower",
+    "The Gherkin",
+    "Gherkin",
+    "Tower of London",
+    "Spinnaker Tower",
+    "Canary Wharf"
+   ]
+  },
+  {
+   "id": "gbb-nyc-districts",
+   "tags": [
+    "americas"
+   ],
+   "text": "Name a borough, neighbourhood or district of New York City",
+   "answers": [
+    [
+     "Manhattan"
+    ],
+    [
+     "Brooklyn"
+    ],
+    [
+     "Queens"
+    ],
+    [
+     "The Bronx",
+     "Bronx"
+    ],
+    [
+     "Staten Island"
+    ],
+    [
+     "Harlem"
+    ],
+    [
+     "SoHo",
+     "Soho"
+    ],
+    [
+     "Times Square"
+    ],
+    [
+     "Greenwich Village",
+     "The Village"
+    ],
+    [
+     "Upper East Side",
+     "UES"
+    ],
+    [
+     "Upper West Side",
+     "UWS"
+    ],
+    [
+     "Chinatown"
+    ],
+    [
+     "Little Italy"
+    ],
+    [
+     "Midtown",
+     "Midtown Manhattan"
+    ],
+    [
+     "Lower Manhattan",
+     "Downtown Manhattan"
+    ],
+    [
+     "Upper Manhattan"
+    ],
+    [
+     "Financial District",
+     "FiDi"
+    ],
+    [
+     "Tribeca",
+     "TriBeCa"
+    ],
+    [
+     "Hell's Kitchen",
+     "Clinton"
+    ],
+    [
+     "Chelsea"
+    ],
+    [
+     "East Village"
+    ],
+    [
+     "West Village"
+    ],
+    [
+     "Lower East Side",
+     "LES"
+    ],
+    [
+     "Williamsburg"
+    ],
+    [
+     "Coney Island"
+    ],
+    [
+     "Brooklyn Heights"
+    ],
+    [
+     "Dumbo",
+     "DUMBO"
+    ],
+    [
+     "Bedford–Stuyvesant",
+     "Bed-Stuy",
+     "Bedford-Stuyvesant"
+    ],
+    [
+     "Park Slope"
+    ],
+    [
+     "Bushwick"
+    ],
+    [
+     "Meatpacking District",
+     "Meatpacking"
+    ],
+    [
+     "Flatiron District"
+    ],
+    [
+     "Battery Park City"
+    ],
+    [
+     "Theater District",
+     "Theatre District"
+    ],
+    [
+     "Garment District",
+     "Fashion District"
+    ],
+    [
+     "Murray Hill"
+    ],
+    [
+     "Gramercy Park",
+     "Gramercy"
+    ],
+    [
+     "Union Square"
+    ],
+    [
+     "Washington Heights"
+    ],
+    [
+     "Spanish Harlem",
+     "East Harlem",
+     "El Barrio"
+    ],
+    [
+     "West Harlem"
+    ],
+    [
+     "Central Harlem"
+    ],
+    [
+     "Midtown East"
+    ],
+    [
+     "Midtown West"
+    ],
+    [
+     "Midtown South"
+    ],
+    [
+     "Koreatown",
+     "K-Town"
+    ],
+    [
+     "NoHo"
+    ],
+    [
+     "Nolita"
+    ],
+    [
+     "NoMad"
+    ],
+    [
+     "Alphabet City"
+    ],
+    [
+     "Bowery"
+    ],
+    [
+     "Kips Bay"
+    ],
+    [
+     "Turtle Bay"
+    ],
+    [
+     "Sutton Place"
+    ],
+    [
+     "Tudor City"
+    ],
+    [
+     "Lenox Hill"
+    ],
+    [
+     "Yorkville"
+    ],
+    [
+     "Carnegie Hill"
+    ],
+    [
+     "Lincoln Square"
+    ],
+    [
+     "Columbus Circle"
+    ],
+    [
+     "Morningside Heights"
+    ],
+    [
+     "Hamilton Heights"
+    ],
+    [
+     "Sugar Hill"
+    ],
+    [
+     "Inwood"
+    ],
+    [
+     "Hudson Yards"
+    ],
+    [
+     "Hudson Square"
+    ],
+    [
+     "Hudson Heights"
+    ],
+    [
+     "Diamond District"
+    ],
+    [
+     "Herald Square"
+    ],
+    [
+     "Madison Square"
+    ],
+    [
+     "Rockefeller Center"
+    ],
+    [
+     "South Street Seaport",
+     "Seaport"
+    ],
+    [
+     "World Trade Center"
+    ],
+    [
+     "Civic Center"
+    ],
+    [
+     "Two Bridges"
+    ],
+    [
+     "Five Points"
+    ],
+    [
+     "Stuyvesant Town",
+     "Stuy Town"
+    ],
+    [
+     "Peter Cooper Village"
+    ],
+    [
+     "Manhattanville"
+    ],
+    [
+     "Manhattan Valley"
+    ],
+    [
+     "Fort George"
+    ],
+    [
+     "Marble Hill"
+    ],
+    [
+     "Roosevelt Island"
+    ],
+    [
+     "Ellis Island"
+    ],
+    [
+     "Liberty Island"
+    ],
+    [
+     "Governors Island"
+    ],
+    [
+     "Rikers Island",
+     "Rikers"
+    ],
+    [
+     "Randalls Island",
+     "Randall's Island"
+    ],
+    [
+     "Wards Island"
+    ],
+    [
+     "City Island"
+    ],
+    [
+     "Brighton Beach"
+    ],
+    [
+     "Crown Heights"
+    ],
+    [
+     "Flatbush"
+    ],
+    [
+     "Bay Ridge"
+    ],
+    [
+     "Red Hook"
+    ],
+    [
+     "Greenpoint"
+    ],
+    [
+     "Fort Greene"
+    ],
+    [
+     "Cobble Hill"
+    ],
+    [
+     "Carroll Gardens"
+    ],
+    [
+     "Boerum Hill"
+    ],
+    [
+     "Prospect Heights"
+    ],
+    [
+     "Sunset Park"
+    ],
+    [
+     "Downtown Brooklyn"
+    ],
+    [
+     "Bensonhurst"
+    ],
+    [
+     "Brownsville"
+    ],
+    [
+     "Canarsie"
+    ],
+    [
+     "East New York"
+    ],
+    [
+     "Sheepshead Bay"
+    ],
+    [
+     "Gowanus"
+    ],
+    [
+     "Dyker Heights"
+    ],
+    [
+     "Borough Park",
+     "Boro Park"
+    ],
+    [
+     "Clinton Hill"
+    ],
+    [
+     "Gravesend"
+    ],
+    [
+     "Midwood"
+    ],
+    [
+     "Kensington"
+    ],
+    [
+     "Windsor Terrace"
+    ],
+    [
+     "Manhattan Beach"
+    ],
+    [
+     "Marine Park"
+    ],
+    [
+     "Mill Basin"
+    ],
+    [
+     "Bath Beach"
+    ],
+    [
+     "Bergen Beach"
+    ],
+    [
+     "Flatlands"
+    ],
+    [
+     "East Flatbush"
+    ],
+    [
+     "Vinegar Hill"
+    ],
+    [
+     "Navy Yard",
+     "Brooklyn Navy Yard"
+    ],
+    [
+     "Prospect Lefferts Gardens"
+    ],
+    [
+     "Prospect Park South"
+    ],
+    [
+     "Ocean Hill"
+    ],
+    [
+     "Starrett City"
+    ],
+    [
+     "Sea Gate"
+    ],
+    [
+     "Gerritsen Beach"
+    ],
+    [
+     "Fulton Ferry"
+    ],
+    [
+     "Columbia Street Waterfront District"
+    ],
+    [
+     "BoCoCa"
+    ],
+    [
+     "East Williamsburg"
+    ],
+    [
+     "South Williamsburg"
+    ],
+    [
+     "Wyckoff Heights"
+    ],
+    [
+     "Greenwood Heights"
+    ],
+    [
+     "Atlantic Yards",
+     "Pacific Park"
+    ],
+    [
+     "Weeksville"
+    ],
+    [
+     "Little Caribbean"
+    ],
+    [
+     "Little Haiti"
+    ],
+    [
+     "Homecrest"
+    ],
+    [
+     "Plumb Beach"
+    ],
+    [
+     "Spring Creek"
+    ],
+    [
+     "Remsen Village"
+    ],
+    [
+     "New Utrecht"
+    ],
+    [
+     "Wallabout"
+    ],
+    [
+     "Astoria"
+    ],
+    [
+     "Flushing"
+    ],
+    [
+     "Jamaica"
+    ],
+    [
+     "Long Island City",
+     "LIC"
+    ],
+    [
+     "Jackson Heights"
+    ],
+    [
+     "Forest Hills"
+    ],
+    [
+     "Far Rockaway"
+    ],
+    [
+     "Rockaway Beach"
+    ],
+    [
+     "Rockaway"
+    ],
+    [
+     "Rockaway Park"
+    ],
+    [
+     "Howard Beach"
+    ],
+    [
+     "Bayside"
+    ],
+    [
+     "Corona"
+    ],
+    [
+     "Elmhurst"
+    ],
+    [
+     "East Elmhurst"
+    ],
+    [
+     "Sunnyside"
+    ],
+    [
+     "Woodside"
+    ],
+    [
+     "Kew Gardens"
+    ],
+    [
+     "Kew Gardens Hills"
+    ],
+    [
+     "Ridgewood"
+    ],
+    [
+     "Richmond Hill"
+    ],
+    [
+     "Ozone Park"
+    ],
+    [
+     "South Ozone Park"
+    ],
+    [
+     "Rego Park"
+    ],
+    [
+     "Maspeth"
+    ],
+    [
+     "Middle Village"
+    ],
+    [
+     "Glendale"
+    ],
+    [
+     "Whitestone"
+    ],
+    [
+     "College Point"
+    ],
+    [
+     "Fresh Meadows"
+    ],
+    [
+     "Douglaston"
+    ],
+    [
+     "Little Neck"
+    ],
+    [
+     "Bellerose"
+    ],
+    [
+     "Queens Village"
+    ],
+    [
+     "Hollis"
+    ],
+    [
+     "St. Albans",
+     "Saint Albans"
+    ],
+    [
+     "Cambria Heights"
+    ],
+    [
+     "Laurelton"
+    ],
+    [
+     "Rosedale"
+    ],
+    [
+     "Springfield Gardens"
+    ],
+    [
+     "South Jamaica"
+    ],
+    [
+     "Jamaica Estates"
+    ],
+    [
+     "Jamaica Hills"
+    ],
+    [
+     "Briarwood"
+    ],
+    [
+     "Woodhaven"
+    ],
+    [
+     "Auburndale"
+    ],
+    [
+     "Breezy Point"
+    ],
+    [
+     "Broad Channel"
+    ],
+    [
+     "Belle Harbor"
+    ],
+    [
+     "Neponsit"
+    ],
+    [
+     "Arverne"
+    ],
+    [
+     "Edgemere"
+    ],
+    [
+     "Hunters Point"
+    ],
+    [
+     "Steinway"
+    ],
+    [
+     "Ravenswood"
+    ],
+    [
+     "Queensbridge"
+    ],
+    [
+     "Willets Point"
+    ],
+    [
+     "Beechhurst"
+    ],
+    [
+     "Bay Terrace"
+    ],
+    [
+     "Floral Park"
+    ],
+    [
+     "Glen Oaks"
+    ],
+    [
+     "Hillside"
+    ],
+    [
+     "Holliswood"
+    ],
+    [
+     "Addisleigh Park"
+    ],
+    [
+     "Pomonok"
+    ],
+    [
+     "Fresh Pond"
+    ],
+    [
+     "Hammels"
+    ],
+    [
+     "Bayswater"
+    ],
+    [
+     "Meadowmere"
+    ],
+    [
+     "Locust Manor"
+    ],
+    [
+     "Queensboro Hill"
+    ],
+    [
+     "Riverdale"
+    ],
+    [
+     "South Bronx"
+    ],
+    [
+     "Fordham"
+    ],
+    [
+     "Mott Haven"
+    ],
+    [
+     "Hunts Point"
+    ],
+    [
+     "Co-op City"
+    ],
+    [
+     "Pelham Bay"
+    ],
+    [
+     "Throggs Neck"
+    ],
+    [
+     "Morris Park"
+    ],
+    [
+     "Parkchester"
+    ],
+    [
+     "Belmont"
+    ],
+    [
+     "Kingsbridge"
+    ],
+    [
+     "Kingsbridge Heights"
+    ],
+    [
+     "Tremont"
+    ],
+    [
+     "East Tremont"
+    ],
+    [
+     "Morrisania"
+    ],
+    [
+     "Highbridge"
+    ],
+    [
+     "Concourse",
+     "Grand Concourse"
+    ],
+    [
+     "Soundview"
+    ],
+    [
+     "Castle Hill"
+    ],
+    [
+     "Port Morris"
+    ],
+    [
+     "Melrose"
+    ],
+    [
+     "Longwood"
+    ],
+    [
+     "Wakefield"
+    ],
+    [
+     "Woodlawn",
+     "Woodlawn Heights"
+    ],
+    [
+     "Bedford Park"
+    ],
+    [
+     "Norwood"
+    ],
+    [
+     "Morris Heights"
+    ],
+    [
+     "University Heights"
+    ],
+    [
+     "Fieldston"
+    ],
+    [
+     "Spuyten Duyvil"
+    ],
+    [
+     "North Riverdale"
+    ],
+    [
+     "West Farms"
+    ],
+    [
+     "Allerton"
+    ],
+    [
+     "Baychester"
+    ],
+    [
+     "Eastchester"
+    ],
+    [
+     "Williamsbridge"
+    ],
+    [
+     "Pelham Gardens"
+    ],
+    [
+     "Pelham Parkway"
+    ],
+    [
+     "Van Nest"
+    ],
+    [
+     "Westchester Square"
+    ],
+    [
+     "Clason Point"
+    ],
+    [
+     "Schuylerville"
+    ],
+    [
+     "Edgewater Park"
+    ],
+    [
+     "Country Club"
+    ],
+    [
+     "Jerome Park"
+    ],
+    [
+     "Mosholu"
+    ],
+    [
+     "Olinville"
+    ],
+    [
+     "Crotona Park East"
+    ],
+    [
+     "St. George",
+     "Saint George"
+    ],
+    [
+     "Tottenville"
+    ],
+    [
+     "New Dorp"
+    ],
+    [
+     "Great Kills"
+    ],
+    [
+     "Todt Hill"
+    ],
+    [
+     "Port Richmond"
+    ],
+    [
+     "Stapleton"
+    ],
+    [
+     "Tompkinsville"
+    ],
+    [
+     "Midland Beach"
+    ],
+    [
+     "South Beach"
+    ],
+    [
+     "Eltingville"
+    ],
+    [
+     "Annadale"
+    ],
+    [
+     "Huguenot"
+    ],
+    [
+     "Grant City"
+    ],
+    [
+     "Dongan Hills"
+    ],
+    [
+     "Rosebank"
+    ],
+    [
+     "New Brighton"
+    ],
+    [
+     "West New Brighton"
+    ],
+    [
+     "Mariners Harbor"
+    ],
+    [
+     "Westerleigh"
+    ],
+    [
+     "Willowbrook"
+    ],
+    [
+     "New Springville"
+    ],
+    [
+     "Bulls Head"
+    ],
+    [
+     "Graniteville"
+    ],
+    [
+     "Arden Heights"
+    ],
+    [
+     "Charleston"
+    ],
+    [
+     "Richmondtown",
+     "Historic Richmond Town"
+    ],
+    [
+     "Prince's Bay"
+    ],
+    [
+     "Pleasant Plains"
+    ],
+    [
+     "Rossville"
+    ],
+    [
+     "Woodrow"
+    ],
+    [
+     "Oakwood"
+    ],
+    [
+     "Grasmere"
+    ],
+    [
+     "Arrochar"
+    ],
+    [
+     "Clifton"
+    ],
+    [
+     "Concord"
+    ],
+    [
+     "Elm Park"
+    ],
+    [
+     "Grymes Hill"
+    ],
+    [
+     "Silver Lake"
+    ],
+    [
+     "Park Hill"
+    ],
+    [
+     "Randall Manor"
+    ],
+    [
+     "Shore Acres"
+    ],
+    [
+     "Fort Wadsworth"
+    ],
+    [
+     "Emerson Hill"
+    ],
+    [
+     "Lighthouse Hill"
+    ],
+    [
+     "Heartland Village"
+    ],
+    [
+     "Castleton Corners"
+    ],
+    [
+     "Ocean Breeze"
+    ],
+    [
+     "Richmond Valley"
+    ],
+    [
+     "Sandy Ground"
+    ],
+    [
+     "Travis"
+    ],
+    [
+     "Bloomfield"
+    ],
+    [
+     "Egbertville"
+    ],
+    [
+     "Greenridge"
+    ],
+    [
+     "Manor Heights"
+    ],
+    [
+     "Meiers Corners"
+    ],
+    [
+     "Livingston"
+    ],
+    [
+     "Ward Hill"
+    ],
+    [
+     "Brighton Heights"
+    ],
+    [
+     "Little Germany"
+    ],
+    [
+     "Ladies' Mile"
+    ],
+    [
+     "Tenderloin"
+    ],
+    [
+     "San Juan Hill"
+    ],
+    [
+     "Seneca Village"
+    ],
+    [
+     "Gas House District"
+    ],
+    [
+     "Radio Row"
+    ],
+    [
+     "Little Syria"
+    ],
+    [
+     "Dimes Square"
+    ],
+    [
+     "Essex Crossing"
+    ],
+    [
+     "Cooperative Village"
+    ],
+    [
+     "South Village"
+    ],
+    [
+     "Ukrainian Village"
+    ],
+    [
+     "Little Australia"
+    ],
+    [
+     "Little Fuzhou"
+    ],
+    [
+     "Little Brazil"
+    ],
+    [
+     "Little India",
+     "Curry Hill"
+    ],
+    [
+     "Little Armenia"
+    ],
+    [
+     "Strivers' Row"
+    ],
+    [
+     "Astor Row"
+    ],
+    [
+     "Audubon Park"
+    ],
+    [
+     "Pomander Walk"
+    ],
+    [
+     "Riverside South"
+    ],
+    [
+     "Penn South"
+    ],
+    [
+     "Waterside Plaza"
+    ],
+    [
+     "Rose Hill"
+    ],
+    [
+     "Stuyvesant Square"
+    ],
+    [
+     "Flower District"
+    ],
+    [
+     "Photo District"
+    ],
+    [
+     "Toy District"
+    ],
+    [
+     "Silicon Alley"
+    ],
+    [
+     "Le Petit Sénégal",
+     "Little Senegal"
+    ],
+    [
+     "Loisaida"
+    ],
+    [
+     "Mount Morris Park"
+    ],
+    [
+     "Bloomingdale District"
+    ],
+    [
+     "Ditmas Park"
+    ],
+    [
+     "Fort Hamilton"
+    ],
+    [
+     "Highland Park"
+    ],
+    [
+     "Mapleton"
+    ],
+    [
+     "Wingate"
+    ],
+    [
+     "Beverley Squares"
+    ],
+    [
+     "Queens West"
+    ],
+    [
+     "Sunnyside Gardens"
+    ],
+    [
+     "Little Manila"
+    ],
+    [
+     "Forest Hills Gardens"
+    ],
+    [
+     "Fort Totten"
+    ],
+    [
+     "Rochdale Village"
+    ],
+    [
+     "LeFrak City",
+     "Lefrak City"
+    ],
+    [
+     "Mount Hope"
+    ],
+    [
+     "Mount Eden"
+    ],
+    [
+     "Edenwald"
+    ],
+    [
+     "Harding Park"
+    ],
+    [
+     "Silver Beach"
+    ],
+    [
+     "Hart Island"
+    ],
+    [
+     "North Brother Island"
+    ],
+    [
+     "Old Town"
+    ],
+    [
+     "Stapleton Heights"
+    ]
+   ],
+   "wrong": [
+    "Long Island",
+    "Jersey City",
+    "Hoboken",
+    "Newark",
+    "Yonkers"
+   ]
+  },
+  {
+   "id": "gbb-mexico-central-america-places",
+   "tags": [
+    "americas"
+   ],
+   "text": "Name a city, town or resort in Mexico or Central America (ancient Maya and Aztec cities count)",
+   "answers": [
+    [
+     "Mexico City",
+     "CDMX",
+     "Ciudad de México",
+     "Ciudad de Mexico"
+    ],
+    [
+     "Cancún",
+     "Cancun"
+    ],
+    [
+     "Acapulco"
+    ],
+    [
+     "Tijuana",
+     "TJ"
+    ],
+    [
+     "Guadalajara"
+    ],
+    [
+     "Monterrey"
+    ],
+    [
+     "Playa del Carmen",
+     "Playa"
+    ],
+    [
+     "Tulum"
+    ],
+    [
+     "Puerto Vallarta",
+     "Vallarta"
+    ],
+    [
+     "Cabo San Lucas",
+     "Cabo"
+    ],
+    [
+     "Los Cabos"
+    ],
+    [
+     "Panama City",
+     "Ciudad de Panamá"
+    ],
+    [
+     "Colón",
+     "Colon",
+     "Colón City"
+    ],
+    [
+     "David"
+    ],
+    [
+     "San José"
+    ],
+    [
+     "Guatemala City",
+     "Ciudad de Guatemala"
+    ],
+    [
+     "Cozumel"
+    ],
+    [
+     "Chichén Itzá",
+     "Chichen Itza"
+    ],
+    [
+     "Teotihuacán",
+     "Teotihuacan"
+    ],
+    [
+     "Oaxaca",
+     "Oaxaca City",
+     "Oaxaca de Juárez"
+    ],
+    [
+     "Mérida",
+     "Merida"
+    ],
+    [
+     "Puebla"
+    ],
+    [
+     "Veracruz"
+    ],
+    [
+     "Ciudad Juárez",
+     "Juárez",
+     "Juarez"
+    ],
+    [
+     "Mazatlán",
+     "Mazatlan"
+    ],
+    [
+     "Belize City"
+    ],
+    [
+     "Antigua",
+     "Antigua Guatemala"
+    ],
+    [
+     "Tegucigalpa"
+    ],
+    [
+     "Managua"
+    ],
+    [
+     "San Salvador"
+    ],
+    [
+     "Belmopan"
+    ],
+    [
+     "Isla Mujeres"
+    ],
+    [
+     "Riviera Maya"
+    ],
+    [
+     "San Miguel de Allende"
+    ],
+    [
+     "Guanajuato"
+    ],
+    [
+     "Taxco"
+    ],
+    [
+     "Tequila"
+    ],
+    [
+     "Izamal"
+    ],
+    [
+     "Cholula"
+    ],
+    [
+     "Zihuatanejo"
+    ],
+    [
+     "Ixtapa"
+    ],
+    [
+     "Puerto Escondido"
+    ],
+    [
+     "Huatulco"
+    ],
+    [
+     "Sayulita"
+    ],
+    [
+     "Isla Holbox",
+     "Holbox"
+    ],
+    [
+     "Bacalar"
+    ],
+    [
+     "Valladolid"
+    ],
+    [
+     "Akumal"
+    ],
+    [
+     "Puerto Morelos"
+    ],
+    [
+     "Mahahual",
+     "Majahual"
+    ],
+    [
+     "Cobá",
+     "Coba"
+    ],
+    [
+     "Uxmal"
+    ],
+    [
+     "Palenque"
+    ],
+    [
+     "Tikal"
+    ],
+    [
+     "Calakmul"
+    ],
+    [
+     "Yaxchilán",
+     "Yaxchilan"
+    ],
+    [
+     "Bonampak"
+    ],
+    [
+     "Ek Balam"
+    ],
+    [
+     "Mayapán",
+     "Mayapan"
+    ],
+    [
+     "Caracol"
+    ],
+    [
+     "Lamanai"
+    ],
+    [
+     "Yaxhá",
+     "Yaxha"
+    ],
+    [
+     "El Mirador"
+    ],
+    [
+     "Copán",
+     "Copan"
+    ],
+    [
+     "Xunantunich"
+    ],
+    [
+     "Altun Ha"
+    ],
+    [
+     "Monte Albán",
+     "Monte Alban"
+    ],
+    [
+     "Tenochtitlán",
+     "Tenochtitlan"
+    ],
+    [
+     "San Cristóbal de las Casas",
+     "San Cristobal de las Casas"
+    ],
+    [
+     "Chiapa de Corzo"
+    ],
+    [
+     "Comitán",
+     "Comitan"
+    ],
+    [
+     "Pátzcuaro",
+     "Patzcuaro"
+    ],
+    [
+     "Morelia"
+    ],
+    [
+     "Querétaro",
+     "Queretaro",
+     "Santiago de Querétaro"
+    ],
+    [
+     "Bernal"
+    ],
+    [
+     "Real de Catorce"
+    ],
+    [
+     "Zacatecas"
+    ],
+    [
+     "Tepoztlán",
+     "Tepoztlan"
+    ],
+    [
+     "Cuernavaca"
+    ],
+    [
+     "Toluca"
+    ],
+    [
+     "Pachuca"
+    ],
+    [
+     "Campeche"
+    ],
+    [
+     "Progreso"
+    ],
+    [
+     "Chetumal"
+    ],
+    [
+     "Ciudad del Carmen"
+    ],
+    [
+     "Villahermosa"
+    ],
+    [
+     "Tuxtla Gutiérrez",
+     "Tuxtla Gutierrez"
+    ],
+    [
+     "Tapachula"
+    ],
+    [
+     "Coatzacoalcos"
+    ],
+    [
+     "Xalapa",
+     "Jalapa"
+    ],
+    [
+     "Poza Rica"
+    ],
+    [
+     "Tampico"
+    ],
+    [
+     "Ciudad Madero"
+    ],
+    [
+     "Ciudad Victoria"
+    ],
+    [
+     "Reynosa"
+    ],
+    [
+     "Matamoros"
+    ],
+    [
+     "Nuevo Laredo"
+    ],
+    [
+     "Saltillo"
+    ],
+    [
+     "Monclova"
+    ],
+    [
+     "Piedras Negras"
+    ],
+    [
+     "Ciudad Acuña"
+    ],
+    [
+     "Torreón",
+     "Torreon"
+    ],
+    [
+     "Gómez Palacio",
+     "Gomez Palacio"
+    ],
+    [
+     "Durango"
+    ],
+    [
+     "Chihuahua"
+    ],
+    [
+     "Hermosillo"
+    ],
+    [
+     "Ciudad Obregón",
+     "Ciudad Obregon"
+    ],
+    [
+     "Nogales"
+    ],
+    [
+     "Los Mochis"
+    ],
+    [
+     "Culiacán",
+     "Culiacan"
+    ],
+    [
+     "Mexicali"
+    ],
+    [
+     "Ensenada"
+    ],
+    [
+     "San Luis Río Colorado"
+    ],
+    [
+     "La Paz"
+    ],
+    [
+     "Todos Santos"
+    ],
+    [
+     "Loreto"
+    ],
+    [
+     "San José del Cabo",
+     "San Jose del Cabo"
+    ],
+    [
+     "Punta Mita"
+    ],
+    [
+     "San Pancho"
+    ],
+    [
+     "Yelapa"
+    ],
+    [
+     "Mazunte"
+    ],
+    [
+     "Zipolite"
+    ],
+    [
+     "Puerto Ángel",
+     "Puerto Angel"
+    ],
+    [
+     "Tepic"
+    ],
+    [
+     "Manzanillo"
+    ],
+    [
+     "Colima"
+    ],
+    [
+     "Villa de Álvarez"
+    ],
+    [
+     "Aguascalientes"
+    ],
+    [
+     "San Luis Potosí",
+     "San Luis Potosi"
+    ],
+    [
+     "León"
+    ],
+    [
+     "Irapuato"
+    ],
+    [
+     "Celaya"
+    ],
+    [
+     "Salamanca"
+    ],
+    [
+     "Uruapan"
+    ],
+    [
+     "Zamora"
+    ],
+    [
+     "Tlaquepaque"
+    ],
+    [
+     "Tonalá",
+     "Tonala"
+    ],
+    [
+     "Zapopan"
+    ],
+    [
+     "Chilpancingo"
+    ],
+    [
+     "Cuautla"
+    ],
+    [
+     "Jiutepec"
+    ],
+    [
+     "Tehuacán",
+     "Tehuacan"
+    ],
+    [
+     "Ecatepec"
+    ],
+    [
+     "Nezahualcóyotl",
+     "Nezahualcoyotl",
+     "Neza"
+    ],
+    [
+     "Naucalpan"
+    ],
+    [
+     "Tlalnepantla"
+    ],
+    [
+     "Chimalhuacán"
+    ],
+    [
+     "Cuautitlán Izcalli"
+    ],
+    [
+     "Ixtapaluca"
+    ],
+    [
+     "Chalco"
+    ],
+    [
+     "Apodaca"
+    ],
+    [
+     "General Escobedo"
+    ],
+    [
+     "Guadalupe"
+    ],
+    [
+     "San Nicolás de los Garza",
+     "San Nicolás"
+    ],
+    [
+     "Santa Catarina"
+    ],
+    [
+     "Minatitlán"
+    ],
+    [
+     "Santa Clara del Cobre"
+    ],
+    [
+     "Rioverde"
+    ],
+    [
+     "Tamasopo"
+    ],
+    [
+     "Flores"
+    ],
+    [
+     "Panajachel"
+    ],
+    [
+     "Livingston"
+    ],
+    [
+     "Río Dulce",
+     "Rio Dulce"
+    ],
+    [
+     "Chichicastenango"
+    ],
+    [
+     "Quetzaltenango",
+     "Xela"
+    ],
+    [
+     "Cobán",
+     "Coban"
+    ],
+    [
+     "Escuintla"
+    ],
+    [
+     "Mixco"
+    ],
+    [
+     "Villa Nueva"
+    ],
+    [
+     "San Ignacio"
+    ],
+    [
+     "Caye Caulker"
+    ],
+    [
+     "Ambergris Caye"
+    ],
+    [
+     "Placencia"
+    ],
+    [
+     "San Pedro Town",
+     "San Pedro"
+    ],
+    [
+     "Sarteneja"
+    ],
+    [
+     "Roatán",
+     "Roatan"
+    ],
+    [
+     "Utila"
+    ],
+    [
+     "San Pedro Sula"
+    ],
+    [
+     "La Ceiba"
+    ],
+    [
+     "Choloma"
+    ],
+    [
+     "Granada"
+    ],
+    [
+     "Masaya"
+    ],
+    [
+     "Estelí",
+     "Esteli"
+    ],
+    [
+     "San Juan del Sur"
+    ],
+    [
+     "Las Peñitas"
+    ],
+    [
+     "Tamarindo"
+    ],
+    [
+     "Jacó",
+     "Jaco"
+    ],
+    [
+     "Santa Teresa"
+    ],
+    [
+     "Montezuma"
+    ],
+    [
+     "Nosara"
+    ],
+    [
+     "Puerto Viejo",
+     "Puerto Viejo de Talamanca"
+    ],
+    [
+     "Puntarenas"
+    ],
+    [
+     "Tortuguero"
+    ],
+    [
+     "Dominical"
+    ],
+    [
+     "La Fortuna"
+    ],
+    [
+     "Liberia"
+    ],
+    [
+     "Quepos"
+    ],
+    [
+     "Monteverde"
+    ],
+    [
+     "Manuel Antonio"
+    ],
+    [
+     "Alajuela"
+    ],
+    [
+     "Heredia"
+    ],
+    [
+     "Santa Ana"
+    ],
+    [
+     "San Miguel"
+    ],
+    [
+     "Soyapango"
+    ],
+    [
+     "Mejicanos"
+    ],
+    [
+     "Ilopango"
+    ],
+    [
+     "La Libertad"
+    ],
+    [
+     "El Tunco"
+    ],
+    [
+     "Suchitoto"
+    ],
+    [
+     "Boquete"
+    ],
+    [
+     "Bocas del Toro"
+    ],
+    [
+     "Portobelo"
+    ],
+    [
+     "Isla Colón",
+     "Isla Colon"
+    ],
+    [
+     "San Blas Islands",
+     "Guna Yala"
+    ],
+    [
+     "La Chorrera"
+    ],
+    [
+     "San Miguelito"
+    ],
+    [
+     "Arraiján",
+     "Arraijan"
+    ],
+    [
+     "Casco Viejo"
+    ],
+    [
+     "Tlaxcala"
+    ],
+    [
+     "Boca del Río",
+     "Boca del Rio"
+    ],
+    [
+     "San Juan del Río",
+     "San Juan del Rio"
+    ],
+    [
+     "Altamira"
+    ]
+   ],
+   "wrong": [
+    "Havana",
+    "Bogotá",
+    "Bogota",
+    "Punta Cana",
+    "Montego Bay"
+   ]
+  },
+  {
+   "id": "gbb-nz-places",
+   "tags": [
+    "world"
+   ],
+   "text": "Name a city or town in New Zealand",
+   "answers": [
+    [
+     "Auckland"
+    ],
+    [
+     "Wellington"
+    ],
+    [
+     "Christchurch"
+    ],
+    [
+     "Queenstown"
+    ],
+    [
+     "Rotorua"
+    ],
+    [
+     "Dunedin"
+    ],
+    [
+     "Hamilton"
+    ],
+    [
+     "Napier"
+    ],
+    [
+     "Nelson"
+    ],
+    [
+     "Tauranga"
+    ],
+    [
+     "Taupō",
+     "Taupo"
+    ],
+    [
+     "Invercargill"
+    ],
+    [
+     "Palmerston North"
+    ],
+    [
+     "New Plymouth"
+    ],
+    [
+     "Whangārei",
+     "Whangarei"
+    ],
+    [
+     "Gisborne"
+    ],
+    [
+     "Hastings"
+    ],
+    [
+     "Wānaka",
+     "Wanaka"
+    ],
+    [
+     "Lower Hutt",
+     "Hutt"
+    ],
+    [
+     "Upper Hutt"
+    ],
+    [
+     "Porirua"
+    ],
+    [
+     "Whanganui",
+     "Wanganui"
+    ],
+    [
+     "Blenheim"
+    ],
+    [
+     "Picton"
+    ],
+    [
+     "Timaru"
+    ],
+    [
+     "Oamaru"
+    ],
+    [
+     "Greymouth"
+    ],
+    [
+     "Hokitika"
+    ],
+    [
+     "Westport"
+    ],
+    [
+     "Kaikōura",
+     "Kaikoura"
+    ],
+    [
+     "Akaroa"
+    ],
+    [
+     "Te Anau"
+    ],
+    [
+     "Paihia"
+    ],
+    [
+     "Russell"
+    ],
+    [
+     "Kerikeri"
+    ],
+    [
+     "Franz Josef",
+     "Franz Josef Glacier",
+     "Waiau"
+    ],
+    [
+     "Arrowtown"
+    ],
+    [
+     "Glenorchy"
+    ],
+    [
+     "Mount Maunganui",
+     "The Mount"
+    ],
+    [
+     "Matamata",
+     "Hobbiton"
+    ],
+    [
+     "Raglan"
+    ],
+    [
+     "Thames"
+    ],
+    [
+     "Coromandel"
+    ],
+    [
+     "Whitianga"
+    ],
+    [
+     "Masterton"
+    ],
+    [
+     "Cambridge"
+    ],
+    [
+     "Hibiscus Coast"
+    ],
+    [
+     "Kāpiti Coast",
+     "Kapiti Coast",
+     "Kapiti"
+    ],
+    [
+     "Pukekohe"
+    ],
+    [
+     "Beachlands-Pine Harbour"
+    ],
+    [
+     "Clarks Beach"
+    ],
+    [
+     "Helensville"
+    ],
+    [
+     "Kumeū",
+     "Kumeu",
+     "Kumeu-Huapai"
+    ],
+    [
+     "Maraetai"
+    ],
+    [
+     "Muriwai"
+    ],
+    [
+     "Parakai"
+    ],
+    [
+     "Patumāhoe",
+     "Patumahoe"
+    ],
+    [
+     "Pōkeno",
+     "Pokeno"
+    ],
+    [
+     "Riverhead"
+    ],
+    [
+     "Tuakau"
+    ],
+    [
+     "Waimauku"
+    ],
+    [
+     "Waiuku"
+    ],
+    [
+     "Kaiapoi"
+    ],
+    [
+     "Rangiora"
+    ],
+    [
+     "Rolleston"
+    ],
+    [
+     "Diamond Harbour"
+    ],
+    [
+     "Leeston"
+    ],
+    [
+     "Lincoln"
+    ],
+    [
+     "Lyttelton"
+    ],
+    [
+     "Pegasus"
+    ],
+    [
+     "Prebbleton"
+    ],
+    [
+     "West Melton"
+    ],
+    [
+     "Woodend"
+    ],
+    [
+     "Featherston"
+    ],
+    [
+     "Greytown"
+    ],
+    [
+     "Ngāruawāhia",
+     "Ngaruawahia"
+    ],
+    [
+     "Ōmokoroa",
+     "Omokoroa"
+    ],
+    [
+     "Mosgiel"
+    ],
+    [
+     "Brighton"
+    ],
+    [
+     "Waikouaiti"
+    ],
+    [
+     "Ashhurst"
+    ],
+    [
+     "Hikurangi"
+    ],
+    [
+     "Ngunguru"
+    ],
+    [
+     "One Tree Point"
+    ],
+    [
+     "Ruakākā",
+     "Ruakaka"
+    ],
+    [
+     "Richmond"
+    ],
+    [
+     "Brightwater"
+    ],
+    [
+     "Hope"
+    ],
+    [
+     "Māpua",
+     "Mapua"
+    ],
+    [
+     "Wakefield"
+    ],
+    [
+     "Inglewood"
+    ],
+    [
+     "Ōakura",
+     "Oakura"
+    ],
+    [
+     "Waitara"
+    ],
+    [
+     "Havelock North"
+    ],
+    [
+     "Clive"
+    ],
+    [
+     "Ngongotahā",
+     "Ngongotaha"
+    ],
+    [
+     "Paraparaumu"
+    ],
+    [
+     "Waikanae"
+    ],
+    [
+     "Paekākāriki",
+     "Paekakariki"
+    ],
+    [
+     "Ahipara"
+    ],
+    [
+     "Alexandra"
+    ],
+    [
+     "Ashburton"
+    ],
+    [
+     "Balclutha"
+    ],
+    [
+     "Bell Block"
+    ],
+    [
+     "Bluff"
+    ],
+    [
+     "Brunner"
+    ],
+    [
+     "Carterton"
+    ],
+    [
+     "Colac Bay"
+    ],
+    [
+     "Cromwell"
+    ],
+    [
+     "Dannevirke"
+    ],
+    [
+     "Dargaville"
+    ],
+    [
+     "Eketāhuna",
+     "Eketahuna"
+    ],
+    [
+     "Feilding"
+    ],
+    [
+     "Flat Bush"
+    ],
+    [
+     "Foxton Beach"
+    ],
+    [
+     "Frankton"
+    ],
+    [
+     "Gore"
+    ],
+    [
+     "Granity"
+    ],
+    [
+     "Greta Valley"
+    ],
+    [
+     "Haast"
+    ],
+    [
+     "Hampden"
+    ],
+    [
+     "Hanmer Springs",
+     "Hanmer"
+    ],
+    [
+     "Haumoana"
+    ],
+    [
+     "Hāwera",
+     "Hawera"
+    ],
+    [
+     "Huntly"
+    ],
+    [
+     "Kaikohe"
+    ],
+    [
+     "Kaitaia"
+    ],
+    [
+     "Kamo"
+    ],
+    [
+     "Katikati"
+    ],
+    [
+     "Kaukapakapa"
+    ],
+    [
+     "Kaponga"
+    ],
+    [
+     "Kawakawa"
+    ],
+    [
+     "Kawerau"
+    ],
+    [
+     "Kihikihi"
+    ],
+    [
+     "Kuratau"
+    ],
+    [
+     "Levin"
+    ],
+    [
+     "Makarewa"
+    ],
+    [
+     "Manaia"
+    ],
+    [
+     "Mangakino"
+    ],
+    [
+     "Mangawhai Heads",
+     "Mangawhai"
+    ],
+    [
+     "Mangōnui",
+     "Mangonui"
+    ],
+    [
+     "Martinborough"
+    ],
+    [
+     "Marton"
+    ],
+    [
+     "Matatā",
+     "Matata"
+    ],
+    [
+     "Minginui"
+    ],
+    [
+     "Moerewa"
+    ],
+    [
+     "Morrinsville"
+    ],
+    [
+     "Motueka"
+    ],
+    [
+     "Motuoapa"
+    ],
+    [
+     "Mount Cook Village",
+     "Aoraki Mount Cook Village"
+    ],
+    [
+     "Murupara"
+    ],
+    [
+     "Murchison"
+    ],
+    [
+     "Ohakune"
+    ],
+    [
+     "Ōpōtiki",
+     "Opotiki"
+    ],
+    [
+     "Ōpunake",
+     "Opunake"
+    ],
+    [
+     "Orewa"
+    ],
+    [
+     "Ōtaki",
+     "Otaki"
+    ],
+    [
+     "Otematata"
+    ],
+    [
+     "Ōtorohanga",
+     "Otorohanga"
+    ],
+    [
+     "Owaka"
+    ],
+    [
+     "Paeroa"
+    ],
+    [
+     "Palmerston"
+    ],
+    [
+     "Port Chalmers"
+    ],
+    [
+     "Putāruru",
+     "Putaruru"
+    ],
+    [
+     "Raetihi"
+    ],
+    [
+     "Rakaia"
+    ],
+    [
+     "Rangitata"
+    ],
+    [
+     "Raumati Beach"
+    ],
+    [
+     "Raumati South"
+    ],
+    [
+     "Rawene"
+    ],
+    [
+     "Reefton"
+    ],
+    [
+     "Riverton",
+     "Aparima"
+    ],
+    [
+     "Silverdale"
+    ],
+    [
+     "Stoke"
+    ],
+    [
+     "Stratford"
+    ],
+    [
+     "Taihape"
+    ],
+    [
+     "Taumarunui"
+    ],
+    [
+     "Te Aroha"
+    ],
+    [
+     "Te Awamutu"
+    ],
+    [
+     "Te Awanga"
+    ],
+    [
+     "Te Kūiti",
+     "Te Kuiti"
+    ],
+    [
+     "Temple View"
+    ],
+    [
+     "Temuka"
+    ],
+    [
+     "Te Puke"
+    ],
+    [
+     "Tinwald"
+    ],
+    [
+     "Tīrau",
+     "Tirau"
+    ],
+    [
+     "Tokoroa"
+    ],
+    [
+     "Tūrangi",
+     "Turangi"
+    ],
+    [
+     "Twizel"
+    ],
+    [
+     "Waihi"
+    ],
+    [
+     "Waimate"
+    ],
+    [
+     "Wainuiomata"
+    ],
+    [
+     "Waiouru"
+    ],
+    [
+     "Waipukurau"
+    ],
+    [
+     "Wairoa"
+    ],
+    [
+     "Warkworth"
+    ],
+    [
+     "Waverley"
+    ],
+    [
+     "Whakatāne",
+     "Whakatane"
+    ],
+    [
+     "Whangamatā",
+     "Whangamata"
+    ],
+    [
+     "Whangaparāoa",
+     "Whangaparaoa"
+    ],
+    [
+     "Wharewaka"
+    ],
+    [
+     "Te Kauwhata"
+    ],
+    [
+     "Snells Beach"
+    ],
+    [
+     "Darfield"
+    ],
+    [
+     "Foxton"
+    ],
+    [
+     "Geraldine"
+    ],
+    [
+     "Ōhope",
+     "Ohope"
+    ],
+    [
+     "Amberley"
+    ],
+    [
+     "Pahiatua"
+    ],
+    [
+     "Waihi Beach"
+    ],
+    [
+     "Winton"
+    ],
+    [
+     "Lake Hāwea",
+     "Lake Hawea"
+    ],
+    [
+     "Renwick"
+    ],
+    [
+     "Waipawa"
+    ],
+    [
+     "Oxford"
+    ],
+    [
+     "Methven"
+    ],
+    [
+     "Eltham"
+    ],
+    [
+     "Milton"
+    ],
+    [
+     "Bulls"
+    ],
+    [
+     "Wellsford"
+    ],
+    [
+     "Edgecumbe"
+    ],
+    [
+     "Lake Tekapo",
+     "Tekapo",
+     "Takapō",
+     "Takapo"
+    ]
+   ],
+   "wrong": [
+    "Sydney",
+    "Melbourne"
+   ]
+  },
+  {
+   "id": "gbb-world-museums",
+   "tags": [
+    "world"
+   ],
+   "text": "Name a famous museum or art gallery outside the UK",
+   "answers": [
+    [
+     "Louvre",
+     "Musée du Louvre",
+     "Louvre Museum"
+    ],
+    [
+     "Musée d'Orsay",
+     "Orsay",
+     "Orsay Museum"
+    ],
+    [
+     "Metropolitan Museum of Art",
+     "The Met",
+     "Met Museum",
+     "Metropolitan Museum"
+    ],
+    [
+     "Museum of Modern Art",
+     "MoMA"
+    ],
+    [
+     "Guggenheim Museum",
+     "Guggenheim",
+     "Guggenheim New York",
+     "Solomon R. Guggenheim Museum"
+    ],
+    [
+     "Guggenheim Bilbao",
+     "Guggenheim Museum Bilbao"
+    ],
+    [
+     "Vatican Museums",
+     "Vatican Museum",
+     "Musei Vaticani"
+    ],
+    [
+     "Prado",
+     "Museo del Prado",
+     "Prado Museum"
+    ],
+    [
+     "Uffizi",
+     "Uffizi Gallery",
+     "Galleria degli Uffizi"
+    ],
+    [
+     "Rijksmuseum"
+    ],
+    [
+     "Van Gogh Museum"
+    ],
+    [
+     "Anne Frank House",
+     "Anne Frank Huis",
+     "Anne Frank Museum"
+    ],
+    [
+     "Hermitage",
+     "State Hermitage Museum",
+     "Hermitage Museum",
+     "Winter Palace"
+    ],
+    [
+     "Smithsonian",
+     "Smithsonian Institution"
+    ],
+    [
+     "National Air and Space Museum",
+     "Air and Space Museum",
+     "Smithsonian Air and Space Museum"
+    ],
+    [
+     "National Museum of Natural History",
+     "Smithsonian Natural History Museum"
+    ],
+    [
+     "American Museum of Natural History",
+     "AMNH"
+    ],
+    [
+     "Centre Pompidou",
+     "Pompidou Centre",
+     "Pompidou",
+     "Beaubourg"
+    ],
+    [
+     "Acropolis Museum"
+    ],
+    [
+     "Topkapı Palace",
+     "Topkapi Palace",
+     "Topkapi Palace Museum",
+     "Topkapı Sarayı",
+     "Topkapi"
+    ],
+    [
+     "Munch Museum",
+     "Munchmuseet",
+     "MUNCH"
+    ],
+    [
+     "Deutsches Museum"
+    ],
+    [
+     "Frida Kahlo Museum",
+     "Casa Azul",
+     "La Casa Azul",
+     "Museo Frida Kahlo",
+     "Blue House"
+    ],
+    [
+     "Ghibli Museum",
+     "Studio Ghibli Museum",
+     "Ghibli Museum Mitaka"
+    ],
+    [
+     "Israel Museum"
+    ],
+    [
+     "Egyptian Museum",
+     "Museum of Egyptian Antiquities",
+     "Cairo Museum",
+     "Egyptian Museum Cairo"
+    ],
+    [
+     "Grand Egyptian Museum",
+     "GEM",
+     "Grand Egyptian Museum Giza"
+    ],
+    [
+     "Pergamon Museum",
+     "Pergamonmuseum",
+     "Pergamon"
+    ],
+    [
+     "Jewish Museum Berlin",
+     "Jüdisches Museum Berlin"
+    ],
+    [
+     "Museum Island",
+     "Museumsinsel"
+    ],
+    [
+     "Vasa Museum",
+     "Vasamuseet",
+     "Vasa"
+    ],
+    [
+     "ABBA The Museum",
+     "ABBA Museum"
+    ],
+    [
+     "Kon-Tiki Museum",
+     "Kon Tiki Museum"
+    ],
+    [
+     "Fram Museum"
+    ],
+    [
+     "Viking Ship Museum",
+     "Museum of the Viking Age"
+    ],
+    [
+     "Reina Sofía",
+     "Museo Reina Sofía",
+     "Reina Sofia Museum"
+    ],
+    [
+     "Thyssen-Bornemisza Museum",
+     "Thyssen",
+     "Museo Thyssen"
+    ],
+    [
+     "Galleria dell'Accademia",
+     "Accademia",
+     "Accademia Gallery"
+    ],
+    [
+     "Borghese Gallery",
+     "Galleria Borghese",
+     "Borghese Museum"
+    ],
+    [
+     "Peggy Guggenheim Collection",
+     "Peggy Guggenheim"
+    ],
+    [
+     "Musée Rodin",
+     "Rodin Museum"
+    ],
+    [
+     "Musée Picasso",
+     "Picasso Museum"
+    ],
+    [
+     "Dalí Theatre-Museum",
+     "Dali Museum",
+     "Dalí Museum",
+     "Teatre-Museu Dalí"
+    ],
+    [
+     "Musée de l'Orangerie",
+     "Orangerie"
+    ],
+    [
+     "National Gallery of Art",
+     "National Gallery Washington"
+    ],
+    [
+     "9/11 Museum",
+     "National September 11 Memorial and Museum",
+     "9/11 Memorial and Museum",
+     "National 9/11 Memorial and Museum"
+    ],
+    [
+     "National WWII Museum",
+     "National World War II Museum"
+    ],
+    [
+     "United States Holocaust Memorial Museum",
+     "US Holocaust Memorial Museum",
+     "USHMM",
+     "Holocaust Memorial Museum"
+    ],
+    [
+     "International Spy Museum",
+     "Spy Museum"
+    ],
+    [
+     "Rock and Roll Hall of Fame",
+     "Rock & Roll Hall of Fame",
+     "Rock and Roll Hall of Fame and Museum"
+    ],
+    [
+     "National Museum of American History"
+    ],
+    [
+     "National Museum of African American History and Culture",
+     "NMAAHC"
+    ],
+    [
+     "Art Institute of Chicago"
+    ],
+    [
+     "Getty Center",
+     "Getty Museum",
+     "The Getty",
+     "J. Paul Getty Museum"
+    ],
+    [
+     "Getty Villa"
+    ],
+    [
+     "Field Museum",
+     "Field Museum of Natural History"
+    ],
+    [
+     "Museum of Science and Industry",
+     "Griffin Museum of Science and Industry"
+    ],
+    [
+     "Whitney Museum",
+     "Whitney Museum of American Art",
+     "Whitney"
+    ],
+    [
+     "Frick Collection",
+     "The Frick"
+    ],
+    [
+     "Barnes Foundation",
+     "The Barnes"
+    ],
+    [
+     "Museum of Fine Arts Boston",
+     "MFA Boston"
+    ],
+    [
+     "Philadelphia Museum of Art"
+    ],
+    [
+     "LACMA",
+     "Los Angeles County Museum of Art"
+    ],
+    [
+     "The Broad"
+    ],
+    [
+     "San Francisco Museum of Modern Art",
+     "SFMOMA"
+    ],
+    [
+     "Hirshhorn Museum"
+    ],
+    [
+     "Kunsthistorisches Museum",
+     "Museum of Fine Arts Vienna"
+    ],
+    [
+     "Belvedere",
+     "Upper Belvedere"
+    ],
+    [
+     "Albertina"
+    ],
+    [
+     "Mauritshuis"
+    ],
+    [
+     "Stedelijk Museum",
+     "Stedelijk"
+    ],
+    [
+     "Moco Museum",
+     "Moco"
+    ],
+    [
+     "Rembrandt House Museum",
+     "Rembrandt House",
+     "Rembrandthuis"
+    ],
+    [
+     "Kröller-Müller Museum",
+     "Kroller-Muller Museum"
+    ],
+    [
+     "Museum Boijmans Van Beuningen",
+     "Boijmans"
+    ],
+    [
+     "NEMO Science Museum",
+     "NEMO"
+    ],
+    [
+     "Amsterdam Museum"
+    ],
+    [
+     "Netherlands Open Air Museum"
+    ],
+    [
+     "Royal Palace of Amsterdam"
+    ],
+    [
+     "Tretyakov Gallery",
+     "State Tretyakov Gallery"
+    ],
+    [
+     "State Russian Museum",
+     "Russian Museum"
+    ],
+    [
+     "Kremlin Museums",
+     "Moscow Kremlin Museums",
+     "Kremlin Armoury",
+     "Armoury Chamber"
+    ],
+    [
+     "Fabergé Museum"
+    ],
+    [
+     "Palace Museum",
+     "Forbidden City"
+    ],
+    [
+     "National Museum of China"
+    ],
+    [
+     "Terracotta Army",
+     "Terracotta Warriors",
+     "Emperor Qinshihuang's Mausoleum Site Museum",
+     "Museum of Qin Terracotta Warriors and Horses"
+    ],
+    [
+     "Shanghai Museum"
+    ],
+    [
+     "M+",
+     "M Plus"
+    ],
+    [
+     "Hong Kong Palace Museum"
+    ],
+    [
+     "Hong Kong Museum of Art"
+    ],
+    [
+     "National Palace Museum",
+     "Taipei Palace Museum"
+    ],
+    [
+     "Tokyo National Museum"
+    ],
+    [
+     "National Art Center Tokyo",
+     "National Art Center"
+    ],
+    [
+     "teamLab Planets",
+     "teamLab"
+    ],
+    [
+     "teamLab Borderless"
+    ],
+    [
+     "National Museum of Western Art"
+    ],
+    [
+     "National Museum of Korea"
+    ],
+    [
+     "National Museum of Modern and Contemporary Art",
+     "MMCA"
+    ],
+    [
+     "National Gallery Singapore"
+    ],
+    [
+     "Louvre Abu Dhabi"
+    ],
+    [
+     "Museum of Islamic Art",
+     "MIA Doha"
+    ],
+    [
+     "Yad Vashem"
+    ],
+    [
+     "Tel Aviv Museum of Art"
+    ],
+    [
+     "Museum of Anatolian Civilizations",
+     "Museum of Anatolian Civilisations"
+    ],
+    [
+     "Mevlana Museum"
+    ],
+    [
+     "National Museum of Anthropology",
+     "Museo Nacional de Antropología",
+     "Anthropology Museum Mexico City"
+    ],
+    [
+     "Museo Soumaya",
+     "Soumaya"
+    ],
+    [
+     "São Paulo Museum of Art",
+     "MASP",
+     "Museu de Arte de São Paulo"
+    ],
+    [
+     "Inhotim"
+    ],
+    [
+     "Museo Larco",
+     "Larco Museum"
+    ],
+    [
+     "MALBA",
+     "Museo de Arte Latinoamericano de Buenos Aires"
+    ],
+    [
+     "Museo Nacional de Bellas Artes"
+    ],
+    [
+     "Royal Ontario Museum",
+     "ROM"
+    ],
+    [
+     "National Gallery of Canada"
+    ],
+    [
+     "Art Gallery of New South Wales",
+     "Art Gallery of NSW"
+    ],
+    [
+     "Museum of Contemporary Art Australia",
+     "MCA Sydney"
+    ],
+    [
+     "National Gallery of Victoria",
+     "NGV"
+    ],
+    [
+     "Te Papa",
+     "Museum of New Zealand Te Papa Tongarewa",
+     "Te Papa Tongarewa"
+    ],
+    [
+     "MONA",
+     "Museum of Old and New Art"
+    ],
+    [
+     "Apartheid Museum"
+    ],
+    [
+     "Zeitz MOCAA",
+     "Zeitz Museum of Contemporary Art Africa"
+    ],
+    [
+     "Museum of Black Civilisations",
+     "Museum of Black Civilizations"
+    ],
+    [
+     "War Remnants Museum"
+    ],
+    [
+     "Bangkok National Museum"
+    ],
+    [
+     "Yves Saint Laurent Museum",
+     "Musée Yves Saint Laurent",
+     "YSL Museum"
+    ],
+    [
+     "Musée du Quai Branly",
+     "Quai Branly"
+    ],
+    [
+     "Louis Vuitton Foundation",
+     "Fondation Louis Vuitton"
+    ],
+    [
+     "Petit Palais"
+    ],
+    [
+     "Musée de Cluny",
+     "Cluny Museum"
+    ],
+    [
+     "Musée Grévin",
+     "Grevin"
+    ],
+    [
+     "Musée de l'Armée",
+     "Army Museum Paris"
+    ],
+    [
+     "MuCEM",
+     "Museum of European and Mediterranean Civilisations"
+    ],
+    [
+     "Museo Egizio",
+     "Egyptian Museum of Turin",
+     "Turin Egyptian Museum"
+    ],
+    [
+     "Capitoline Museums",
+     "Musei Capitolini"
+    ],
+    [
+     "Doge's Palace",
+     "Palazzo Ducale"
+    ],
+    [
+     "Museu Nacional d'Art de Catalunya",
+     "MNAC"
+    ],
+    [
+     "Serralves Museum",
+     "Serralves"
+    ],
+    [
+     "National Tile Museum",
+     "Museu Nacional do Azulejo",
+     "Azulejo Museum"
+    ],
+    [
+     "CaixaForum"
+    ],
+    [
+     "National Archaeological Museum Athens",
+     "National Archaeological Museum"
+    ],
+    [
+     "National Museum of Finland"
+    ],
+    [
+     "Louisiana Museum of Modern Art",
+     "Louisiana Museum"
+    ],
+    [
+     "National Museum of Art, Architecture and Design",
+     "Nasjonalmuseet"
+    ],
+    [
+     "Museum of Broken Relationships"
+    ],
+    [
+     "Neon Museum"
+    ],
+    [
+     "National Museum in Kraków"
+    ],
+    [
+     "National Museum in Warsaw"
+    ],
+    [
+     "Wawel Castle",
+     "Wawel"
+    ],
+    [
+     "Royal Castle Warsaw"
+    ],
+    [
+     "National Gallery of Ireland"
+    ],
+    [
+     "Crystal Bridges Museum",
+     "Crystal Bridges"
+    ],
+    [
+     "Cleveland Museum of Art"
+    ],
+    [
+     "Detroit Institute of Arts"
+    ],
+    [
+     "De Young Museum",
+     "de Young"
+    ],
+    [
+     "California Academy of Sciences"
+    ],
+    [
+     "California Science Center"
+    ],
+    [
+     "Huntington Library",
+     "The Huntington"
+    ],
+    [
+     "Houston Museum of Natural Science"
+    ],
+    [
+     "Museum of Fine Arts Houston"
+    ],
+    [
+     "Denver Art Museum"
+    ],
+    [
+     "Denver Museum of Nature and Science"
+    ],
+    [
+     "Perot Museum"
+    ],
+    [
+     "Museum of Science Boston"
+    ],
+    [
+     "Museum of Flight"
+    ],
+    [
+     "National Museum of the American Indian"
+    ],
+    [
+     "Smithsonian American Art Museum"
+    ],
+    [
+     "Museum of the Royal Tombs of Sipán"
+    ],
+    [
+     "Instituto Ricardo Brennand"
+    ],
+    [
+     "Menil Collection",
+     "The Menil"
+    ],
+    [
+     "National Museum of Nature and Science"
+    ],
+    [
+     "Nanjing Museum"
+    ],
+    [
+     "Muséum national d'histoire naturelle",
+     "Paris Natural History Museum",
+     "Grande Galerie de l'Évolution"
+    ]
+   ],
+   "wrong": [
+    "British Museum",
+    "Tate Modern",
+    "Victoria and Albert Museum",
+    "V&A",
+    "Kelvingrove",
+    "Ashmolean"
+   ]
+  }
+ ]
+}
