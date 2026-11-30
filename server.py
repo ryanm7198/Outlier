@@ -1438,6 +1438,31 @@ def daily_ok(pid, cat):
     return score >= need
 
 
+# Difficulty for quick games and Classic party games. A question's level is its ease rating (daily_ease.json),
+# one lower when it is about a single artist, show or series. Unrated questions only come up on "all".
+LEVEL_NEED = {"easy": 4, "medium": 3}
+
+
+def ease_level(pid):
+    score = EASE.get(pid.split("--")[0], 0)
+    if score and (ONE_THING.search(PROMPTS[pid]["text"]) or ONE_NAME.search(PROMPTS[pid]["text"])):
+        score -= 1
+    return score
+
+
+def clean_level(level):
+    return level if level in LEVEL_NEED else "all"
+
+
+def at_level(ids, level, n):
+    """The questions at this difficulty, or every one when too few are left to fill a game (a small sub-category)."""
+    need = LEVEL_NEED.get(level)
+    if not need:
+        return ids
+    kept = [i for i in ids if ease_level(i) >= need]
+    return kept if len(kept) >= n else ids
+
+
 def daily_pool(cat, day):
     # Only days that get pinned now (today on) drop retired prompts: older, never-pinned days are worked out again
     # for the leaderboards and must come out as they did then.
@@ -1603,7 +1628,8 @@ def kind_of(pid):
 
 def categories():
     every = pool("all", [])
-    out = [{"id": "all", "label": "Everything", "count": len(every), "big": sum(map(potato_ok, every)), "filters": []}]
+    out = [{"id": "all", "label": "Everything", "count": len(every), "big": sum(map(potato_ok, every)), "filters": [],
+            "levels": {lv: sum(ease_level(i) >= need for i in every) for lv, need in LEVEL_NEED.items()}}]
     for c in CATS:
         ids = pool(c["id"], [])
         # "big" counts only prompts long enough for Fumble; "~small" marks the rest, so the party lobby can leave them out
@@ -1612,6 +1638,7 @@ def categories():
                     "tagsets": [p["tags"] + (["~deep"] if p["deep"] else []) + ([f'~only:{p["era_only"]}'] if p["era_only"] else [])
                                 + ([f'~cat:{p["cat"]}'] if p["cat"] != c["id"] else [])
                                 + ([] if len(p["names"]) >= POTATO_FLOOR else ["~small"])
+                                + [f'~e{ease_level(p["id"])}']
                                 for p in PROMPTS.values() if in_cat(p["cat"], c["id"])], "filters": [
             {"label": g["label"], "tags": [
                 {"id": t["id"], "label": t["label"], "count": len(pool(c["id"], [t["id"]])),
@@ -1690,9 +1717,9 @@ def past_daily(date):
             "prompts": [public_prompt(i) for i in ids]}
 
 
-def new_game(cat, tags, seen):
+def new_game(cat, tags, seen, level="all"):
     """Seven prompts, preferring ones this player has not seen (seen is oldest first)."""
-    ids = pool(cat, tags)
+    ids = at_level(pool(cat, tags), clean_level(level), GAME_N)
     if not ids:
         raise ApiError(404, "No prompts match those filters")
     return game_out(pick_balanced(cat, tags, ids, seen, GAME_N), describe(cat, tags))
@@ -2207,7 +2234,7 @@ def add_screen(room):
 
 
 def next_question(room):
-    ids = pool(room["cat"], room["tags"])
+    ids = at_level(pool(room["cat"], room["tags"]), room.get("level", "all"), room["rounds"])
     if all(i in room["used"] for i in ids):   # the room has been through every matching prompt; start over
         room["used"] = [i for i in room["used"] if i not in ids]
     # Take turns between the chosen filters: the one furthest below its fair share goes next.
@@ -2740,11 +2767,11 @@ def api_get(path, q):
             return seeded_game(q["seed"])
         need_plus()
         tags = [t for t in q.get("tags", "").split(",") if t]
-        return new_game(q.get("cat", "all"), tags, q.get("exclude", "").split(","))
+        return new_game(q.get("cat", "all"), tags, q.get("exclude", "").split(","), q.get("level", "all"))
     if path == "/api/random":
         need_plus()
         tags = [t for t in q.get("tags", "").split(",") if t]
-        ids = pool(q.get("cat", "all"), tags)
+        ids = at_level(pool(q.get("cat", "all"), tags), clean_level(q.get("level")), 1)
         if not ids:
             raise ApiError(404, "No prompts match those filters")
         seen = q.get("exclude", "").split(",")   # oldest first
@@ -2971,7 +2998,7 @@ def api_post(path, body):
         room["teams"] = bool(room.get("teams_on")) and teams_ok(room)   # an odd number of players plays without teams
         if room["teams"]:
             balance_teams(room)
-        room.update(mode="classic", cat=cat, tags=tags, rounds=max(1, min(rounds, 10, size)), round=0,
+        room.update(mode="classic", cat=cat, tags=tags, rounds=max(1, min(rounds, 10, size)), round=0, level=clean_level(body.get("level")),
                     secs=secs if secs in TIMERS else ROUND_S, history=[], asks=[])
         for p in room["players"].values():
             p["score"], p["double_left"] = 0, True
@@ -3015,7 +3042,7 @@ def api_post(path, body):
             return v if v in ok else fallback
         room["setup"] = {"mode": mode, "label": describe(cat, tags), "rounds": num("rounds", (3, 5, 7, 10), 5),
                          "secs": num("secs", POTATO_TIMERS if mode == "potato" else TIMERS, 10 if mode == "potato" else ROUND_S),
-                         "lives": num("lives", POTATO_LIVES, 3)}
+                         "lives": num("lives", POTATO_LIVES, 3), "level": clean_level(body.get("level"))}
     else:
         raise ApiError(404, "Not found")
     return room_state(room, token)

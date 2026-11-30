@@ -945,14 +945,27 @@ function passes(groups, tags, chosenTags) {
 const fumbleLobby = () => !!party && party.mode === 'potato' && !!$('#mode');
 const cnt = x => fumbleLobby() && x.big !== undefined ? x.big : x.count;
 
+// Difficulty for quick games and Classic party games. Mirrors LEVEL_NEED and at_level() in server.py: a question's
+// level is its "~eN" tag, and a pick with too few questions at that level plays them all.
+const LEVELS = [['easy', 'Easy'], ['medium', 'Medium'], ['all', 'All']];
+const LEVEL_NEED = { easy: 4, medium: 3 };
+const LEVEL_HINT = { easy: 'Prompts almost anyone can answer', medium: 'Adds some trickier prompts', all: 'Everything, specialist prompts too' };
+const soloLevel = () => { const l = store.get('outlier.level', 'all'); return LEVEL_NEED[l] ? l : 'all'; };
+const partyLobbyOpen = () => !!party && !!$('#mode');
+const activeLevel = () => partyLobbyOpen() ? (party.mode === 'classic' ? party.level : 'all') : soloLevel();
+const levelSeg = cur => `<div class="seg" id="level">${LEVELS.map(([k, l]) =>
+  `<button class="chip${k === cur ? ' on' : ''}" data-level="${k}" aria-pressed="${k === cur}">${l}</button>`).join('')}</div>`;
+const easeOf = tags => +((tags.find(t => /^~e\d/.test(t)) || '~e0').slice(2));
+
 // How many prompts one category pick gives. Mirrors pool() in server.py.
-function countOne(p) {
-  const c = catOf(p.cat);
-  if (!c.tagsets) return cnt(c);
+function countOne(p, level = 'all') {
+  const c = catOf(p.cat), need = LEVEL_NEED[level] || 0;
+  if (!c.tagsets) return need && c.levels ? c.levels[level] : cnt(c);
   const kids = kidsOf(c), lead = leadOf(c);
   const subs = kids.length ? p.tags.filter(t => kids.some(k => k.id === t) || lead.tags.some(x => x.id === t)) : [];
   return c.tagsets.filter(tags => {
     if (fumbleLobby() && tags.includes('~small')) return false;   // too few answers for Fumble
+    if (need && easeOf(tags) < need) return false;   // below the chosen difficulty
     if (!tags.every(t => !t.startsWith('~only:') || p.tags.includes(t.slice(6)))) return false;   // decade versions need their decade
     let home = c, picked = !!c.parent;   // picked: the sub-category (Darts) itself was chosen
     const kid = (tags.find(t => t.startsWith('~cat:')) || '').slice(5);
@@ -966,10 +979,13 @@ function countOne(p) {
   }).length;
 }
 
+const tileCount = x => activeLevel() === 'all' ? cnt(x) : countOne({ cat: x.id, tags: [] }, activeLevel());
 const selsOf = p => Object.entries((p && p.sels) || {});
-function poolCount(p) {
+function poolCount(p, level = activeLevel()) {
   const sels = selsOf(p);
-  return sels.length ? sels.reduce((n, [cat, tags]) => n + countOne({ cat, tags }), 0) : cnt(catOf('all'));
+  const n = sels.length ? sels.reduce((n, [cat, tags]) => n + countOne({ cat, tags }, level), 0) : countOne({ cat: 'all', tags: [] }, level);
+  const fill = partyLobbyOpen() ? party.rounds : 7;   // too few for a game at this level: the server plays them all
+  return level !== 'all' && n < fill ? poolCount(p, 'all') : n;
 }
 
 function labelOne(cat, tags) {
@@ -1072,7 +1088,7 @@ function categorySheet(cat, current, done) {
   const tags = () => groups.flatMap((g, k) => full(k) || !g.size ? [] : [...g]);
   const ok = () => groups.some(g => g.size);   // something ticked, or Select all
   openSheet(c.label, () => {
-    const n = ok() ? countOne({ cat, tags: tags() }) : 0;
+    const n = ok() ? countOne({ cat, tags: tags() }, activeLevel()) : 0;
     return `<button class="selall${allOn() ? ' on' : ''}" data-all><span class="box">${allOn() ? ic('check') : ''}</span><span><b>Select all</b><small>Everything in ${esc(c.label)}</small></span></button>
       ${c.filters.map((g, k) => `<div class="group"><h4>${esc(g.label)}${groups[k].size ? '' : ' <small>any</small>'}</h4><div class="chips">${g.tags.map(t =>
         chipHTML(groups[k].has(t.id), `data-k="${k}" data-t="${t.id}"`, t.label, !cnt(t))).join('')}</div></div>`).join('')}
@@ -1115,7 +1131,7 @@ function parentSheet(cat, done) {
     kids.forEach(k => { if (ticked.has(k.id)) out[k.id] = kidTags[k.id] || []; });
     return out;
   };
-  const count = () => Object.entries(result()).reduce((n, [x, tags]) => n + countOne({ cat: x, tags }), 0);
+  const count = () => Object.entries(result()).reduce((n, [x, tags]) => n + countOne({ cat: x, tags }, activeLevel()), 0);
   openSheet(c.label, () => {
     const n = ticked.size ? count() : 0;
     return `<button class="selall${allOn() ? ' on' : ''}" data-all><span class="box">${allOn() ? ic('check') : ''}</span><span><b>Select all</b><small>Every ${esc(c.label.toLowerCase())} question</small></span></button>
@@ -1155,9 +1171,9 @@ function mountPicker(el, onChange, heading = 'Choose a category') {
   const tile = (x, wide) => {
     const on = x.id === 'all' ? !selsOf(pick).length : sel(x.id);
     const own = pick.sels[x.id];
-    const sub = x.id !== 'all' && on ? (own && !own.length && !kidsOf(x).some(k => k.id in pick.sels) ? 'All of it' : 'Custom') : `${cnt(x)} prompts`;
+    const sub = x.id !== 'all' && on ? (own && !own.length && !kidsOf(x).some(k => k.id in pick.sels) ? 'All of it' : 'Custom') : `${tileCount(x)} prompts`;
     return `<button class="tile${wide ? ' wide' : ''}${on ? ' on' : ''}" data-cat="${x.id}" aria-pressed="${on}">
-      <span class="tile-ic">${on && x.id !== 'all' ? ic('check') : ic(CAT_ICON[x.id] || 'sparkles')}</span><span class="tile-l">${esc(x.label)}</span><span class="tile-n">${wide ? `${cnt(x)} prompts · a mix from every category` : sub}</span></button>`;
+      <span class="tile-ic">${on && x.id !== 'all' ? ic('check') : ic(CAT_ICON[x.id] || 'sparkles')}</span><span class="tile-l">${esc(x.label)}</span><span class="tile-n">${wide ? `${tileCount(x)} prompts · a mix from every category` : sub}</span></button>`;
   };
   const save = () => { store.set('outlier.pick', pick); draw(); onChange && onChange(); };
   const draw = () => {
@@ -1514,6 +1530,8 @@ function soloMenu() {
     ${recent.length ? `<section class="sec"><h2 class="sec-h">Jump back in</h2><div class="recent">${recent.map((r, i) =>
       `<button class="recentbtn" data-i="${i}">${ic(CAT_ICON[selsOf(r).length === 1 ? (catOf(selsOf(r)[0][0]).parent || selsOf(r)[0][0]) : 'all'] || 'sparkles')}<span>${esc(pickLabel(r))}</span></button>`).join('')}</div></section>` : ''}
     <section class="sec"><div id="picker"></div></section>
+    <section class="sec settings"><div class="setting"><span>Difficulty</span>${levelSeg(soloLevel())}</div>
+      <p class="fine" id="levelHint">${LEVEL_HINT[soloLevel()]}</p></section>
     ${ARCHROW()}
     ${SEEDBOX()}
     <div class="cta row2">
@@ -1532,6 +1550,15 @@ function soloMenu() {
   };
   mountPicker($('#picker'), refresh);
   refresh();
+  $('#level').onclick = e => {
+    const b = e.target.closest('[data-level]');
+    if (!b) return;
+    store.set('outlier.level', b.dataset.level);
+    $('#level').querySelectorAll('.chip').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+    $('#levelHint').textContent = LEVEL_HINT[b.dataset.level];
+    mountPicker($('#picker'), refresh);   // the category counts follow the level
+    refresh();
+  };
   $('#back').onclick = home;
   $('#daily').onclick = () => startDaily();   // not startDaily directly: the click event would be taken as the category
   $('#free').onclick = () => startGame();
@@ -1793,13 +1820,13 @@ async function startGame(opts = {}) {
   let game;
   try {
     game = await api(opts.seed ? `/api/game?seed=${encodeURIComponent(opts.seed)}`
-      : `/api/game?${apiQuery(pick)}&exclude=${encodeURIComponent(seen.join(','))}`);
+      : `/api/game?${apiQuery(pick)}&level=${soloLevel()}&exclude=${encodeURIComponent(seen.join(','))}`);
   } catch (e) { return toast(e.message); }
   const ids = game.prompts.map(p => p.id);
   store.set('outlier.seen', [...seen.filter(id => !ids.includes(id)), ...ids].slice(-300));
   if (opts.rival) game.label = `${opts.rival.name}'s challenge`;
   const run = { game, rival: opts.rival || null, results: [] };
-  intro(opts.rival ? game.label : `Quick game · ${game.label}`,
+  intro(opts.rival ? game.label : `Quick game · ${game.label}${!opts.seed && soloLevel() !== 'all' ? ` · ${soloLevel() === 'easy' ? 'Easy' : 'Medium'}` : ''}`,
     `${game.prompts.length} prompts · ${Math.round(game.roundMs / 1000)} seconds each${opts.rival ? ` · beat ${opts.rival.name}` : ''}`, () => gameQuestion(run));
 }
 
@@ -2280,7 +2307,7 @@ function partyMenu(code = '') {
 
 function enterParty(code, pid) {
   store.set('outlier.party', { code, pid });
-  party = { code, pid, key: null, busy: false, rounds: 5, secs: 30, mode: 'classic', lives: 3, turn: 10, fx: tvRevealFx };
+  party = { code, pid, key: null, busy: false, rounds: 5, secs: 30, mode: 'classic', lives: 3, turn: 10, level: soloLevel(), fx: tvRevealFx };
   party.poll = setInterval(pollParty, 1000);
   pollParty();
   const look = store.get('outlier.look'), color = store.get('outlier.color'), emote = store.get('outlier.emote', '');
@@ -2649,7 +2676,18 @@ function partyLobby(s, host) {
     $(id).querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c === b));
   };
   const wireMode = () => {
-    if ($('#rounds')) { chips('#rounds', 'rounds'); chips('#secs', 'secs'); }
+    if ($('#rounds')) {
+      chips('#rounds', 'rounds'); chips('#secs', 'secs');
+      $('#level').onclick = e => {
+        const b = e.target.closest('[data-level]');
+        if (!b) return;
+        party.level = b.dataset.level;
+        store.set('outlier.level', party.level);
+        $('#level').querySelectorAll('.chip').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+        if ($('#picker')) mountPicker($('#picker'), () => { $('#start').disabled = !poolCount(pick); });   // counts follow the level
+        $('#start').disabled = !limited() && !poolCount(pick);
+      };
+    }
     else { chips('#lives', 'lives'); chips('#turn', 'turn'); }
   };
   $('#mode').onclick = e => {
@@ -2679,7 +2717,7 @@ function partyLobby(s, host) {
 }
 
 const partySettings = () => ({ ...(limited() ? { cat: 'all', tags: [] } : apiPick(pick)), mode: party.mode,
-  rounds: party.rounds, secs: party.mode === 'potato' ? party.turn : party.secs, lives: party.lives });
+  rounds: party.rounds, secs: party.mode === 'potato' ? party.turn : party.secs, lives: party.lives, level: party.level });
 const startParty = () => partyPost('/api/room/start', partySettings());
 
 // The settings under the game mode: rounds and answer time for Classic; lives and turn time for Fumble.
@@ -2689,6 +2727,7 @@ function modeSettings(seg) {
     <div class="setting"><span>Time per turn</span>${seg('turn', [5, 10, 15], party.turn, 's')}</div>
     <p class="fine">${ic('flame')}<span><b>Fumble:</b> take turns naming an answer to the same prompt. Wrong answers and repeats don't count, so keep trying; if the clock runs out you lose a life and the next player gets a new prompt. Points earn extra lives: the first at 250, then each one takes 250 more than the last (500 more, then 750...). Last one standing wins.</span></p>`;
   return `
+    <div class="setting"><span>Difficulty</span>${levelSeg(party.level)}</div>
     <div class="setting"><span>Rounds</span>${seg('rounds', [3, 5, 7, 10], party.rounds, '')}</div>
     <div class="setting"><span>Time to answer</span>${seg('secs', [15, 30, 45, 60], party.secs, 's')}</div>
     <div class="setting"><span>Teams</span><div class="seg" id="teams">
@@ -3645,7 +3684,7 @@ const tvStandings = s => `<ol class="tv-standings">${rankBy(lanes(s), p => p.sco
 function tvSetupHTML(s) {
   const u = s.setup || { mode: s.mode, label: s.label, rounds: s.rounds, secs: s.secs, lives: s.lives || 3 };
   const bits = u.mode === 'potato' ? ['Fumble', u.label, `${u.lives} ${u.lives === 1 ? 'life' : 'lives'}`, `${u.secs}s turns`]
-    : ['Classic', u.label, `${u.rounds} rounds`, `${u.secs}s to answer`];
+    : ['Classic', u.label, ...(u.level === 'easy' ? ['Easy'] : u.level === 'medium' ? ['Medium'] : []), `${u.rounds} rounds`, `${u.secs}s to answer`];
   return bits.map(b => `<span>${esc(b)}</span>`).join('');
 }
 
