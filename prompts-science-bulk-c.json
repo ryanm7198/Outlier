@@ -1,0 +1,5304 @@
+{
+ "cat": "science",
+ "prompts": [
+  {
+   "id": "scbc-natural-disasters",
+   "text": "Name a type of natural disaster",
+   "tags": [
+    "science"
+   ],
+   "answers": [
+    [
+     "Earthquake",
+     "quake",
+     "earth tremor",
+     "tremor",
+     "earthquakes"
+    ],
+    [
+     "Tsunami",
+     "tidal wave"
+    ],
+    [
+     "Flood",
+     "flooding",
+     "floods"
+    ],
+    [
+     "Hurricane",
+     "hurricanes"
+    ],
+    [
+     "Volcanic eruption",
+     "volcano",
+     "eruption",
+     "erupting volcano"
+    ],
+    [
+     "Tornado",
+     "twister",
+     "tornadoes"
+    ],
+    "Drought",
+    [
+     "Wildfire",
+     "forest fire",
+     "bushfire",
+     "bush fire",
+     "wild fire",
+     "grass fire",
+     "moorland fire",
+     "heath fire"
+    ],
+    [
+     "Avalanche",
+     "snow avalanche"
+    ],
+    [
+     "Landslide",
+     "landslip"
+    ],
+    [
+     "Mudslide",
+     "mud slide",
+     "mudflow",
+     "mud flow"
+    ],
+    "Typhoon",
+    [
+     "Cyclone",
+     "tropical cyclone"
+    ],
+    [
+     "Tropical storm",
+     "tropical storms"
+    ],
+    "Blizzard",
+    [
+     "Heatwave",
+     "extreme heat"
+    ],
+    "Famine",
+    [
+     "Sinkhole",
+     "sink hole"
+    ],
+    "Flash flood",
+    [
+     "Cloudburst",
+     "torrential rain",
+     "heavy rain"
+    ],
+    [
+     "Storm surge",
+     "tidal surge"
+    ],
+    [
+     "Storm",
+     "severe storm"
+    ],
+    [
+     "Thunderstorm",
+     "electrical storm"
+    ],
+    [
+     "Hailstorm",
+     "hail storm",
+     "hail"
+    ],
+    [
+     "Lightning strike",
+     "lightning"
+    ],
+    [
+     "Snowstorm",
+     "snow storm"
+    ],
+    [
+     "Ice storm",
+     "freezing rain"
+    ],
+    [
+     "Sandstorm",
+     "sand storm"
+    ],
+    [
+     "Dust storm",
+     "haboob"
+    ],
+    "Dust devil",
+    [
+     "Monsoon",
+     "monsoon flood"
+    ],
+    [
+     "Meteor strike",
+     "asteroid impact",
+     "asteroid strike",
+     "meteorite impact",
+     "meteorite strike",
+     "comet impact",
+     "meteor impact",
+     "asteroid",
+     "meteor",
+     "meteorite"
+    ],
+    "Pandemic",
+    [
+     "Epidemic",
+     "disease outbreak"
+    ],
+    [
+     "Plague",
+     "pestilence"
+    ],
+    [
+     "Solar storm",
+     "geomagnetic storm",
+     "solar flare",
+     "coronal mass ejection",
+     "CME"
+    ],
+    [
+     "Windstorm",
+     "wind storm",
+     "gale"
+    ],
+    [
+     "Cold snap",
+     "cold wave",
+     "big freeze",
+     "extreme cold"
+    ],
+    [
+     "Rockfall",
+     "rock fall",
+     "rockslide",
+     "rock slide"
+    ],
+    "Lahar",
+    "Pyroclastic flow",
+    "Lava flow",
+    [
+     "Volcanic ash cloud",
+     "ash cloud"
+    ],
+    [
+     "Supervolcano",
+     "super eruption",
+     "supervolcano eruption"
+    ],
+    [
+     "Glacial lake outburst flood",
+     "GLOF",
+     "jokulhlaup",
+     "glacier flood"
+    ],
+    [
+     "Locust swarm",
+     "locusts",
+     "plague of locusts",
+     "locust plague"
+    ],
+    [
+     "Insect infestation",
+     "infestation"
+    ],
+    "Waterspout",
+    "Derecho",
+    [
+     "Bomb cyclone",
+     "weather bomb"
+    ],
+    [
+     "Superstorm",
+     "super storm"
+    ],
+    "Coastal erosion",
+    "Subsidence",
+    "Desertification",
+    [
+     "Limnic eruption",
+     "lake overturn"
+    ],
+    [
+     "Rogue wave",
+     "freak wave"
+    ],
+    "Seiche",
+    [
+     "Liquefaction",
+     "soil liquefaction"
+    ],
+    [
+     "Megadrought",
+     "mega drought"
+    ],
+    "Heat dome",
+    [
+     "Firestorm",
+     "fire storm"
+    ],
+    [
+     "Coastal flooding",
+     "coastal flood"
+    ],
+    [
+     "River flooding",
+     "river flood",
+     "fluvial flood"
+    ],
+    [
+     "Snowmelt flood",
+     "snowmelt flooding"
+    ]
+   ]
+  },
+  {
+   "id": "scbc-light-sources",
+   "text": "Name something that gives off its own light",
+   "tags": [
+    "science"
+   ],
+   "answers": [
+    [
+     "Sun",
+     "the sun"
+    ],
+    [
+     "Light bulb",
+     "lightbulb",
+     "bulb"
+    ],
+    [
+     "Candle",
+     "candles"
+    ],
+    [
+     "Torch",
+     "flashlight"
+    ],
+    [
+     "Fire",
+     "flames",
+     "flame"
+    ],
+    "Lamp",
+    [
+     "Stars",
+     "star"
+    ],
+    "Lightning",
+    [
+     "Firefly",
+     "fireflies",
+     "lightning bug"
+    ],
+    [
+     "Glow-worm",
+     "glow worm",
+     "glowworm"
+    ],
+    "Lighthouse",
+    [
+     "Street light",
+     "streetlight",
+     "street lamp",
+     "streetlamp",
+     "lamp post",
+     "lamppost"
+    ],
+    [
+     "Television",
+     "TV",
+     "telly",
+     "TV screen"
+    ],
+    [
+     "Phone",
+     "mobile phone",
+     "smartphone",
+     "phone screen",
+     "iPhone"
+    ],
+    [
+     "Computer screen",
+     "screen",
+     "monitor"
+    ],
+    "Laptop",
+    [
+     "LED",
+     "light-emitting diode",
+     "LEDs"
+    ],
+    [
+     "Laser",
+     "laser pointer",
+     "laser pen"
+    ],
+    [
+     "Glow stick",
+     "glowstick",
+     "light stick"
+    ],
+    [
+     "Headlights",
+     "headlight",
+     "car headlights"
+    ],
+    [
+     "Traffic lights",
+     "traffic light"
+    ],
+    [
+     "Fairy lights",
+     "Christmas lights",
+     "string lights"
+    ],
+    [
+     "Neon sign",
+     "neon light",
+     "neon lights",
+     "neon"
+    ],
+    [
+     "Lava",
+     "molten lava"
+    ],
+    [
+     "Match",
+     "matches",
+     "lit match"
+    ],
+    [
+     "Lighter",
+     "cigarette lighter"
+    ],
+    [
+     "Fireworks",
+     "firework"
+    ],
+    [
+     "Sparkler",
+     "sparklers"
+    ],
+    [
+     "Campfire",
+     "camp fire"
+    ],
+    "Bonfire",
+    [
+     "Oil lamp",
+     "paraffin lamp",
+     "kerosene lamp"
+    ],
+    "Lantern",
+    [
+     "Gas lamp",
+     "gas light"
+    ],
+    [
+     "Fluorescent light",
+     "fluorescent tube",
+     "strip light",
+     "tube light"
+    ],
+    [
+     "Spotlight",
+     "spot light"
+    ],
+    [
+     "Floodlight",
+     "floodlights",
+     "flood light"
+    ],
+    [
+     "Searchlight",
+     "search light"
+    ],
+    [
+     "Head torch",
+     "headlamp"
+    ],
+    [
+     "Night light",
+     "nightlight"
+    ],
+    "Lava lamp",
+    [
+     "Desk lamp",
+     "table lamp",
+     "reading lamp"
+    ],
+    "Chandelier",
+    "Ceiling light",
+    [
+     "Halogen lamp",
+     "halogen bulb"
+    ],
+    [
+     "Energy-saving bulb",
+     "energy saving light bulb",
+     "CFL",
+     "compact fluorescent"
+    ],
+    [
+     "UV lamp",
+     "UV light",
+     "ultraviolet lamp",
+     "black light",
+     "blacklight"
+    ],
+    [
+     "Tea light",
+     "tealight",
+     "tea lights"
+    ],
+    [
+     "Brake lights",
+     "brake light"
+    ],
+    [
+     "Indicator",
+     "indicators",
+     "car indicator"
+    ],
+    [
+     "Bike light",
+     "bicycle light"
+    ],
+    [
+     "Emergency vehicle lights",
+     "blue lights",
+     "siren lights",
+     "flashing blue lights"
+    ],
+    [
+     "Flare",
+     "distress flare",
+     "signal flare"
+    ],
+    "Projector",
+    [
+     "Camera flash",
+     "flash",
+     "flashgun"
+    ],
+    [
+     "Strobe light",
+     "strobe"
+    ],
+    [
+     "Disco ball lights",
+     "disco lights",
+     "disco light"
+    ],
+    [
+     "Stage lights",
+     "stage lighting"
+    ],
+    [
+     "Light sabre",
+     "lightsaber"
+    ],
+    [
+     "Aurora",
+     "Northern Lights",
+     "aurora borealis"
+    ],
+    [
+     "Southern Lights",
+     "aurora australis"
+    ],
+    [
+     "Meteor",
+     "shooting star",
+     "meteors",
+     "fireball"
+    ],
+    "Comet",
+    "Supernova",
+    "Quasar",
+    "Galaxy",
+    "Nebula",
+    "Jellyfish",
+    [
+     "Anglerfish",
+     "angler fish"
+    ],
+    [
+     "Lantern fish",
+     "lanternfish"
+    ],
+    "Lantern shark",
+    [
+     "Deep-sea fish",
+     "deep sea fish"
+    ],
+    "Bioluminescent bacteria",
+    [
+     "Bioluminescent plankton",
+     "plankton",
+     "dinoflagellates",
+     "sea sparkle"
+    ],
+    [
+     "Glowing mushrooms",
+     "bioluminescent fungi",
+     "foxfire",
+     "luminous fungi"
+    ],
+    "Firefly squid",
+    "Vampire squid",
+    [
+     "Glowing squid",
+     "bioluminescent squid"
+    ],
+    "Click beetle",
+    [
+     "Bioluminescence",
+     "bioluminescent animals"
+    ],
+    [
+     "Glow-in-the-dark stars",
+     "glow in the dark stars",
+     "glow-in-the-dark stickers"
+    ],
+    [
+     "Glow-in-the-dark paint",
+     "luminous paint"
+    ],
+    [
+     "Watch hands",
+     "luminous watch",
+     "watch dial"
+    ],
+    [
+     "Exit sign",
+     "fire exit sign"
+    ],
+    [
+     "Electric fire",
+     "electric heater"
+    ],
+    "Toaster",
+    [
+     "Hob",
+     "electric hob",
+     "ceramic hob"
+    ],
+    [
+     "Grill",
+     "grill element"
+    ],
+    [
+     "Kettle light",
+     "power light",
+     "standby light",
+     "LED indicator"
+    ],
+    "Oven light",
+    "Fridge light",
+    "Microwave",
+    [
+     "Light-up trainers",
+     "light up shoes",
+     "light-up shoes"
+    ],
+    [
+     "Smartwatch",
+     "Apple Watch",
+     "smart watch"
+    ],
+    [
+     "Tablet",
+     "iPad"
+    ],
+    [
+     "E-reader",
+     "Kindle"
+    ],
+    "Games console",
+    [
+     "Nintendo Switch",
+     "Switch"
+    ],
+    [
+     "Digital clock",
+     "alarm clock"
+    ],
+    [
+     "Electric arc",
+     "welding arc",
+     "arc welder",
+     "welding torch"
+    ],
+    [
+     "Molten metal",
+     "red-hot metal",
+     "molten iron"
+    ],
+    [
+     "Hot coals",
+     "embers",
+     "glowing embers"
+    ],
+    "Volcano",
+    [
+     "Plasma ball",
+     "plasma globe"
+    ],
+    "Plasma",
+    "Light box",
+    [
+     "Billboard",
+     "digital billboard",
+     "LED billboard"
+    ],
+    [
+     "Scoreboard",
+     "jumbotron",
+     "big screen"
+    ],
+    "Cinema screen",
+    [
+     "Car dashboard",
+     "dashboard lights"
+    ],
+    [
+     "Aeroplane lights",
+     "plane lights",
+     "navigation lights"
+    ],
+    "Lightship",
+    [
+     "Beacon",
+     "warning beacon"
+    ],
+    "Runway lights",
+    "Belisha beacon",
+    [
+     "Sodium lamp",
+     "sodium street light"
+    ],
+    "Mercury vapour lamp",
+    [
+     "Infrared lamp",
+     "heat lamp",
+     "infrared heater"
+    ],
+    "Christmas tree lights",
+    [
+     "Pumpkin lantern",
+     "jack-o'-lantern",
+     "Jack o lantern"
+    ],
+    "Candle lantern",
+    [
+     "Paper lantern",
+     "Chinese lantern",
+     "sky lantern"
+    ],
+    [
+     "Diya",
+     "diya lamp"
+    ],
+    "Menorah",
+    "Advent candle",
+    [
+     "Birthday candles",
+     "birthday candle"
+    ],
+    [
+     "Blowtorch",
+     "blow torch"
+    ],
+    "Bunsen burner",
+    [
+     "Gas hob",
+     "gas flame",
+     "gas ring"
+    ],
+    [
+     "Magnesium ribbon",
+     "burning magnesium"
+    ],
+    "Thermite",
+    [
+     "Radioactive materials",
+     "radium",
+     "radium paint"
+    ],
+    "Tritium",
+    "Light-up toy",
+    [
+     "Fibre-optic lamp",
+     "fibre optic"
+    ],
+    "OLED",
+    [
+     "LCD screen",
+     "LCD"
+    ],
+    [
+     "Light-up keyboard",
+     "backlit keyboard"
+    ],
+    [
+     "Will-o'-the-wisp",
+     "will o the wisp",
+     "ignis fatuus"
+    ],
+    [
+     "St Elmo's fire",
+     "Saint Elmo's fire"
+    ],
+    "Ball lightning",
+    "Pulsar",
+    "Red giant",
+    "White dwarf",
+    "Neutron star",
+    "Sirius",
+    [
+     "Polaris",
+     "North Star",
+     "Pole Star"
+    ],
+    "Betelgeuse",
+    [
+     "Andromeda Galaxy",
+     "Andromeda"
+    ],
+    "Milky Way"
+   ]
+  },
+  {
+   "id": "scbc-magnetic",
+   "text": "Name something that's attracted to a magnet",
+   "tags": [
+    "science"
+   ],
+   "answers": [
+    [
+     "Iron",
+     "Fe",
+     "cast iron",
+     "wrought iron"
+    ],
+    [
+     "Another magnet",
+     "magnet",
+     "magnets",
+     "a magnet",
+     "fridge magnet"
+    ],
+    "Steel",
+    [
+     "Nickel",
+     "Ni"
+    ],
+    [
+     "Cobalt",
+     "Co"
+    ],
+    [
+     "Paperclip",
+     "paper clip",
+     "paperclips"
+    ],
+    "Iron filings",
+    [
+     "Nail",
+     "nails",
+     "iron nail",
+     "steel nail"
+    ],
+    [
+     "Pin",
+     "pins",
+     "dressmaking pin"
+    ],
+    [
+     "Compass needle",
+     "compass"
+    ],
+    [
+     "Screw",
+     "screws"
+    ],
+    [
+     "Fridge",
+     "fridge door",
+     "refrigerator"
+    ],
+    [
+     "Needle",
+     "sewing needle"
+    ],
+    [
+     "Tin can",
+     "steel can",
+     "food tin",
+     "tin"
+    ],
+    [
+     "Staple",
+     "staples"
+    ],
+    [
+     "Drawing pin",
+     "thumbtack",
+     "thumb tack"
+    ],
+    "Safety pin",
+    [
+     "Coins",
+     "coin"
+    ],
+    [
+     "1p coin",
+     "penny",
+     "1p",
+     "one pence",
+     "1 pence piece",
+     "pennies"
+    ],
+    [
+     "2p coin",
+     "2p",
+     "two pence",
+     "tuppence",
+     "2 pence piece"
+    ],
+    [
+     "5p coin",
+     "5p",
+     "five pence"
+    ],
+    [
+     "10p coin",
+     "10p",
+     "ten pence"
+    ],
+    [
+     "Hair grip",
+     "kirby grip",
+     "bobby pin",
+     "hair clip",
+     "hair grips"
+    ],
+    [
+     "Nuts and bolts",
+     "bolt",
+     "bolts",
+     "nut",
+     "nuts"
+    ],
+    [
+     "Washer",
+     "washers"
+    ],
+    [
+     "Ball bearing",
+     "ball bearings"
+    ],
+    [
+     "Steel wool",
+     "wire wool"
+    ],
+    [
+     "Bottle top",
+     "bottle cap",
+     "crown cap",
+     "beer bottle cap"
+    ],
+    "Scissors",
+    [
+     "Spanner",
+     "wrench"
+    ],
+    "Hammer",
+    "Screwdriver",
+    [
+     "Car",
+     "car door",
+     "car body"
+    ],
+    "Washing machine",
+    [
+     "Filing cabinet",
+     "metal filing cabinet"
+    ],
+    "Radiator",
+    [
+     "Whiteboard",
+     "magnetic whiteboard"
+    ],
+    [
+     "Baking tray",
+     "steel baking tray"
+    ],
+    [
+     "Cast iron pan",
+     "cast iron skillet"
+    ],
+    "Horseshoe",
+    [
+     "Railway track",
+     "rail",
+     "railway lines",
+     "train tracks"
+    ],
+    [
+     "Chain",
+     "steel chain"
+    ],
+    [
+     "Fish hook",
+     "fishing hook"
+    ],
+    [
+     "Tacks",
+     "tack",
+     "carpet tack"
+    ],
+    [
+     "Iron bar",
+     "steel bar"
+    ],
+    [
+     "Girder",
+     "steel girder",
+     "steel beam"
+    ],
+    [
+     "Ship",
+     "steel ship",
+     "ship's hull"
+    ],
+    [
+     "Iron railings",
+     "railings"
+    ],
+    [
+     "Lamp post",
+     "lamppost"
+    ],
+    "Anchor",
+    [
+     "Manhole cover",
+     "drain cover"
+    ],
+    [
+     "Wire",
+     "steel wire",
+     "iron wire"
+    ],
+    [
+     "Bike frame",
+     "bicycle",
+     "bike"
+    ],
+    "Iron ore",
+    "Magnetite",
+    "Lodestone",
+    [
+     "Meteorite",
+     "iron meteorite"
+    ],
+    [
+     "Neodymium magnet",
+     "neodymium"
+    ],
+    "Gadolinium",
+    "Ferrite",
+    "Alnico",
+    "Ferrofluid",
+    "Electromagnet",
+    "Iron oxide",
+    [
+     "Cutlery",
+     "steel cutlery"
+    ],
+    [
+     "Knife",
+     "knives"
+    ],
+    [
+     "Fork",
+     "forks"
+    ],
+    [
+     "Spoon",
+     "spoons"
+    ],
+    "Pliers",
+    [
+     "Saw",
+     "saw blade"
+    ],
+    "Razor blade",
+    "Steel ruler",
+    [
+     "Metal locker",
+     "locker"
+    ],
+    "Shopping trolley",
+    [
+     "Oven",
+     "cooker"
+    ],
+    "Dishwasher",
+    "Stapler",
+    [
+     "Metal spring",
+     "spring",
+     "springs"
+    ]
+   ]
+  },
+  {
+   "id": "scbc-floats",
+   "text": "Name something that floats on water",
+   "tags": [
+    "science"
+   ],
+   "answers": [
+    [
+     "Boat",
+     "boats"
+    ],
+    [
+     "Wood",
+     "log",
+     "piece of wood",
+     "driftwood",
+     "plank",
+     "stick"
+    ],
+    [
+     "Balsa wood",
+     "balsa"
+    ],
+    [
+     "Ice",
+     "ice cube",
+     "ice cubes"
+    ],
+    "Iceberg",
+    [
+     "Duck",
+     "ducks"
+    ],
+    [
+     "Rubber duck",
+     "rubber ducky",
+     "bath duck",
+     "rubber duckie",
+     "plastic duck"
+    ],
+    [
+     "Cork",
+     "wine cork",
+     "bottle cork"
+    ],
+    [
+     "Oil",
+     "cooking oil",
+     "olive oil",
+     "oil slick"
+    ],
+    [
+     "Ship",
+     "ships"
+    ],
+    [
+     "Leaf",
+     "leaves"
+    ],
+    "Balloon",
+    "Beach ball",
+    [
+     "Ball",
+     "balls"
+    ],
+    [
+     "Lilo",
+     "airbed",
+     "inflatable mattress",
+     "air mattress"
+    ],
+    [
+     "Life jacket",
+     "lifejacket",
+     "life vest",
+     "buoyancy aid"
+    ],
+    [
+     "Rubber ring",
+     "swim ring",
+     "inflatable ring",
+     "float ring"
+    ],
+    [
+     "Armbands",
+     "arm bands",
+     "water wings"
+    ],
+    [
+     "Buoy",
+     "buoys"
+    ],
+    [
+     "Lifebuoy",
+     "life buoy",
+     "life ring",
+     "life belt",
+     "lifebelt",
+     "life preserver"
+    ],
+    [
+     "Polystyrene",
+     "Styrofoam",
+     "expanded polystyrene"
+    ],
+    "Sponge",
+    [
+     "Apple",
+     "apples"
+    ],
+    [
+     "Feather",
+     "feathers"
+    ],
+    [
+     "Raft",
+     "life raft"
+    ],
+    [
+     "Swan",
+     "swans"
+    ],
+    [
+     "Pumice",
+     "pumice stone"
+    ],
+    [
+     "Plastic bottle",
+     "empty bottle",
+     "bottle"
+    ],
+    [
+     "Float",
+     "swimming float",
+     "kickboard",
+     "float board"
+    ],
+    [
+     "Pool noodle",
+     "noodle",
+     "swim noodle"
+    ],
+    [
+     "Fishing float",
+     "bobber"
+    ],
+    "Canoe",
+    "Kayak",
+    [
+     "Dinghy",
+     "rubber dinghy"
+    ],
+    [
+     "Paddleboard",
+     "paddle board",
+     "SUP"
+    ],
+    [
+     "Surfboard",
+     "surf board"
+    ],
+    [
+     "Bodyboard",
+     "body board"
+    ],
+    "Pedalo",
+    "Yacht",
+    "Ferry",
+    "Cruise ship",
+    "Aircraft carrier",
+    "Submarine",
+    [
+     "Lily pad",
+     "water lily",
+     "lily"
+    ],
+    "Duckweed",
+    [
+     "Seaweed",
+     "kelp"
+    ],
+    "Coconut",
+    [
+     "Orange",
+     "oranges"
+    ],
+    [
+     "Lemon",
+     "lemons"
+    ],
+    [
+     "Lime",
+     "limes"
+    ],
+    [
+     "Banana",
+     "bananas"
+    ],
+    "Watermelon",
+    "Cucumber",
+    [
+     "Tomato",
+     "tomatoes"
+    ],
+    [
+     "Pepper",
+     "peppers"
+    ],
+    [
+     "Pear",
+     "pears"
+    ],
+    "Melon",
+    "Pumpkin",
+    [
+     "Potato crisps",
+     "crisps"
+    ],
+    "Popcorn",
+    [
+     "Old egg",
+     "bad egg",
+     "rotten egg"
+    ],
+    [
+     "Rubber",
+     "rubber ball"
+    ],
+    [
+     "Ping pong ball",
+     "table tennis ball"
+    ],
+    "Tennis ball",
+    "Football",
+    [
+     "Plastic bag",
+     "carrier bag"
+    ],
+    "Plastic",
+    [
+     "Paper",
+     "paper boat",
+     "sheet of paper"
+    ],
+    [
+     "Toilet paper",
+     "toilet roll"
+    ],
+    "Cardboard",
+    [
+     "Bubble",
+     "bubbles",
+     "soap bubble"
+    ],
+    [
+     "Foam",
+     "sea foam",
+     "froth"
+    ],
+    [
+     "Petrol",
+     "fuel"
+    ],
+    "Diesel",
+    [
+     "Fat",
+     "grease"
+    ],
+    "Butter",
+    [
+     "Wax",
+     "candle",
+     "candle wax"
+    ],
+    [
+     "Tea light",
+     "tealight"
+    ],
+    [
+     "Bath toy",
+     "bath toys"
+    ],
+    [
+     "Toy boat",
+     "model boat"
+    ],
+    "Message in a bottle",
+    "Coconut shell",
+    [
+     "Seed",
+     "seeds",
+     "sycamore seed"
+    ],
+    [
+     "Twig",
+     "twigs",
+     "branch",
+     "branches"
+    ],
+    [
+     "Tree trunk",
+     "trunk"
+    ],
+    "Bamboo",
+    [
+     "Reed",
+     "reeds"
+    ],
+    [
+     "Bark",
+     "tree bark"
+    ],
+    [
+     "Insect",
+     "pond skater",
+     "water strider",
+     "water boatman"
+    ],
+    "Mosquito larvae",
+    [
+     "Fish food",
+     "fish flakes"
+    ],
+    "Dead fish",
+    "Jellyfish",
+    "Whale",
+    [
+     "Seal",
+     "seals"
+    ],
+    [
+     "Otter",
+     "sea otter"
+    ],
+    [
+     "Goose",
+     "geese"
+    ],
+    [
+     "Gull",
+     "seagull"
+    ],
+    "Puffin",
+    "Penguin",
+    "Pelican",
+    "Cormorant",
+    "Moorhen",
+    [
+     "Coot",
+     "coots"
+    ],
+    [
+     "Grebe",
+     "great crested grebe"
+    ],
+    [
+     "Frog",
+     "frogs"
+    ],
+    [
+     "Crocodile",
+     "alligator"
+    ],
+    [
+     "Human body",
+     "person",
+     "people",
+     "human",
+     "you",
+     "me",
+     "dead body"
+    ],
+    "Plankton",
+    "Sargassum",
+    [
+     "Algae",
+     "pond scum",
+     "algal bloom"
+    ],
+    [
+     "Pine cone",
+     "pinecone",
+     "fir cone"
+    ],
+    [
+     "Bread",
+     "breadcrumbs"
+    ],
+    "Cereal",
+    "Cornflakes",
+    "Rice Krispies",
+    "Cheerios",
+    [
+     "Marshmallow",
+     "marshmallows"
+    ],
+    "Ice lolly",
+    [
+     "Iceberg lettuce",
+     "lettuce"
+    ],
+    "Bath bomb",
+    "Rubber gloves",
+    [
+     "Flip-flops",
+     "flip flops"
+    ],
+    "Crocs",
+    "Plastic toy",
+    "Packing peanuts",
+    "Bubble wrap",
+    [
+     "Inflatable",
+     "inflatables",
+     "inflatable boat",
+     "inflatable toy"
+    ],
+    "Hovercraft",
+    [
+     "Seaplane",
+     "float plane",
+     "floatplane"
+    ],
+    [
+     "Houseboat",
+     "narrowboat",
+     "canal boat",
+     "barge"
+    ],
+    [
+     "Pontoon",
+     "floating pontoon"
+    ],
+    [
+     "Oil rig",
+     "floating oil rig"
+    ],
+    "Lifeboat",
+    "Pirate ship",
+    "Gondola",
+    "Punt",
+    [
+     "Rowing boat",
+     "row boat",
+     "rowboat"
+    ],
+    [
+     "Sailing boat",
+     "sailboat"
+    ],
+    "Speedboat",
+    "Jet ski",
+    "Catamaran",
+    [
+     "Trawler",
+     "fishing boat"
+    ],
+    [
+     "Tanker",
+     "oil tanker"
+    ],
+    [
+     "Cargo ship",
+     "container ship"
+    ],
+    [
+     "Ark",
+     "Noah's Ark"
+    ],
+    [
+     "Ice floe",
+     "pack ice",
+     "sea ice"
+    ],
+    [
+     "Snow",
+     "snowflake",
+     "snowflakes"
+    ],
+    [
+     "Hail",
+     "hailstone",
+     "hailstones"
+    ],
+    [
+     "Ash",
+     "wood ash"
+    ],
+    "Sawdust",
+    "Pollen",
+    "Dust",
+    [
+     "Petals",
+     "flower petals",
+     "flower"
+    ],
+    [
+     "Mushroom",
+     "mushrooms"
+    ],
+    [
+     "Cotton wool",
+     "cotton"
+    ],
+    [
+     "Rope",
+     "polypropylene rope"
+    ],
+    [
+     "Fishing net float",
+     "net float",
+     "crab pot buoy"
+    ],
+    [
+     "Soap suds",
+     "suds"
+    ]
+   ]
+  },
+  {
+   "id": "scbc-in-space",
+   "text": "Name something you'd find in space",
+   "tags": [
+    "space"
+   ],
+   "answers": [
+    [
+     "Star",
+     "stars"
+    ],
+    [
+     "Planet",
+     "planets"
+    ],
+    [
+     "Moon",
+     "moons",
+     "the Moon"
+    ],
+    [
+     "Sun",
+     "the Sun"
+    ],
+    [
+     "Asteroid",
+     "asteroids"
+    ],
+    [
+     "Comet",
+     "comets"
+    ],
+    [
+     "Black hole",
+     "black holes"
+    ],
+    [
+     "Supermassive black hole",
+     "Sagittarius A*"
+    ],
+    [
+     "Satellite",
+     "satellites"
+    ],
+    [
+     "Galaxy",
+     "galaxies"
+    ],
+    [
+     "Meteor",
+     "meteors",
+     "shooting star"
+    ],
+    [
+     "Meteoroid",
+     "meteoroids",
+     "space rock",
+     "space rocks"
+    ],
+    [
+     "Astronaut",
+     "astronauts",
+     "cosmonaut",
+     "spaceman",
+     "spacewoman"
+    ],
+    [
+     "Space station",
+     "International Space Station",
+     "ISS"
+    ],
+    [
+     "Rocket",
+     "rockets"
+    ],
+    [
+     "Spaceship",
+     "spacecraft"
+    ],
+    [
+     "Space Shuttle",
+     "shuttle"
+    ],
+    [
+     "Nebula",
+     "nebulae",
+     "nebulas"
+    ],
+    [
+     "Space junk",
+     "space debris",
+     "orbital debris"
+    ],
+    [
+     "Dust",
+     "space dust",
+     "cosmic dust",
+     "stardust"
+    ],
+    [
+     "Gas",
+     "gas cloud",
+     "gas clouds",
+     "interstellar gas"
+    ],
+    [
+     "Vacuum",
+     "empty space",
+     "nothing"
+    ],
+    "Mars",
+    "Jupiter",
+    "Saturn",
+    "Venus",
+    "Mercury",
+    "Uranus",
+    "Neptune",
+    [
+     "Earth",
+     "the Earth"
+    ],
+    "Pluto",
+    [
+     "Dwarf planet",
+     "dwarf planets"
+    ],
+    "Ceres",
+    "Eris",
+    "Haumea",
+    "Makemake",
+    "Vesta",
+    "Sedna",
+    [
+     "Milky Way",
+     "the Milky Way"
+    ],
+    [
+     "Andromeda",
+     "Andromeda Galaxy"
+    ],
+    [
+     "Constellation",
+     "constellations"
+    ],
+    [
+     "Orion",
+     "Orion constellation"
+    ],
+    [
+     "The Plough",
+     "Plough",
+     "Big Dipper",
+     "Ursa Major",
+     "Great Bear"
+    ],
+    [
+     "Solar system",
+     "solar systems"
+    ],
+    [
+     "Asteroid belt",
+     "the asteroid belt"
+    ],
+    "Kuiper belt",
+    "Oort cloud",
+    [
+     "Rings",
+     "planetary rings",
+     "Saturn's rings",
+     "rings of Saturn"
+    ],
+    [
+     "Supernova",
+     "supernovae",
+     "supernovas"
+    ],
+    [
+     "Neutron star",
+     "neutron stars"
+    ],
+    [
+     "Pulsar",
+     "pulsars"
+    ],
+    [
+     "Quasar",
+     "quasars"
+    ],
+    [
+     "Red giant",
+     "red giants"
+    ],
+    [
+     "White dwarf",
+     "white dwarfs"
+    ],
+    [
+     "Brown dwarf",
+     "brown dwarfs"
+    ],
+    [
+     "Red dwarf",
+     "red dwarfs"
+    ],
+    [
+     "Exoplanet",
+     "exoplanets",
+     "extrasolar planet"
+    ],
+    [
+     "Wormhole",
+     "wormholes"
+    ],
+    "Dark matter",
+    "Dark energy",
+    [
+     "Radiation",
+     "cosmic radiation",
+     "cosmic rays",
+     "cosmic ray"
+    ],
+    "Solar wind",
+    [
+     "Light",
+     "starlight",
+     "sunlight"
+    ],
+    [
+     "Microwaves",
+     "cosmic microwave background",
+     "CMB"
+    ],
+    [
+     "Magnetic field",
+     "magnetic fields"
+    ],
+    "Gravity",
+    "Hydrogen",
+    "Helium",
+    [
+     "Ice",
+     "water ice"
+    ],
+    "Water",
+    [
+     "Space probe",
+     "probe",
+     "probes"
+    ],
+    [
+     "Rover",
+     "rovers"
+    ],
+    [
+     "Telescope",
+     "space telescope"
+    ],
+    [
+     "Hubble",
+     "Hubble Space Telescope"
+    ],
+    [
+     "James Webb Space Telescope",
+     "James Webb",
+     "JWST",
+     "Webb telescope"
+    ],
+    [
+     "Voyager",
+     "Voyager 1",
+     "Voyager 2"
+    ],
+    [
+     "Tiangong",
+     "Chinese space station"
+    ],
+    [
+     "Starlink",
+     "Starlink satellites"
+    ],
+    [
+     "GPS satellite",
+     "GPS satellites"
+    ],
+    "Weather satellite",
+    [
+     "Spacesuit",
+     "space suit"
+    ],
+    [
+     "Tesla Roadster",
+     "Starman",
+     "Elon Musk's car"
+    ],
+    [
+     "Trojan asteroids",
+     "Trojans"
+    ],
+    [
+     "Centaur",
+     "centaurs"
+    ],
+    [
+     "Planetoid",
+     "planetesimal"
+    ],
+    "Moonlet",
+    [
+     "Interstellar object",
+     "'Oumuamua",
+     "Oumuamua"
+    ],
+    [
+     "Halley's Comet",
+     "Halley"
+    ],
+    "Phobos",
+    "Deimos",
+    "Titan",
+    "Europa",
+    "Io",
+    "Ganymede",
+    "Callisto",
+    "Enceladus",
+    "Triton",
+    "Charon",
+    [
+     "Proxima Centauri",
+     "Alpha Centauri"
+    ],
+    [
+     "Polaris",
+     "North Star",
+     "Pole Star"
+    ],
+    [
+     "Sirius",
+     "Dog Star"
+    ],
+    "Betelgeuse",
+    "Orion Nebula",
+    "Crab Nebula",
+    [
+     "Pleiades",
+     "Seven Sisters"
+    ],
+    [
+     "Star cluster",
+     "star clusters",
+     "globular cluster",
+     "open cluster"
+    ],
+    [
+     "Galaxy cluster",
+     "galaxy clusters",
+     "supercluster"
+    ],
+    "Cosmic web",
+    [
+     "Void",
+     "voids",
+     "cosmic void"
+    ],
+    [
+     "Gamma-ray burst",
+     "gamma ray burst"
+    ],
+    [
+     "Solar flare",
+     "solar flares"
+    ],
+    [
+     "Sunspot",
+     "sunspots"
+    ],
+    "Plasma",
+    "Magnetar",
+    [
+     "Binary star",
+     "double star"
+    ],
+    "Protostar",
+    [
+     "Accretion disc",
+     "accretion disk"
+    ],
+    "Event horizon",
+    "Interstellar medium",
+    [
+     "Atoms",
+     "atom",
+     "particles"
+    ],
+    [
+     "Neutrinos",
+     "neutrino"
+    ],
+    [
+     "Photons",
+     "photon"
+    ],
+    [
+     "Meteorite",
+     "meteorites"
+    ],
+    [
+     "Space tourist",
+     "space tourists"
+    ],
+    "Space food",
+    "Space toilet",
+    [
+     "Solar panels",
+     "solar panel",
+     "solar array"
+    ],
+    [
+     "Spent rocket stage",
+     "rocket stage",
+     "rocket booster"
+    ],
+    [
+     "Dead satellite",
+     "dead satellites"
+    ],
+    [
+     "Ice giant",
+     "ice giants"
+    ],
+    [
+     "Gas giant",
+     "gas giants"
+    ],
+    [
+     "Rogue planet",
+     "rogue planets"
+    ]
+   ]
+  },
+  {
+   "id": "scbc-on-the-moon",
+   "text": "Name something found on the Moon (natural or left there by people)",
+   "tags": [
+    "space"
+   ],
+   "answers": [
+    [
+     "Crater",
+     "craters"
+    ],
+    [
+     "Rock",
+     "rocks",
+     "moon rock",
+     "moon rocks",
+     "stones"
+    ],
+    [
+     "Dust",
+     "moon dust",
+     "lunar dust"
+    ],
+    [
+     "Flag",
+     "flags",
+     "American flag",
+     "US flag",
+     "Stars and Stripes",
+     "Chinese flag"
+    ],
+    [
+     "Footprints",
+     "footprint",
+     "bootprints",
+     "boot prints",
+     "Neil Armstrong's footprint"
+    ],
+    [
+     "Lunar rover",
+     "moon buggy",
+     "Lunar Roving Vehicle",
+     "LRV",
+     "rover",
+     "moon rover",
+     "moon car"
+    ],
+    [
+     "Golf balls",
+     "golf ball",
+     "Alan Shepard's golf balls"
+    ],
+    [
+     "Lunar module",
+     "lunar lander",
+     "LEM",
+     "lunar module descent stage",
+     "Eagle",
+     "lander",
+     "moon lander"
+    ],
+    [
+     "Mountains",
+     "mountain",
+     "lunar mountains"
+    ],
+    [
+     "Seas",
+     "sea",
+     "maria",
+     "mare",
+     "lunar seas"
+    ],
+    [
+     "Sea of Tranquility",
+     "Sea of Tranquillity",
+     "Mare Tranquillitatis",
+     "Tranquility Base"
+    ],
+    [
+     "Regolith",
+     "lunar regolith",
+     "soil",
+     "moon soil"
+    ],
+    [
+     "Water ice",
+     "ice",
+     "water"
+    ],
+    [
+     "Helium-3",
+     "helium 3"
+    ],
+    [
+     "Valleys",
+     "valley",
+     "rilles",
+     "rille"
+    ],
+    [
+     "Highlands",
+     "lunar highlands"
+    ],
+    [
+     "Plains",
+     "lava plains"
+    ],
+    [
+     "Boulders",
+     "boulder"
+    ],
+    "Basalt",
+    "Anorthosite",
+    "Breccia",
+    [
+     "Glass beads",
+     "volcanic glass",
+     "orange soil"
+    ],
+    [
+     "Lava tubes",
+     "lava tube",
+     "caves"
+    ],
+    [
+     "Plaque",
+     "Apollo 11 plaque",
+     "we came in peace plaque"
+    ],
+    [
+     "Fallen Astronaut",
+     "Fallen Astronaut statue",
+     "statue",
+     "memorial plaque"
+    ],
+    [
+     "Family photo",
+     "photograph",
+     "Charlie Duke's family photo",
+     "photo"
+    ],
+    [
+     "Feather",
+     "falcon feather"
+    ],
+    [
+     "Hammer",
+     "geology hammer"
+    ],
+    [
+     "Retroreflectors",
+     "retroreflector",
+     "mirrors",
+     "mirror",
+     "laser reflectors"
+    ],
+    [
+     "Seismometers",
+     "seismometer"
+    ],
+    [
+     "Scientific instruments",
+     "experiments",
+     "ALSEP"
+    ],
+    [
+     "Cameras",
+     "camera",
+     "Hasselblad cameras"
+    ],
+    [
+     "Bags of poo",
+     "human waste",
+     "poo",
+     "faeces",
+     "urine bags",
+     "bags of waste",
+     "wee"
+    ],
+    [
+     "Boots",
+     "moon boots",
+     "overshoes",
+     "Neil Armstrong's boots"
+    ],
+    [
+     "Backpacks",
+     "life support backpacks",
+     "PLSS"
+    ],
+    [
+     "Tools",
+     "scoops",
+     "scoop",
+     "tongs",
+     "rakes",
+     "shovel"
+    ],
+    [
+     "Olive branch",
+     "gold olive branch"
+    ],
+    [
+     "Silicon disc",
+     "goodwill messages disc"
+    ],
+    [
+     "Medals",
+     "Gagarin medal",
+     "Komarov medal"
+    ],
+    [
+     "Apollo 1 patch",
+     "mission patch",
+     "patches"
+    ],
+    [
+     "Javelin",
+     "Edgar Mitchell's javelin"
+    ],
+    [
+     "Rubbish",
+     "litter",
+     "junk",
+     "space junk",
+     "debris"
+    ],
+    [
+     "Saturn V rocket stages",
+     "S-IVB",
+     "crashed rocket stages",
+     "rocket stage"
+    ],
+    [
+     "Lunokhod",
+     "Lunokhod 1",
+     "Lunokhod 2"
+    ],
+    [
+     "Luna probes",
+     "Luna 2",
+     "Luna 9",
+     "Luna lander"
+    ],
+    [
+     "Surveyor",
+     "Surveyor probe",
+     "Surveyor 3"
+    ],
+    [
+     "Ranger",
+     "Ranger probes"
+    ],
+    [
+     "Yutu",
+     "Yutu rover",
+     "Yutu-2",
+     "Jade Rabbit"
+    ],
+    [
+     "Chang'e lander",
+     "Chang'e",
+     "Chang'e 3",
+     "Chang'e 4",
+     "Chang'e 5",
+     "Chang'e 6"
+    ],
+    [
+     "Vikram",
+     "Vikram lander",
+     "Chandrayaan-3",
+     "Chandrayaan"
+    ],
+    [
+     "Pragyan",
+     "Pragyan rover"
+    ],
+    [
+     "SLIM",
+     "Japanese lander"
+    ],
+    [
+     "Odysseus",
+     "Intuitive Machines lander"
+    ],
+    "Blue Ghost",
+    [
+     "Beresheet",
+     "Israeli lander"
+    ],
+    [
+     "Athena",
+     "IM-2"
+    ],
+    [
+     "Hakuto-R",
+     "ispace lander",
+     "Resilience"
+    ],
+    "Luna 25",
+    [
+     "Tardigrades",
+     "water bears"
+    ],
+    [
+     "Crashed probes",
+     "crashed spacecraft",
+     "impact craters from probes"
+    ],
+    [
+     "Tycho",
+     "Tycho crater"
+    ],
+    [
+     "Copernicus",
+     "Copernicus crater"
+    ],
+    [
+     "Shackleton crater",
+     "Shackleton"
+    ],
+    [
+     "Far side",
+     "the far side",
+     "dark side of the Moon",
+     "dark side"
+    ],
+    [
+     "South Pole",
+     "lunar south pole"
+    ],
+    [
+     "North Pole",
+     "lunar north pole"
+    ],
+    [
+     "Ocean of Storms",
+     "Oceanus Procellarum"
+    ],
+    [
+     "Sea of Serenity",
+     "Mare Serenitatis"
+    ],
+    [
+     "Sea of Crises",
+     "Mare Crisium"
+    ],
+    [
+     "Sea of Rains",
+     "Mare Imbrium"
+    ],
+    "Hadley Rille",
+    [
+     "Apennine mountains",
+     "Montes Apenninus"
+    ],
+    [
+     "Moonquakes",
+     "moonquake"
+    ],
+    [
+     "Volcanoes",
+     "extinct volcanoes",
+     "volcanic domes"
+    ],
+    [
+     "Lava",
+     "old lava",
+     "solidified lava"
+    ],
+    "Iron",
+    "Titanium",
+    [
+     "Aluminium",
+     "aluminum"
+    ],
+    "Silicon",
+    [
+     "Oxygen in rocks",
+     "oxygen"
+    ],
+    "Ilmenite",
+    "Armalcolite",
+    "Tranquillityite",
+    "Pyroxferroite",
+    [
+     "Meteorites",
+     "meteorite"
+    ],
+    [
+     "Ejecta",
+     "rays",
+     "crater rays"
+    ],
+    [
+     "Impact basins",
+     "basins",
+     "South Pole-Aitken basin"
+    ],
+    [
+     "Bible",
+     "James Irwin's Bible"
+    ],
+    [
+     "Artworks",
+     "art",
+     "Lunar Codex"
+    ],
+    [
+     "Ashes",
+     "Eugene Shoemaker's ashes",
+     "human ashes",
+     "cremated remains"
+    ]
+   ]
+  },
+  {
+   "id": "scbc-transparent",
+   "text": "Name something that's transparent (see-through)",
+   "tags": [
+    "science"
+   ],
+   "answers": [
+    "Glass",
+    [
+     "Window",
+     "windows",
+     "window pane",
+     "windowpane"
+    ],
+    "Water",
+    "Air",
+    [
+     "Cling film",
+     "clingfilm",
+     "plastic wrap",
+     "Saran wrap",
+     "cling wrap"
+    ],
+    [
+     "Glasses",
+     "spectacles",
+     "lenses",
+     "lens"
+    ],
+    [
+     "Ice",
+     "ice cube",
+     "clear ice"
+    ],
+    [
+     "Plastic",
+     "clear plastic"
+    ],
+    [
+     "Perspex",
+     "acrylic",
+     "Plexiglas",
+     "plexiglass"
+    ],
+    "Diamond",
+    [
+     "Windscreen",
+     "windshield"
+    ],
+    [
+     "Contact lenses",
+     "contact lens"
+    ],
+    [
+     "Bubble",
+     "bubbles",
+     "soap bubble"
+    ],
+    "Jellyfish",
+    [
+     "Glass bottle",
+     "bottle",
+     "water bottle"
+    ],
+    "Plastic bottle",
+    [
+     "Drinking glass",
+     "tumbler",
+     "pint glass",
+     "wine glass"
+    ],
+    [
+     "Fish tank",
+     "aquarium"
+    ],
+    [
+     "Clear umbrella",
+     "bubble umbrella"
+    ],
+    [
+     "Sandwich bag",
+     "freezer bag",
+     "plastic bag",
+     "zip lock bag",
+     "ziplock bag"
+    ],
+    [
+     "Sellotape",
+     "sticky tape",
+     "Scotch tape"
+    ],
+    "Greenhouse",
+    "Conservatory",
+    [
+     "Glass door",
+     "patio door",
+     "sliding door"
+    ],
+    [
+     "Shower screen",
+     "shower door"
+    ],
+    [
+     "Phone screen protector",
+     "screen protector"
+    ],
+    [
+     "Watch face",
+     "watch glass"
+    ],
+    "Magnifying glass",
+    [
+     "Prism",
+     "glass prism"
+    ],
+    "Crystal ball",
+    [
+     "Sunglasses",
+     "shades"
+    ],
+    [
+     "Microscope slide",
+     "slide"
+    ],
+    "Test tube",
+    "Beaker",
+    "Petri dish",
+    [
+     "Light bulb",
+     "bulb"
+    ],
+    [
+     "Jam jar",
+     "glass jar",
+     "jar"
+    ],
+    "Vodka",
+    "Gin",
+    [
+     "Lemonade",
+     "clear lemonade"
+    ],
+    [
+     "Sparkling water",
+     "soda water",
+     "fizzy water"
+    ],
+    [
+     "Tonic water",
+     "tonic"
+    ],
+    [
+     "Vinegar",
+     "white vinegar"
+    ],
+    [
+     "Cooking oil",
+     "vegetable oil",
+     "oil"
+    ],
+    [
+     "Salt water",
+     "seawater"
+    ],
+    [
+     "Rain",
+     "raindrop",
+     "raindrops"
+    ],
+    [
+     "Tears",
+     "tear"
+    ],
+    [
+     "Dew",
+     "dewdrop"
+    ],
+    "Glass frog",
+    [
+     "Ghost shrimp",
+     "glass shrimp"
+    ],
+    [
+     "Glass catfish",
+     "ghost catfish"
+    ],
+    [
+     "Barreleye fish",
+     "barreleye"
+    ],
+    [
+     "Comb jelly",
+     "ctenophore"
+    ],
+    [
+     "Insect wings",
+     "fly wings",
+     "dragonfly wings",
+     "wings"
+    ],
+    [
+     "Eye lens",
+     "lens of the eye",
+     "cornea"
+    ],
+    [
+     "Crystal",
+     "crystals"
+    ],
+    [
+     "Quartz",
+     "clear quartz",
+     "rock crystal"
+    ],
+    [
+     "Glass marble",
+     "marble",
+     "marbles"
+    ],
+    "Sugar glass",
+    [
+     "Jelly",
+     "clear jelly"
+    ],
+    [
+     "Gel",
+     "hand gel",
+     "hair gel",
+     "hand sanitiser"
+    ],
+    [
+     "Clear nail varnish",
+     "top coat"
+    ],
+    [
+     "Varnish",
+     "lacquer",
+     "clear coat"
+    ],
+    [
+     "Resin",
+     "epoxy resin"
+    ],
+    "Silicone",
+    [
+     "Polythene",
+     "polyethylene"
+    ],
+    "Cellophane",
+    [
+     "Acetate",
+     "overhead projector sheet",
+     "OHP sheet"
+    ],
+    "Bubble wrap",
+    [
+     "Plastic wallet",
+     "poly pocket",
+     "punched pocket"
+    ],
+    [
+     "Plastic cup",
+     "clear plastic cup"
+    ],
+    "Porthole",
+    [
+     "Skylight",
+     "roof light"
+    ],
+    [
+     "Visor",
+     "helmet visor"
+    ],
+    [
+     "Goggles",
+     "swimming goggles",
+     "safety goggles"
+    ],
+    [
+     "Face shield",
+     "face visor"
+    ],
+    "Riot shield",
+    [
+     "Bulletproof glass",
+     "bullet-resistant glass"
+    ],
+    [
+     "Fibre optic cable",
+     "optical fibre",
+     "fiber optic"
+    ],
+    "Snow globe",
+    [
+     "Hourglass",
+     "egg timer"
+    ],
+    "Thermometer",
+    [
+     "Ruler",
+     "clear ruler",
+     "plastic ruler"
+    ],
+    "Protractor",
+    [
+     "Glass slipper",
+     "Cinderella's slipper"
+    ],
+    [
+     "Display case",
+     "glass cabinet"
+    ],
+    "Bus shelter",
+    [
+     "Shop window",
+     "shopfront"
+    ],
+    "Glass table",
+    [
+     "Vase",
+     "glass vase"
+    ],
+    [
+     "Pyrex",
+     "Pyrex dish",
+     "glass dish"
+    ],
+    "Hydrogen",
+    "Oxygen",
+    "Nitrogen",
+    [
+     "Carbon dioxide",
+     "CO2"
+    ],
+    [
+     "Gas",
+     "gases"
+    ],
+    "Vacuum",
+    [
+     "Sapphire glass",
+     "sapphire"
+    ],
+    "Mica",
+    [
+     "Gelatine sheet",
+     "gelatin"
+    ],
+    [
+     "Clear soap",
+     "glycerine soap"
+    ],
+    "Ice sculpture",
+    [
+     "Icicle",
+     "icicles"
+    ],
+    "Glacier ice",
+    "Fishing line",
+    [
+     "Glass bead",
+     "beads"
+    ],
+    [
+     "Tights",
+     "stockings",
+     "sheer tights"
+    ],
+    [
+     "Net curtain",
+     "net curtains",
+     "voile"
+    ],
+    "Chiffon",
+    "Organza",
+    "Tulle",
+    "Veil",
+    "Mosquito net",
+    [
+     "Egg white",
+     "raw egg white"
+    ],
+    [
+     "Glass bricks",
+     "glass block"
+    ],
+    "Monocle"
+   ]
+  },
+  {
+   "id": "scbc-sinks",
+   "text": "Name something that sinks in water",
+   "tags": [
+    "science"
+   ],
+   "answers": [
+    [
+     "Rock",
+     "rocks",
+     "stone",
+     "stones",
+     "pebble",
+     "pebbles"
+    ],
+    "Anchor",
+    [
+     "Coin",
+     "coins",
+     "penny",
+     "pound coin"
+    ],
+    [
+     "Brick",
+     "bricks"
+    ],
+    [
+     "Metal",
+     "piece of metal"
+    ],
+    "Iron",
+    "Steel",
+    "Lead",
+    [
+     "Key",
+     "keys"
+    ],
+    "Submarine",
+    [
+     "Titanic",
+     "the Titanic"
+    ],
+    [
+     "Sand",
+     "grain of sand"
+    ],
+    [
+     "Shipwreck",
+     "wreck",
+     "sunken ship"
+    ],
+    [
+     "Weight",
+     "weights",
+     "diving weight",
+     "dumbbell"
+    ],
+    [
+     "Gold",
+     "gold bar",
+     "gold coin"
+    ],
+    [
+     "Ring",
+     "wedding ring",
+     "jewellery"
+    ],
+    "Spoon",
+    "Cutlery",
+    [
+     "Fork",
+     "forks"
+    ],
+    [
+     "Knife",
+     "knives"
+    ],
+    [
+     "Nail",
+     "nails"
+    ],
+    [
+     "Screw",
+     "screws"
+    ],
+    [
+     "Marble",
+     "marbles",
+     "glass marble"
+    ],
+    [
+     "Glass",
+     "broken glass",
+     "glass bottle full of water"
+    ],
+    [
+     "Phone",
+     "mobile phone",
+     "smartphone",
+     "iPhone"
+    ],
+    [
+     "Sinker",
+     "fishing weight",
+     "lead weight"
+    ],
+    [
+     "Diver",
+     "scuba diver"
+    ],
+    [
+     "Fresh egg",
+     "egg",
+     "eggs",
+     "raw egg"
+    ],
+    [
+     "Grape",
+     "grapes"
+    ],
+    [
+     "Potato",
+     "potatoes"
+    ],
+    [
+     "Carrot",
+     "carrots"
+    ],
+    [
+     "Pasta",
+     "uncooked pasta"
+    ],
+    [
+     "Rice",
+     "grains of rice"
+    ],
+    "Honey",
+    [
+     "Golden syrup",
+     "syrup",
+     "treacle"
+    ],
+    "Salt",
+    "Sugar",
+    "Ketchup",
+    [
+     "Clay",
+     "modelling clay",
+     "Plasticine"
+    ],
+    [
+     "Concrete",
+     "cement",
+     "breeze block"
+    ],
+    [
+     "Sinking ship",
+     "boat with a hole"
+    ],
+    [
+     "Cannonball",
+     "cannon ball"
+    ],
+    "Bowling ball",
+    "Shot put",
+    "Golf ball",
+    [
+     "Dice",
+     "die"
+    ],
+    [
+     "Lego",
+     "Lego brick"
+    ],
+    [
+     "Batteries",
+     "battery"
+    ],
+    [
+     "Ball bearing",
+     "ball bearings"
+    ],
+    [
+     "Paperclip",
+     "paper clip",
+     "paper clips"
+    ],
+    [
+     "Pin",
+     "pins"
+    ],
+    [
+     "Needle",
+     "needles"
+    ],
+    [
+     "Bolt",
+     "bolts",
+     "nut",
+     "nuts"
+    ],
+    "Hammer",
+    "Spanner",
+    "Scissors",
+    "Pliers",
+    [
+     "Saucepan",
+     "pot",
+     "pan"
+    ],
+    [
+     "Mug",
+     "cup",
+     "ceramic mug"
+    ],
+    [
+     "Plate",
+     "plates",
+     "dinner plate"
+    ],
+    [
+     "Dentures",
+     "false teeth"
+    ],
+    [
+     "Bone",
+     "bones"
+    ],
+    [
+     "Shell",
+     "shells",
+     "seashell",
+     "seashells"
+    ],
+    "Coral",
+    [
+     "Tooth",
+     "teeth"
+    ],
+    [
+     "Car",
+     "cars"
+    ],
+    [
+     "Bicycle",
+     "bike"
+    ],
+    "Shopping trolley",
+    [
+     "Rubbish",
+     "litter"
+    ],
+    [
+     "Tin can",
+     "full tin can",
+     "can of beans"
+    ],
+    [
+     "Unopened can of Coke",
+     "can of Coke",
+     "full can of Coca-Cola"
+    ],
+    [
+     "Sunken treasure",
+     "treasure",
+     "treasure chest"
+    ],
+    "Statue",
+    [
+     "Gravestone",
+     "headstone"
+    ],
+    [
+     "Lump of coal",
+     "coal"
+    ],
+    "Granite",
+    "Slate",
+    "Marble rock",
+    "Chalk",
+    "Flint",
+    "Diamond",
+    [
+     "Gemstone",
+     "gem",
+     "gems"
+    ],
+    [
+     "Pearl",
+     "pearls"
+    ],
+    [
+     "Crab",
+     "crabs"
+    ],
+    "Lobster",
+    "Starfish",
+    "Sea urchin",
+    [
+     "Clam",
+     "clams"
+    ],
+    [
+     "Oyster",
+     "oysters"
+    ],
+    [
+     "Mussel",
+     "mussels"
+    ],
+    [
+     "Snail",
+     "water snail"
+    ],
+    [
+     "Stingray",
+     "ray"
+    ],
+    [
+     "Flatfish",
+     "plaice",
+     "flounder",
+     "sole"
+    ],
+    "Octopus",
+    "Sea cucumber",
+    "Shark",
+    [
+     "Hippo",
+     "hippopotamus"
+    ],
+    [
+     "Ebony",
+     "ebony wood"
+    ],
+    "Lignum vitae",
+    "Ironwood",
+    [
+     "Waterlogged wood",
+     "sodden wood",
+     "waterlogged log"
+    ],
+    "Bog oak",
+    [
+     "Raisin",
+     "raisins",
+     "sultanas"
+    ],
+    [
+     "Sweetcorn",
+     "corn",
+     "corn kernels"
+    ],
+    [
+     "Beans",
+     "baked beans"
+    ],
+    "Chickpeas",
+    "Lentils",
+    "Mango",
+    [
+     "Plum",
+     "plums"
+    ],
+    [
+     "Cherry",
+     "cherries"
+    ],
+    [
+     "Conker",
+     "conkers"
+    ],
+    [
+     "Acorn",
+     "acorns"
+    ],
+    [
+     "Steak",
+     "meat"
+    ],
+    "Chicken",
+    [
+     "Prawns",
+     "shrimp"
+    ],
+    "Cheese",
+    "Chocolate",
+    [
+     "Sweets",
+     "boiled sweets"
+    ],
+    "Peanut butter",
+    "Toothpaste",
+    "Pencil sharpener",
+    [
+     "Rubber",
+     "eraser"
+    ],
+    [
+     "Plastic bottle full of water",
+     "full water bottle"
+    ],
+    [
+     "PET bottle",
+     "PET plastic",
+     "PVC"
+    ],
+    "Nylon",
+    "Glass beads",
+    [
+     "Tiles",
+     "tile",
+     "ceramic tile"
+    ],
+    [
+     "Pottery",
+     "ceramics",
+     "china"
+    ],
+    "Brass",
+    "Copper",
+    "Silver",
+    "Platinum",
+    "Tungsten",
+    "Mercury",
+    "Gravel",
+    [
+     "Mud",
+     "silt",
+     "sediment"
+    ],
+    [
+     "Dirt",
+     "soil",
+     "earth"
+    ],
+    [
+     "Bath plug",
+     "plug",
+     "sink plug"
+    ],
+    [
+     "Fishing hook",
+     "fish hook"
+    ],
+    [
+     "Lead shot",
+     "pellets"
+    ],
+    [
+     "Bullets",
+     "bullet"
+    ],
+    [
+     "Anchor chain",
+     "chain"
+    ],
+    "Torpedo",
+    "Depth charge",
+    "Diving bell",
+    [
+     "Bathyscaphe",
+     "bathysphere"
+    ],
+    [
+     "Wet sponge",
+     "soaked sponge"
+    ]
+   ]
+  },
+  {
+   "id": "scbc-liquids",
+   "text": "Name something that's a liquid at room temperature",
+   "tags": [
+    "science"
+   ],
+   "answers": [
+    [
+     "Water",
+     "H2O"
+    ],
+    "Milk",
+    [
+     "Oil",
+     "cooking oil",
+     "vegetable oil"
+    ],
+    [
+     "Juice",
+     "fruit juice"
+    ],
+    [
+     "Orange juice",
+     "OJ"
+    ],
+    "Apple juice",
+    "Tomato juice",
+    "Cranberry juice",
+    "Pineapple juice",
+    "Grape juice",
+    "Blood",
+    [
+     "Mercury",
+     "quicksilver",
+     "Hg"
+    ],
+    [
+     "Petrol",
+     "gasoline"
+    ],
+    "Diesel",
+    [
+     "Wine",
+     "red wine",
+     "white wine",
+     "rosé"
+    ],
+    "Beer",
+    "Lager",
+    "Stout",
+    "Ale",
+    "Bitter",
+    "Tea",
+    "Coffee",
+    "Vinegar",
+    "Olive oil",
+    "Lemonade",
+    [
+     "Cola",
+     "Coke",
+     "Coca-Cola"
+    ],
+    "Pepsi",
+    [
+     "Squash",
+     "cordial",
+     "orange squash"
+    ],
+    "Ribena",
+    "Vodka",
+    [
+     "Whisky",
+     "whiskey",
+     "Scotch"
+    ],
+    "Gin",
+    "Rum",
+    [
+     "Brandy",
+     "cognac"
+    ],
+    "Cider",
+    [
+     "Champagne",
+     "sparkling wine",
+     "bubbly"
+    ],
+    "Prosecco",
+    "Cava",
+    "Sherry",
+    "Port",
+    "Tequila",
+    [
+     "Spirits",
+     "alcohol",
+     "booze"
+    ],
+    [
+     "Ethanol",
+     "ethyl alcohol"
+    ],
+    [
+     "Methanol",
+     "methyl alcohol"
+    ],
+    [
+     "Rubbing alcohol",
+     "isopropyl alcohol",
+     "isopropanol",
+     "surgical spirit"
+    ],
+    [
+     "Methylated spirits",
+     "meths"
+    ],
+    [
+     "White spirit",
+     "turps",
+     "turpentine"
+    ],
+    [
+     "Paraffin",
+     "kerosene",
+     "jet fuel"
+    ],
+    [
+     "Bromine",
+     "Br"
+    ],
+    [
+     "Acetone",
+     "nail varnish remover",
+     "nail polish remover"
+    ],
+    "Bleach",
+    [
+     "Washing-up liquid",
+     "washing up liquid",
+     "dish soap"
+    ],
+    "Shampoo",
+    "Conditioner",
+    [
+     "Shower gel",
+     "body wash"
+    ],
+    [
+     "Liquid soap",
+     "hand wash",
+     "handwash"
+    ],
+    [
+     "Hand sanitiser",
+     "hand sanitizer",
+     "hand gel"
+    ],
+    "Mouthwash",
+    [
+     "Perfume",
+     "cologne"
+    ],
+    "Aftershave",
+    [
+     "Nail varnish",
+     "nail polish"
+    ],
+    [
+     "Paint",
+     "emulsion",
+     "gloss paint"
+    ],
+    "Ink",
+    [
+     "Glue",
+     "PVA",
+     "superglue",
+     "liquid glue"
+    ],
+    [
+     "Antifreeze",
+     "coolant"
+    ],
+    [
+     "Engine oil",
+     "motor oil"
+    ],
+    "Brake fluid",
+    [
+     "Screenwash",
+     "windscreen wash",
+     "washer fluid"
+    ],
+    [
+     "Sea water",
+     "seawater",
+     "salt water",
+     "brine",
+     "sea",
+     "ocean"
+    ],
+    [
+     "Rain",
+     "rainwater"
+    ],
+    "Tears",
+    [
+     "Saliva",
+     "spit"
+    ],
+    "Sweat",
+    [
+     "Urine",
+     "wee",
+     "pee"
+    ],
+    "Bile",
+    [
+     "Stomach acid",
+     "gastric juice"
+    ],
+    [
+     "Plasma",
+     "blood plasma"
+    ],
+    "Lymph",
+    [
+     "Mucus",
+     "snot"
+    ],
+    "Pus",
+    [
+     "Cerebrospinal fluid",
+     "spinal fluid"
+    ],
+    "Amniotic fluid",
+    [
+     "Synovial fluid",
+     "joint fluid"
+    ],
+    "Breast milk",
+    [
+     "Sap",
+     "tree sap"
+    ],
+    "Nectar",
+    "Honey",
+    [
+     "Golden syrup",
+     "syrup"
+    ],
+    "Treacle",
+    "Molasses",
+    "Maple syrup",
+    [
+     "Ketchup",
+     "tomato ketchup",
+     "tomato sauce"
+    ],
+    [
+     "Soy sauce",
+     "soya sauce"
+    ],
+    [
+     "Worcestershire sauce",
+     "Worcester sauce"
+    ],
+    "Gravy",
+    "Soup",
+    "Custard",
+    [
+     "Cream",
+     "single cream",
+     "double cream"
+    ],
+    [
+     "Yoghurt drink",
+     "drinking yoghurt",
+     "kefir"
+    ],
+    "Smoothie",
+    "Milkshake",
+    [
+     "Hot chocolate",
+     "cocoa"
+    ],
+    "Energy drink",
+    "Red Bull",
+    "Monster",
+    "Sports drink",
+    "Lucozade",
+    "Gatorade",
+    "Powerade",
+    [
+     "Fizzy drink",
+     "pop",
+     "soft drink",
+     "soda",
+     "fizzy pop"
+    ],
+    [
+     "Sparkling water",
+     "soda water",
+     "fizzy water",
+     "carbonated water"
+    ],
+    [
+     "Tonic water",
+     "tonic"
+    ],
+    [
+     "Irn-Bru",
+     "Irn Bru"
+    ],
+    "Vimto",
+    "Fanta",
+    "Sprite",
+    [
+     "7 Up",
+     "7Up",
+     "Seven Up"
+    ],
+    "Ginger beer",
+    "Lemon juice",
+    "Lime juice",
+    "Coconut water",
+    "Coconut milk",
+    "Oat milk",
+    "Almond milk",
+    [
+     "Soya milk",
+     "soy milk"
+    ],
+    "Buttermilk",
+    [
+     "Stock",
+     "broth",
+     "bone broth"
+    ],
+    "Sunflower oil",
+    [
+     "Rapeseed oil",
+     "canola oil"
+    ],
+    "Sesame oil",
+    "Fish sauce",
+    [
+     "Hot sauce",
+     "Tabasco",
+     "sriracha"
+    ],
+    [
+     "Vanilla extract",
+     "vanilla essence"
+    ],
+    "Food colouring",
+    "Liqueur",
+    "Baileys",
+    "Cointreau",
+    "Amaretto",
+    "Absinthe",
+    "Sake",
+    "Mead",
+    [
+     "Crude oil",
+     "petroleum"
+    ],
+    [
+     "Meltwater",
+     "melted ice",
+     "melted snow"
+    ],
+    "Hydrochloric acid",
+    [
+     "Sulphuric acid",
+     "sulfuric acid"
+    ],
+    "Nitric acid",
+    [
+     "Acetic acid",
+     "ethanoic acid"
+    ],
+    "Formic acid",
+    [
+     "Hydrogen peroxide",
+     "peroxide"
+    ],
+    [
+     "Ammonia solution",
+     "ammonia"
+    ],
+    [
+     "Glycerol",
+     "glycerine",
+     "glycerin"
+    ],
+    "Ethylene glycol",
+    "Benzene",
+    "Toluene",
+    "Chloroform",
+    [
+     "Ether",
+     "diethyl ether"
+    ],
+    "Hexane",
+    "Octane",
+    "Pentane",
+    [
+     "Liquid paraffin",
+     "mineral oil",
+     "baby oil"
+    ],
+    "Silicone oil",
+    [
+     "Lubricant",
+     "lube",
+     "WD-40"
+    ],
+    "Hydraulic fluid",
+    "Transmission fluid",
+    [
+     "Fabric softener",
+     "fabric conditioner",
+     "Lenor"
+    ],
+    [
+     "Liquid detergent",
+     "washing liquid",
+     "laundry liquid"
+    ],
+    [
+     "Disinfectant",
+     "Dettol",
+     "Domestos"
+    ],
+    "Toilet cleaner",
+    [
+     "Floor cleaner",
+     "surface cleaner",
+     "cleaning spray"
+    ],
+    [
+     "Window cleaner",
+     "Windolene"
+    ],
+    "Lighter fluid",
+    [
+     "Tippex",
+     "Tipp-Ex",
+     "correction fluid"
+    ],
+    "Liquid crystal",
+    "Ferrofluid",
+    [
+     "Saline",
+     "saline solution",
+     "salt solution"
+    ],
+    "Eye drops",
+    "Calpol",
+    [
+     "Cough medicine",
+     "cough syrup"
+    ],
+    [
+     "Tincture of iodine",
+     "iodine tincture",
+     "iodine solution"
+    ],
+    "Insulin",
+    "Vaccine",
+    "Contact lens solution",
+    "Liquid eyeliner",
+    [
+     "Foundation",
+     "liquid foundation"
+    ],
+    [
+     "Fake tan",
+     "tanning lotion"
+    ],
+    [
+     "Lotion",
+     "body lotion"
+    ],
+    [
+     "Hair oil",
+     "argan oil"
+    ],
+    [
+     "Essential oil",
+     "lavender oil",
+     "tea tree oil"
+    ],
+    [
+     "Vape juice",
+     "e-liquid"
+    ],
+    "Squid ink",
+    [
+     "River water",
+     "river"
+    ],
+    [
+     "Pond water",
+     "pond"
+    ],
+    [
+     "Lake water",
+     "lake"
+    ],
+    [
+     "Puddle",
+     "puddles"
+    ],
+    [
+     "Dew",
+     "dew drops"
+    ],
+    [
+     "Slush",
+     "slushie",
+     "Slush Puppie"
+    ],
+    [
+     "Cocktail",
+     "cocktails"
+    ],
+    "Pimm's",
+    "Ouzo",
+    "Sambuca",
+    [
+     "Jägermeister",
+     "Jagermeister",
+     "Jager"
+    ],
+    [
+     "Vermouth",
+     "Martini"
+    ],
+    "Kombucha",
+    "Ginger ale",
+    "Root beer",
+    "Dandelion and burdock",
+    "Cream soda",
+    "Lemon squash",
+    [
+     "Rose water",
+     "rosewater"
+    ],
+    "Orange blossom water",
+    [
+     "Pickle juice",
+     "pickle brine"
+    ],
+    "Melted ice cream",
+    [
+     "Batter",
+     "pancake batter"
+    ],
+    [
+     "Egg white",
+     "raw egg"
+    ],
+    "Egg yolk",
+    "Sweet chilli sauce",
+    [
+     "Salad dressing",
+     "vinaigrette",
+     "French dressing"
+    ],
+    "Balsamic vinegar",
+    "Malt vinegar",
+    [
+     "Cider vinegar",
+     "apple cider vinegar"
+    ],
+    "Rice vinegar",
+    "Mirin",
+    "Oyster sauce",
+    "Teriyaki sauce",
+    [
+     "Barbecue sauce",
+     "BBQ sauce"
+    ],
+    "Salad cream",
+    [
+     "Brown sauce",
+     "HP sauce",
+     "HP"
+    ]
+   ]
+  },
+  {
+   "id": "scbc-mined",
+   "text": "Name something that's mined or quarried from the ground",
+   "tags": [
+    "science"
+   ],
+   "answers": [
+    "Coal",
+    "Gold",
+    [
+     "Diamonds",
+     "diamond"
+    ],
+    [
+     "Iron ore",
+     "iron"
+    ],
+    [
+     "Copper",
+     "copper ore"
+    ],
+    "Silver",
+    [
+     "Salt",
+     "rock salt",
+     "halite"
+    ],
+    "Tin",
+    [
+     "Slate",
+     "Welsh slate"
+    ],
+    [
+     "Uranium",
+     "uranium ore"
+    ],
+    "Lithium",
+    [
+     "Lead",
+     "galena"
+    ],
+    "Zinc",
+    "Platinum",
+    [
+     "Emeralds",
+     "emerald"
+    ],
+    [
+     "Rubies",
+     "ruby"
+    ],
+    [
+     "Sapphires",
+     "sapphire"
+    ],
+    [
+     "Gems",
+     "gemstones",
+     "precious stones"
+    ],
+    "Granite",
+    "Marble",
+    "Limestone",
+    "Sandstone",
+    "Chalk",
+    [
+     "Clay",
+     "china clay",
+     "kaolin"
+    ],
+    "Gravel",
+    "Sand",
+    [
+     "Stone",
+     "building stone",
+     "rock"
+    ],
+    [
+     "Ore",
+     "ores",
+     "metal ore"
+    ],
+    [
+     "Minerals",
+     "mineral"
+    ],
+    [
+     "Aluminium ore",
+     "bauxite",
+     "aluminium",
+     "aluminum"
+    ],
+    "Nickel",
+    "Cobalt",
+    "Manganese",
+    [
+     "Chromium",
+     "chromite",
+     "chrome"
+    ],
+    [
+     "Tungsten",
+     "wolframite"
+    ],
+    [
+     "Titanium",
+     "rutile",
+     "ilmenite"
+    ],
+    [
+     "Potash",
+     "potassium"
+    ],
+    [
+     "Phosphate",
+     "phosphate rock"
+    ],
+    "Gypsum",
+    [
+     "Sulphur",
+     "sulfur"
+    ],
+    "Quartz",
+    "Mica",
+    [
+     "Talc",
+     "talcum"
+    ],
+    "Asbestos",
+    "Graphite",
+    [
+     "Jet",
+     "Whitby jet"
+    ],
+    "Amber",
+    [
+     "Opal",
+     "opals"
+    ],
+    "Jade",
+    "Turquoise",
+    "Amethyst",
+    "Topaz",
+    "Garnet",
+    "Lapis lazuli",
+    "Tanzanite",
+    "Aquamarine",
+    "Agate",
+    "Onyx",
+    "Citrine",
+    "Peridot",
+    "Moonstone",
+    "Coltan",
+    [
+     "Rare earth elements",
+     "rare earths",
+     "rare earth metals",
+     "neodymium"
+    ],
+    "Molybdenum",
+    "Vanadium",
+    [
+     "Magnesium",
+     "magnesite"
+    ],
+    [
+     "Boron",
+     "borax"
+    ],
+    [
+     "Fluorspar",
+     "fluorite"
+    ],
+    "Blue John",
+    [
+     "Barite",
+     "baryte",
+     "barytes"
+    ],
+    "Feldspar",
+    [
+     "Silica sand",
+     "silica"
+    ],
+    "Flint",
+    "Basalt",
+    [
+     "Dolerite",
+     "whinstone"
+    ],
+    "Shale",
+    "Oil shale",
+    "Peat",
+    [
+     "Lignite",
+     "brown coal"
+    ],
+    "Anthracite",
+    [
+     "Oil",
+     "crude oil"
+    ],
+    [
+     "Natural gas",
+     "gas"
+    ],
+    [
+     "Tar sands",
+     "oil sands",
+     "bitumen"
+    ],
+    [
+     "Mercury",
+     "cinnabar"
+    ],
+    "Arsenic",
+    "Antimony",
+    "Bismuth",
+    "Cadmium",
+    "Gallium",
+    "Germanium",
+    "Indium",
+    "Silicon",
+    "Palladium",
+    "Rhodium",
+    "Iridium",
+    "Osmium",
+    [
+     "Beryllium",
+     "beryl"
+    ],
+    [
+     "Caesium",
+     "cesium"
+    ],
+    "Strontium",
+    [
+     "Zirconium",
+     "zircon"
+    ],
+    "Tantalum",
+    "Niobium",
+    "Thorium",
+    "Radium",
+    [
+     "Pitchblende",
+     "uraninite"
+    ],
+    [
+     "Hematite",
+     "haematite"
+    ],
+    "Magnetite",
+    [
+     "Pyrite",
+     "fool's gold"
+    ],
+    "Malachite",
+    "Cassiterite",
+    "Bornite",
+    "Chalcopyrite",
+    "Sphalerite",
+    "Dolomite",
+    "Alabaster",
+    "Soapstone",
+    "Serpentine",
+    "Portland stone",
+    "Bath stone",
+    [
+     "York stone",
+     "Yorkstone"
+    ],
+    "Cotswold stone",
+    "Purbeck marble",
+    "Carrara marble",
+    [
+     "Aggregate",
+     "crushed rock",
+     "hardcore"
+    ],
+    "Fuller's earth",
+    "Ball clay",
+    "Fireclay",
+    "Ochre",
+    [
+     "Diatomite",
+     "diatomaceous earth"
+    ],
+    "Vermiculite",
+    "Perlite",
+    "Pumice",
+    "Obsidian",
+    [
+     "Trona",
+     "soda ash"
+    ],
+    [
+     "Nitrates",
+     "nitrate",
+     "saltpetre",
+     "Chile saltpetre"
+    ],
+    "Iodine"
+   ]
+  },
+  {
+   "id": "scbc-space-moments",
+   "text": "Name a famous moment or event in the history of space exploration (up to 2026)",
+   "tags": [
+    "space"
+   ],
+   "answers": [
+    [
+     "Moon landing",
+     "first Moon landing",
+     "Apollo 11",
+     "Apollo 11 Moon landing",
+     "man on the Moon",
+     "first man on the Moon",
+     "one small step",
+     "Neil Armstrong walks on the Moon",
+     "Armstrong on the Moon",
+     "moonwalk",
+     "Neil Armstrong",
+     "Buzz Aldrin"
+    ],
+    [
+     "First man in space",
+     "first human in space",
+     "Yuri Gagarin",
+     "Gagarin",
+     "Gagarin's flight",
+     "Vostok 1"
+    ],
+    [
+     "Sputnik",
+     "Sputnik 1",
+     "Sputnik launch",
+     "first satellite",
+     "first artificial satellite"
+    ],
+    [
+     "Apollo 13",
+     "Houston we have a problem",
+     "Houston we've had a problem"
+    ],
+    [
+     "Challenger disaster",
+     "Challenger",
+     "Challenger explosion",
+     "Space Shuttle Challenger disaster"
+    ],
+    [
+     "Laika",
+     "Laika the dog",
+     "Sputnik 2",
+     "first animal in orbit",
+     "first dog in space"
+    ],
+    [
+     "Space race",
+     "the space race"
+    ],
+    [
+     "First woman in space",
+     "Valentina Tereshkova",
+     "Tereshkova",
+     "Vostok 6"
+    ],
+    [
+     "First spacewalk",
+     "Alexei Leonov",
+     "Leonov",
+     "Leonov's spacewalk",
+     "Voskhod 2"
+    ],
+    [
+     "Columbia disaster",
+     "Columbia",
+     "Space Shuttle Columbia disaster"
+    ],
+    [
+     "Hubble launch",
+     "Hubble Space Telescope",
+     "Hubble",
+     "launch of Hubble"
+    ],
+    [
+     "First Space Shuttle launch",
+     "first shuttle launch",
+     "STS-1",
+     "Space Shuttle launch",
+     "Space Shuttle"
+    ],
+    [
+     "Apollo 8",
+     "Earthrise",
+     "first orbit of the Moon",
+     "first humans to orbit the Moon"
+    ],
+    [
+     "Apollo 1 fire",
+     "Apollo 1"
+    ],
+    [
+     "International Space Station",
+     "ISS",
+     "building the ISS",
+     "ISS construction",
+     "first ISS module"
+    ],
+    [
+     "Tim Peake",
+     "Tim Peake's mission",
+     "Principia"
+    ],
+    [
+     "Helen Sharman",
+     "first Briton in space",
+     "first British astronaut",
+     "Project Juno"
+    ],
+    [
+     "Voyager",
+     "Voyager 1",
+     "Voyager 2",
+     "Voyager launch",
+     "Voyager leaves the Solar System",
+     "Golden Record"
+    ],
+    "Pale Blue Dot",
+    [
+     "Mars rover landing",
+     "first Mars rover"
+    ],
+    [
+     "Curiosity",
+     "Curiosity landing",
+     "Curiosity rover"
+    ],
+    [
+     "Perseverance",
+     "Perseverance landing",
+     "Perseverance rover"
+    ],
+    [
+     "Ingenuity",
+     "Ingenuity helicopter",
+     "first flight on Mars",
+     "Mars helicopter"
+    ],
+    [
+     "Viking landing",
+     "Viking 1",
+     "Viking",
+     "first Mars landing"
+    ],
+    [
+     "Pathfinder",
+     "Mars Pathfinder",
+     "Sojourner"
+    ],
+    [
+     "Spirit and Opportunity",
+     "Opportunity",
+     "Spirit",
+     "Mars Exploration Rovers"
+    ],
+    "Beagle 2",
+    [
+     "New Horizons",
+     "Pluto flyby",
+     "New Horizons Pluto flyby"
+    ],
+    [
+     "Rosetta",
+     "Philae",
+     "comet landing",
+     "Rosetta and Philae",
+     "Philae landing"
+    ],
+    [
+     "Cassini",
+     "Cassini-Huygens",
+     "Cassini's Grand Finale",
+     "Grand Finale"
+    ],
+    [
+     "Huygens",
+     "Huygens lands on Titan",
+     "Titan landing"
+    ],
+    [
+     "James Webb Space Telescope",
+     "James Webb",
+     "JWST",
+     "Webb launch",
+     "James Webb launch"
+    ],
+    [
+     "First American in space",
+     "Alan Shepard",
+     "Shepard",
+     "Freedom 7"
+    ],
+    [
+     "John Glenn",
+     "first American to orbit Earth",
+     "Friendship 7"
+    ],
+    [
+     "First American woman in space",
+     "Sally Ride"
+    ],
+    [
+     "Apollo-Soyuz",
+     "Apollo-Soyuz handshake",
+     "Apollo-Soyuz Test Project"
+    ],
+    [
+     "Apollo 17",
+     "last Moon landing",
+     "last man on the Moon",
+     "Gene Cernan",
+     "Cernan"
+    ],
+    "Apollo 12",
+    [
+     "Apollo 15",
+     "first lunar rover drive",
+     "first moon buggy drive"
+    ],
+    "Apollo 16",
+    "Apollo 10",
+    [
+     "Golf on the Moon",
+     "Alan Shepard's golf shot"
+    ],
+    "Apollo 14",
+    [
+     "Kennedy's Moon speech",
+     "We choose to go to the Moon",
+     "JFK Moon speech"
+    ],
+    [
+     "Founding of NASA",
+     "NASA founded",
+     "creation of NASA"
+    ],
+    [
+     "Explorer 1",
+     "first American satellite"
+    ],
+    [
+     "Mir",
+     "Mir space station",
+     "launch of Mir"
+    ],
+    [
+     "End of Mir",
+     "Mir deorbit"
+    ],
+    [
+     "Skylab",
+     "Skylab falls",
+     "Skylab re-entry"
+    ],
+    [
+     "Last Space Shuttle flight",
+     "STS-135",
+     "end of the Space Shuttle",
+     "last shuttle mission",
+     "Atlantis' last flight"
+    ],
+    [
+     "Hubble repair mission",
+     "Hubble servicing mission",
+     "fixing Hubble"
+    ],
+    "Hubble Deep Field",
+    [
+     "Falcon Heavy launch",
+     "Falcon Heavy",
+     "Starman",
+     "Tesla in space",
+     "Tesla Roadster"
+    ],
+    [
+     "First rocket booster landing",
+     "Falcon 9 landing",
+     "SpaceX booster landing",
+     "reusable rocket landing"
+    ],
+    [
+     "Crew Dragon",
+     "Demo-2",
+     "first SpaceX crewed flight",
+     "first commercial crewed flight"
+    ],
+    [
+     "Starship",
+     "Starship launch",
+     "Starship test flight"
+    ],
+    [
+     "Booster catch",
+     "chopsticks catch",
+     "Mechazilla catch",
+     "Starship booster catch"
+    ],
+    [
+     "SpaceX Dragon docks with ISS",
+     "first commercial ISS docking",
+     "Dragon docking"
+    ],
+    [
+     "Blue Origin's first crewed flight",
+     "Jeff Bezos in space",
+     "Bezos in space",
+     "Wally Funk"
+    ],
+    [
+     "William Shatner in space",
+     "Captain Kirk in space",
+     "Shatner",
+     "William Shatner"
+    ],
+    [
+     "Richard Branson in space",
+     "Virgin Galactic flight",
+     "Unity 22",
+     "Branson in space",
+     "Richard Branson"
+    ],
+    [
+     "SpaceShipOne",
+     "Ansari X Prize"
+    ],
+    [
+     "Katy Perry in space",
+     "all-female Blue Origin flight",
+     "NS-31",
+     "Katy Perry",
+     "Blue Origin NS-31"
+    ],
+    [
+     "First space tourist",
+     "Dennis Tito"
+    ],
+    [
+     "Inspiration4",
+     "first all-civilian orbital flight"
+    ],
+    [
+     "Polaris Dawn",
+     "first commercial spacewalk",
+     "first private spacewalk"
+    ],
+    [
+     "Starliner",
+     "Boeing Starliner",
+     "stranded astronauts",
+     "Butch and Suni",
+     "Suni Williams"
+    ],
+    [
+     "Artemis I",
+     "Artemis 1"
+    ],
+    [
+     "Artemis II",
+     "Artemis 2",
+     "Artemis II Moon flyby",
+     "Artemis II lunar flyby"
+    ],
+    [
+     "Chandrayaan-3",
+     "first landing near the Moon's south pole",
+     "India Moon landing"
+    ],
+    [
+     "Chang'e 4",
+     "first landing on the far side of the Moon",
+     "far side landing"
+    ],
+    [
+     "Chang'e 5",
+     "Chinese Moon sample return"
+    ],
+    [
+     "Chang'e 6",
+     "far side sample return"
+    ],
+    [
+     "Yang Liwei",
+     "first Chinese astronaut",
+     "Shenzhou 5"
+    ],
+    [
+     "Tiangong",
+     "Chinese space station"
+    ],
+    [
+     "Luna 2",
+     "first spacecraft to reach the Moon"
+    ],
+    [
+     "Luna 3",
+     "first photos of the far side of the Moon"
+    ],
+    [
+     "Luna 9",
+     "first soft landing on the Moon"
+    ],
+    [
+     "Venera",
+     "Venera landing",
+     "first landing on Venus",
+     "Venera 7"
+    ],
+    [
+     "Mariner 4",
+     "first Mars flyby",
+     "Mariner"
+    ],
+    [
+     "Pioneer 10",
+     "Pioneer",
+     "Pioneer plaque"
+    ],
+    [
+     "Galileo",
+     "Galileo probe"
+    ],
+    [
+     "Juno",
+     "Juno at Jupiter"
+    ],
+    [
+     "DART",
+     "DART mission",
+     "asteroid deflection",
+     "DART impact"
+    ],
+    [
+     "Mangalyaan",
+     "Mars Orbiter Mission",
+     "India Mars mission"
+    ],
+    [
+     "Tianwen-1",
+     "Zhurong",
+     "China Mars landing"
+    ],
+    [
+     "Parker Solar Probe",
+     "closest approach to the Sun"
+    ],
+    [
+     "Giotto",
+     "Halley's Comet flyby"
+    ],
+    [
+     "OSIRIS-REx",
+     "asteroid sample return",
+     "Bennu sample"
+    ],
+    "Hayabusa",
+    [
+     "Hayabusa2",
+     "Hayabusa 2"
+    ],
+    "Deep Impact",
+    [
+     "Shoemaker-Levy 9",
+     "comet hits Jupiter"
+    ],
+    [
+     "Gemini",
+     "Project Gemini"
+    ],
+    [
+     "Gemini 8",
+     "first docking in space"
+    ],
+    [
+     "Gemini 4",
+     "first American spacewalk",
+     "Ed White"
+    ],
+    [
+     "Mercury Seven",
+     "Project Mercury"
+    ],
+    [
+     "Ham the chimp",
+     "Ham",
+     "first chimp in space"
+    ],
+    "Belka and Strelka",
+    [
+     "Soyuz 11",
+     "Soyuz 11 disaster"
+    ],
+    [
+     "Soyuz 1",
+     "Vladimir Komarov",
+     "Komarov"
+    ],
+    [
+     "Valeri Polyakov",
+     "longest spaceflight"
+    ],
+    [
+     "Scott Kelly",
+     "year in space"
+    ],
+    [
+     "Chris Hadfield",
+     "Space Oddity",
+     "Space Oddity on the ISS"
+    ],
+    [
+     "Svetlana Savitskaya",
+     "first woman to spacewalk"
+    ],
+    "First all-female spacewalk",
+    [
+     "Mae Jemison",
+     "first African-American woman in space"
+    ],
+    [
+     "Guion Bluford",
+     "first African-American in space"
+    ],
+    "Telstar",
+    [
+     "Intuitive Machines",
+     "Odysseus",
+     "first private Moon landing"
+    ],
+    "Blue Ghost",
+    [
+     "Expedition 1",
+     "first crew on the ISS"
+    ],
+    "Space Shuttle Enterprise",
+    [
+     "Rover on the Moon",
+     "Lunokhod",
+     "Lunokhod 1"
+    ]
+   ]
+  },
+  {
+   "id": "scbc-landforms",
+   "text": "Name a natural feature of the landscape (like a valley or a cliff)",
+   "tags": [
+    "science"
+   ],
+   "answers": [
+    [
+     "Mountain",
+     "mountains",
+     "mount"
+    ],
+    [
+     "Hill",
+     "hills"
+    ],
+    [
+     "Valley",
+     "valleys",
+     "vale",
+     "dale"
+    ],
+    [
+     "River",
+     "rivers"
+    ],
+    [
+     "Lake",
+     "lakes",
+     "loch",
+     "lough"
+    ],
+    [
+     "Cliff",
+     "cliffs"
+    ],
+    [
+     "Waterfall",
+     "waterfalls",
+     "falls",
+     "force",
+     "cascade"
+    ],
+    [
+     "Cave",
+     "caves",
+     "cavern"
+    ],
+    [
+     "Beach",
+     "beaches",
+     "shore",
+     "seashore"
+    ],
+    [
+     "Volcano",
+     "volcanoes"
+    ],
+    [
+     "Forest",
+     "woods",
+     "woodland",
+     "wood"
+    ],
+    [
+     "Desert",
+     "deserts"
+    ],
+    [
+     "Island",
+     "islands",
+     "isle"
+    ],
+    [
+     "Glacier",
+     "glaciers"
+    ],
+    [
+     "Sea",
+     "seas"
+    ],
+    [
+     "Ocean",
+     "oceans"
+    ],
+    [
+     "Canyon",
+     "canyons"
+    ],
+    [
+     "Gorge",
+     "gorges"
+    ],
+    [
+     "Ravine",
+     "ravines"
+    ],
+    "Chasm",
+    [
+     "Stream",
+     "brook",
+     "burn",
+     "beck",
+     "creek"
+    ],
+    [
+     "Bay",
+     "bays"
+    ],
+    [
+     "Cove",
+     "coves"
+    ],
+    [
+     "Coast",
+     "coastline"
+    ],
+    [
+     "Plateau",
+     "tableland"
+    ],
+    "Mesa",
+    [
+     "Plain",
+     "plains",
+     "flood plain",
+     "floodplain"
+    ],
+    [
+     "Moor",
+     "moorland",
+     "moors"
+    ],
+    [
+     "Marsh",
+     "marshland"
+    ],
+    [
+     "Swamp",
+     "swamps"
+    ],
+    [
+     "Bog",
+     "bogs",
+     "peat bog"
+    ],
+    [
+     "Fen",
+     "fens"
+    ],
+    [
+     "Wetland",
+     "wetlands"
+    ],
+    "Mire",
+    [
+     "Pond",
+     "ponds",
+     "pool"
+    ],
+    [
+     "Dune",
+     "sand dune",
+     "sand dunes",
+     "dunes"
+    ],
+    "Peninsula",
+    [
+     "Headland",
+     "cape",
+     "point",
+     "promontory",
+     "ness"
+    ],
+    [
+     "Estuary",
+     "river mouth"
+    ],
+    [
+     "Delta",
+     "river delta"
+    ],
+    [
+     "Meander",
+     "meanders"
+    ],
+    [
+     "Oxbow lake",
+     "ox-bow lake",
+     "oxbow"
+    ],
+    [
+     "Spit",
+     "sand spit"
+    ],
+    [
+     "Stack",
+     "sea stack"
+    ],
+    [
+     "Stump",
+     "sea stump"
+    ],
+    [
+     "Arch",
+     "sea arch",
+     "natural arch"
+    ],
+    [
+     "Wave-cut platform",
+     "wave cut platform"
+    ],
+    "Lagoon",
+    [
+     "Reef",
+     "coral reef"
+    ],
+    [
+     "Fjord",
+     "fiord",
+     "sea loch"
+    ],
+    "Glen",
+    [
+     "Gully",
+     "gulley"
+    ],
+    [
+     "Ridge",
+     "ridges"
+    ],
+    "Crag",
+    [
+     "Tor",
+     "tors"
+    ],
+    [
+     "Peak",
+     "summit",
+     "pike"
+    ],
+    [
+     "Fell",
+     "fells"
+    ],
+    "Ben",
+    [
+     "Corrie",
+     "cirque",
+     "cwm"
+    ],
+    [
+     "Arête",
+     "arete"
+    ],
+    [
+     "Pyramidal peak",
+     "horn"
+    ],
+    "U-shaped valley",
+    "V-shaped valley",
+    "Hanging valley",
+    "Moraine",
+    "Drumlin",
+    [
+     "Erratic",
+     "glacial erratic"
+    ],
+    "Esker",
+    [
+     "Kettle hole",
+     "kettle lake"
+    ],
+    [
+     "Tarn",
+     "corrie lake"
+    ],
+    "Ribbon lake",
+    [
+     "Scree",
+     "scree slope"
+    ],
+    [
+     "Escarpment",
+     "scarp"
+    ],
+    "Butte",
+    "Badlands",
+    "Grassland",
+    [
+     "Meadow",
+     "meadows"
+    ],
+    [
+     "Savanna",
+     "savannah"
+    ],
+    [
+     "Prairie",
+     "prairies"
+    ],
+    [
+     "Steppe",
+     "steppes"
+    ],
+    "Pampas",
+    [
+     "Heath",
+     "heathland"
+    ],
+    [
+     "Downs",
+     "downland"
+    ],
+    [
+     "Wold",
+     "wolds"
+    ],
+    "Tundra",
+    [
+     "Rainforest",
+     "jungle"
+    ],
+    "Oasis",
+    "Wadi",
+    [
+     "Salt flat",
+     "salt pan",
+     "salt flats"
+    ],
+    "Geyser",
+    [
+     "Hot spring",
+     "hot springs",
+     "thermal spring"
+    ],
+    [
+     "Spring",
+     "springs"
+    ],
+    [
+     "Crater",
+     "impact crater"
+    ],
+    "Caldera",
+    [
+     "Lava field",
+     "lava flow"
+    ],
+    "Iceberg",
+    [
+     "Ice sheet",
+     "ice cap"
+    ],
+    [
+     "Sinkhole",
+     "swallow hole",
+     "pothole",
+     "shakehole"
+    ],
+    [
+     "Limestone pavement",
+     "clints and grykes",
+     "clint",
+     "gryke"
+    ],
+    [
+     "Stalactite",
+     "stalactites"
+    ],
+    [
+     "Stalagmite",
+     "stalagmites"
+    ],
+    [
+     "Rapids",
+     "white water"
+    ],
+    "Plunge pool",
+    [
+     "Levee",
+     "levée"
+    ],
+    [
+     "Watershed",
+     "drainage divide"
+    ],
+    "Tributary",
+    "Confluence",
+    [
+     "Source of a river",
+     "river source",
+     "source"
+    ],
+    [
+     "Basin",
+     "river basin"
+    ],
+    "Archipelago",
+    "Atoll",
+    "Isthmus",
+    [
+     "Strait",
+     "sound"
+    ],
+    "Channel",
+    "Gulf",
+    "Inlet",
+    "Firth",
+    [
+     "Mudflat",
+     "mudflats",
+     "mud flats"
+    ],
+    [
+     "Salt marsh",
+     "saltmarsh"
+    ],
+    [
+     "Shingle beach",
+     "shingle",
+     "pebble beach"
+    ],
+    [
+     "Sandbank",
+     "sand bar",
+     "sandbar",
+     "bar"
+    ],
+    "Tombolo",
+    "Bluff",
+    [
+     "Knoll",
+     "hillock",
+     "mound",
+     "hummock"
+    ],
+    [
+     "Pass",
+     "mountain pass",
+     "col",
+     "saddle",
+     "bealach"
+    ],
+    [
+     "Foothills",
+     "foothill"
+    ],
+    [
+     "Mountain range",
+     "range",
+     "mountain chain",
+     "chain of mountains"
+    ],
+    [
+     "Slope",
+     "hillside",
+     "mountainside"
+    ],
+    [
+     "Bank",
+     "riverbank",
+     "river bank"
+    ],
+    [
+     "Rock pool",
+     "rockpool",
+     "tide pool"
+    ],
+    [
+     "Outcrop",
+     "rock outcrop"
+    ],
+    [
+     "Pinnacle",
+     "rock pinnacle"
+    ],
+    [
+     "Rock face",
+     "cliff face"
+    ],
+    [
+     "Riverbed",
+     "river bed"
+    ],
+    [
+     "Boulder",
+     "boulders",
+     "rock"
+    ],
+    [
+     "Fault",
+     "fault line",
+     "rift"
+    ],
+    "Rift valley",
+    [
+     "Trench",
+     "ocean trench"
+    ],
+    "Abyssal plain",
+    "Continental shelf",
+    "Seamount",
+    "Mid-ocean ridge",
+    "Hot desert",
+    "Cold desert",
+    "Permafrost",
+    "Ice field",
+    "Crevasse",
+    [
+     "Waterhole",
+     "watering hole"
+    ],
+    "Billabong",
+    [
+     "Copse",
+     "spinney"
+    ],
+    "Thicket",
+    [
+     "Coombe",
+     "combe"
+    ],
+    [
+     "Hollow",
+     "dell",
+     "dingle"
+    ],
+    "Tidal island",
+    "Blowhole",
+    [
+     "Geo",
+     "zawn"
+    ],
+    "Natural bridge",
+    [
+     "Hoodoo",
+     "fairy chimney"
+    ],
+    [
+     "Inselberg",
+     "monadnock"
+    ],
+    [
+     "Kopje",
+     "koppie"
+    ],
+    "Volcanic plug",
+    "Lava tube",
+    "Fumarole",
+    [
+     "Mud pot",
+     "mud volcano"
+    ],
+    "Ice cave",
+    "Grotto",
+    [
+     "Karst",
+     "karst landscape"
+    ]
+   ]
+  }
+ ]
+}
