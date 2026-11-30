@@ -223,7 +223,7 @@ def load_prompts():
             answers = [[a] if isinstance(a, str) else a for a in p["answers"]]
             answers = [a + shared.get(a[0], []) for a in answers]
             add_prompt(p["id"], p["text"], data["cat"], p.get("tags", []), bool(p.get("deep")), answers,
-                       kind=p.get("input"), target=p.get("target"))
+                       kind=p.get("input"), target=p.get("target"), wrong=p.get("wrong"))
             # Era variants: a broad question whose answers carry decades also comes in one version
             # per decade ("...in the 2010s"), accepting only that decade's answers. They only appear
             # when the player picks that decade.
@@ -237,13 +237,14 @@ def load_prompts():
     CATS.sort(key=lambda c: (c.get("order", 99), c["label"]))   # the picker's order
 
 
-def add_prompt(pid, text, cat, tags, deep, answers, era_only=None, kind=None, target=None):
+def add_prompt(pid, text, cat, tags, deep, answers, era_only=None, kind=None, target=None, wrong=None):
     if pid in PROMPTS:
         raise SystemExit(f"Duplicate prompt id: {pid}")
     if len(answers) < MIN_ANSWERS:
         return
     PROMPTS[pid] = {"id": pid, "text": text, "cat": cat, "tags": tags, "deep": deep, "era_only": era_only,
-                    "names": [a[0] for a in answers], "input": kind, "target": target}
+                    "names": [a[0] for a in answers], "input": kind, "target": target,
+                    "wrong": {norm(w) for w in wrong or ()}}   # wrong answers one typo from a right one
     LOOKUP[pid] = {}
     if code_for(pid) in CODES:
         print(f"WARNING: {pid} shares a seed code with {CODES[code_for(pid)]}; rename one", flush=True)
@@ -269,6 +270,8 @@ def match_detail(pid, raw):
     hit = table.get(n) or table.get(n.replace(" ", ""))
     if hit:
         return hit, True
+    if n in PROMPTS[pid]["wrong"]:
+        return None, False
     cap = 0 if len(n) < 5 else 1 if len(n) < 9 else 2
     if not cap:
         return None, False
@@ -326,7 +329,7 @@ def near_miss(pid, raw):
     2. a few more typos than the normal match allows;
     3. a fragment that sits inside exactly one answer ("ronaldinh")."""
     n = norm(raw)
-    if len(n) < 3 or PROMPTS[pid].get("input"):
+    if len(n) < 3 or PROMPTS[pid].get("input") or n in PROMPTS[pid]["wrong"]:
         return None
     words = [w for w in n.split() if w not in HINT_STOP]
     if words and all(len(w) >= 3 for w in words):
