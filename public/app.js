@@ -505,9 +505,30 @@ const tierOf = r => r.outlier || (!r.doubled && r.points >= 150) ? 5 : tier(r.po
 const ZONES = [[0, 'One of the herd'], [.12, 'Slightly odd'], [.3, 'Free thinker'], [.5, 'Maverick'], [.7, 'Lone wolf'], [.9, 'True Outlier']];
 const zoneName = (score, max) => ZONES.filter(z => score / max >= z[0]).pop()[1];
 
-// 100 people; the lit ones gave the same answer as you. Each dot has a random rank so the crowd thins evenly.
-function crowdHTML(lit) {
-  const ranks = [...Array(100).keys()].sort(() => Math.random() - .5);
+// 100 people (20 across, 5 down); the lit ones gave the same answer as you. A dot stays lit while its rank is
+// below the crowd size, so rank 0 is the last one standing. With `shaped`, the crowd drains in one of a few
+// patterns, picked at random, and always towards the bottom row: the rarer the answer, the lower the survivors.
+// Otherwise the ranks are random, so the crowd thins evenly.
+const CROWD_SHAPES = [
+  (r, c) => (4 - r) * 3 + Math.abs(c - 9.5) * .45,                          // funnel: in from the top and sides to the bottom middle
+  (r, c, k) => (4 - r) * 1.6 + k.col[c] * 3.2,                              // rain: each column drains at its own pace
+  (r, c, k) => (4 - r) * 3 + (k.flip ? c : 19 - c) * .32,                  // sweep: a diagonal wipe from one corner
+  (r, c) => Math.hypot(c - 9.5, (5 - r) * 2.6),                             // ripple: a ring closing in on the bottom middle
+  (r, c, k) => (4 - r) * 20 + (r % 2 === (k.flip ? 1 : 0) ? c : 19 - c),  // snake: row by row, turning at each end
+  (r, c) => (4 - r) * 3 + (9.5 - Math.abs(c - 9.5)) * .4,                  // part: splits down the middle, out to both bottom corners
+];
+function crowdRanks(shaped) {
+  const ids = [...Array(100).keys()];
+  if (!shaped) return ids.sort(() => Math.random() - .5);
+  const shape = CROWD_SHAPES[Math.floor(Math.random() * CROWD_SHAPES.length)];
+  const k = { flip: Math.random() < .5, col: Array.from({ length: 20 }, () => Math.random()) };
+  const key = ids.map(i => shape(Math.floor(i / 20), i % 20, k) + Math.random() * .3);   // a little jitter keeps it alive
+  const order = [...ids].sort((a, b) => key[a] - key[b]), ranks = [];
+  order.forEach((i, r) => { ranks[i] = r; });
+  return ranks;
+}
+function crowdHTML(lit, shaped = false) {
+  const ranks = crowdRanks(shaped);
   return `<div class="crowd">${ranks.map(r => `<i data-rank="${r}" style="--d:${r * 8}"${r < lit ? ' class="on"' : ''}></i>`).join('')}</div>`;
 }
 
@@ -538,7 +559,7 @@ function resultHTML(res) {
     <div class="tier" id="tier">&nbsp;</div>
     <p>${line}</p>
   </div>
-  <div class="thin">${crowdHTML(res.valid ? 100 : 0)}<p class="caption" id="caption">&nbsp;</p></div>`;
+  <div class="thin">${crowdHTML(res.valid ? 100 : 0, true)}<p class="caption" id="caption">&nbsp;</p></div>`;
 }
 
 // Suspense: the score climbs continuously, slowing as it nears its final value, while the lit crowd
@@ -561,10 +582,15 @@ function buildUp(res) {
   let lastT = -1;
   const paint = (score, crowd, final) => {
     pts.textContent = '+' + score;
-    dots.forEach(d => d.classList.toggle('on', +d.dataset.rank < crowd));
+    dots.forEach(d => {
+      const on = +d.dataset.rank < crowd;
+      if (!on && d.classList.contains('on') && !final) d.classList.add('pop');   // a little burst as each one drops out
+      d.classList.toggle('on', on);
+    });
     // The people still lit take the colour of the rarity you have reached, and the crowd thins as you climb.
     const t = res.valid ? (final && res.outlier ? 5 : Math.min(4, Math.max(1, tier(score)))) : 0;
     if (crowdEl && t !== lastT) { lastT = t; crowdEl.dataset.t = t; }
+    if (crowdEl) crowdEl.classList.toggle('tense', !final && crowd <= 5 && score > 0);   // the last few pulse while it crawls
     if (res.valid && !final && capEl) capEl.innerHTML = `<b>${100 - crowd}</b> of 100 left behind`;
   };
   const finish = () => {
@@ -589,17 +615,25 @@ function buildUp(res) {
     walk();
   };
   if (!res.valid || calm()) return finish();
-  const duration = 1500 + Math.min(res.points, 100) * 35 + Math.max(0, res.points - 100) * 10, start = performance.now();
-  let stopped = false;
-  const hush = sfx.scoped(() => sfx.play('tally', duration / 1000));
+  // The count gets slower the higher it climbs: a common answer is over in about a second, a Rare one takes
+  // five, and an Outlier crawls the last stretch (about nine). It eases in at the start and settles at the end.
+  const target = res.points, m = Math.max(1, target / 150);   // doubled scores run at the same pace, scaled
+  const speed = (s, t) => (24 / (1 + Math.pow(s / m / 50, 2.2)) + 10) * m
+    * Math.min(1, .25 + (target - s) / (10 * m)) * Math.min(1, .15 + t);
+  let duration = 0;
+  for (let s = 0; s < target; duration += 1 / 60) s += speed(s, duration) / 60;   // same curve, run ahead for the sound
+  let stopped = false, s = 0, last = performance.now(), elapsed = 0;
+  const hush = sfx.scoped(() => sfx.play('tally', duration));
   skipBuild = () => { stopped = true; hush(); finish(); };
   const frame = now => {
     if (stopped || !pts.isConnected) { hush(); return; }
-    const t = Math.min(1, (now - start) / duration), eased = 1 - Math.pow(1 - t, 3);
-    const score = Math.round(res.points * eased);
+    const dt = Math.min(.05, Math.max(0, (now - last) / 1000));   // a frame's timestamp can be just before `last`
+    last = Math.max(last, now); elapsed += dt;
+    s = Math.min(target, s + speed(s, elapsed) * dt);
+    const score = Math.floor(s);
     paint(score, crowdFor(score));
     tierEl.textContent = TIERS[Math.min(4, tier(score))] || ' ';
-    if (t < 1) requestAnimationFrame(frame); else finish();
+    if (s < target) requestAnimationFrame(frame); else finish();
   };
   requestAnimationFrame(frame);
 }

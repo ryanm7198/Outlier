@@ -675,7 +675,11 @@ details.answers .board .num { min-width: 2.4em; text-align: right; }
 /* the result crowd: dots that drop out shrink and fade, so the crowd visibly thins as the score climbs */
 .thin .crowd i { transition: background .3s, opacity .45s, transform .45s, box-shadow .4s; }
 .thin .crowd i:not(.on) { transform: scale(.55); opacity: .35; }
-@media (prefers-reduced-motion: reduce) { .thin .crowd i { transition: none; } }
+.thin .crowd.tense i.on { animation: tense .7s ease-in-out infinite alternate; }   /* the last few, like a heartbeat */
+@keyframes tense { to { filter: brightness(1.45); box-shadow: 0 0 12px color-mix(in srgb, var(--you) 75%, transparent); } }
+.thin .crowd i.pop:not(.on) { animation: dotpop .5s ease-out; }   /* each one that drops out flares, then shrinks away */
+@keyframes dotpop { 0% { transform: scale(1); opacity: 1; background: var(--you); } 30% { transform: scale(1.5); opacity: 1; background: var(--you); filter: brightness(1.5); } 100% { transform: scale(.55); opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .thin .crowd i { transition: none; } .thin .crowd i.pop, .thin .crowd.tense i.on { animation: none; } }
 
 /* screen changes: blocks rise in one after another */
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -1281,6 +1285,7 @@ html.calm .sk-flame, html.calm .sk-glow, html.calm .sk-num span { transition: no
 html.calm .sk-fire .sk-flame, html.calm .sk-fire .sk-outer, html.calm .sk-fire .sk-inner, html.calm .sk-fire .sk-glow, html.calm .sk-fire .sk-sparks i, html.calm .streak.card.risk .ic { animation: none !important; }
 html.calm .sk-head, html.calm .sk-sub, html.calm .sk > p.muted, html.calm .sk .btn { animation: none; opacity: 1; transform: none; }
 html.calm .thin .crowd i { transition: none; }
+html.calm .thin .crowd i.pop, html.calm .thin .crowd.tense i.on { animation: none; }
 html.calm #app.enter > *, html.calm .intro-dots .crowd i, html.calm .intro-bar i { animation: none; }
 html.calm .rv-card, html.calm .rv-stamp, html.calm .rv-drum, html.calm .tick-av.pop { animation: none; }
 html.calm .pt-you, html.calm .pt-table li.turn .av, html.calm .pt-log li, html.calm .pt-boom, html.calm form.shake, html.calm .dpad.shake, html.calm .dp-slot.shake, html.calm .pt-bh, html.calm .pt-roll li, html.calm .pt-next, html.calm .pt-pop, html.calm .seat.now .av, html.calm .seat-arrow { animation: none; }
