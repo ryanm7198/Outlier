@@ -574,6 +574,20 @@ function crowdFor(score) {
   return Math.max(1, Math.round(3 - 2 * Math.min(1, (score - 99) / 51)));
 }
 
+// The count gets slower the higher it climbs: a common answer is over in about a second, a Rare one takes
+// five, and an Outlier crawls the last stretch (about nine). Points per second at score s, t seconds in, counting
+// to `target`: it eases in at the start and settles at the end. Doubled scores run at the same pace, scaled.
+function countSpeed(s, target, t) {
+  const m = Math.max(1, target / 150);
+  return (24 / (1 + Math.pow(s / m / 50, 2.2)) + 10) * m
+    * Math.min(1, .25 + (target - s) / (10 * m)) * Math.min(1, .15 + t);
+}
+function countDuration(target) {   // the same curve run ahead, for the length of the tally sound
+  let d = 0;
+  for (let s = 0; s < target; d += 1 / 60) s += countSpeed(s, target, d) / 60;
+  return d;
+}
+
 function buildUp(res) {
   const lit = res.valid ? crowdFor(res.points) : 0;
   const pts = $('#pts'), tierEl = $('#tier'), box = $('#result');
@@ -615,13 +629,7 @@ function buildUp(res) {
     walk();
   };
   if (!res.valid || calm()) return finish();
-  // The count gets slower the higher it climbs: a common answer is over in about a second, a Rare one takes
-  // five, and an Outlier crawls the last stretch (about nine). It eases in at the start and settles at the end.
-  const target = res.points, m = Math.max(1, target / 150);   // doubled scores run at the same pace, scaled
-  const speed = (s, t) => (24 / (1 + Math.pow(s / m / 50, 2.2)) + 10) * m
-    * Math.min(1, .25 + (target - s) / (10 * m)) * Math.min(1, .15 + t);
-  let duration = 0;
-  for (let s = 0; s < target; duration += 1 / 60) s += speed(s, duration) / 60;   // same curve, run ahead for the sound
+  const target = res.points, speed = (s, t) => countSpeed(s, target, t), duration = countDuration(target);
   let stopped = false, s = 0, last = performance.now(), elapsed = 0;
   const hush = sfx.scoped(() => sfx.play('tally', duration));
   skipBuild = () => { stopped = true; hush(); finish(); };
@@ -3181,8 +3189,8 @@ function partyRevealScores(s, host) {
   const last = s.round >= s.rounds;
   show(`${partyBar(s, `Round ${s.round}/${s.rounds} · ${esc(s.label)}`)}
     <p class="muted center">${esc(r.prompt)}</p>
-    ${mine ? resultHTML(mine) : ''}
     ${raceHTML(s, r)}
+    ${mine ? resultHTML(mine) : ''}
     <div class="after${mine ? ' wait' : ''}">
     ${teamBarHTML(s)}
     <div class="card">${trailHTML(lanes(s).map(p => {
@@ -3203,14 +3211,14 @@ function partyRevealScores(s, host) {
 // ---- the score race: every player's round score climbs from 0 together. Higher scores take longer,
 // so the best answer lands last, and each number pulses and takes the colour of the rarity it just reached.
 function raceHTML(s, r) {
-  return `<ul class="race card">${r.results.map(x => `<li class="racer${x.n === s.you ? ' me' : ''}" data-pts="${x.points}" data-out="${x.outlier ? 1 : 0}" data-t="0">
+  return `<ul class="race">${r.results.map(x => `<li class="racer${x.n === s.you ? ' me' : ''}" data-pts="${x.points}" data-out="${x.outlier ? 1 : 0}" data-t="0">
     ${avatar(x.name, colorOf(s, x.n), lookOf(s, x.n))}
     <span class="rmain"><b>${esc(x.name)}</b>
-      <small class="rsub">${x.valid ? `${esc(x.canonical)} · ${x.share}% said it`
+      <small class="rsub">${x.valid ? `${esc(x.canonical)}<span class="rlate"> · ${x.share}% said it</span>`
         : x.given ? `<span class="strike">${esc(x.given)}</span> · not on the list` : 'No answer'}</small>
       <span class="rbar"><i></i></span></span>
     <span class="rside"><span class="rnum">0</span><span class="rlabel">&nbsp;</span></span>
-    <span class="rtags">${x.outlier ? '<span class="tag">Outlier</span>' : ''}${x.clash ? '<span class="tag">Teammate clash · 0</span>' : ''}${x.shared ? '<span class="tag">Shared ½</span>' : ''}${x.doubled ? '<span class="tag dbl">×2</span>' : ''}</span>
+    <span class="rtags">${x.outlier ? '<span class="tag rlate">Outlier</span>' : ''}${x.clash ? '<span class="tag">Teammate clash · 0</span>' : ''}${x.shared ? '<span class="tag">Shared ½</span>' : ''}${x.doubled ? '<span class="tag dbl">×2</span>' : ''}</span>
   </li>`).join('')}</ul>`;
 }
 
@@ -3231,25 +3239,29 @@ function raceUp() {
       r.el.classList.remove('pulse'); void r.el.offsetWidth; r.el.classList.add('pulse');
     }
   };
+  // The round's best score (ties share it): that plate glows once everyone has landed.
+  const top = Math.max(0, ...rows.map(r => r.to));
+  const crown = () => { if (top > 0) rows.forEach(r => r.el.classList.toggle('winner', r.to === top)); };
   const finish = () => {
     raceSkip = null;
     rows.forEach(r => { mark(r, r.to, true); r.el.classList.add('done'); });
+    crown();
   };
   if (calm()) return finish();
-  const start = performance.now();
-  const dur = r => 500 + Math.min(r.to, 100) * 24 + Math.max(0, r.to - 100) * 12;   // 100 points takes about 3 seconds; an Outlier a little longer
-  let stopped = false;
+  // One shared count for the whole room, on the same slowing curve as your own score: every plate climbs
+  // together and drops out at its own score, so the best answer is the last one still counting.
+  let v = 0, last = performance.now(), elapsed = 0, stopped = false;
   raceSkip = () => { stopped = true; finish(); };
   const frame = now => {
     if (stopped || !rows[0].el.isConnected) return;
-    let live = false;
+    const dt = Math.min(.05, Math.max(0, (now - last) / 1000));
+    last = Math.max(last, now); elapsed += dt;
+    v = Math.min(top, v + countSpeed(v, top, elapsed) * dt);
     rows.forEach(r => {
       if (r.el.classList.contains('done')) return;
-      const k = Math.min(1, (now - start) / dur(r));
-      mark(r, Math.round(r.to * (1 - Math.pow(1 - k, 1.7))), false);
-      if (k >= 1) { mark(r, r.to, true); r.el.classList.add('done'); } else live = true;
+      if (v >= r.to) { mark(r, r.to, true); r.el.classList.add('done'); } else mark(r, Math.floor(v), false);
     });
-    if (live) requestAnimationFrame(frame); else raceSkip = null;
+    if (v < top) requestAnimationFrame(frame); else { raceSkip = null; crown(); }
   };
   requestAnimationFrame(frame);
 }
@@ -3843,8 +3855,8 @@ function tvScores(s) {
     </div>
     <p class="tv-sub tv-foot">Waiting for the host to ${s.round >= s.rounds ? 'show the final standings' : 'start the next round'}</p>`, 'tv-scores');
   raceUp();
-  const top = Math.max(0, ...r.results.map(x => x.points));   // as long as the slowest racer, within 0.6-2 seconds
-  if (top > 0 && !calm()) sfx.play('tally', Math.min(2, Math.max(.6, (500 + Math.min(top, 100) * 24) / 1000)));
+  const top = Math.max(0, ...r.results.map(x => x.points));
+  if (top > 0 && !calm()) sfx.play('tally', countDuration(top));   // as long as the slowest plate
 }
 
 function tvFinal(s) {

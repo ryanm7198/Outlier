@@ -451,19 +451,27 @@ h1, h2, p, .main b, .tile-l { overflow-wrap: anywhere; }
 .squares { font-size: clamp(1.25rem, 7.2vw, 1.9rem); letter-spacing: .04em; overflow-wrap: anywhere; }
 
 /* party reveal: the score race */
-.race { display: grid; gap: 2px; padding: 8px 12px; }
+.race { display: grid; gap: 8px; padding: 0; margin: 0 0 14px; list-style: none; background: none; border: 0; box-shadow: none; }
+/* each player is a name plate: avatar, name, their answer underneath, and their score counting up at the side */
 .racer {
   --tc: var(--muted);
   display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "av main side" ". tags tags";
-  align-items: center; column-gap: 12px; padding: 10px 6px; border-radius: 14px; border-bottom: 1px solid var(--line); position: relative;
-  transition: background .25s;
+  align-items: center; column-gap: 12px; padding: 10px 14px; border-radius: 16px; position: relative;
+  background: var(--card); border: 1px solid var(--line);
+  transition: background .25s, border-color .4s, box-shadow .4s;
 }
-.racer:last-child { border-bottom: 0; }
+/* the round's winner: a glowing plate, breathing gently */
+.racer.winner, .racer.pulse.winner { border-color: var(--tc); animation: winglow 1.6s ease-in-out infinite alternate; }
+@keyframes winglow {
+  from { box-shadow: 0 0 0 1px var(--tc), 0 0 14px color-mix(in srgb, var(--tc) 45%, transparent); }
+  to { box-shadow: 0 0 0 2px var(--tc), 0 0 30px color-mix(in srgb, var(--tc) 70%, transparent); }
+}
 .racer .av { grid-area: av; transition: background .25s, color .25s; }
 .racer .rmain { grid-area: main; min-width: 0; display: grid; gap: 4px; }
 .racer .rmain b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.racer .rsub { color: var(--muted); font-size: .8rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; opacity: 0; transition: opacity .35s; }
-.racer.done .rsub { opacity: 1; }
+.racer .rsub { color: var(--muted); font-size: .8rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.racer .rlate { opacity: 0; transition: opacity .35s; }   /* how rare it was stays hidden until the score lands */
+.racer.done .rlate { opacity: 1; }
 .racer .rbar { height: 6px; border-radius: 99px; background: var(--line); overflow: hidden; }
 .racer .rbar i { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--tc); transition: background .2s; }
 .racer .rside { grid-area: side; display: grid; justify-items: end; min-width: 76px; }
@@ -485,7 +493,7 @@ h1, h2, p, .main b, .tile-l { overflow-wrap: anywhere; }
   100% { background: transparent; box-shadow: 0 0 0 14px transparent; }
 }
 .racer[data-t="5"].done .rnum { text-shadow: 0 0 18px color-mix(in srgb, var(--t5) 60%, transparent); }
-@media (prefers-reduced-motion: reduce) { .racer.pulse, .racer.pulse .rnum { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .racer.pulse, .racer.pulse .rnum, .racer.winner { animation: none; } .racer.winner { box-shadow: 0 0 0 2px var(--tc), 0 0 22px color-mix(in srgb, var(--tc) 60%, transparent); } }
 
 /* colour swatches in the lobby */
 .swatches { display: grid; grid-template-columns: repeat(6, minmax(0, 52px)); justify-content: space-between; gap: 10px; margin-top: 12px; }
@@ -1163,8 +1171,8 @@ html.tv .rv-stamp { font-size: 1.4rem; padding: .4rem 3rem; top: 1.2rem; right: 
 .tv-scores, .tv-final, .tv-potato { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; gap: 2.2rem; }
 .tv-col { display: grid; gap: 1.2rem; min-width: 0; }
 .tv-foot { grid-column: 1 / -1; }
-html.tv .race { padding: .6rem 1.2rem; }
-html.tv .racer { column-gap: 1rem; padding: .7rem .4rem; }
+html.tv .race { padding: 0; gap: .6rem; }
+html.tv .racer { column-gap: 1rem; padding: .7rem 1.1rem; }
 html.tv .racer .av { width: 3.6rem; height: 3.6rem; }
 html.tv .racer .rmain b { font-size: 1.35rem; }
 html.tv .racer .rsub { font-size: 1rem; }
@@ -1246,7 +1254,7 @@ html.tv .pt-next { font-size: 1.2rem; }
 .tv-standings:has(> li:nth-child(7)) li { font-size: 1.05rem; padding: .3rem 0; }
 .tv-standings:has(> li:nth-child(7)) .av { width: 2.1rem; height: 2.1rem; }
 html.tv .race:has(> .racer:nth-child(7)) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.2rem; }
-html.tv .race:has(> .racer:nth-child(7)) .racer { padding: .45rem .2rem; }
+html.tv .race:has(> .racer:nth-child(7)) .racer { padding: .45rem .7rem; }
 html.tv .race:has(> .racer:nth-child(7)) .av { width: 2.6rem; height: 2.6rem; }
 html.tv .race:has(> .racer:nth-child(7)) .rmain b { font-size: 1.1rem; }
 html.tv .race:has(> .racer:nth-child(7)) .rnum { font-size: 2rem; }
@@ -1279,7 +1287,8 @@ html.calm .result.t5.done .pts { animation: none; }
 html.calm .track .fill, html.calm .track .mark { transition: none; }
 html.calm .timer.urgent, html.calm .secs.urgent { animation: none; }
 html.calm .sheet-bg, html.calm .sheet { transition: none; }
-html.calm .racer.pulse, html.calm .racer.pulse .rnum { animation: none; }
+html.calm .racer.pulse, html.calm .racer.pulse .rnum, html.calm .racer.winner { animation: none; }
+html.calm .racer.winner { box-shadow: 0 0 0 2px var(--tc), 0 0 22px color-mix(in srgb, var(--tc) 60%, transparent); }
 html.calm .crowd i { transition: none; }
 html.calm .sk-flame, html.calm .sk-glow, html.calm .sk-num span { transition: none; }
 html.calm .sk-fire .sk-flame, html.calm .sk-fire .sk-outer, html.calm .sk-fire .sk-inner, html.calm .sk-fire .sk-glow, html.calm .sk-fire .sk-sparks i, html.calm .streak.card.risk .ic { animation: none !important; }
