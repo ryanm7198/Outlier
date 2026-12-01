@@ -2495,7 +2495,7 @@ def potato_next(room, after):
 def potato_round(room, starter, pause=POTATO_PAUSE):
     """A fresh prompt, with `starter` to go first once the pause is over."""
     room["prompt"] = potato_prompt(room)
-    room["said"], room["current"] = [], starter
+    room["said"], room["current"], room["starter"] = [], starter, starter
     room["round"] += 1
     potato_turn(room, starter, pause)
 
@@ -2553,7 +2553,7 @@ def potato_answer(room, token, raw):
     if len(room["said"]) >= len(PROMPTS[pid]["names"]):   # every answer on the list has been said: a draw, nobody
         room["break_until"] = time.time() + POTATO_BREAK  # loses a life, and the next player starts a new prompt
         count = len(room["said"])
-        potato_round(room, potato_next(room, token), POTATO_BREAK + POTATO_PAUSE)
+        potato_round(room, potato_next(room, room.get("starter", token)), POTATO_BREAK + POTATO_PAUSE)   # starters go round
         room["boom"] = {"draw": True, "count": count, "turn": room["turn_id"]}
         return None
     potato_turn(room, potato_next(room, token))
@@ -2581,7 +2581,7 @@ def potato_tick(room):
         room["ending"] = True
         room["boom"] = {"n": p["n"], "name": p["name"], "out": p["out"], "turn": room["turn_id"], "end": True}
         return
-    potato_round(room, potato_next(room, token), POTATO_BREAK + POTATO_PAUSE)   # the next player starts the new prompt
+    potato_round(room, potato_next(room, room.get("starter", token)), POTATO_BREAK + POTATO_PAUSE)   # starters go round the table
     room["boom"] = {"n": p["n"], "name": p["name"], "out": p["out"], "turn": room["turn_id"]}
 
 
