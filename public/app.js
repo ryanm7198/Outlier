@@ -13,16 +13,27 @@ const store = {
 };
 
 // Player settings, kept on this device. Anyone who had muted a big screen before settings existed stays muted.
-const SETTINGS_DEFAULT = { sound: true, volume: .7, ticks: true, vibrate: true, calm: false, music: true, musicVol: .5 };
+const SETTINGS_DEFAULT = { sound: true, volume: .7, ticks: true, vibrate: true, calm: false, music: true, musicVol: .5, theme: 'dark' };
 const settings = Object.assign({}, SETTINGS_DEFAULT,
   store.get('outlier.settings') || (store.get('outlier.tvMute', false) ? { sound: false } : {}));
 function setSetting(key, value) {
   settings[key] = value;
   store.set('outlier.settings', settings);
   document.documentElement.classList.toggle('calm', !!settings.calm);
+  applyTheme();
   sfx.level();
   music.sync();
 }
+// Dark, Light, or 'auto' to follow the device (and keep following it if it changes, e.g. at sunset).
+const lightQuery = matchMedia('(prefers-color-scheme: light)');
+function applyTheme() {
+  const t = settings.theme === 'auto' ? (lightQuery.matches ? 'light' : 'dark') : settings.theme === 'light' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = t;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.content = t === 'light' ? '#f3f2fa' : '#14152b';
+}
+lightQuery.addEventListener('change', () => { if (settings.theme === 'auto') applyTheme(); });
+applyTheme();
 document.documentElement.classList.toggle('calm', !!settings.calm);
 // "Reduce animations" in Settings, or the phone's own reduced-motion setting.
 const calm = () => !!settings.calm || matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1320,6 +1331,11 @@ function settingsScreen() {
         <span></span></div>
       <p class="fine">On iPhone, sound and music follow the silent switch. In a party with a big screen connected, only the TV plays them.</p>
     </section>
+    <section class="sec"><h2 class="sec-h">Look</h2>
+      <div class="card setrow"><span class="mini-ic">${ic('sparkles')}</span><span class="main"><b>Theme</b><small>Dark, light, or match your device</small></span></div>
+      <div class="seg" id="setTheme">${[['dark', 'Dark'], ['light', 'Light'], ['auto', 'Match device']].map(([k, l]) =>
+        `<button class="chip${settings.theme === k ? ' on' : ''}" data-theme="${k}" aria-pressed="${settings.theme === k}">${l}</button>`).join('')}</div>
+    </section>
     <section class="sec"><h2 class="sec-h">Feel</h2>
       ${'vibrate' in navigator ? row('setVib', settings.vibrate, 'zap', 'Vibration', 'A buzz for rare answers, your turn and your streak') : ''}
       ${row('setCalm', settings.calm, 'sparkles', 'Reduce animations', 'Skip the build-ups, count-ups and screen transitions')}
@@ -1349,6 +1365,12 @@ function settingsScreen() {
   flip('setMusic', 'music', () => { if (settings.music) sfx.start(); });
   $('#setMvol').oninput = e => setSetting('musicVol', e.target.value / 100);
   flip('setCalm', 'calm');
+  $('#setTheme').onclick = e => {
+    const b = e.target.closest('[data-theme]');
+    if (!b) return;
+    setSetting('theme', b.dataset.theme);
+    $('#setTheme').querySelectorAll('.chip').forEach(c => { const on = c === b; c.classList.toggle('on', on); c.setAttribute('aria-pressed', on); });
+  };
   let testAt = 0;
   $('#setVol').oninput = e => {
     setSetting('volume', e.target.value / 100);
@@ -1361,7 +1383,7 @@ function settingsScreen() {
   };
   $('#setLook').onclick = () => characterMenu(settingsScreen);
   $('#setStats').onclick = youPage;
-  $('#setReset').onclick = () => { Object.keys(SETTINGS_DEFAULT).forEach(k => setSetting(k, SETTINGS_DEFAULT[k])); paint(); toast('Settings reset'); };
+  $('#setReset').onclick = () => { Object.keys(SETTINGS_DEFAULT).forEach(k => setSetting(k, SETTINGS_DEFAULT[k])); settingsScreen(); toast('Settings reset'); };
   $('#back').onclick = home;
   remindWire();
   paint();

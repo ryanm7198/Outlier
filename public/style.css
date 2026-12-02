@@ -1,4 +1,4 @@
-/* Outlier: always dark, warm orange for "you", a calm violet-navy for everything else. */
+/* Outlier: dark by default (light in Settings), warm orange for "you", a calm violet-navy for everything else. */
 :root {
   color-scheme: dark;
   --bg: #0e0f22;
@@ -18,6 +18,27 @@
   --t1: #8c8fb8; --t2: #5fd6a2; --t3: #5fa8ff; --t4: #b98cff; --t5: #ff7a59;
   --shadow: 0 1px 0 rgba(255, 255, 255, .05) inset, 0 10px 30px -12px rgba(0, 0, 0, .55);
   --radius: 18px;
+}
+/* Light mode: the same layout and accents on a pale lavender page with white cards. The theme is set on <html>
+   from the player's setting (Dark, Light or Match device) before the page draws. */
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f3f2fa;
+  --bg-glow: rgba(255, 122, 89, .16);
+  --card: #ffffff;
+  --card-2: #eceaf6;
+  --line: rgba(23, 24, 52, .10);
+  --line-2: rgba(23, 24, 52, .20);
+  --text: #17182f;
+  --muted: #5d5f86;
+  --crowd: #d4d5e9;
+  --you: #f2603c;
+  --you-2: #ff7a59;
+  --you-ink: #2a0f06;
+  --you-soft: rgba(242, 96, 60, .12);
+  --good: #17a26a;
+  --t1: #7d80a8; --t2: #17a26a; --t3: #2f7fe8; --t4: #8a56f0; --t5: #f2603c;
+  --shadow: 0 1px 0 rgba(255, 255, 255, .7) inset, 0 10px 28px -14px rgba(23, 24, 72, .28);
 }
 
 * { box-sizing: border-box; }
