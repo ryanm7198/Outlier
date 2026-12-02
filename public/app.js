@@ -1312,6 +1312,10 @@ function home() {
 
 // ------------------------------------------------------------ settings
 
+// Sliders draw their own track (the browser's one goes near-black in light mode), so the filled part follows --p.
+function fillRange(el) { el.style.setProperty('--p', (el.value - el.min) / (el.max - el.min) * 100 + '%'); }
+document.addEventListener('input', e => { if (e.target.matches?.('input[type=range]')) fillRange(e.target); });
+
 function settingsScreen() {
   stopTimer();
   const row = (id, on, icon, title, sub) => `<div class="card setrow"><span class="mini-ic">${ic(icon)}</span>
@@ -1357,6 +1361,7 @@ function settingsScreen() {
     $('#setVol').value = Math.round(settings.volume * 100);
     $('#mvolRow').classList.toggle('off', !settings.music);
     $('#setMvol').value = Math.round(settings.musicVol * 100);
+    document.querySelectorAll('#app input[type=range]').forEach(fillRange);
   };
   const flip = (id, key, after) => { const b = $('#' + id); if (b) b.onclick = () => { setSetting(key, !settings[key]); paint(); if (after) after(); }; };
   flip('setSound', 'sound', () => { if (settings.sound) { sfx.start(); sfx.play('pop'); } });

@@ -956,7 +956,13 @@ form.shake { animation: shake .35s; }
 .setrow.off { opacity: .5; }
 .setrow.off input, .setrow.off .btn { pointer-events: none; }
 .btn.small { padding: 8px 14px; font-size: .88rem; min-height: 0; width: auto; }
-input[type=range] { width: 100%; min-width: 0; accent-color: var(--you); margin: 0; padding: 0; height: 22px; background: transparent; border: 0; }
+input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; min-width: 0; margin: 0; padding: 0; height: 22px; background: transparent; border: 0; cursor: pointer; }
+input[type=range]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--you) var(--p, 50%), var(--line-2) var(--p, 50%)); }
+input[type=range]::-moz-range-track { height: 6px; border-radius: 3px; background: var(--line-2); }
+input[type=range]::-moz-range-progress { height: 6px; border-radius: 3px; background: var(--you); }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; margin-top: -6px; border-radius: 50%; background: var(--you); border: 2px solid var(--card); box-shadow: 0 1px 4px rgba(0, 0, 0, .3); }
+input[type=range]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--you); border: 2px solid var(--card); box-shadow: 0 1px 4px rgba(0, 0, 0, .3); }
+input[type=range]:focus-visible { outline: 2px solid var(--you); outline-offset: 4px; border-radius: 4px; }
 .remind { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; }
 .remind .mini-ic { margin: 0; }
 .remind .main { display: grid; gap: 2px; min-width: 0; }
