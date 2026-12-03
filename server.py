@@ -99,6 +99,7 @@ ONE_THING = re.compile(r"\b(song|single|track|album|b-side) (by|on|from)\b|'s '|
 ONE_NAME = re.compile(r"^Name an? (?:[A-Z][\w.'&-]*\s)+(single|song|album|film|track|character)s?\b")   # "Name a Stevie Wonder single"
 TEAMS_FROM = datetime.date(2026, 11, 26)   # dailies from this day on keep to one prompt per club or national team
 STREAM_FROM = datetime.date(2026, 11, 13)   # dailies from this day on use the endless mix below (earlier days keep their prompts)
+NOREPEAT_FROM = datetime.date(2026, 12, 3)   # dailies from this day on never reuse a question until the category has used them all
 # How big a share each top-level category gets in an Everything game: mostly general knowledge, with a sprinkle of
 # the specialist ones. Sport covers football and the NBA too, so it is one share however many questions it has.
 TOP_SHARE = {"geography": 1.5, "history": 0.9, "science": 1.5, "words": 1.5, "misc": 1.5, "food": 1.3,
@@ -1532,7 +1533,7 @@ def daily_pool(cat, day):
     return easy if len(easy) >= 5 * DAILY_N else ids   # a tiny category keeps everything rather than repeating a handful
 
 
-@functools.lru_cache(maxsize=64)
+@functools.lru_cache(maxsize=8192)
 def daily_ids(cat, day):
     """Today's prompt ids for a category. Worked out once per day and pinned in the database, so a deploy that adds
     prompts mid-day can't reshuffle a daily people are already playing (or split its leaderboard)."""
@@ -1557,6 +1558,8 @@ def pick_daily(cat, day):
     if day < STREAM_FROM:
         return tuple(balanced_order(cat, [], ids, rng)[idx * n:(idx + 1) * n])
     stream = everything_stream(ids, rng, (idx + 1) * n) if cat == "all" else balanced_stream(cat, [], ids, rng, (idx + 1) * n)
+    if day >= NOREPEAT_FROM:
+        return pick_unused(cat, day, ids, stream[idx * n:], rng, n)
     todays = []
     for i in stream[idx * n:] + [j for j in ids if j not in stream[idx * n:]]:   # a small category wrapping inside one day can't repeat a prompt
         if i not in todays:
@@ -1564,6 +1567,34 @@ def pick_daily(cat, day):
     if day >= TEAMS_FROM:
         return tuple(one_per_team(todays, n))
     return tuple(todays[:n])
+
+
+
+def used_before(cat, day):
+    """{question: the last day it was in this category's daily}, over every daily from launch to the day before.
+    Decade versions of a question count as the question itself."""
+    last, d = {}, LAUNCH
+    while d < day:
+        for i in daily_ids(cat, d):
+            last[i.split("--")[0]] = d
+        d += datetime.timedelta(days=1)
+    return last
+
+
+def pick_unused(cat, day, ids, stream, rng, n):
+    """A daily that repeats nothing from an earlier day: questions never used in this category's daily come first
+    (in the usual balanced order), and only once every one has been used do the ones used longest ago come back."""
+    ahead = list(dict.fromkeys(stream))
+    rest = set(ids) - set(ahead)
+    order = ahead + balanced_order(cat, [], sorted(rest), rng)
+    last, never = used_before(cat, day), datetime.date.min
+    order.sort(key=lambda i: last.get(i.split("--")[0], never))   # stable: the balanced order holds among equals
+    todays, bases = [], set()
+    for i in order:
+        if i.split("--")[0] not in bases:
+            todays.append(i)
+            bases.add(i.split("--")[0])
+    return tuple(one_per_team(todays, n) if day >= TEAMS_FROM else todays[:n])
 
 
 def pick_balanced(cat, tags, ids, seen, n):
