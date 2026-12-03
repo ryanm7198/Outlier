@@ -597,27 +597,32 @@ def outliers_for(counts):
     return sorted(counts, key=lambda n: (counts[n], n))[:2 if len(counts) >= OUTLIER_PAIR else 1]
 
 
-OUTLIER_POINTS = 150   # the rarest answer is worth a big step up from the 99 below it
+OUTLIER_POINTS = 150   # the rarest answer is worth a big step up from the 100 below it
+SCORE_LOW, SCORE_HIGH = 10, 100
 
 
 def score_map(counts, top=None):
-    """Points for every answer. Only an Outlier scores 150 (OUTLIER_POINTS). Everything else is spread from 10
-    (the commonest) to 99 (the rarest non-Outlier), half by how rare it is on a log scale and half by its place in
-    the ranking, so neighbouring answers sit close together and one very rare answer can't stretch the scale."""
+    """Points for every answer. Only an Outlier scores 150 (OUTLIER_POINTS). Everything else always spans the full
+    10 to 100: the commonest scores exactly 10 and the rarest non-Outlier exactly 100 (ties included), with the rest
+    placed half by how rare they are on a log scale and half by their place in the ranking, so neighbouring answers
+    sit close together and one very rare answer can't stretch the scale."""
     top = top if top is not None else outliers_for(counts)
     rest = sorted((n for n in counts if n not in top), key=lambda n: -counts[n])
     out = {n: OUTLIER_POINTS for n in top}
     if not rest:
         return out
     hi, lo = counts[rest[0]], counts[rest[-1]]
+    if hi == lo:                                # nothing to tell them apart: all as common as each other
+        out.update({n: SCORE_LOW for n in rest})
+        return out
     first = {}
     for i, n in enumerate(rest):
         first.setdefault(counts[n], i)          # tied answers share the same place
-    span = max(1, len(rest) - 1)
+    span = first[lo]                            # the place of the rarest group, so it lands on exactly 100
     for n in rest:
         rank = first[counts[n]] / span
-        logp = (math.log(hi) - math.log(counts[n])) / (math.log(hi) - math.log(lo)) if hi > lo else rank
-        out[n] = min(99, round(10 + 89 * (0.5 * rank + 0.5 * logp)))
+        logp = (math.log(hi) - math.log(counts[n])) / (math.log(hi) - math.log(lo))
+        out[n] = round(SCORE_LOW + (SCORE_HIGH - SCORE_LOW) * (0.5 * rank + 0.5 * logp))
     return out
 
 
@@ -2695,7 +2700,7 @@ def screen_state(room, sid):
 
 # ---------------------------------------------------------------- the You page: personal stats and badges
 
-BIG_DAY = 500   # a daily total worth a badge: seven answers score 10-99 (150 for an Outlier), so 500 is a cracking day
+BIG_DAY = 500   # a daily total worth a badge: seven answers score 10-100 (150 for an Outlier), so 500 is a cracking day
 
 
 def party_result(body):

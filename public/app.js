@@ -577,12 +577,12 @@ function resultHTML(res) {
 // thins out to the people who gave the same answer. Everything marked .wait appears once it stops.
 let skipBuild = null, raceSkip = null;
 // How many of the 100 dots are still lit at a given score. 0 points: the whole crowd. 10 (the answer everyone
-// gives): 60 left. Each extra point thins it further, down to 3 at 99, and an Outlier (150) leaves just you.
+// gives): 60 left. Each extra point thins it further, down to 3 at 100, and an Outlier (150) leaves just you.
 function crowdFor(score) {
   if (score <= 0) return 100;
   if (score < 10) return Math.round(100 - 4 * score);
-  if (score <= 99) return Math.round(3 + 57 * Math.pow((99 - score) / 89, 1.5));
-  return Math.max(1, Math.round(3 - 2 * Math.min(1, (score - 99) / 51)));
+  if (score <= 100) return Math.round(3 + 57 * Math.pow((100 - score) / 90, 1.5));
+  return Math.max(1, Math.round(3 - 2 * Math.min(1, (score - 100) / 50)));
 }
 
 // The count gets slower the higher it climbs: a common answer is over in about a second, a Rare one takes
@@ -1294,7 +1294,7 @@ function home() {
       <summary><h3>How it works</h3>${ic('right', 'chev')}</summary>
       <ol class="steps">
         <li><b>1</b><span>Get a prompt, like <i>Name a Pixar film</i>, and 30 seconds to answer.</span></li>
-        <li><b>2</b><span>Any correct answer scores, from 10 for the one everyone says up to 99 for the rarest. The fewer people who say it, the more it is worth.</span></li>
+        <li><b>2</b><span>Any correct answer scores, from 10 for the one everyone says up to 100 for the rarest. The fewer people who say it, the more it is worth.</span></li>
         <li><b>3</b><span>Find the <b>Outlier</b>, the single rarest answer on the list (two on very long lists), for a big 150.</span></li>
       </ol>
       <p class="fine">Every answer played shifts how common it is. In party games, players who give the same answer share half the points.</p>
