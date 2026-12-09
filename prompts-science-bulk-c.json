@@ -48,7 +48,8 @@
      "wild fire",
      "grass fire",
      "moorland fire",
-     "heath fire"
+     "heath fire",
+     "megafire"
     ],
     [
      "Avalanche",
@@ -73,7 +74,10 @@
      "Tropical storm",
      "tropical storms"
     ],
-    "Blizzard",
+    [
+     "Blizzard",
+     "ground blizzard"
+    ],
     [
      "Heatwave",
      "extreme heat"
@@ -146,7 +150,8 @@
     "Pandemic",
     [
      "Epidemic",
-     "disease outbreak"
+     "disease outbreak",
+     "outbreak"
     ],
     [
      "Plague",
@@ -162,7 +167,10 @@
     [
      "Windstorm",
      "wind storm",
-     "gale"
+     "gale",
+     "strong winds",
+     "high winds",
+     "strong wind"
     ],
     [
      "Cold snap",
@@ -251,7 +259,33 @@
     [
      "Snowmelt flood",
      "snowmelt flooding"
-    ]
+    ],
+    [
+     "Aftershock",
+     "aftershocks"
+    ],
+    [
+     "Winter storm",
+     "winter storms"
+    ],
+    [
+     "Heavy snow",
+     "heavy snowfall",
+     "snowfall"
+    ],
+    [
+     "Debris flow",
+     "debris flows"
+    ],
+    [
+     "Downburst",
+     "microburst"
+    ],
+    [
+     "Submarine landslide",
+     "undersea landslide"
+    ],
+    "Whiteout"
    ]
   },
   {
@@ -394,6 +428,11 @@
      "camp fire"
     ],
     "Bonfire",
+    "Ring light",
+    "Nova",
+    "Alpha Centauri",
+    "Vega",
+    "Krill",
     [
      "Oil lamp",
      "paraffin lamp",
@@ -807,7 +846,99 @@
      "Andromeda Galaxy",
      "Andromeda"
     ],
-    "Milky Way"
+    "Milky Way",
+    [
+     "Open fire",
+     "log fire",
+     "fireplace",
+     "wood burner",
+     "log burner"
+    ],
+    [
+     "LED strip lights",
+     "LED strip",
+     "LED lights",
+     "strip lights"
+    ],
+    [
+     "Solar lights",
+     "solar lamp",
+     "solar garden lights"
+    ],
+    [
+     "Bedside lamp",
+     "floor lamp",
+     "standard lamp"
+    ],
+    [
+     "Filament bulb",
+     "incandescent bulb",
+     "Edison bulb",
+     "incandescent lamp"
+    ],
+    [
+     "Bug zapper",
+     "fly zapper",
+     "electric insect killer",
+     "insect killer"
+    ],
+    [
+     "Davy lamp",
+     "miner's safety lamp",
+     "safety lamp"
+    ],
+    [
+     "White phosphorus",
+     "phosphorus"
+    ],
+    "Rigel",
+    "Arcturus",
+    "Aldebaran",
+    "Antares",
+    "Canopus",
+    "Capella",
+    "Procyon",
+    "Deneb",
+    "Altair",
+    "Spica",
+    "Regulus",
+    "Pollux",
+    "Castor",
+    "Fomalhaut",
+    "Achernar",
+    "Hatchetfish",
+    [
+     "Dragonfish",
+     "black dragonfish"
+    ],
+    "Viperfish",
+    "Pyrosome",
+    "Gulper eel",
+    [
+     "Midshipman fish",
+     "midshipman"
+    ],
+    [
+     "Comb jelly",
+     "comb jellies"
+    ],
+    "Railroad worm",
+    [
+     "Glowing millipede",
+     "bioluminescent millipede"
+    ],
+    "Brittle star",
+    "Sea pen",
+    "Noctiluca",
+    [
+     "Flashlight fish",
+     "lanterneye fish"
+    ],
+    [
+     "Ostracod",
+     "seed shrimp",
+     "sea firefly"
+    ]
    ],
    "wrong": [
     "moon",
@@ -1248,6 +1379,55 @@
      "Fishing float",
      "bobber"
     ],
+    [
+     "Can of Diet Coke",
+     "diet coke",
+     "diet coke can"
+    ],
+    [
+     "Matchstick",
+     "match",
+     "matches"
+    ],
+    [
+     "Lolly stick",
+     "lollipop stick",
+     "ice lolly stick"
+    ],
+    [
+     "Pencil",
+     "wooden pencil"
+    ],
+    "Wooden spoon",
+    [
+     "Inflatable flamingo",
+     "inflatable unicorn",
+     "pool inflatable"
+    ],
+    [
+     "Straw",
+     "plastic straw",
+     "drinking straw"
+    ],
+    "Mallard",
+    [
+     "Onion",
+     "onions"
+    ],
+    [
+     "Cranberry",
+     "cranberries"
+    ],
+    [
+     "Tugboat",
+     "tug"
+    ],
+    [
+     "Warship",
+     "battleship",
+     "destroyer",
+     "frigate"
+    ],
     "Canoe",
     "Kayak",
     [
@@ -1618,6 +1798,122 @@
     [
      "Soap suds",
      "suds"
+    ],
+    [
+     "Toothpick",
+     "cocktail stick"
+    ],
+    [
+     "Chopsticks",
+     "chopstick"
+    ],
+    [
+     "Plastic cup",
+     "polystyrene cup"
+    ],
+    [
+     "Bottle top",
+     "bottle lid",
+     "bottle cap",
+     "plastic lid"
+    ],
+    [
+     "Courgette",
+     "zucchini"
+    ],
+    [
+     "Parsnip",
+     "parsnips"
+    ],
+    "Pomegranate",
+    [
+     "Swede",
+     "rutabaga"
+    ],
+    "Charcoal",
+    [
+     "Cool box",
+     "coolbox"
+    ],
+    [
+     "Ocean liner",
+     "liner"
+    ],
+    "Galleon",
+    [
+     "Viking longship",
+     "longship"
+    ],
+    "Coracle",
+    [
+     "Paddle steamer",
+     "steamboat",
+     "steamship"
+    ],
+    "Banana boat",
+    [
+     "Windsurf board",
+     "sailboard",
+     "windsurfer"
+    ],
+    [
+     "Water skis",
+     "water ski",
+     "wakeboard"
+    ],
+    [
+     "Frogspawn",
+     "frog spawn"
+    ],
+    "Water hyacinth",
+    [
+     "Lotus",
+     "lotus leaf"
+    ],
+    [
+     "Portuguese man o' war",
+     "man o' war",
+     "bluebottle"
+    ],
+    [
+     "Blue sea dragon",
+     "blue dragon",
+     "Glaucus",
+     "sea swallow"
+    ],
+    [
+     "By-the-wind sailor",
+     "Velella",
+     "sea raft"
+    ],
+    [
+     "Polypropylene",
+     "PP"
+    ],
+    [
+     "Polythene",
+     "polyethylene",
+     "HDPE",
+     "LDPE"
+    ],
+    [
+     "Paraffin wax",
+     "paraffin"
+    ],
+    "Beeswax",
+    [
+     "Lard",
+     "tallow",
+     "dripping"
+    ],
+    "Plywood",
+    [
+     "Pine",
+     "pine wood"
+    ],
+    [
+     "Oak",
+     "oak wood"
     ]
    ]
   },
@@ -1735,6 +2031,27 @@
     "Jupiter",
     "Saturn",
     "Venus",
+    "Vega",
+    "Rigel",
+    "Cassiopeia",
+    "Spiral galaxy",
+    "Planetary nebula",
+    "Arcturus",
+    "Altair",
+    "Aldebaran",
+    "Antares",
+    "Deneb",
+    "Pisces",
+    "Virgo",
+    "Pegasus",
+    "Rhea",
+    "Iapetus",
+    "Mimas",
+    "Whirlpool Galaxy",
+    "Elliptical galaxy",
+    "Hot Jupiter",
+    "Super-Earth",
+    "New Horizons",
     "Mercury",
     "Uranus",
     "Neptune",
@@ -1982,11 +2299,16 @@
      "galaxy clusters",
      "supercluster"
     ],
-    "Cosmic web",
+    [
+     "Cosmic web",
+     "filament",
+     "galaxy filament"
+    ],
     [
      "Void",
      "voids",
-     "cosmic void"
+     "cosmic void",
+     "supervoid"
     ],
     [
      "Gamma-ray burst",
@@ -2061,6 +2383,313 @@
     [
      "Rogue planet",
      "rogue planets"
+    ],
+    [
+     "Large Magellanic Cloud",
+     "LMC",
+     "Magellanic Clouds"
+    ],
+    [
+     "Ursa Minor",
+     "Little Dipper",
+     "Little Bear"
+    ],
+    [
+     "Scorpius",
+     "Scorpio",
+     "the Scorpion"
+    ],
+    [
+     "Nova",
+     "novae"
+    ],
+    [
+     "Curiosity",
+     "Curiosity rover"
+    ],
+    [
+     "Perseverance",
+     "Perseverance rover"
+    ],
+    [
+     "Supergiant",
+     "red supergiant",
+     "blue supergiant"
+    ],
+    [
+     "Blue giant",
+     "blue giants"
+    ],
+    "Canopus",
+    "Capella",
+    "Procyon",
+    "Achernar",
+    "Spica",
+    "Pollux",
+    "Fomalhaut",
+    "Regulus",
+    "Castor",
+    "Bellatrix",
+    "Hadar",
+    "Acrux",
+    "Mimosa",
+    "Alnilam",
+    "Alnitak",
+    "Dubhe",
+    "Alioth",
+    "Alkaid",
+    "Shaula",
+    "Adhara",
+    "Mirfak",
+    "Elnath",
+    [
+     "Leo",
+     "the Lion"
+    ],
+    [
+     "Taurus",
+     "the Bull"
+    ],
+    [
+     "Gemini",
+     "the Twins"
+    ],
+    [
+     "Cygnus",
+     "the Swan",
+     "Northern Cross"
+    ],
+    [
+     "Crux",
+     "Southern Cross"
+    ],
+    [
+     "Canis Major",
+     "Great Dog"
+    ],
+    [
+     "Canis Minor",
+     "Little Dog"
+    ],
+    [
+     "Sagittarius",
+     "the Archer"
+    ],
+    [
+     "Capricornus",
+     "Capricorn"
+    ],
+    [
+     "Aquarius",
+     "the Water Bearer"
+    ],
+    [
+     "Aries",
+     "the Ram"
+    ],
+    [
+     "Cancer",
+     "the Crab"
+    ],
+    [
+     "Libra",
+     "the Scales"
+    ],
+    [
+     "Draco",
+     "the Dragon"
+    ],
+    "Hercules",
+    "Perseus",
+    "Lyra",
+    [
+     "Aquila",
+     "the Eagle"
+    ],
+    "Hydra",
+    "Ophiuchus",
+    "Centaurus",
+    "Cepheus",
+    "Auriga",
+    "Bootes",
+    "Corona Borealis",
+    "Corona Australis",
+    "Delphinus",
+    "Lupus",
+    "Lynx",
+    "Phoenix",
+    "Pavo",
+    "Cetus",
+    "Eridanus",
+    "Monoceros",
+    "Corvus",
+    "Crater",
+    "Columba",
+    "Carina",
+    "Vela",
+    "Puppis",
+    "Pyxis",
+    "Antlia",
+    "Apus",
+    "Ara",
+    "Caelum",
+    "Camelopardalis",
+    "Canes Venatici",
+    "Chamaeleon",
+    "Circinus",
+    "Coma Berenices",
+    "Dorado",
+    "Equuleus",
+    "Fornax",
+    "Grus",
+    "Horologium",
+    "Hydrus",
+    "Indus",
+    "Lacerta",
+    "Leo Minor",
+    "Lepus",
+    "Mensa",
+    "Microscopium",
+    "Musca",
+    "Norma",
+    "Octans",
+    "Pictor",
+    "Piscis Austrinus",
+    "Reticulum",
+    "Sagitta",
+    "Sculptor",
+    "Scutum",
+    "Serpens",
+    "Sextans",
+    "Telescopium",
+    "Triangulum",
+    "Triangulum Australe",
+    "Tucana",
+    "Volans",
+    "Vulpecula",
+    "Dione",
+    "Tethys",
+    "Hyperion",
+    "Phoebe",
+    "Janus",
+    "Amalthea",
+    "Himalia",
+    "Nix",
+    "Kerberos",
+    "Styx",
+    [
+     "Small Magellanic Cloud",
+     "SMC"
+    ],
+    "Triangulum Galaxy",
+    "Sombrero Galaxy",
+    "Pinwheel Galaxy",
+    "Cartwheel Galaxy",
+    "Black Eye Galaxy",
+    "Cigar Galaxy",
+    "Bode's Galaxy",
+    "Centaurus A",
+    "Antennae Galaxies",
+    "Sunflower Galaxy",
+    "Tadpole Galaxy",
+    "Sculptor Galaxy",
+    "Barred spiral galaxy",
+    "Irregular galaxy",
+    "Lenticular galaxy",
+    "Dwarf galaxy",
+    "Satellite galaxy",
+    "Starburst galaxy",
+    "Active galaxy",
+    "Radio galaxy",
+    "Seyfert galaxy",
+    "Blazar",
+    "Galaxy group",
+    "Hypergiant",
+    [
+     "Giant star",
+     "giant"
+    ],
+    "Subgiant",
+    "Main-sequence star",
+    [
+     "Variable star",
+     "variable stars"
+    ],
+    [
+     "Cepheid",
+     "Cepheid variable"
+    ],
+    "Flare star",
+    "Wolf-Rayet star",
+    "Black dwarf",
+    "Carbon star",
+    "T Tauri star",
+    "Blue straggler",
+    "Hypernova",
+    "Supernova remnant",
+    "Dark nebula",
+    "Emission nebula",
+    "Reflection nebula",
+    [
+     "Molecular cloud",
+     "interstellar cloud"
+    ],
+    "Bok globule",
+    "H II region",
+    [
+     "Protoplanetary disc",
+     "protoplanetary disk"
+    ],
+    [
+     "Debris disc",
+     "debris disk"
+    ],
+    "Star system",
+    "Planetary system",
+    "Asterism",
+    "Hot Neptune",
+    "Ocean planet",
+    [
+     "Terrestrial planet",
+     "rocky planet"
+    ],
+    "Exocomet",
+    [
+     "Near-Earth object",
+     "NEO",
+     "near-Earth asteroid"
+    ],
+    [
+     "Trans-Neptunian object",
+     "TNO"
+    ],
+    "Kuiper belt object",
+    [
+     "Bolide",
+     "fireball"
+    ],
+    "Micrometeoroid",
+    "Binary asteroid",
+    "Contact binary",
+    "Heliosphere",
+    "Interplanetary medium",
+    "Intergalactic medium",
+    "X-ray binary",
+    "Parker Solar Probe",
+    "Mars Express",
+    "Mars Reconnaissance Orbiter",
+    "Europa Clipper",
+    "Lucy",
+    "Psyche probe",
+    "Hayabusa2",
+    [
+     "OSIRIS-REx",
+     "OSIRIS-APEX"
+    ],
+    "Tianwen-1",
+    [
+     "Hope probe",
+     "Emirates Mars Mission"
     ]
    ]
   },
@@ -2574,6 +3203,37 @@
     ],
     "Greenhouse",
     "Conservatory",
+    "Helium",
+    [
+     "Clear phone case",
+     "phone case"
+    ],
+    [
+     "Clear pencil case",
+     "exam pencil case"
+    ],
+    [
+     "Plastic box",
+     "Tupperware",
+     "clear storage box"
+    ],
+    "Measuring jug",
+    [
+     "Fishbowl",
+     "goldfish bowl",
+     "fish bowl"
+    ],
+    "Hamster ball",
+    [
+     "Clear aligners",
+     "Invisalign",
+     "clear braces"
+    ],
+    [
+     "Glass noodles",
+     "cellophane noodles",
+     "bean thread noodles"
+    ],
     [
      "Glass door",
      "patio door",
@@ -2867,7 +3527,79 @@
      "Glass bricks",
      "glass block"
     ],
-    "Monocle"
+    "Monocle",
+    "Glass bowl",
+    "Syringe",
+    [
+     "Consommé",
+     "clear soup",
+     "clear broth"
+    ],
+    "White rum",
+    [
+     "Rubbing alcohol",
+     "surgical spirit",
+     "isopropyl alcohol"
+    ],
+    "Baby oil",
+    [
+     "Nail polish remover",
+     "acetone"
+    ],
+    [
+     "Water vapour",
+     "water vapor"
+    ],
+    "Neon",
+    "Argon",
+    [
+     "Natural gas",
+     "methane"
+    ],
+    "Terrarium",
+    [
+     "Bell jar",
+     "cloche",
+     "cake dome"
+    ],
+    [
+     "Photo frame",
+     "picture frame glass"
+    ],
+    "Sunroof",
+    [
+     "Sneeze guard",
+     "perspex screen"
+    ],
+    [
+     "Laminating pouch",
+     "laminate"
+    ],
+    "Blister pack",
+    "Camera lens",
+    "Polycarbonate",
+    [
+     "Cubic zirconia",
+     "CZ"
+    ],
+    "Amber",
+    [
+     "Iceland spar",
+     "calcite"
+    ],
+    [
+     "Selenite",
+     "gypsum crystal"
+    ],
+    [
+     "Glasswing butterfly",
+     "clearwing butterfly"
+    ],
+    [
+     "Glass eel",
+     "elver"
+    ],
+    "Salp"
    ]
   },
   {
@@ -2989,6 +3721,37 @@
     [
      "Grape",
      "grapes"
+    ],
+    [
+     "Toy car",
+     "Matchbox car",
+     "die-cast car"
+    ],
+    [
+     "Padlock",
+     "lock"
+    ],
+    "Horseshoe",
+    "Kettlebell",
+    "Screwdriver",
+    [
+     "Bowl",
+     "ceramic bowl",
+     "glass bowl"
+    ],
+    "Teapot",
+    [
+     "Avocado",
+     "avocados"
+    ],
+    [
+     "Snooker ball",
+     "pool ball",
+     "billiard ball"
+    ],
+    [
+     "Aluminium",
+     "aluminum"
     ],
     [
      "Potato",
@@ -3337,7 +4100,54 @@
     [
      "Wet sponge",
      "soaked sponge"
-    ]
+    ],
+    [
+     "Hockey puck",
+     "puck"
+    ],
+    "Axe",
+    [
+     "Paperweight",
+     "glass paperweight"
+    ],
+    "Bronze",
+    [
+     "Cast iron",
+     "cast iron pan",
+     "skillet"
+    ],
+    "Zinc",
+    "Tin metal",
+    "Titanium",
+    "Nickel",
+    "Osmium",
+    "Curling stone",
+    [
+     "Paving slab",
+     "paving stone",
+     "flagstone"
+    ],
+    [
+     "Tarmac",
+     "asphalt"
+    ],
+    "Sandstone",
+    "Limestone",
+    "Basalt",
+    [
+     "Plumb bob",
+     "plumb line"
+    ],
+    [
+     "Perspex",
+     "acrylic"
+    ],
+    [
+     "Glycerine",
+     "glycerol"
+    ],
+    "Mary Rose",
+    "Lusitania"
    ]
   },
   {

@@ -4141,7 +4141,9 @@
     [
      "Thirst",
      "Thirsty",
-     "Being thirsty"
+     "Being thirsty",
+     "Excessive thirst",
+     "Extreme thirst"
     ],
     [
      "Dehydration",
@@ -4221,6 +4223,17 @@
      "Bellyache"
     ],
     [
+     "Feeling unwell",
+     "Malaise",
+     "General malaise",
+     "Feeling ill"
+    ],
+    [
+     "Feeling faint",
+     "Faint",
+     "Faintness"
+    ],
+    [
      "Diarrhoea",
      "Diarrhea",
      "The runs",
@@ -4236,7 +4249,8 @@
      "Trembling",
      "Tremors",
      "Shaky hands",
-     "Shaky"
+     "Shaky",
+     "Shakiness"
     ],
     [
      "Sweating",
@@ -4298,14 +4312,18 @@
      "Blackout",
      "Blacking out",
      "Can't remember",
-     "Gaps in memory"
+     "Gaps in memory",
+     "Memory problems",
+     "Forgetfulness"
     ],
     [
      "Poor sleep",
      "Bad sleep",
      "Insomnia",
      "Restless sleep",
-     "Couldn't sleep"
+     "Couldn't sleep",
+     "Trouble sleeping",
+     "Difficulty sleeping"
     ],
     [
      "Muscle aches",
@@ -4314,7 +4332,8 @@
      "Aches",
      "Body aches",
      "Aching muscles",
-     "Sore muscles"
+     "Sore muscles",
+     "Muscle pain"
     ],
     [
      "Racing heart",
@@ -4322,7 +4341,8 @@
      "Heart racing",
      "Palpitations",
      "Rapid heartbeat",
-     "Pounding heart"
+     "Pounding heart",
+     "Increased heart rate"
     ],
     [
      "Weakness",
@@ -4605,6 +4625,24 @@
     [
      "Groggy",
      "Grogginess"
+    ],
+    [
+     "Mood changes",
+     "Mood swings",
+     "Moodiness"
+    ],
+    [
+     "Sense of doom",
+     "Impending doom",
+     "Sense of impending doom",
+     "Doom",
+     "Dread",
+     "Sense of dread",
+     "Feeling of dread"
+    ],
+    [
+     "Butterflies",
+     "Butterflies in your stomach"
     ]
    ]
   },
@@ -8139,6 +8177,9 @@
     [
      "Tragus"
     ],
+    "Flat",
+    "Transverse lobe",
+    "Foreskin",
     [
      "Daith"
     ],
@@ -8380,7 +8421,104 @@
     ],
     [
      "Thigh"
-    ]
+    ],
+    [
+     "Mid helix",
+     "middle helix",
+     "auricle"
+    ],
+    "Low helix",
+    [
+     "Stacked lobe",
+     "stacked lobes"
+    ],
+    [
+     "Stretched earlobe",
+     "stretched lobes",
+     "stretching",
+     "gauging"
+    ],
+    "Contra conch",
+    "Faux rook",
+    "Vertical helix",
+    "Vertical industrial",
+    "Surface tragus",
+    "Cat flap",
+    "Hidden helix",
+    "Mantis",
+    [
+     "Eyeball",
+     "scleral piercing"
+    ],
+    "Madison",
+    "Scalp",
+    "Brooch",
+    [
+     "Achilles",
+     "Achilles tendon",
+     "heel"
+    ],
+    "Third nipple",
+    [
+     "Anus",
+     "anal piercing",
+     "anal"
+    ],
+    [
+     "Pubic",
+     "pubic piercing"
+    ],
+    "Ampallang",
+    "Apadravya",
+    "Dydoe",
+    "Lorum",
+    "Reverse Prince Albert",
+    [
+     "Jacob's ladder",
+     "frenum ladder",
+     "scrotal ladder"
+    ],
+    "Transscrotal",
+    "Deep shaft",
+    "Magic cross",
+    "Fibula",
+    "Prince's wand",
+    [
+     "Clitoris",
+     "clit"
+    ],
+    "Isabella",
+    "Fourchette",
+    "Triangle",
+    "Princess Albertina",
+    "Nefertiti",
+    "Princess Diana",
+    [
+     "Canine bites",
+     "shark bites"
+    ],
+    "Cyber bites",
+    "Dolphin bites",
+    "Angel fangs",
+    [
+     "Vertical vermillion",
+     "vampire bites",
+     "kitty bites"
+    ],
+    "Horizontal labret",
+    [
+     "Side labret",
+     "lateral labret"
+    ],
+    "Snake eyes",
+    "Frog eyes",
+    "Stingray eyes",
+    "Mandible",
+    "Horizontal eyebrow",
+    "Cheek dermal",
+    "Play piercing",
+    "Chastity piercing",
+    "Glans"
    ]
   },
   {
@@ -8853,7 +8991,93 @@
      "Teeth straightening",
      "Orthodontics",
      "Orthodontic treatment"
-    ]
+    ],
+    [
+     "White filling",
+     "white fillings",
+     "composite filling",
+     "tooth-coloured filling"
+    ],
+    [
+     "Amalgam filling",
+     "amalgam",
+     "silver filling",
+     "metal filling"
+    ],
+    [
+     "Gold filling",
+     "gold inlay"
+    ],
+    [
+     "Porcelain crown",
+     "porcelain-fused-to-metal crown",
+     "jacket crown"
+    ],
+    [
+     "Post and core",
+     "post crown"
+    ],
+    [
+     "Resin-retained bridge",
+     "Maryland bridge",
+     "Rochette bridge"
+    ],
+    [
+     "Glass ionomer filling",
+     "glass ionomer"
+    ],
+    "Pulpectomy",
+    [
+     "Dressing",
+     "dress a tooth",
+     "dental dressing"
+    ],
+    [
+     "Treat a knocked-out tooth",
+     "knocked-out tooth"
+    ],
+    [
+     "Refix a crown",
+     "refix a bridge",
+     "refix an inlay"
+    ],
+    [
+     "Stop bleeding",
+     "stop the bleeding"
+    ],
+    [
+     "Remove stitches",
+     "take out stitches",
+     "stitches removed"
+    ],
+    [
+     "Bite-raising appliance",
+     "bite raiser"
+    ],
+    [
+     "Jaw surgery",
+     "oral surgery",
+     "maxillofacial surgery",
+     "orthognathic surgery"
+    ],
+    [
+     "Cosmetic dentistry",
+     "cosmetic treatment"
+    ],
+    [
+     "Full dentures",
+     "complete dentures"
+    ],
+    [
+     "Adjust dentures",
+     "adjust false teeth",
+     "denture adjustment"
+    ],
+    [
+     "Add a tooth to dentures",
+     "add to dentures"
+    ],
+    "Treat sensitive teeth"
    ]
   }
  ]
