@@ -164,6 +164,7 @@ def lev(a, b, cap):
 CATS = []      # [{id, label, filters: [{label, tags: [{id, label}]}]}]
 PROMPTS = {}   # id -> {id, text, cat, tags, names: [canonical...]}
 LOOKUP = {}    # id -> {normalised key: canonical name}
+BAGS = {}      # id -> {key's words in sorted order: canonical name}, so "multigrain rice krispies" finds "Rice Krispies Multigrain"
 CODES = {}     # 4-character code -> prompt id; a game's seed is its prompts' codes joined together
 
 B62 = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
@@ -182,6 +183,12 @@ def add_key(pid, key, name):
     if key:
         LOOKUP[pid].setdefault(key, name)
         LOOKUP[pid].setdefault(key.replace(" ", ""), name)
+        if 2 <= key.count(" ") + 1 <= 6:
+            BAGS[pid].setdefault(bag(key), name)
+
+
+def bag(key):
+    return " ".join(sorted(key.split()))
 
 
 def load_ease():
@@ -247,7 +254,7 @@ def add_prompt(pid, text, cat, tags, deep, answers, era_only=None, kind=None, ta
     PROMPTS[pid] = {"id": pid, "text": text, "cat": cat, "tags": tags, "deep": deep, "era_only": era_only,
                     "names": [a[0] for a in answers], "input": kind, "target": target,
                     "wrong": {norm(w) for w in wrong or ()}}   # wrong answers one typo from a right one
-    LOOKUP[pid] = {}
+    LOOKUP[pid], BAGS[pid] = {}, {}
     if code_for(pid) in CODES:
         print(f"WARNING: {pid} shares a seed code with {CODES[code_for(pid)]}; rename one", flush=True)
     CODES.setdefault(code_for(pid), pid)
@@ -274,6 +281,9 @@ def match_detail(pid, raw):
         return hit, True
     if n in PROMPTS[pid]["wrong"]:
         return None, False
+    hit = " " in n and BAGS[pid].get(bag(n))   # the right words in another order
+    if hit:
+        return hit, True
     for one in singulars(n):   # "owls", "foxes", "berries": a plural of an answer is that answer
         hit = table.get(one)
         if hit:
@@ -289,9 +299,14 @@ def match_detail(pid, raw):
     if not cap:
         return None, False
     best, names = cap + 1, set()
-    for key, name in table.items():
-        d = lev(n, key, cap)
-        if d <= cap and word_swap(n, key):
+    pairs = list(table.items())
+    if " " in n:   # a typo in reordered words: "multigrain rise krispies"
+        pairs += [(key, name) for key, name in BAGS[pid].items()]
+        n_bag = bag(n)
+    for i, (key, name) in enumerate(pairs):
+        typed = n if i < len(table) else n_bag
+        d = lev(typed, key, cap)
+        if d <= cap and word_swap(typed, key):
             continue
         if d < best:
             best, names = d, {name}
@@ -380,22 +395,39 @@ def near_miss(pid, raw):
         want = [{w, singular(w)} for w in words]
         for name in PROMPTS[pid]["names"]:
             toks = set(norm(name).split())
-            if all(v & toks for v in want):
+            # at most one extra word, so "heart" doesn't offer "Total Eclipse of the Heart"
+            if all(v & toks for v in want) and len(toks - HINT_STOP) <= len(words) + 1:
                 return name
     if len(n) < 4:
         return None
     table = LOOKUP[pid]
     cap = 1 if len(n) < 6 else 2 if len(n) < 8 else 3
+    # Typing only real words ("range", "skying") is far more likely a different answer than a typo,
+    # so then only a one-letter slip is offered ("orange" from "range" is not).
+    if all(w in WORDS for w in n.split()):
+        cap = 1
     best, names = cap + 1, set()
-    for key, name in table.items():
-        d = lev(n, key, cap)
+    pairs = list(table.items())
+    if " " in n:   # reordered words count too: "multigrain rise krispies"
+        pairs += list(BAGS[pid].items())
+        n_bag = bag(n)
+    for i, (key, name) in enumerate(pairs):
+        typed = n if i < len(table) else n_bag
+        if " " not in key and len(key) < len(n) - 1 and " " in n:
+            continue   # a multi-word guess is never a typo of a squashed single key
+        d = lev(typed, key, cap)
+        # Too many changes for a key that short ("skying" -> "king"), or one real word swapped for another.
+        # With several words typed, the rest already pin the answer down, so "rise krispies" is just a slip.
+        if d > cap or d * 3 > len(key) or (" " not in typed and word_swap(typed, key)):
+            continue
         if d < best:
             best, names = d, {name}
         elif d == best:
             names.add(name)
     if best <= cap and len(names) == 1:
         return names.pop()
-    inside = {name for key, name in table.items() if len(n) >= 5 and n in key}
+    # A cut-off start of one answer ("ronaldinh"), covering most of it
+    inside = {name for key, name in table.items() if len(n) >= 5 and key.startswith(n) and len(n) * 5 >= len(key) * 3}
     return inside.pop() if len(inside) == 1 else None
 
 
