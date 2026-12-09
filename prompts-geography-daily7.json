@@ -1,0 +1,3730 @@
+{
+ "cat": "geography",
+ "prompts": [
+  {
+   "id": "d7g-nationality",
+   "tags": [
+    "countries",
+    "world"
+   ],
+   "text": "Name a nationality (like French or Welsh)",
+   "answers": [
+    [
+     "British",
+     "Brit",
+     "Briton",
+     "Britons"
+    ],
+    [
+     "English",
+     "Englishman",
+     "Englishwoman"
+    ],
+    [
+     "Scottish",
+     "Scot",
+     "Scotsman",
+     "Scotswoman",
+     "Scots"
+    ],
+    [
+     "Welsh",
+     "Welshman",
+     "Welshwoman"
+    ],
+    [
+     "Irish",
+     "Irishman",
+     "Irishwoman"
+    ],
+    [
+     "French",
+     "Frenchman",
+     "Frenchwoman"
+    ],
+    [
+     "German",
+     "Germans"
+    ],
+    [
+     "Spanish",
+     "Spaniard"
+    ],
+    "Italian",
+    [
+     "American",
+     "Yank",
+     "Yankee"
+    ],
+    [
+     "Australian",
+     "Aussie"
+    ],
+    "Canadian",
+    "Chinese",
+    "Japanese",
+    "Indian",
+    [
+     "Polish",
+     "Pole"
+    ],
+    [
+     "Dutch",
+     "Dutchman",
+     "Netherlander"
+    ],
+    "Russian",
+    "Portuguese",
+    [
+     "Greek",
+     "Hellenic"
+    ],
+    [
+     "Swedish",
+     "Swede"
+    ],
+    "Norwegian",
+    [
+     "Danish",
+     "Dane"
+    ],
+    "Swiss",
+    "Belgian",
+    "Austrian",
+    "Northern Irish",
+    [
+     "New Zealander",
+     "Kiwi",
+     "New Zealand"
+    ],
+    "Mexican",
+    "Brazilian",
+    [
+     "Argentinian",
+     "Argentine",
+     "Argentinean"
+    ],
+    "Jamaican",
+    "Pakistani",
+    [
+     "Turkish",
+     "Turk"
+    ],
+    [
+     "Finnish",
+     "Finn"
+    ],
+    [
+     "Icelandic",
+     "Icelander"
+    ],
+    "Nigerian",
+    "South African",
+    "Egyptian",
+    "Moroccan",
+    "Thai",
+    "Vietnamese",
+    "Korean",
+    "South Korean",
+    "North Korean",
+    [
+     "Filipino",
+     "Filipina",
+     "Philippine"
+    ],
+    "Indonesian",
+    "Malaysian",
+    "Singaporean",
+    "Bangladeshi",
+    "Sri Lankan",
+    [
+     "Nepalese",
+     "Nepali"
+    ],
+    [
+     "Afghan",
+     "Afghani"
+    ],
+    [
+     "Iranian",
+     "Persian"
+    ],
+    "Iraqi",
+    "Israeli",
+    "Palestinian",
+    [
+     "Saudi",
+     "Saudi Arabian"
+    ],
+    "Syrian",
+    "Lebanese",
+    "Jordanian",
+    "Kuwaiti",
+    "Qatari",
+    "Emirati",
+    "Omani",
+    "Yemeni",
+    "Bahraini",
+    "Ukrainian",
+    "Romanian",
+    "Bulgarian",
+    [
+     "Hungarian",
+     "Magyar"
+    ],
+    "Czech",
+    [
+     "Slovak",
+     "Slovakian"
+    ],
+    [
+     "Slovenian",
+     "Slovene"
+    ],
+    [
+     "Croatian",
+     "Croat"
+    ],
+    [
+     "Serbian",
+     "Serb"
+    ],
+    "Bosnian",
+    "Montenegrin",
+    "Albanian",
+    [
+     "Macedonian",
+     "North Macedonian"
+    ],
+    [
+     "Kosovan",
+     "Kosovar"
+    ],
+    "Lithuanian",
+    "Latvian",
+    "Estonian",
+    [
+     "Belarusian",
+     "Belarussian",
+     "Byelorussian"
+    ],
+    "Moldovan",
+    "Georgian",
+    "Armenian",
+    [
+     "Azerbaijani",
+     "Azeri"
+    ],
+    [
+     "Kazakh",
+     "Kazakhstani"
+    ],
+    [
+     "Uzbek",
+     "Uzbekistani"
+    ],
+    "Turkmen",
+    [
+     "Tajik",
+     "Tajikistani"
+    ],
+    [
+     "Kyrgyz",
+     "Kyrgyzstani",
+     "Kirghiz"
+    ],
+    [
+     "Mongolian",
+     "Mongol"
+    ],
+    "Tibetan",
+    "Taiwanese",
+    [
+     "Hong Konger",
+     "Hongkonger",
+     "Hong Kongese"
+    ],
+    [
+     "Burmese",
+     "Myanmar"
+    ],
+    [
+     "Cambodian",
+     "Khmer"
+    ],
+    [
+     "Laotian",
+     "Lao"
+    ],
+    "Bhutanese",
+    "Maldivian",
+    "Cypriot",
+    "Maltese",
+    [
+     "Luxembourgish",
+     "Luxembourger"
+    ],
+    [
+     "Monegasque",
+     "Monacan"
+    ],
+    "Andorran",
+    "Liechtensteiner",
+    [
+     "San Marinese",
+     "Sammarinese"
+    ],
+    "Gibraltarian",
+    [
+     "Manx",
+     "Manxman",
+     "Manxwoman"
+    ],
+    "Cornish",
+    "Channel Islander",
+    [
+     "Jerseyman",
+     "Jerseywoman",
+     "Jersian"
+    ],
+    [
+     "Guernseyman",
+     "Guernseywoman"
+    ],
+    "Faroese",
+    [
+     "Greenlandic",
+     "Greenlander"
+    ],
+    "Kenyan",
+    "Ghanaian",
+    "Ethiopian",
+    [
+     "Somali",
+     "Somalian"
+    ],
+    "Ugandan",
+    "Tanzanian",
+    "Zimbabwean",
+    "Zambian",
+    "Rwandan",
+    "Sudanese",
+    "South Sudanese",
+    "Algerian",
+    "Tunisian",
+    "Libyan",
+    "Senegalese",
+    "Cameroonian",
+    "Ivorian",
+    "Congolese",
+    "Angolan",
+    "Mozambican",
+    "Namibian",
+    [
+     "Botswanan",
+     "Motswana",
+     "Batswana"
+    ],
+    "Malawian",
+    "Eritrean",
+    "Djiboutian",
+    "Malian",
+    "Nigerien",
+    [
+     "Burkinabe",
+     "Burkinabé",
+     "Burkinan"
+    ],
+    "Beninese",
+    "Togolese",
+    "Gambian",
+    "Guinean",
+    "Bissau-Guinean",
+    "Equatorial Guinean",
+    "Sierra Leonean",
+    "Liberian",
+    "Mauritanian",
+    "Mauritian",
+    [
+     "Madagascan",
+     "Malagasy"
+    ],
+    "Seychellois",
+    [
+     "Comoran",
+     "Comorian"
+    ],
+    [
+     "Cape Verdean",
+     "Cabo Verdean"
+    ],
+    [
+     "Sao Tomean",
+     "São Toméan"
+    ],
+    "Chadian",
+    "Central African",
+    "Gabonese",
+    "Burundian",
+    [
+     "Basotho",
+     "Mosotho"
+    ],
+    [
+     "Swazi",
+     "Eswatini"
+    ],
+    [
+     "Sahrawi",
+     "Saharawi"
+    ],
+    "Chilean",
+    "Colombian",
+    "Peruvian",
+    "Venezuelan",
+    "Ecuadorian",
+    "Bolivian",
+    "Paraguayan",
+    "Uruguayan",
+    "Guyanese",
+    "Surinamese",
+    "Cuban",
+    "Dominican",
+    "Haitian",
+    "Puerto Rican",
+    [
+     "Barbadian",
+     "Bajan"
+    ],
+    [
+     "Trinidadian",
+     "Trinidadian and Tobagonian",
+     "Trini"
+    ],
+    "Tobagonian",
+    "Bahamian",
+    "Grenadian",
+    "Antiguan",
+    "Kittitian",
+    "Nevisian",
+    [
+     "St Lucian",
+     "Saint Lucian"
+    ],
+    [
+     "Vincentian",
+     "Saint Vincentian"
+    ],
+    "Belizean",
+    "Guatemalan",
+    "Honduran",
+    [
+     "Salvadoran",
+     "Salvadorian",
+     "El Salvadorian"
+    ],
+    "Nicaraguan",
+    "Costa Rican",
+    "Panamanian",
+    [
+     "Bermudian",
+     "Bermudan"
+    ],
+    [
+     "Caymanian",
+     "Cayman Islander"
+    ],
+    "Falkland Islander",
+    "Anguillan",
+    "Montserratian",
+    "British Virgin Islander",
+    "Turks and Caicos Islander",
+    [
+     "St Helenian",
+     "Saint Helenian"
+    ],
+    "Tristanian",
+    [
+     "Pitcairn Islander",
+     "Pitcairner"
+    ],
+    "Fijian",
+    "Samoan",
+    "Tongan",
+    [
+     "Papua New Guinean",
+     "Papuan"
+    ],
+    "Solomon Islander",
+    [
+     "Ni-Vanuatu",
+     "Vanuatuan"
+    ],
+    "I-Kiribati",
+    "Tuvaluan",
+    "Nauruan",
+    "Palauan",
+    "Marshallese",
+    "Micronesian",
+    [
+     "Timorese",
+     "East Timorese"
+    ],
+    "Bruneian",
+    "Macanese",
+    [
+     "Kurdish",
+     "Kurd"
+    ],
+    "Basque",
+    "Catalan"
+   ]
+  },
+  {
+   "id": "d7g-uk-tourist-attraction",
+   "tags": [
+    "ukie"
+   ],
+   "text": "Name a tourist attraction in the UK",
+   "answers": [
+    [
+     "Big Ben",
+     "Elizabeth Tower"
+    ],
+    "Buckingham Palace",
+    "Tower of London",
+    [
+     "London Eye",
+     "Millennium Wheel"
+    ],
+    "Stonehenge",
+    "Edinburgh Castle",
+    "Tower Bridge",
+    [
+     "Houses of Parliament",
+     "Palace of Westminster",
+     "Parliament"
+    ],
+    "Westminster Abbey",
+    [
+     "St Paul's Cathedral",
+     "St Paul's",
+     "Saint Paul's Cathedral"
+    ],
+    "Blackpool Tower",
+    "Loch Ness",
+    "British Museum",
+    "Natural History Museum",
+    "Alton Towers",
+    "Windsor Castle",
+    [
+     "Madame Tussauds",
+     "Madame Tussaud's"
+    ],
+    "Hadrian's Wall",
+    "Giant's Causeway",
+    "The Shard",
+    "Blackpool Pleasure Beach",
+    "Thorpe Park",
+    [
+     "Legoland Windsor",
+     "Legoland"
+    ],
+    "Science Museum",
+    "Trafalgar Square",
+    "Nelson's Column",
+    "Piccadilly Circus",
+    "Covent Garden",
+    [
+     "Kew Gardens",
+     "Royal Botanic Gardens Kew",
+     "Kew"
+    ],
+    [
+     "London Zoo",
+     "ZSL London Zoo"
+    ],
+    "Chester Zoo",
+    "Eden Project",
+    [
+     "Roman Baths",
+     "Bath Roman Baths"
+    ],
+    "Warwick Castle",
+    "Cadbury World",
+    [
+     "Chessington World of Adventures",
+     "Chessington"
+    ],
+    "Tate Modern",
+    "National Gallery",
+    [
+     "Victoria and Albert Museum",
+     "V&A",
+     "V and A"
+    ],
+    "Hyde Park",
+    "Harrods",
+    [
+     "Camden Market",
+     "Camden"
+    ],
+    "Changing of the Guard",
+    [
+     "Downing Street",
+     "Number 10",
+     "No 10"
+    ],
+    "Royal Mile",
+    "Arthur's Seat",
+    [
+     "Holyrood Palace",
+     "Palace of Holyroodhouse",
+     "Holyroodhouse"
+    ],
+    "Edinburgh Zoo",
+    "Titanic Belfast",
+    "Angel of the North",
+    [
+     "Brighton Pier",
+     "Palace Pier",
+     "Brighton Palace Pier"
+    ],
+    [
+     "Royal Pavilion",
+     "Brighton Pavilion",
+     "Brighton Royal Pavilion"
+    ],
+    "White Cliffs of Dover",
+    "Lake District",
+    [
+     "Snowdon",
+     "Yr Wyddfa",
+     "Mount Snowdon"
+    ],
+    "Ben Nevis",
+    "Jurassic Coast",
+    "Durdle Door",
+    [
+     "Cheddar Gorge",
+     "Cheddar Caves"
+    ],
+    "Land's End",
+    "St Michael's Mount",
+    "Blenheim Palace",
+    [
+     "Hampton Court Palace",
+     "Hampton Court"
+    ],
+    "Kensington Palace",
+    "Cutty Sark",
+    [
+     "Royal Observatory Greenwich",
+     "Royal Observatory",
+     "Greenwich Observatory"
+    ],
+    [
+     "Greenwich Meridian",
+     "Prime Meridian",
+     "Meridian Line"
+    ],
+    "HMS Belfast",
+    [
+     "Churchill War Rooms",
+     "Cabinet War Rooms"
+    ],
+    [
+     "Imperial War Museum",
+     "IWM"
+    ],
+    [
+     "Shakespeare's Globe",
+     "Globe Theatre",
+     "The Globe"
+    ],
+    "Shakespeare's Birthplace",
+    "Anne Hathaway's Cottage",
+    [
+     "Warner Bros Studio Tour",
+     "Harry Potter Studio Tour",
+     "Warner Bros Studios",
+     "Making of Harry Potter"
+    ],
+    [
+     "Platform 9¾",
+     "Platform 9 3/4",
+     "Platform nine and three quarters"
+    ],
+    "London Dungeon",
+    [
+     "Sea Life London Aquarium",
+     "London Aquarium"
+    ],
+    "Sky Garden",
+    "Royal Albert Hall",
+    "Somerset House",
+    "Tate Britain",
+    "National Portrait Gallery",
+    "British Library",
+    [
+     "Abbey Road",
+     "Abbey Road crossing",
+     "Abbey Road Studios"
+    ],
+    "Borough Market",
+    "Notting Hill",
+    [
+     "Portobello Road",
+     "Portobello Market"
+    ],
+    "Oxford Street",
+    "Regent's Park",
+    "Kensington Gardens",
+    "Greenwich Park",
+    "St James's Park",
+    "Marble Arch",
+    [
+     "Horse Guards Parade",
+     "Horse Guards"
+    ],
+    "Cenotaph",
+    [
+     "Monument",
+     "Monument to the Great Fire of London"
+    ],
+    "Millennium Bridge",
+    [
+     "Wembley Stadium",
+     "Wembley"
+    ],
+    "Old Trafford",
+    "Anfield",
+    [
+     "Lord's",
+     "Lords Cricket Ground"
+    ],
+    [
+     "Wimbledon",
+     "All England Club"
+    ],
+    [
+     "Olympic Park",
+     "Queen Elizabeth Olympic Park"
+    ],
+    [
+     "ArcelorMittal Orbit",
+     "Orbit"
+    ],
+    [
+     "O2 Arena",
+     "The O2",
+     "Millennium Dome"
+    ],
+    [
+     "IFS Cloud Cable Car",
+     "Emirates Air Line",
+     "Cable car"
+    ],
+    "York Minster",
+    [
+     "The Shambles",
+     "Shambles"
+    ],
+    [
+     "Jorvik Viking Centre",
+     "Jorvik"
+    ],
+    "National Railway Museum",
+    "Clifford's Tower",
+    "Durham Cathedral",
+    "Canterbury Cathedral",
+    "Salisbury Cathedral",
+    "Lincoln Cathedral",
+    "Coventry Cathedral",
+    "Liverpool Cathedral",
+    "Glastonbury Tor",
+    [
+     "Tintagel Castle",
+     "Tintagel"
+    ],
+    "Minack Theatre",
+    [
+     "Lost Gardens of Heligan",
+     "Heligan"
+    ],
+    [
+     "Longleat",
+     "Longleat Safari Park"
+    ],
+    "Paignton Zoo",
+    [
+     "Bristol Zoo",
+     "Bristol Zoo Project"
+    ],
+    "Clifton Suspension Bridge",
+    "SS Great Britain",
+    [
+     "Ironbridge",
+     "Ironbridge Gorge"
+    ],
+    [
+     "Beamish",
+     "Beamish Museum"
+    ],
+    "Black Country Living Museum",
+    [
+     "Chatsworth",
+     "Chatsworth House"
+    ],
+    "Castle Howard",
+    "Fountains Abbey",
+    "Whitby Abbey",
+    [
+     "Lindisfarne",
+     "Holy Island"
+    ],
+    "Bamburgh Castle",
+    "Alnwick Castle",
+    "Tyne Bridge",
+    [
+     "Baltic Centre for Contemporary Art",
+     "Baltic"
+    ],
+    "Leeds Castle",
+    "Dover Castle",
+    "Hever Castle",
+    "Bodiam Castle",
+    "Corfe Castle",
+    "Arundel Castle",
+    "Lulworth Cove",
+    "Old Harry Rocks",
+    [
+     "The Needles",
+     "Needles"
+    ],
+    "Osborne House",
+    "Seven Sisters",
+    "Beachy Head",
+    [
+     "Brighton i360",
+     "i360"
+    ],
+    "Wookey Hole",
+    "Avebury",
+    [
+     "Uffington White Horse",
+     "White Horse"
+    ],
+    "Bath Abbey",
+    "Royal Crescent",
+    "Radcliffe Camera",
+    [
+     "Bodleian Library",
+     "Bodleian"
+    ],
+    [
+     "Ashmolean Museum",
+     "Ashmolean"
+    ],
+    "King's College Chapel",
+    [
+     "Sandringham",
+     "Sandringham House"
+    ],
+    "Highclere Castle",
+    "Bletchley Park",
+    [
+     "Sherwood Forest",
+     "Major Oak"
+    ],
+    "Nottingham Castle",
+    "Lincoln Castle",
+    [
+     "Portsmouth Historic Dockyard",
+     "Historic Dockyard"
+    ],
+    "HMS Victory",
+    "Mary Rose",
+    "Spinnaker Tower",
+    [
+     "Albert Dock",
+     "Royal Albert Dock"
+    ],
+    "Cavern Club",
+    "Beatles Story",
+    [
+     "Liver Building",
+     "Royal Liver Building"
+    ],
+    "Tate Liverpool",
+    [
+     "Science and Industry Museum",
+     "Museum of Science and Industry"
+    ],
+    "Thinktank",
+    "Peak District",
+    "New Forest",
+    [
+     "Snowdonia",
+     "Eryri"
+    ],
+    [
+     "Brecon Beacons",
+     "Bannau Brycheiniog"
+    ],
+    "Yorkshire Dales",
+    "Dartmoor",
+    "Cairngorms",
+    "Loch Lomond",
+    [
+     "Glencoe",
+     "Glen Coe"
+    ],
+    [
+     "Isle of Skye",
+     "Skye"
+    ],
+    "Fairy Pools",
+    [
+     "Glenfinnan Viaduct",
+     "Harry Potter bridge"
+    ],
+    [
+     "Jacobite Steam Train",
+     "Jacobite",
+     "Hogwarts Express"
+    ],
+    "Forth Bridge",
+    "Falkirk Wheel",
+    [
+     "The Kelpies",
+     "Kelpies"
+    ],
+    "Stirling Castle",
+    [
+     "Wallace Monument",
+     "National Wallace Monument"
+    ],
+    "Urquhart Castle",
+    [
+     "Eilean Donan Castle",
+     "Eilean Donan"
+    ],
+    [
+     "Balmoral",
+     "Balmoral Castle"
+    ],
+    "Dunnottar Castle",
+    [
+     "Culloden",
+     "Culloden Battlefield"
+    ],
+    [
+     "Royal Yacht Britannia",
+     "Britannia"
+    ],
+    "Edinburgh Dungeon",
+    "Camera Obscura",
+    "Scott Monument",
+    "Calton Hill",
+    "Greyfriars Bobby",
+    [
+     "Dynamic Earth",
+     "Our Dynamic Earth"
+    ],
+    "National Museum of Scotland",
+    "Royal Botanic Garden Edinburgh",
+    [
+     "Kelvingrove",
+     "Kelvingrove Art Gallery and Museum"
+    ],
+    "Riverside Museum",
+    "V&A Dundee",
+    "RRS Discovery",
+    "Skara Brae",
+    "Old Man of Hoy",
+    "Caernarfon Castle",
+    "Conwy Castle",
+    "Cardiff Castle",
+    [
+     "Principality Stadium",
+     "Millennium Stadium"
+    ],
+    "Portmeirion",
+    "Pontcysyllte Aqueduct",
+    [
+     "St Fagans",
+     "St Fagans National Museum of History"
+    ],
+    [
+     "Big Pit",
+     "Big Pit National Coal Museum"
+    ],
+    "Zip World",
+    "Snowdon Mountain Railway",
+    [
+     "Carrick-a-Rede",
+     "Carrick-a-Rede Rope Bridge"
+    ],
+    "Dark Hedges",
+    "Crumlin Road Gaol",
+    "Belfast City Hall",
+    "Game of Thrones Studio Tour",
+    "Ulster Folk Museum",
+    "Mount Stewart",
+    "Drayton Manor",
+    "Flamingo Land",
+    "Paultons Park",
+    "Peppa Pig World",
+    [
+     "Gulliver's World",
+     "Gulliver's"
+    ],
+    [
+     "Blackpool Illuminations",
+     "Illuminations"
+    ],
+    "Blackpool Zoo",
+    [
+     "Dreamland",
+     "Dreamland Margate"
+    ],
+    "Pleasurewood Hills",
+    "Lightwater Valley",
+    [
+     "M&D's",
+     "M and Ds"
+    ],
+    "Adventure Island",
+    "Fantasy Island",
+    "West Midland Safari Park",
+    [
+     "Knowsley Safari Park",
+     "Knowsley Safari"
+    ],
+    [
+     "Woburn Safari Park",
+     "Woburn"
+    ],
+    [
+     "Whipsnade Zoo",
+     "Whipsnade"
+    ],
+    "Twycross Zoo",
+    "Colchester Zoo",
+    [
+     "Marwell Zoo",
+     "Marwell"
+    ],
+    "Highland Wildlife Park",
+    [
+     "RHS Wisley",
+     "Wisley"
+    ],
+    "Stourhead",
+    [
+     "Sissinghurst",
+     "Sissinghurst Castle"
+    ],
+    "Silverstone",
+    "Goodwood",
+    [
+     "Beaulieu",
+     "National Motor Museum"
+    ],
+    "Eastbourne Pier",
+    "Southend Pier",
+    "Llandudno Pier",
+    "Brighton Beach",
+    "Bournemouth Beach",
+    [
+     "Royal Academy",
+     "Royal Academy of Arts"
+    ],
+    "Wellcome Collection",
+    [
+     "Museum of London",
+     "London Museum"
+    ],
+    "Kew Palace",
+    "Kenwood House",
+    "Cotswolds"
+   ]
+  },
+  {
+   "id": "d7g-street-name-words",
+   "tags": [
+    "ukie"
+   ],
+   "text": "Name a word used at the end of UK street names, like Road or Close",
+   "answers": [
+    [
+     "Road",
+     "Rd"
+    ],
+    [
+     "Street",
+     "St"
+    ],
+    [
+     "Avenue",
+     "Ave"
+    ],
+    [
+     "Lane",
+     "Ln"
+    ],
+    "Close",
+    [
+     "Drive",
+     "Dr"
+    ],
+    [
+     "Crescent",
+     "Cres"
+    ],
+    "Way",
+    "Grove",
+    [
+     "Gardens",
+     "Garden"
+    ],
+    "Place",
+    "Court",
+    "Terrace",
+    "Square",
+    "Hill",
+    "Mews",
+    "Row",
+    "Walk",
+    "Park",
+    "Rise",
+    "View",
+    "Green",
+    "Parade",
+    [
+     "Boulevard",
+     "Blvd"
+    ],
+    "Vale",
+    "Wharf",
+    "Quay",
+    "Mount",
+    "Circus",
+    "End",
+    "Gate",
+    "Yard",
+    "Chase",
+    "Croft",
+    "Fold",
+    [
+     "Meadow",
+     "Meadows"
+    ],
+    "Mead",
+    "Dale",
+    "Glen",
+    "Embankment",
+    "Esplanade",
+    "Promenade",
+    "Highway",
+    "Bypass",
+    "Approach",
+    "Bank",
+    "Broadway",
+    "Causeway",
+    "Common",
+    "Copse",
+    "Corner",
+    "Cottages",
+    "Cross",
+    [
+     "Field",
+     "Fields"
+    ],
+    "Garth",
+    "Heights",
+    "Hollow",
+    "Lea",
+    "Link",
+    "Market",
+    "Mall",
+    "Orchard",
+    "Paddock",
+    "Passage",
+    "Path",
+    "Pavement",
+    "Precinct",
+    "Quadrant",
+    "Retreat",
+    "Ride",
+    "Ridge",
+    "Spinney",
+    "Steps",
+    "Strand",
+    "Brow",
+    "Brae",
+    "Wynd",
+    "Vennel",
+    "Loan",
+    "Alley",
+    "Arcade",
+    "Buildings",
+    "Coppice",
+    "Dene",
+    "Drove",
+    "Haven",
+    "Nook",
+    "Oval",
+    "Reach",
+    "Side",
+    "Spur",
+    "Villas",
+    [
+     "Lawn",
+     "Lawns"
+    ],
+    "Pastures",
+    "Glade",
+    "Grange",
+    "Hey",
+    "Leys",
+    "Holt",
+    [
+     "Wood",
+     "Woods"
+    ],
+    "Top",
+    "Brook",
+    "Bridge",
+    "Valley",
+    "Fairway",
+    "Circle",
+    "Gait",
+    "Shute",
+    "Twitten",
+    "Loke",
+    "Stryd",
+    "Heol",
+    "Ffordd",
+    [
+     "Lôn",
+     "Lon"
+    ]
+   ]
+  },
+  {
+   "id": "d7g-new-in-name",
+   "tags": [
+    "spelling",
+    "world"
+   ],
+   "text": "Name a real place with 'New' in its name (like New York or Newcastle)",
+   "answers": [
+    [
+     "New York",
+     "New York City",
+     "NYC",
+     "New York State"
+    ],
+    "New Zealand",
+    [
+     "Newcastle",
+     "Newcastle upon Tyne",
+     "Newcastle-upon-Tyne"
+    ],
+    "New Orleans",
+    "New Jersey",
+    "New Delhi",
+    "New Mexico",
+    "New Hampshire",
+    "Newport",
+    "Newquay",
+    "New England",
+    "New South Wales",
+    "Papua New Guinea",
+    "New Guinea",
+    [
+     "Newcastle-under-Lyme",
+     "Newcastle under Lyme"
+    ],
+    "Newbury",
+    "Newmarket",
+    "Newry",
+    "Newhaven",
+    "New Forest",
+    "Newton Abbot",
+    "Newark",
+    "Newark-on-Trent",
+    "New Caledonia",
+    [
+     "Newfoundland",
+     "Newfoundland and Labrador"
+    ],
+    "New Brunswick",
+    "New Haven",
+    "Newport News",
+    "New Brighton",
+    "New Malden",
+    "New Milton",
+    "New Mills",
+    "New Romney",
+    [
+     "Newbiggin-by-the-Sea",
+     "Newbiggin"
+    ],
+    "Newent",
+    "Newlyn",
+    "Newport Pagnell",
+    "Newton Aycliffe",
+    "Newton-le-Willows",
+    "Newtown",
+    "Newtownabbey",
+    "Newtownards",
+    "Newington",
+    "Stoke Newington",
+    "Newham",
+    "New Cross",
+    "New Southgate",
+    "New Barnet",
+    "Newton Heath",
+    "Newton",
+    "Newbridge",
+    "Newton Mearns",
+    "Newton Stewart",
+    "Newtonmore",
+    "Newtongrange",
+    "New Lanark",
+    "New Cumnock",
+    "New Deer",
+    "New Pitsligo",
+    "Newport-on-Tay",
+    "Newburgh",
+    "Newmilns",
+    "New Ross",
+    "Newcastle West",
+    "New Quay",
+    "New Tredegar",
+    "Newcastle Emlyn",
+    "New Plymouth",
+    "New Westminster",
+    "New Bedford",
+    "New Britain",
+    "New Rochelle",
+    "New Braunfels",
+    "New London",
+    "New Ireland",
+    "New Hebrides",
+    "New Amsterdam",
+    "New Spain",
+    "New France",
+    "New Granada",
+    "New Territories",
+    "New Providence",
+    "New Taipei",
+    "New Siberian Islands",
+    "New Alresford",
+    "Newhall",
+    "Newchurch",
+    "Newbold Verdon",
+    "Newsham",
+    "Newport Beach",
+    "New Kent",
+    "Newburn",
+    "Newmains",
+    "New Holland",
+    "New Ash Green",
+    "New Addington",
+    "New Eltham",
+    "New Cairo",
+    "New Albany",
+    "New Smyrna Beach",
+    "New Ulm",
+    "New Iberia",
+    "Newburyport",
+    "New Lynn",
+    "New Earswick",
+    "New Ferry",
+    "Newmarket-on-Fergus",
+    "Newtown St Boswells",
+    "New Moston",
+    "New Kowloon",
+    "New Town",
+    "New Canaan",
+    "New Hope",
+    "New Bern",
+    "New Glasgow",
+    "New Norfolk",
+    "New Kensington",
+    "Newington Green"
+   ]
+  },
+  {
+   "id": "d7g-currency",
+   "tags": [
+    "countries",
+    "world"
+   ],
+   "text": "Name a currency, past or present (the base name is enough, like dollar)",
+   "answers": [
+    [
+     "Pound",
+     "Pound sterling",
+     "Sterling",
+     "British pound",
+     "GBP",
+     "Pounds sterling",
+     "Quid",
+     "Egyptian pound",
+     "Lebanese pound",
+     "Syrian pound",
+     "Sudanese pound",
+     "Gibraltar pound",
+     "Falkland Islands pound",
+     "South Sudanese pound",
+     "Saint Helena pound",
+     "Jersey pound",
+     "Guernsey pound",
+     "Manx pound",
+     "Scottish pound",
+     "Cypriot pound",
+     "Maltese pound"
+    ],
+    [
+     "Euro",
+     "EUR"
+    ],
+    [
+     "Dollar",
+     "US dollar",
+     "American dollar",
+     "USD",
+     "Australian dollar",
+     "Canadian dollar",
+     "New Zealand dollar",
+     "Hong Kong dollar",
+     "Singapore dollar",
+     "Jamaican dollar",
+     "Taiwan dollar",
+     "Greenback",
+     "Buck",
+     "East Caribbean dollar",
+     "Bahamian dollar",
+     "Barbados dollar",
+     "Barbadian dollar",
+     "Belize dollar",
+     "Bermudian dollar",
+     "Brunei dollar",
+     "Cayman Islands dollar",
+     "Fiji dollar",
+     "Fijian dollar",
+     "Guyana dollar",
+     "Guyanese dollar",
+     "Liberian dollar",
+     "Namibia dollar",
+     "Namibian dollar",
+     "Solomon Islands dollar",
+     "Surinam dollar",
+     "Surinamese dollar",
+     "New Taiwan dollar",
+     "Trinidad and Tobago dollar",
+     "Zimbabwe dollar",
+     "Zimbabwean dollar",
+     "Rhodesian dollar",
+     "Kiwi dollar",
+     "Aussie dollar"
+    ],
+    [
+     "Yen",
+     "Japanese yen"
+    ],
+    [
+     "Yuan",
+     "Renminbi",
+     "RMB",
+     "Chinese yuan"
+    ],
+    [
+     "Rupee",
+     "Indian rupee",
+     "Pakistani rupee",
+     "Sri Lankan rupee",
+     "Nepalese rupee",
+     "Mauritian rupee",
+     "Seychelles rupee",
+     "Seychellois rupee",
+     "Maldivian rupee"
+    ],
+    [
+     "Peso",
+     "Mexican peso",
+     "Argentine peso",
+     "Chilean peso",
+     "Colombian peso",
+     "Philippine peso",
+     "Cuban peso",
+     "Dominican peso",
+     "Uruguayan peso",
+     "Peso uruguayo"
+    ],
+    [
+     "Franc",
+     "Swiss franc",
+     "French franc",
+     "Belgian franc",
+     "CFA franc",
+     "Burundi franc",
+     "Comorian franc",
+     "Congolese franc",
+     "Djibouti franc",
+     "Guinean franc",
+     "Rwanda franc",
+     "Rwandan franc",
+     "CFP franc",
+     "Luxembourg franc",
+     "West African franc",
+     "Central African franc"
+    ],
+    [
+     "Rouble",
+     "Ruble",
+     "Russian rouble",
+     "Russian ruble"
+    ],
+    [
+     "Lira",
+     "Turkish lira",
+     "Italian lira"
+    ],
+    [
+     "Krona",
+     "Swedish krona",
+     "Icelandic krona"
+    ],
+    [
+     "Krone",
+     "Danish krone",
+     "Norwegian krone"
+    ],
+    [
+     "Deutschmark",
+     "Deutsche Mark",
+     "German mark",
+     "Mark",
+     "D-Mark",
+     "Deutschemark"
+    ],
+    [
+     "Peseta",
+     "Spanish peseta"
+    ],
+    [
+     "Drachma",
+     "Greek drachma"
+    ],
+    [
+     "Rand",
+     "South African rand"
+    ],
+    [
+     "Real",
+     "Brazilian real"
+    ],
+    [
+     "Won",
+     "Korean won",
+     "South Korean won"
+    ],
+    [
+     "Baht",
+     "Thai baht"
+    ],
+    [
+     "Shekel",
+     "Sheqel",
+     "Israeli shekel",
+     "New shekel"
+    ],
+    [
+     "Dinar",
+     "Iraqi dinar",
+     "Kuwaiti dinar",
+     "Jordanian dinar",
+     "Serbian dinar",
+     "Tunisian dinar",
+     "Algerian dinar",
+     "Bahraini dinar",
+     "Libyan dinar",
+     "Yugoslav dinar"
+    ],
+    [
+     "Dirham",
+     "UAE dirham",
+     "Moroccan dirham"
+    ],
+    [
+     "Riyal",
+     "Saudi riyal",
+     "Qatari riyal"
+    ],
+    [
+     "Rial",
+     "Iranian rial",
+     "Omani rial",
+     "Yemeni rial"
+    ],
+    [
+     "Zloty",
+     "Złoty",
+     "Polish zloty"
+    ],
+    [
+     "Forint",
+     "Hungarian forint"
+    ],
+    [
+     "Koruna",
+     "Czech koruna",
+     "Czech crown"
+    ],
+    [
+     "Guilder",
+     "Dutch guilder",
+     "Gulden"
+    ],
+    [
+     "Escudo",
+     "Portuguese escudo"
+    ],
+    [
+     "Schilling",
+     "Austrian schilling"
+    ],
+    [
+     "Punt",
+     "Irish punt",
+     "Irish pound"
+    ],
+    [
+     "Shilling",
+     "Kenyan shilling",
+     "Ugandan shilling",
+     "Tanzanian shilling",
+     "Somali shilling",
+     "British shilling"
+    ],
+    [
+     "Florin",
+     "Aruban florin"
+    ],
+    [
+     "Rupiah",
+     "Indonesian rupiah"
+    ],
+    [
+     "Ringgit",
+     "Malaysian ringgit"
+    ],
+    [
+     "Dong",
+     "Vietnamese dong"
+    ],
+    [
+     "Naira",
+     "Nigerian naira"
+    ],
+    [
+     "Cedi",
+     "Ghanaian cedi"
+    ],
+    [
+     "Kwacha",
+     "Zambian kwacha",
+     "Malawian kwacha"
+    ],
+    [
+     "Birr",
+     "Ethiopian birr"
+    ],
+    [
+     "Leu",
+     "Romanian leu",
+     "Moldovan leu",
+     "Lei"
+    ],
+    [
+     "Lev",
+     "Bulgarian lev",
+     "Leva"
+    ],
+    [
+     "Kuna",
+     "Croatian kuna"
+    ],
+    [
+     "Hryvnia",
+     "Ukrainian hryvnia"
+    ],
+    [
+     "Lek",
+     "Albanian lek"
+    ],
+    [
+     "Denar",
+     "Macedonian denar"
+    ],
+    [
+     "Tolar",
+     "Slovenian tolar"
+    ],
+    [
+     "Kroon",
+     "Estonian kroon"
+    ],
+    [
+     "Lats",
+     "Latvian lats"
+    ],
+    [
+     "Litas",
+     "Lithuanian litas"
+    ],
+    [
+     "Markka",
+     "Finnish markka"
+    ],
+    "Ducat",
+    [
+     "Thaler",
+     "Taler"
+    ],
+    "Denarius",
+    "Sestertius",
+    [
+     "Ecu",
+     "Écu"
+    ],
+    "Livre",
+    [
+     "Bolivar",
+     "Bolívar",
+     "Venezuelan bolivar"
+    ],
+    "Boliviano",
+    [
+     "Sol",
+     "Peruvian sol"
+    ],
+    [
+     "Colon",
+     "Colón",
+     "Costa Rican colon"
+    ],
+    [
+     "Cordoba",
+     "Córdoba"
+    ],
+    "Quetzal",
+    "Lempira",
+    "Balboa",
+    [
+     "Guarani",
+     "Guaraní"
+    ],
+    "Gourde",
+    "Sucre",
+    "Cruzeiro",
+    "Austral",
+    [
+     "Taka",
+     "Bangladeshi taka"
+    ],
+    [
+     "Kip",
+     "Lao kip"
+    ],
+    [
+     "Kyat",
+     "Burmese kyat"
+    ],
+    [
+     "Riel",
+     "Cambodian riel"
+    ],
+    "Pataca",
+    [
+     "Tugrik",
+     "Tögrög",
+     "Tugrug"
+    ],
+    "Ngultrum",
+    "Rufiyaa",
+    "Afghani",
+    [
+     "Dram",
+     "Armenian dram"
+    ],
+    [
+     "Lari",
+     "Georgian lari"
+    ],
+    [
+     "Manat",
+     "Azerbaijani manat"
+    ],
+    [
+     "Tenge",
+     "Kazakh tenge"
+    ],
+    [
+     "Som",
+     "Kyrgyz som",
+     "Uzbek som",
+     "Sum"
+    ],
+    "Somoni",
+    [
+     "Kwanza",
+     "Angolan kwanza"
+    ],
+    "Metical",
+    "Pula",
+    "Loti",
+    "Lilangeni",
+    "Dalasi",
+    "Leone",
+    "Ariary",
+    "Ouguiya",
+    "Nakfa",
+    "Dobra",
+    "Tala",
+    [
+     "Pa'anga",
+     "Paanga"
+    ],
+    "Vatu",
+    "Kina",
+    "Toman",
+    "Reichsmark",
+    [
+     "Ostmark",
+     "East German mark"
+    ],
+    [
+     "Pengő",
+     "Pengo"
+    ],
+    "Karbovanets",
+    "Zaire",
+    "Tael",
+    [
+     "Ryo",
+     "Ryō"
+    ],
+    "Bitcoin"
+   ]
+  },
+  {
+   "id": "d7g-spain-famous-for",
+   "tags": [
+    "countries",
+    "europe"
+   ],
+   "text": "Name something Spain is famous for",
+   "answers": [
+    "Paella",
+    [
+     "Bullfighting",
+     "Bullfights",
+     "Corrida"
+    ],
+    [
+     "Matadors",
+     "Matador",
+     "Bullfighter",
+     "Bullfighters",
+     "Toreador"
+    ],
+    [
+     "Flamenco",
+     "Flamenco dancing",
+     "Flamenco dancers"
+    ],
+    "Tapas",
+    "Sangria",
+    [
+     "Sunshine",
+     "Sun",
+     "Hot weather",
+     "Heat"
+    ],
+    [
+     "Beaches",
+     "Beach"
+    ],
+    [
+     "Siesta",
+     "Siestas",
+     "Siesta time"
+    ],
+    [
+     "Football",
+     "Soccer"
+    ],
+    [
+     "Real Madrid CF",
+     "Real Madrid"
+    ],
+    [
+     "Barcelona",
+     "Barca",
+     "FC Barcelona"
+    ],
+    "Madrid",
+    [
+     "Seville",
+     "Sevilla"
+    ],
+    [
+     "Sagrada Familia",
+     "Sagrada Família"
+    ],
+    [
+     "Gaudí",
+     "Gaudi",
+     "Antoni Gaudí"
+    ],
+    [
+     "Picasso",
+     "Pablo Picasso"
+    ],
+    [
+     "Salvador Dalí",
+     "Dali",
+     "Dalí"
+    ],
+    [
+     "Oranges",
+     "Orange",
+     "Seville oranges"
+    ],
+    [
+     "Olives",
+     "Olive"
+    ],
+    "Olive oil",
+    "Chorizo",
+    [
+     "Serrano ham",
+     "Jamón serrano",
+     "Jamon serrano"
+    ],
+    [
+     "Jamón ibérico",
+     "Jamon iberico",
+     "Iberico ham",
+     "Spanish ham",
+     "Jamón",
+     "Jamon"
+    ],
+    [
+     "Churros",
+     "Churro",
+     "Churros con chocolate"
+    ],
+    "Gazpacho",
+    [
+     "Tortilla",
+     "Spanish omelette",
+     "Tortilla española"
+    ],
+    [
+     "Patatas bravas",
+     "Bravas"
+    ],
+    "Calamari",
+    "Manchego",
+    [
+     "Rioja",
+     "Rioja wine"
+    ],
+    [
+     "Wine",
+     "Spanish wine"
+    ],
+    "Sherry",
+    "Cava",
+    "San Miguel",
+    [
+     "Estrella",
+     "Estrella Damm"
+    ],
+    "Mahou",
+    "Benidorm",
+    "Ibiza",
+    [
+     "Majorca",
+     "Mallorca"
+    ],
+    [
+     "Menorca",
+     "Minorca"
+    ],
+    "Tenerife",
+    "Lanzarote",
+    "Gran Canaria",
+    "Fuerteventura",
+    [
+     "Canary Islands",
+     "Canaries"
+    ],
+    [
+     "Balearic Islands",
+     "Balearics"
+    ],
+    "Costa del Sol",
+    "Costa Brava",
+    "Costa Blanca",
+    "Marbella",
+    [
+     "Malaga",
+     "Málaga"
+    ],
+    "Magaluf",
+    "Alicante",
+    "Torremolinos",
+    "Valencia",
+    "Granada",
+    "Alhambra",
+    [
+     "Cordoba",
+     "Córdoba"
+    ],
+    [
+     "Mezquita",
+     "Great Mosque of Córdoba",
+     "Mosque-Cathedral of Córdoba"
+    ],
+    "Toledo",
+    "Bilbao",
+    [
+     "Guggenheim",
+     "Guggenheim Museum Bilbao"
+    ],
+    [
+     "San Sebastián",
+     "San Sebastian"
+    ],
+    "Pamplona",
+    [
+     "Running of the bulls",
+     "Bull run",
+     "San Fermín",
+     "San Fermin"
+    ],
+    [
+     "La Tomatina",
+     "Tomatina",
+     "Tomato festival",
+     "Tomato fight"
+    ],
+    [
+     "Las Fallas",
+     "Fallas"
+    ],
+    [
+     "Semana Santa",
+     "Holy Week"
+    ],
+    [
+     "Feria de Abril",
+     "Seville Fair",
+     "April Fair"
+    ],
+    [
+     "Fiestas",
+     "Fiesta"
+    ],
+    "Castanets",
+    [
+     "Spanish guitar",
+     "Guitar"
+    ],
+    "Sombrero",
+    [
+     "Fans",
+     "Fan"
+    ],
+    "Mantilla",
+    [
+     "Bulls",
+     "Bull"
+    ],
+    "Osborne bull",
+    [
+     "Don Quixote",
+     "Don Quijote"
+    ],
+    [
+     "Cervantes",
+     "Miguel de Cervantes"
+    ],
+    [
+     "Velázquez",
+     "Velazquez",
+     "Diego Velázquez"
+    ],
+    [
+     "Goya",
+     "Francisco Goya"
+    ],
+    "El Greco",
+    [
+     "Miró",
+     "Miro",
+     "Joan Miró"
+    ],
+    [
+     "Prado",
+     "Prado Museum",
+     "Museo del Prado"
+    ],
+    "Guernica",
+    "Las Meninas",
+    [
+     "Reina Sofía",
+     "Reina Sofia"
+    ],
+    [
+     "Royal Palace of Madrid",
+     "Royal Palace"
+    ],
+    "Plaza Mayor",
+    "Puerta del Sol",
+    [
+     "Park Güell",
+     "Park Guell"
+    ],
+    [
+     "Las Ramblas",
+     "La Rambla",
+     "Ramblas"
+    ],
+    [
+     "Camp Nou",
+     "Nou Camp"
+    ],
+    [
+     "Santiago Bernabéu",
+     "Bernabeu",
+     "Bernabéu"
+    ],
+    [
+     "El Clásico",
+     "El Clasico"
+    ],
+    "La Liga",
+    [
+     "Atlético Madrid",
+     "Atletico Madrid",
+     "Atletico"
+    ],
+    "Sevilla FC",
+    "Valencia CF",
+    [
+     "Athletic Club",
+     "Athletic Bilbao"
+    ],
+    [
+     "World Cup 2010",
+     "2010 World Cup"
+    ],
+    [
+     "Euros",
+     "European Championship",
+     "Euro 2024",
+     "Euro 2012",
+     "Euro 2008"
+    ],
+    [
+     "Rafael Nadal",
+     "Nadal",
+     "Rafa Nadal"
+    ],
+    [
+     "Carlos Alcaraz",
+     "Alcaraz"
+    ],
+    "Tennis",
+    [
+     "Fernando Alonso",
+     "Alonso"
+    ],
+    [
+     "Seve Ballesteros",
+     "Ballesteros"
+    ],
+    [
+     "Andrés Iniesta",
+     "Iniesta"
+    ],
+    "Xavi",
+    [
+     "Sergio Ramos",
+     "Ramos"
+    ],
+    [
+     "Iker Casillas",
+     "Casillas"
+    ],
+    [
+     "Fernando Torres",
+     "Torres"
+    ],
+    "David Villa",
+    [
+     "Pep Guardiola",
+     "Guardiola"
+    ],
+    [
+     "Cycling",
+     "Tour of Spain",
+     "La Vuelta",
+     "Vuelta"
+    ],
+    "Padel",
+    "Basketball",
+    [
+     "Motorbike racing",
+     "MotoGP"
+    ],
+    [
+     "Marc Márquez",
+     "Marc Marquez",
+     "Márquez"
+    ],
+    [
+     "Penélope Cruz",
+     "Penelope Cruz"
+    ],
+    [
+     "Antonio Banderas",
+     "Banderas"
+    ],
+    [
+     "Javier Bardem",
+     "Bardem"
+    ],
+    [
+     "Pedro Almodóvar",
+     "Almodovar",
+     "Almodóvar"
+    ],
+    "Julio Iglesias",
+    "Enrique Iglesias",
+    [
+     "Plácido Domingo",
+     "Placido Domingo"
+    ],
+    [
+     "José Carreras",
+     "Jose Carreras"
+    ],
+    [
+     "Montserrat Caballé",
+     "Montserrat Caballe"
+    ],
+    "Shakira",
+    "Macarena",
+    [
+     "Las Ketchup",
+     "Ketchup Song",
+     "Asereje"
+    ],
+    [
+     "Rosalía",
+     "Rosalia"
+    ],
+    "Eurovision",
+    [
+     "Spanish Inquisition",
+     "Inquisition"
+    ],
+    [
+     "Armada",
+     "Spanish Armada"
+    ],
+    [
+     "Christopher Columbus",
+     "Columbus"
+    ],
+    [
+     "Conquistadors",
+     "Conquistador"
+    ],
+    [
+     "Spanish Empire",
+     "Empire"
+    ],
+    [
+     "Ferdinand and Isabella",
+     "Catholic Monarchs",
+     "Isabella",
+     "Ferdinand"
+    ],
+    [
+     "Moors",
+     "Moorish architecture"
+    ],
+    [
+     "Franco",
+     "General Franco",
+     "Francisco Franco"
+    ],
+    [
+     "Spanish Civil War",
+     "Civil War"
+    ],
+    [
+     "King Felipe",
+     "Felipe VI",
+     "Felipe"
+    ],
+    [
+     "Juan Carlos",
+     "King Juan Carlos"
+    ],
+    [
+     "Royal family",
+     "Monarchy",
+     "King of Spain"
+    ],
+    [
+     "Catalonia",
+     "Catalunya"
+    ],
+    "Catalan independence",
+    [
+     "Catalan language",
+     "Catalan"
+    ],
+    [
+     "Basque Country",
+     "Basque"
+    ],
+    "ETA",
+    [
+     "Andalusia",
+     "Andalucia",
+     "Andalucía"
+    ],
+    "Galicia",
+    "Gibraltar",
+    "Pyrenees",
+    "Sierra Nevada",
+    [
+     "Mount Teide",
+     "Teide"
+    ],
+    [
+     "Camino de Santiago",
+     "Way of St James",
+     "Camino"
+    ],
+    "Santiago de Compostela",
+    [
+     "Cathedrals",
+     "Cathedral"
+    ],
+    [
+     "Seville Cathedral",
+     "Giralda",
+     "La Giralda"
+    ],
+    [
+     "Alcázar",
+     "Alcazar",
+     "Real Alcázar"
+    ],
+    [
+     "Aqueduct of Segovia",
+     "Segovia",
+     "Segovia aqueduct"
+    ],
+    [
+     "Windmills",
+     "Windmill"
+    ],
+    "La Mancha",
+    [
+     "Ibiza nightlife",
+     "Clubbing",
+     "Nightlife",
+     "Clubs"
+    ],
+    "Pacha",
+    "Amnesia",
+    [
+     "Late dinners",
+     "Eating late",
+     "Late nights"
+    ],
+    [
+     "Holidays",
+     "Holiday"
+    ],
+    "Package holidays",
+    [
+     "Expats",
+     "British expats"
+    ],
+    [
+     "Villas",
+     "Villa"
+    ],
+    "Golf",
+    [
+     "Spanish language",
+     "Spanish"
+    ],
+    [
+     "Lisp",
+     "Spanish lisp"
+    ],
+    [
+     "Spanish flag",
+     "Flag"
+    ],
+    "Zara",
+    "Mango",
+    "Desigual",
+    "Chupa Chups",
+    "SEAT",
+    "Cupra",
+    "Iberia",
+    "Santander",
+    [
+     "Telefónica",
+     "Telefonica"
+    ],
+    [
+     "PortAventura",
+     "Port Aventura"
+    ],
+    [
+     "Terra Mítica",
+     "Terra Mitica"
+    ],
+    "Siam Park",
+    "Crema catalana",
+    [
+     "Turrón",
+     "Turron"
+    ],
+    [
+     "Croquetas",
+     "Croquettes"
+    ],
+    [
+     "Albóndigas",
+     "Albondigas",
+     "Meatballs"
+    ],
+    [
+     "Pimientos de Padrón",
+     "Padron peppers"
+    ],
+    [
+     "Fabada",
+     "Fabada asturiana"
+    ],
+    [
+     "Pulpo a la gallega",
+     "Octopus",
+     "Pulpo"
+    ],
+    "Sardines",
+    "Saffron",
+    [
+     "Paprika",
+     "Pimentón",
+     "Pimenton"
+    ],
+    [
+     "Tiles",
+     "Azulejos"
+    ],
+    [
+     "Plazas",
+     "Plaza",
+     "Squares"
+    ],
+    [
+     "Bullring",
+     "Bullrings",
+     "Plaza de toros"
+    ],
+    [
+     "Flamenco dresses",
+     "Flamenco dress"
+    ],
+    [
+     "Ole",
+     "Olé"
+    ],
+    [
+     "Mañana",
+     "Manana"
+    ],
+    [
+     "Lager",
+     "Beer",
+     "Cerveza"
+    ]
+   ]
+  },
+  {
+   "id": "d7g-scotland-famous-for",
+   "tags": [
+    "countries",
+    "ukie"
+   ],
+   "text": "Name something Scotland is famous for",
+   "answers": [
+    [
+     "Whisky",
+     "Scotch",
+     "Scotch whisky",
+     "Whiskey"
+    ],
+    "Haggis",
+    [
+     "Bagpipes",
+     "Bagpipe",
+     "Pipes",
+     "Pipers",
+     "Piper"
+    ],
+    [
+     "Kilts",
+     "Kilt"
+    ],
+    "Tartan",
+    [
+     "Loch Ness Monster",
+     "Nessie"
+    ],
+    "Loch Ness",
+    [
+     "Lochs",
+     "Loch"
+    ],
+    [
+     "Irn-Bru",
+     "Irn Bru"
+    ],
+    [
+     "Highlands",
+     "Scottish Highlands"
+    ],
+    "Edinburgh",
+    "Edinburgh Castle",
+    "Glasgow",
+    [
+     "Rain",
+     "Bad weather",
+     "Weather"
+    ],
+    [
+     "Midges",
+     "Midge"
+    ],
+    [
+     "Mountains",
+     "Hills"
+    ],
+    "Ben Nevis",
+    [
+     "Munros",
+     "Munro",
+     "Munro bagging"
+    ],
+    "Shortbread",
+    [
+     "Deep-fried Mars bar",
+     "Deep fried Mars bars",
+     "Fried Mars bar"
+    ],
+    "Porridge",
+    [
+     "Salmon",
+     "Scottish salmon",
+     "Smoked salmon"
+    ],
+    "Golf",
+    "St Andrews",
+    [
+     "Edinburgh Festival",
+     "Fringe",
+     "Edinburgh Fringe",
+     "Festival Fringe"
+    ],
+    [
+     "Hogmanay",
+     "New Year"
+    ],
+    [
+     "Burns Night",
+     "Burns Supper"
+    ],
+    [
+     "Robert Burns",
+     "Rabbie Burns",
+     "Burns"
+    ],
+    "Auld Lang Syne",
+    [
+     "William Wallace",
+     "Wallace"
+    ],
+    "Braveheart",
+    [
+     "Robert the Bruce",
+     "Robert Bruce",
+     "The Bruce"
+    ],
+    [
+     "Mary Queen of Scots",
+     "Mary, Queen of Scots"
+    ],
+    [
+     "Castles",
+     "Castle"
+    ],
+    "Stirling Castle",
+    [
+     "Eilean Donan",
+     "Eilean Donan Castle"
+    ],
+    [
+     "Balmoral",
+     "Balmoral Castle"
+    ],
+    "Royal Mile",
+    "Arthur's Seat",
+    [
+     "Holyrood",
+     "Holyrood Palace"
+    ],
+    "Scottish Parliament",
+    "Highland Games",
+    [
+     "Caber tossing",
+     "Tossing the caber",
+     "Caber"
+    ],
+    [
+     "Highland cows",
+     "Highland cow",
+     "Hairy coo",
+     "Coos",
+     "Heilan coo"
+    ],
+    [
+     "Scottish terrier",
+     "Scottie dog",
+     "Scottie",
+     "Scotty dog"
+    ],
+    [
+     "West Highland terrier",
+     "Westie"
+    ],
+    "Border collie",
+    "Golden retriever",
+    [
+     "Shetland pony",
+     "Shetland ponies"
+    ],
+    [
+     "Red deer",
+     "Stag",
+     "Stags",
+     "Deer"
+    ],
+    "Monarch of the Glen",
+    "Grouse",
+    [
+     "Thistle",
+     "Thistles"
+    ],
+    [
+     "Saltire",
+     "Scottish flag",
+     "St Andrew's Cross",
+     "Flag"
+    ],
+    [
+     "St Andrew",
+     "Saint Andrew",
+     "St Andrew's Day"
+    ],
+    [
+     "Unicorn",
+     "Unicorns"
+    ],
+    "Lion Rampant",
+    "Flower of Scotland",
+    "Sporran",
+    [
+     "Sgian-dubh",
+     "Sgian dubh",
+     "Skean dhu"
+    ],
+    [
+     "Tam o' shanter",
+     "Tam o shanter",
+     "Tammy"
+    ],
+    [
+     "See you Jimmy hat",
+     "Jimmy hat"
+    ],
+    [
+     "Ceilidh",
+     "Ceilidhs"
+    ],
+    [
+     "Highland dancing",
+     "Highland dance"
+    ],
+    [
+     "Scottish accent",
+     "Accent"
+    ],
+    [
+     "Och aye",
+     "Och aye the noo"
+    ],
+    [
+     "Gaelic",
+     "Scottish Gaelic"
+    ],
+    [
+     "Scots language",
+     "Scots",
+     "Doric"
+    ],
+    [
+     "Clans",
+     "Clan"
+    ],
+    "Celtic",
+    "Rangers",
+    "Old Firm",
+    "Football",
+    [
+     "Hampden Park",
+     "Hampden"
+    ],
+    "Tartan Army",
+    [
+     "Rugby",
+     "Six Nations"
+    ],
+    "Curling",
+    "Shinty",
+    [
+     "Andy Murray",
+     "Murray"
+    ],
+    [
+     "Chris Hoy",
+     "Sir Chris Hoy"
+    ],
+    [
+     "Sean Connery",
+     "Connery"
+    ],
+    [
+     "Billy Connolly",
+     "The Big Yin"
+    ],
+    "Ewan McGregor",
+    "Gerard Butler",
+    "James McAvoy",
+    "David Tennant",
+    [
+     "Lewis Capaldi",
+     "Capaldi"
+    ],
+    "Rod Stewart",
+    [
+     "The Proclaimers",
+     "Proclaimers"
+    ],
+    [
+     "500 Miles",
+     "I'm Gonna Be"
+    ],
+    "Susan Boyle",
+    "Annie Lennox",
+    "Lulu",
+    "Simple Minds",
+    "Franz Ferdinand",
+    "Texas",
+    "Travis",
+    "Deacon Blue",
+    "Calvin Harris",
+    "Bay City Rollers",
+    "Paolo Nutini",
+    "Amy Macdonald",
+    "KT Tunstall",
+    "Biffy Clyro",
+    "Runrig",
+    "Frankie Boyle",
+    "Kevin Bridges",
+    "Still Game",
+    "Rab C Nesbitt",
+    "Taggart",
+    "Trainspotting",
+    "Outlander",
+    "Harry Potter",
+    [
+     "JK Rowling",
+     "J.K. Rowling"
+    ],
+    "Elephant House",
+    "Glenfinnan Viaduct",
+    [
+     "Jacobite steam train",
+     "Hogwarts Express"
+    ],
+    [
+     "Isle of Skye",
+     "Skye"
+    ],
+    [
+     "Islands",
+     "Isles"
+    ],
+    [
+     "Hebrides",
+     "Outer Hebrides",
+     "Western Isles"
+    ],
+    "Orkney",
+    [
+     "Shetland",
+     "Shetland Islands",
+     "Shetland Isles"
+    ],
+    [
+     "Isle of Arran",
+     "Arran"
+    ],
+    "Islay",
+    "Iona",
+    "St Kilda",
+    "Loch Lomond",
+    [
+     "Glencoe",
+     "Glen Coe"
+    ],
+    [
+     "Glens",
+     "Glen"
+    ],
+    "Cairngorms",
+    "Trossachs",
+    [
+     "North Coast 500",
+     "NC500"
+    ],
+    "Forth Bridge",
+    "Falkirk Wheel",
+    [
+     "Kelpies",
+     "The Kelpies"
+    ],
+    [
+     "Edinburgh Military Tattoo",
+     "Tattoo",
+     "Military Tattoo"
+    ],
+    "Edinburgh Zoo",
+    "Dundee",
+    "Aberdeen",
+    "Inverness",
+    "Stirling",
+    "Perth",
+    [
+     "John o' Groats",
+     "John O'Groats"
+    ],
+    "Gretna Green",
+    [
+     "Scottish independence",
+     "Independence",
+     "Indyref"
+    ],
+    [
+     "SNP",
+     "Scottish National Party"
+    ],
+    [
+     "Nicola Sturgeon",
+     "Sturgeon"
+    ],
+    [
+     "Alex Salmond",
+     "Salmond"
+    ],
+    [
+     "Tunnock's",
+     "Tunnocks"
+    ],
+    [
+     "Tunnock's teacakes",
+     "Teacakes"
+    ],
+    [
+     "Caramel wafers",
+     "Tunnock's caramel wafers"
+    ],
+    "Tablet",
+    "Cranachan",
+    "Cullen skink",
+    "Scotch broth",
+    [
+     "Scotch egg",
+     "Scotch eggs"
+    ],
+    [
+     "Scotch pie",
+     "Scotch pies"
+    ],
+    [
+     "Square sausage",
+     "Lorne sausage",
+     "Lorne"
+    ],
+    "Black pudding",
+    [
+     "Tattie scones",
+     "Potato scones"
+    ],
+    [
+     "Neeps and tatties",
+     "Neeps",
+     "Tatties"
+    ],
+    [
+     "Arbroath smokies",
+     "Arbroath smokie",
+     "Smokies"
+    ],
+    "Stovies",
+    "Oatcakes",
+    "Kippers",
+    [
+     "Aberdeen Angus",
+     "Angus beef"
+    ],
+    "Dundee cake",
+    [
+     "Dundee marmalade",
+     "Marmalade"
+    ],
+    "Walkers shortbread",
+    "Baxters",
+    "Glenfiddich",
+    "Glenmorangie",
+    "Johnnie Walker",
+    "Famous Grouse",
+    [
+     "Macallan",
+     "The Macallan"
+    ],
+    "Laphroaig",
+    "Talisker",
+    [
+     "Glenlivet",
+     "The Glenlivet"
+    ],
+    [
+     "Distilleries",
+     "Distillery"
+    ],
+    "Gin",
+    [
+     "Tennent's",
+     "Tennents",
+     "Tennent's Lager"
+    ],
+    "BrewDog",
+    [
+     "Buckfast",
+     "Buckie"
+    ],
+    "Deep-fried pizza",
+    [
+     "Inventions",
+     "Inventors"
+    ],
+    [
+     "Alexander Graham Bell",
+     "Graham Bell"
+    ],
+    "Telephone",
+    [
+     "John Logie Baird",
+     "Logie Baird"
+    ],
+    "Television",
+    [
+     "Alexander Fleming",
+     "Fleming"
+    ],
+    "Penicillin",
+    "James Watt",
+    [
+     "Tarmac",
+     "Macadam",
+     "Tarmacadam"
+    ],
+    [
+     "John McAdam",
+     "McAdam"
+    ],
+    "Adam Smith",
+    "David Hume",
+    [
+     "Enlightenment",
+     "Scottish Enlightenment"
+    ],
+    [
+     "Arthur Conan Doyle",
+     "Conan Doyle"
+    ],
+    "Sherlock Holmes",
+    [
+     "JM Barrie",
+     "J.M. Barrie"
+    ],
+    "Peter Pan",
+    [
+     "Robert Louis Stevenson",
+     "RLS"
+    ],
+    "Treasure Island",
+    [
+     "Walter Scott",
+     "Sir Walter Scott"
+    ],
+    [
+     "Dolly the sheep",
+     "Dolly"
+    ],
+    "Sheep",
+    [
+     "Oil",
+     "North Sea oil"
+    ],
+    "Fishing",
+    [
+     "Tweed",
+     "Harris Tweed"
+    ],
+    "Cashmere",
+    [
+     "Fair Isle",
+     "Fair Isle jumpers"
+    ],
+    [
+     "Mackintosh",
+     "Charles Rennie Mackintosh"
+    ],
+    [
+     "Ghosts",
+     "Haunted castles"
+    ],
+    [
+     "Church of Scotland",
+     "Kirk"
+    ],
+    [
+     "Stone of Destiny",
+     "Stone of Scone"
+    ],
+    [
+     "Bannockburn",
+     "Battle of Bannockburn"
+    ],
+    [
+     "Culloden",
+     "Battle of Culloden"
+    ],
+    [
+     "Jacobites",
+     "Jacobite rising"
+    ],
+    "Bonnie Prince Charlie",
+    "Flodden",
+    "Declaration of Arbroath",
+    [
+     "Union",
+     "Act of Union"
+    ],
+    [
+     "Ginger hair",
+     "Red hair",
+     "Redheads",
+     "Gingers"
+    ]
+   ]
+  },
+  {
+   "id": "d7g-germany-famous-for",
+   "tags": [
+    "countries",
+    "europe"
+   ],
+   "text": "Name something Germany is famous for",
+   "answers": [
+    [
+     "Beer",
+     "German beer",
+     "Bier"
+    ],
+    "Lager",
+    [
+     "Sausages",
+     "Sausage",
+     "Wurst"
+    ],
+    "Oktoberfest",
+    [
+     "Bratwurst",
+     "Brats"
+    ],
+    [
+     "Cars",
+     "German cars"
+    ],
+    "BMW",
+    [
+     "Mercedes",
+     "Mercedes-Benz",
+     "Merc",
+     "Benz"
+    ],
+    [
+     "Volkswagen",
+     "VW"
+    ],
+    "Audi",
+    "Porsche",
+    [
+     "Autobahn",
+     "Autobahns",
+     "No speed limit",
+     "Motorways"
+    ],
+    [
+     "Football",
+     "Soccer"
+    ],
+    [
+     "Penalties",
+     "Penalty shootouts"
+    ],
+    "Berlin",
+    [
+     "Berlin Wall",
+     "The Wall"
+    ],
+    "Brandenburg Gate",
+    "Reichstag",
+    [
+     "Christmas markets",
+     "Christmas market",
+     "German Christmas market"
+    ],
+    "Lederhosen",
+    [
+     "Dirndl",
+     "Dirndls"
+    ],
+    [
+     "Pretzels",
+     "Pretzel",
+     "Brezel"
+    ],
+    "Sauerkraut",
+    "Currywurst",
+    "Schnitzel",
+    [
+     "Frankfurter",
+     "Frankfurters"
+    ],
+    [
+     "Black Forest gateau",
+     "Black Forest cake",
+     "Schwarzwälder Kirschtorte"
+    ],
+    "Black Forest",
+    [
+     "Strudel",
+     "Apple strudel"
+    ],
+    "Stollen",
+    [
+     "Lebkuchen",
+     "Gingerbread"
+    ],
+    "Pumpernickel",
+    [
+     "Rye bread",
+     "Bread"
+    ],
+    "Mustard",
+    [
+     "Beer steins",
+     "Stein",
+     "Steins",
+     "Tankard"
+    ],
+    [
+     "Beer halls",
+     "Beer hall",
+     "Bierkeller",
+     "Beer garden",
+     "Beer gardens"
+    ],
+    "Hofbräuhaus",
+    [
+     "Weissbier",
+     "Wheat beer",
+     "Weizen",
+     "Hefeweizen"
+    ],
+    [
+     "Becks",
+     "Beck's"
+    ],
+    "Bitburger",
+    "Erdinger",
+    "Warsteiner",
+    "Paulaner",
+    [
+     "Lowenbrau",
+     "Löwenbräu"
+    ],
+    "Holsten Pils",
+    [
+     "Kölsch",
+     "Kolsch"
+    ],
+    "Riesling",
+    [
+     "Liebfraumilch",
+     "Blue Nun"
+    ],
+    [
+     "Jägermeister",
+     "Jagermeister",
+     "Jager"
+    ],
+    "Schnapps",
+    "Haribo",
+    [
+     "Kinder",
+     "Kinder Surprise",
+     "Kinder Egg"
+    ],
+    "Ritter Sport",
+    "Milka",
+    [
+     "Dr. Oetker",
+     "Dr Oetker"
+    ],
+    "Aldi",
+    "Lidl",
+    "Adidas",
+    "Puma",
+    [
+     "Hugo Boss",
+     "Boss"
+    ],
+    "Bosch",
+    "Siemens",
+    "Miele",
+    "Braun",
+    "Nivea",
+    "Lufthansa",
+    "Bayer",
+    "Aspirin",
+    "Deutsche Bank",
+    "Allianz",
+    "SAP",
+    "Opel",
+    [
+     "Engineering",
+     "German engineering"
+    ],
+    [
+     "Efficiency",
+     "Being efficient"
+    ],
+    [
+     "Punctuality",
+     "Being on time",
+     "Trains on time"
+    ],
+    [
+     "Organisation",
+     "Organised"
+    ],
+    [
+     "Rules",
+     "Following rules"
+    ],
+    [
+     "Sunbeds",
+     "Towels on sunbeds",
+     "Towels on loungers"
+    ],
+    [
+     "Sense of humour",
+     "No sense of humour",
+     "Lack of humour"
+    ],
+    [
+     "Directness",
+     "Being direct"
+    ],
+    [
+     "Hitler",
+     "Adolf Hitler"
+    ],
+    [
+     "Nazis",
+     "Nazi",
+     "Nazi Germany",
+     "Third Reich"
+    ],
+    [
+     "World War Two",
+     "WW2",
+     "Second World War",
+     "World War II"
+    ],
+    [
+     "World War One",
+     "WW1",
+     "First World War",
+     "World War I"
+    ],
+    "Holocaust",
+    [
+     "Kaiser",
+     "Kaiser Wilhelm"
+    ],
+    [
+     "Bismarck",
+     "Otto von Bismarck"
+    ],
+    [
+     "East Germany",
+     "GDR",
+     "DDR"
+    ],
+    "West Germany",
+    [
+     "Reunification",
+     "German reunification"
+    ],
+    "Stasi",
+    "Checkpoint Charlie",
+    "Cold War",
+    [
+     "Angela Merkel",
+     "Merkel"
+    ],
+    [
+     "Olaf Scholz",
+     "Scholz"
+    ],
+    [
+     "Friedrich Merz",
+     "Merz"
+    ],
+    [
+     "Deutschmark",
+     "Deutsche Mark",
+     "D-Mark"
+    ],
+    "Bundesliga",
+    [
+     "Bayern Munich",
+     "Bayern",
+     "FC Bayern"
+    ],
+    [
+     "Borussia Dortmund",
+     "Dortmund",
+     "BVB"
+    ],
+    [
+     "World Cup wins",
+     "World Cup",
+     "2014 World Cup",
+     "1990 World Cup"
+    ],
+    [
+     "Franz Beckenbauer",
+     "Beckenbauer"
+    ],
+    [
+     "Gerd Müller",
+     "Gerd Muller"
+    ],
+    [
+     "Jürgen Klinsmann",
+     "Klinsmann"
+    ],
+    [
+     "Jürgen Klopp",
+     "Klopp"
+    ],
+    [
+     "Thomas Müller",
+     "Thomas Muller"
+    ],
+    [
+     "Manuel Neuer",
+     "Neuer"
+    ],
+    [
+     "Lothar Matthäus",
+     "Matthaus",
+     "Matthäus"
+    ],
+    [
+     "Michael Ballack",
+     "Ballack"
+    ],
+    [
+     "Mesut Özil",
+     "Ozil",
+     "Özil"
+    ],
+    [
+     "Oliver Kahn",
+     "Kahn"
+    ],
+    [
+     "Michael Schumacher",
+     "Schumacher",
+     "Schumi"
+    ],
+    [
+     "Sebastian Vettel",
+     "Vettel"
+    ],
+    [
+     "Boris Becker",
+     "Becker"
+    ],
+    [
+     "Steffi Graf",
+     "Graf"
+    ],
+    [
+     "Formula 1",
+     "F1"
+    ],
+    [
+     "Nürburgring",
+     "Nurburgring"
+    ],
+    "Munich",
+    "Hamburg",
+    "Frankfurt",
+    [
+     "Cologne",
+     "Köln"
+    ],
+    [
+     "Cologne Cathedral",
+     "Kölner Dom"
+    ],
+    "Dresden",
+    [
+     "Düsseldorf",
+     "Dusseldorf"
+    ],
+    "Stuttgart",
+    "Heidelberg",
+    [
+     "Nuremberg",
+     "Nürnberg"
+    ],
+    "Leipzig",
+    "Bavaria",
+    [
+     "Rhine",
+     "River Rhine"
+    ],
+    "Danube",
+    "Rhine Valley",
+    [
+     "Alps",
+     "Bavarian Alps"
+    ],
+    "Zugspitze",
+    [
+     "Neuschwanstein",
+     "Neuschwanstein Castle",
+     "Disney castle"
+    ],
+    [
+     "Castles",
+     "Castle"
+    ],
+    "Romantic Road",
+    [
+     "Fairy tales",
+     "Grimm's fairy tales"
+    ],
+    [
+     "Brothers Grimm",
+     "Grimm"
+    ],
+    [
+     "Beethoven",
+     "Ludwig van Beethoven"
+    ],
+    [
+     "Bach",
+     "Johann Sebastian Bach"
+    ],
+    [
+     "Wagner",
+     "Richard Wagner"
+    ],
+    "Brahms",
+    [
+     "Handel",
+     "Händel"
+    ],
+    "Richard Strauss",
+    [
+     "Classical music",
+     "Composers"
+    ],
+    "Goethe",
+    "Schiller",
+    [
+     "Karl Marx",
+     "Marx"
+    ],
+    "Nietzsche",
+    [
+     "Kant",
+     "Immanuel Kant"
+    ],
+    [
+     "Martin Luther",
+     "Luther"
+    ],
+    [
+     "Reformation",
+     "Protestant Reformation"
+    ],
+    [
+     "Gutenberg",
+     "Johannes Gutenberg"
+    ],
+    "Printing press",
+    [
+     "Albert Einstein",
+     "Einstein"
+    ],
+    "Karl Benz",
+    [
+     "Motor car",
+     "Invented the car"
+    ],
+    [
+     "Rudolf Diesel",
+     "Diesel"
+    ],
+    [
+     "Zeppelin",
+     "Zeppelins",
+     "Airships"
+    ],
+    "Kraftwerk",
+    "Rammstein",
+    "Scorpions",
+    "Nena",
+    [
+     "99 Red Balloons",
+     "99 Luftballons"
+    ],
+    "Modern Talking",
+    [
+     "Techno",
+     "Berlin techno"
+    ],
+    "Berghain",
+    "Love Parade",
+    "Eurovision",
+    "Heidi Klum",
+    "Claudia Schiffer",
+    "Karl Lagerfeld",
+    "Das Boot",
+    "Run Lola Run",
+    [
+     "Good Bye Lenin",
+     "Goodbye Lenin"
+    ],
+    "The Lives of Others",
+    "Babylon Berlin",
+    "Dark",
+    [
+     "David Hasselhoff",
+     "Hasselhoff",
+     "The Hoff"
+    ],
+    [
+     "Cuckoo clocks",
+     "Cuckoo clock"
+    ],
+    [
+     "Garden gnomes",
+     "Gnomes"
+    ],
+    [
+     "Christmas tree",
+     "Christmas trees",
+     "Tannenbaum"
+    ],
+    [
+     "Advent calendars",
+     "Advent calendar"
+    ],
+    "Bauhaus",
+    "Playmobil",
+    "Board games",
+    [
+     "Settlers of Catan",
+     "Catan"
+    ],
+    "German language",
+    "Long words",
+    [
+     "Umlauts",
+     "Umlaut"
+    ],
+    "Achtung",
+    [
+     "Danke",
+     "Danke schön"
+    ],
+    "Guten Tag",
+    "Wunderbar",
+    "Schadenfreude",
+    "Kindergarten",
+    [
+     "Tanks",
+     "Panzer"
+    ],
+    [
+     "U-boats",
+     "U-boat",
+     "Submarines"
+    ],
+    "Luftwaffe",
+    [
+     "Enigma",
+     "Enigma machine"
+    ],
+    [
+     "Oompah bands",
+     "Oompah",
+     "Oompah music"
+    ],
+    "Accordion",
+    [
+     "Sandals and socks",
+     "Socks and sandals"
+    ],
+    "Moustaches",
+    [
+     "Recycling",
+     "Pfand"
+    ],
+    "Bundestag",
+    [
+     "Deutsche Bahn",
+     "ICE trains",
+     "Trains"
+    ],
+    [
+     "Euro 1996",
+     "Euro 96"
+    ],
+    [
+     "Spätzle",
+     "Spaetzle"
+    ],
+    [
+     "Knödel",
+     "Dumplings",
+     "Knodel"
+    ],
+    [
+     "Pork knuckle",
+     "Schweinshaxe"
+    ],
+    "Black bread",
+    "Quark",
+    [
+     "Gummy bears",
+     "Gummi bears"
+    ],
+    [
+     "Marzipan",
+     "Lübeck marzipan"
+    ],
+    [
+     "Glühwein",
+     "Gluhwein",
+     "Mulled wine"
+    ],
+    [
+     "Apfelschorle",
+     "Schorle"
+    ],
+    "Saxon Switzerland",
+    "Sylt",
+    [
+     "Harz",
+     "Harz mountains"
+    ],
+    [
+     "Moselle",
+     "Mosel"
+    ],
+    "Bremen",
+    [
+     "Hanover",
+     "Hannover"
+    ]
+   ]
+  }
+ ]
+}

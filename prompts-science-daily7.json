@@ -1,0 +1,2682 @@
+{
+ "cat": "science",
+ "prompts": [
+  {
+   "id": "d7s-mammal",
+   "tags": [
+    "nature"
+   ],
+   "text": "Name a mammal",
+   "answers": [
+    [
+     "Dog",
+     "dogs"
+    ],
+    [
+     "Cat",
+     "cats"
+    ],
+    [
+     "Human",
+     "humans",
+     "person",
+     "people",
+     "man",
+     "woman",
+     "homo sapiens"
+    ],
+    [
+     "Whale",
+     "whales"
+    ],
+    "Elephant",
+    "Lion",
+    "Horse",
+    [
+     "Cow",
+     "cows",
+     "cattle"
+    ],
+    "Dolphin",
+    "Monkey",
+    "Tiger",
+    "Bear",
+    [
+     "Pig",
+     "swine",
+     "hog"
+    ],
+    "Sheep",
+    [
+     "Rabbit",
+     "bunny",
+     "bunny rabbit"
+    ],
+    [
+     "Mouse",
+     "mice"
+    ],
+    "Bat",
+    "Giraffe",
+    "Kangaroo",
+    "Blue whale",
+    "Gorilla",
+    [
+     "Chimpanzee",
+     "chimp"
+    ],
+    "Fox",
+    "Squirrel",
+    "Hedgehog",
+    "Badger",
+    "Goat",
+    "Zebra",
+    [
+     "Hippopotamus",
+     "hippo",
+     "hippos"
+    ],
+    [
+     "Rhinoceros",
+     "rhino",
+     "rhinos"
+    ],
+    "Rat",
+    "Deer",
+    [
+     "Wolf",
+     "wolves"
+    ],
+    "Cheetah",
+    "Leopard",
+    "Polar bear",
+    [
+     "Panda",
+     "giant panda",
+     "panda bear"
+    ],
+    [
+     "Koala",
+     "koala bear"
+    ],
+    "Otter",
+    "Seal",
+    "Camel",
+    [
+     "Donkey",
+     "ass"
+    ],
+    [
+     "Guinea pig",
+     "cavy"
+    ],
+    "Hamster",
+    [
+     "Orangutan",
+     "orang-utan",
+     "orangutang"
+    ],
+    [
+     "Platypus",
+     "duck-billed platypus"
+    ],
+    "Bull",
+    "Mole",
+    "Beaver",
+    "Llama",
+    "Sloth",
+    "Hare",
+    "Ferret",
+    "Gerbil",
+    "Porcupine",
+    [
+     "Walrus",
+     "walruses"
+    ],
+    "Jaguar",
+    "Lynx",
+    "Meerkat",
+    [
+     "Hyena",
+     "hyaena"
+    ],
+    [
+     "Raccoon",
+     "racoon"
+    ],
+    "Skunk",
+    "Wombat",
+    "Weasel",
+    [
+     "Stoat",
+     "ermine"
+    ],
+    "Ape",
+    "Lemur",
+    "Baboon",
+    "Moose",
+    "Elk",
+    [
+     "Reindeer",
+     "caribou"
+    ],
+    "Buffalo",
+    "Bison",
+    [
+     "Ox",
+     "oxen"
+    ],
+    [
+     "Puma",
+     "cougar",
+     "mountain lion"
+    ],
+    "Panther",
+    [
+     "Orca",
+     "killer whale"
+    ],
+    [
+     "Humpback whale",
+     "humpback"
+    ],
+    "Sperm whale",
+    "Narwhal",
+    "Porpoise",
+    "Sea lion",
+    [
+     "Manatee",
+     "sea cow"
+    ],
+    "Dugong",
+    [
+     "Beluga",
+     "beluga whale",
+     "white whale"
+    ],
+    [
+     "Grizzly bear",
+     "grizzly"
+    ],
+    "Brown bear",
+    "Black bear",
+    "Sun bear",
+    "Red panda",
+    [
+     "Echidna",
+     "spiny anteater"
+    ],
+    [
+     "Anteater",
+     "giant anteater"
+    ],
+    "Armadillo",
+    "Aardvark",
+    "Pangolin",
+    "Mongoose",
+    "Polecat",
+    [
+     "Pine marten",
+     "marten"
+    ],
+    "Mink",
+    "Wolverine",
+    "Shrew",
+    "Vole",
+    [
+     "Dormouse",
+     "dormice"
+    ],
+    "Chipmunk",
+    "Lemming",
+    "Marmot",
+    [
+     "Groundhog",
+     "woodchuck"
+    ],
+    "Prairie dog",
+    "Capybara",
+    "Chinchilla",
+    "Jerboa",
+    "Mole rat",
+    "Naked mole rat",
+    "Wallaby",
+    "Tasmanian devil",
+    [
+     "Possum",
+     "opossum"
+    ],
+    "Sugar glider",
+    "Quokka",
+    "Numbat",
+    "Bandicoot",
+    "Bilby",
+    "Tapir",
+    "Okapi",
+    "Antelope",
+    "Gazelle",
+    "Impala",
+    [
+     "Wildebeest",
+     "gnu"
+    ],
+    "Springbok",
+    "Warthog",
+    [
+     "Wild boar",
+     "boar"
+    ],
+    "Alpaca",
+    [
+     "Vicuna",
+     "vicuña"
+    ],
+    "Guanaco",
+    "Yak",
+    "Water buffalo",
+    "Mule",
+    "Pony",
+    "Red fox",
+    "Arctic fox",
+    "Fennec fox",
+    "Red squirrel",
+    [
+     "Grey squirrel",
+     "gray squirrel"
+    ],
+    "Red deer",
+    "Roe deer",
+    "Fallow deer",
+    [
+     "Muntjac",
+     "muntjac deer"
+    ],
+    "Sika deer",
+    "Water vole",
+    [
+     "Field mouse",
+     "wood mouse"
+    ],
+    "Harvest mouse",
+    "House mouse",
+    "Brown rat",
+    "Black rat",
+    "Bonobo",
+    "Gibbon",
+    "Mandrill",
+    "Macaque",
+    "Marmoset",
+    "Tamarin",
+    [
+     "Capuchin",
+     "capuchin monkey"
+    ],
+    "Howler monkey",
+    "Spider monkey",
+    "Squirrel monkey",
+    "Proboscis monkey",
+    [
+     "Colobus",
+     "colobus monkey"
+    ],
+    "Ring-tailed lemur",
+    "Aye-aye",
+    [
+     "Bushbaby",
+     "bush baby",
+     "galago"
+    ],
+    "Loris",
+    "Slow loris",
+    "Tarsier",
+    "Fruit bat",
+    "Vampire bat",
+    "Flying fox",
+    "Pipistrelle",
+    "Horseshoe bat",
+    "Snow leopard",
+    "Clouded leopard",
+    "Ocelot",
+    "Serval",
+    "Caracal",
+    "Bobcat",
+    [
+     "Wildcat",
+     "wild cat"
+    ],
+    [
+     "Sabre-toothed tiger",
+     "sabre-tooth tiger",
+     "saber-toothed tiger",
+     "smilodon",
+     "sabre-toothed cat"
+    ],
+    "Liger",
+    "Tigon",
+    "Coyote",
+    "Jackal",
+    "Dingo",
+    [
+     "African wild dog",
+     "painted dog",
+     "hunting dog"
+    ],
+    "Dhole",
+    "Maned wolf",
+    "Arctic wolf",
+    [
+     "Grey wolf",
+     "gray wolf",
+     "timber wolf"
+    ],
+    "Raccoon dog",
+    [
+     "Woolly mammoth",
+     "mammoth"
+    ],
+    "Mastodon",
+    [
+     "Woolly rhinoceros",
+     "woolly rhino"
+    ],
+    [
+     "Megatherium",
+     "giant ground sloth",
+     "ground sloth"
+    ],
+    [
+     "Thylacine",
+     "Tasmanian tiger",
+     "Tasmanian wolf"
+    ],
+    [
+     "Irish elk",
+     "giant deer"
+    ],
+    "Cave bear",
+    "Aurochs",
+    [
+     "Pygmy hippo",
+     "pygmy hippopotamus"
+    ],
+    "African elephant",
+    [
+     "Asian elephant",
+     "Indian elephant"
+    ],
+    [
+     "White rhino",
+     "white rhinoceros"
+    ],
+    [
+     "Black rhino",
+     "black rhinoceros"
+    ],
+    "Bottlenose dolphin",
+    "Fin whale",
+    "Minke whale",
+    [
+     "Grey whale",
+     "gray whale"
+    ],
+    "Bowhead whale",
+    "Right whale",
+    "Pilot whale",
+    "River dolphin",
+    [
+     "Amazon river dolphin",
+     "pink dolphin",
+     "boto"
+    ],
+    "Common dolphin",
+    [
+     "Harbour porpoise",
+     "harbor porpoise"
+    ],
+    [
+     "Grey seal",
+     "gray seal"
+    ],
+    [
+     "Common seal",
+     "harbour seal",
+     "harbor seal"
+    ],
+    "Elephant seal",
+    "Leopard seal",
+    "Harp seal",
+    "Fur seal",
+    "Monk seal",
+    "Sea otter",
+    [
+     "Honey badger",
+     "ratel"
+    ],
+    "Coati",
+    "Kinkajou",
+    "Binturong",
+    "Civet",
+    "Genet",
+    "Fossa",
+    [
+     "Hyrax",
+     "rock hyrax",
+     "dassie"
+    ],
+    [
+     "Elephant shrew",
+     "sengi"
+    ],
+    "Tenrec",
+    [
+     "Colugo",
+     "flying lemur"
+    ],
+    "Tree shrew",
+    "Desman",
+    "Solenodon",
+    "Star-nosed mole",
+    "Kudu",
+    "Eland",
+    "Oryx",
+    "Addax",
+    "Gemsbok",
+    "Nyala",
+    "Bongo",
+    "Dik-dik",
+    "Duiker",
+    "Hartebeest",
+    "Topi",
+    "Waterbuck",
+    "Sable antelope",
+    "Roan antelope",
+    "Klipspringer",
+    "Steenbok",
+    "Saiga",
+    "Chamois",
+    "Ibex",
+    "Markhor",
+    "Mouflon",
+    "Takin",
+    [
+     "Musk ox",
+     "muskox"
+    ],
+    "Gaur",
+    "Zebu",
+    "Banteng",
+    "Nilgai",
+    "Pronghorn",
+    "Mule deer",
+    "White-tailed deer",
+    "Chinese water deer",
+    "Musk deer",
+    [
+     "Mouse deer",
+     "chevrotain"
+    ],
+    [
+     "Père David's deer",
+     "Pere Davids deer"
+    ],
+    [
+     "Dromedary",
+     "dromedary camel",
+     "Arabian camel"
+    ],
+    "Bactrian camel",
+    [
+     "Peccary",
+     "javelina"
+    ],
+    "Babirusa",
+    "Bushpig",
+    "Mountain hare",
+    "Brown hare",
+    "Jackrabbit",
+    "Pika",
+    "Cottontail",
+    [
+     "Coypu",
+     "nutria"
+    ],
+    "Agouti",
+    "Paca",
+    [
+     "Mara",
+     "Patagonian mara"
+    ],
+    "Degu",
+    "Muskrat",
+    "Gopher",
+    "Kangaroo rat",
+    "Flying squirrel",
+    "Springhare",
+    "Hutia",
+    "Ringtail",
+    "Cacomistle",
+    "Olingo",
+    "Tayra",
+    "Grison",
+    "Zorilla",
+    "Red kangaroo",
+    [
+     "Grey kangaroo",
+     "gray kangaroo"
+    ],
+    "Tree kangaroo",
+    "Wallaroo",
+    "Pademelon",
+    "Potoroo",
+    "Bettong",
+    "Quoll",
+    "Dunnart",
+    "Cuscus",
+    "Marsupial mole",
+    "Bornean orangutan",
+    "Sumatran orangutan",
+    "Mountain gorilla",
+    "Silverback",
+    "Siamang",
+    "Gelada",
+    "Drill",
+    "Vervet monkey",
+    [
+     "Rhesus monkey",
+     "rhesus macaque"
+    ],
+    [
+     "Snow monkey",
+     "Japanese macaque"
+    ],
+    "Golden lion tamarin",
+    "Uakari",
+    "Sifaka",
+    "Indri",
+    "Douc",
+    "Giant otter",
+    "River otter",
+    "Spectacled bear",
+    "Sloth bear",
+    "Kodiak bear",
+    [
+     "Moon bear",
+     "Asiatic black bear"
+    ],
+    "Neanderthal",
+    "Shetland pony",
+    "Quagga",
+    "Kiang",
+    "Onager",
+    "Wild ass",
+    [
+     "Przewalski's horse",
+     "Przewalskis horse",
+     "Mongolian wild horse"
+    ],
+    "Steller's sea cow",
+    [
+     "Labrador",
+     "labrador retriever",
+     "lab"
+    ],
+    "Golden retriever",
+    [
+     "German shepherd",
+     "Alsatian"
+    ],
+    "Poodle",
+    "Spaniel",
+    "Cocker spaniel",
+    "Springer spaniel",
+    [
+     "Jack Russell",
+     "Jack Russell terrier"
+    ],
+    "Bulldog",
+    [
+     "French bulldog",
+     "Frenchie"
+    ],
+    "Pug",
+    [
+     "Dachshund",
+     "sausage dog"
+    ],
+    "Chihuahua",
+    "Greyhound",
+    "Whippet",
+    "Beagle",
+    "Border collie",
+    "Collie",
+    [
+     "Husky",
+     "Siberian husky"
+    ],
+    [
+     "Staffordshire bull terrier",
+     "Staffie",
+     "Staffy"
+    ],
+    "Rottweiler",
+    "Dalmatian",
+    "Terrier",
+    "Corgi",
+    "Cockapoo",
+    "Sheepdog",
+    "Puppy",
+    "Kitten",
+    [
+     "Siamese cat",
+     "Siamese"
+    ],
+    [
+     "Persian cat",
+     "Persian"
+    ],
+    "Maine Coon",
+    [
+     "Sphynx cat",
+     "sphynx"
+    ],
+    "Bengal cat",
+    [
+     "Ragdoll cat",
+     "ragdoll"
+    ],
+    "British Shorthair",
+    [
+     "Tabby cat",
+     "tabby"
+    ],
+    [
+     "Moggy",
+     "moggie"
+    ]
+   ]
+  },
+  {
+   "id": "d7s-spots",
+   "tags": [
+    "nature"
+   ],
+   "text": "Name an animal with spots",
+   "answers": [
+    "Leopard",
+    "Cheetah",
+    "Dalmatian",
+    [
+     "Ladybird",
+     "ladybug"
+    ],
+    "Giraffe",
+    "Jaguar",
+    [
+     "Hyena",
+     "spotted hyena",
+     "hyaena"
+    ],
+    [
+     "Cow",
+     "Friesian cow",
+     "Holstein"
+    ],
+    "Deer",
+    "Fawn",
+    "Snow leopard",
+    "Ocelot",
+    "Leopard seal",
+    "Whale shark",
+    "Frog",
+    "Toad",
+    "Trout",
+    "Pig",
+    "Horse",
+    "Appaloosa",
+    "Dog",
+    "Cat",
+    [
+     "Bengal cat",
+     "Bengal"
+    ],
+    "Leopard gecko",
+    "Gecko",
+    "Serval",
+    "Clouded leopard",
+    "Margay",
+    "Lynx",
+    "Bobcat",
+    "Fishing cat",
+    "Leopard cat",
+    "Kodkod",
+    "Genet",
+    "Civet",
+    "Spotted skunk",
+    [
+     "Cub",
+     "lion cub"
+    ],
+    [
+     "Tapir calf",
+     "baby tapir"
+    ],
+    "Fallow deer",
+    "Sika deer",
+    [
+     "Chital",
+     "axis deer",
+     "spotted deer"
+    ],
+    "White-tailed deer",
+    [
+     "Cuscus",
+     "spotted cuscus"
+    ],
+    [
+     "Quoll",
+     "spotted quoll"
+    ],
+    "Tasmanian devil",
+    "Dairy cow",
+    [
+     "Pinto",
+     "piebald horse",
+     "piebald"
+    ],
+    [
+     "Dapple grey horse",
+     "dapple grey"
+    ],
+    "Shetland pony",
+    "Pony",
+    "Spotted eagle ray",
+    [
+     "Stingray",
+     "ray"
+    ],
+    "Leopard shark",
+    "Zebra shark",
+    [
+     "Spotted dogfish",
+     "dogfish",
+     "lesser spotted dogfish",
+     "catshark"
+    ],
+    [
+     "Pufferfish",
+     "puffer fish"
+    ],
+    "Boxfish",
+    [
+     "Grouper",
+     "polka-dot grouper"
+    ],
+    "Moray eel",
+    "Brown trout",
+    "Rainbow trout",
+    [
+     "Salmon",
+     "Atlantic salmon"
+    ],
+    "Flounder",
+    "Plaice",
+    [
+     "Koi",
+     "koi carp"
+    ],
+    "Clownfish",
+    "Pleco",
+    "Corydoras",
+    "Leopard frog",
+    "Poison dart frog",
+    "Spotted salamander",
+    "Fire salamander",
+    "Newt",
+    "Great crested newt",
+    "Mudpuppy",
+    "Axolotl",
+    "Leopard tortoise",
+    "Spotted turtle",
+    "Python",
+    "Burmese python",
+    [
+     "Ball python",
+     "royal python"
+    ],
+    "Milk snake",
+    "Copperhead",
+    "Adder",
+    "Gila monster",
+    "Leopard lizard",
+    "Bearded dragon",
+    "Monitor lizard",
+    [
+     "Guinea fowl",
+     "guineafowl"
+    ],
+    [
+     "Peacock",
+     "peafowl"
+    ],
+    "Thrush",
+    "Song thrush",
+    "Mistle thrush",
+    "Starling",
+    [
+     "Great spotted woodpecker",
+     "spotted woodpecker"
+    ],
+    "Lesser spotted woodpecker",
+    "Spotted flycatcher",
+    "Spotted owl",
+    "Snowy owl",
+    "Owl",
+    "Killdeer",
+    "Sandpiper",
+    "Spotted sandpiper",
+    "Pheasant",
+    "Partridge",
+    "Quail",
+    [
+     "Chicken",
+     "hen"
+    ],
+    "Giant leopard moth",
+    "Moth",
+    "Butterfly",
+    "Leopard moth",
+    [
+     "Burnet moth",
+     "six-spot burnet"
+    ],
+    "Cinnabar moth",
+    [
+     "Spotted lanternfly",
+     "lanternfly"
+    ],
+    "Fritillary",
+    "Two-spot ladybird",
+    "Seven-spot ladybird",
+    "Harlequin ladybird",
+    "Jumping spider",
+    "Beetle",
+    "Leopard slug",
+    [
+     "Sea slug",
+     "nudibranch"
+    ],
+    "Seal",
+    [
+     "Harbour seal",
+     "common seal"
+    ],
+    "Grey seal",
+    [
+     "Dolphin",
+     "spotted dolphin"
+    ],
+    [
+     "Wild dog",
+     "African wild dog",
+     "painted dog"
+    ],
+    "Rabbit",
+    "Guinea pig",
+    "Goat",
+    "Sheep",
+    "Jacob sheep",
+    [
+     "Gloucester Old Spot",
+     "Old Spot pig"
+    ],
+    "Pointer",
+    "English setter",
+    "Great Dane",
+    "Beagle",
+    "Springer spaniel",
+    "Dachshund",
+    [
+     "Australian cattle dog",
+     "blue heeler"
+    ],
+    "Egyptian Mau",
+    "Ocicat",
+    "Savannah cat",
+    [
+     "Tabby cat",
+     "tabby"
+    ]
+   ]
+  },
+  {
+   "id": "d7s-rainforest",
+   "tags": [
+    "nature"
+   ],
+   "text": "Name an animal that lives in a rainforest or jungle",
+   "answers": [
+    "Monkey",
+    "Jaguar",
+    "Gorilla",
+    "Sloth",
+    "Toucan",
+    "Parrot",
+    [
+     "Orangutan",
+     "orang-utan",
+     "orangutang"
+    ],
+    "Snake",
+    "Tiger",
+    "Macaw",
+    "Frog",
+    [
+     "Chimpanzee",
+     "chimp"
+    ],
+    "Tree frog",
+    [
+     "Poison dart frog",
+     "poison arrow frog",
+     "dart frog"
+    ],
+    "Anaconda",
+    "Leopard",
+    "Spider monkey",
+    "Python",
+    [
+     "Boa constrictor",
+     "boa"
+    ],
+    "Lizard",
+    "Spider",
+    "Tarantula",
+    "Ant",
+    "Butterfly",
+    "Elephant",
+    "Howler monkey",
+    "Gibbon",
+    "Bonobo",
+    "Lemur",
+    "Capybara",
+    "Tapir",
+    "Okapi",
+    "Iguana",
+    "Chameleon",
+    "Gecko",
+    "Piranha",
+    "Red-bellied piranha",
+    "Hummingbird",
+    "Eagle",
+    "Harpy eagle",
+    "Hornbill",
+    "Bat",
+    "Fruit bat",
+    "Vampire bat",
+    "Flying fox",
+    "Beetle",
+    [
+     "Mosquito",
+     "mozzie"
+    ],
+    "Caterpillar",
+    "Scorpion",
+    "Centipede",
+    "Millipede",
+    "Leech",
+    "Stick insect",
+    [
+     "Praying mantis",
+     "mantis"
+    ],
+    "Red-eyed tree frog",
+    "Glass frog",
+    "Cane toad",
+    "Toad",
+    "Caecilian",
+    "Golden poison frog",
+    "Blue poison dart frog",
+    "Green anaconda",
+    "Reticulated python",
+    "Burmese python",
+    "King cobra",
+    "Cobra",
+    "Green mamba",
+    "Gaboon viper",
+    "Bushmaster",
+    "Fer-de-lance",
+    "Eyelash viper",
+    "Emerald tree boa",
+    "Tree boa",
+    "Coral snake",
+    "Viper",
+    "Pit viper",
+    "Vine snake",
+    "Flying snake",
+    "Rat snake",
+    "Caiman",
+    "Black caiman",
+    "Crocodile",
+    "Monitor lizard",
+    [
+     "Basilisk lizard",
+     "basilisk",
+     "Jesus Christ lizard"
+    ],
+    "Green iguana",
+    "Anole",
+    [
+     "Flying lizard",
+     "draco"
+    ],
+    "Turtle",
+    "Tortoise",
+    "Terrapin",
+    "Sumatran tiger",
+    "Bengal tiger",
+    "Malayan tiger",
+    "Clouded leopard",
+    "Ocelot",
+    "Margay",
+    "Jaguarundi",
+    [
+     "Puma",
+     "cougar",
+     "mountain lion"
+    ],
+    [
+     "Black panther",
+     "panther"
+    ],
+    "Leopard cat",
+    "Fishing cat",
+    "Golden cat",
+    "Mountain gorilla",
+    [
+     "Western lowland gorilla",
+     "lowland gorilla"
+    ],
+    "Silverback",
+    "Bornean orangutan",
+    "Sumatran orangutan",
+    "Mandrill",
+    "Drill",
+    [
+     "Colobus",
+     "colobus monkey"
+    ],
+    "Macaque",
+    [
+     "Capuchin",
+     "capuchin monkey"
+    ],
+    "Squirrel monkey",
+    "Marmoset",
+    "Tamarin",
+    "Golden lion tamarin",
+    "Emperor tamarin",
+    "Uakari",
+    [
+     "Saki monkey",
+     "saki"
+    ],
+    [
+     "Titi monkey",
+     "titi"
+    ],
+    "Woolly monkey",
+    [
+     "Night monkey",
+     "owl monkey"
+    ],
+    "Proboscis monkey",
+    "Langur",
+    "Siamang",
+    "Tarsier",
+    "Slow loris",
+    "Loris",
+    "Aye-aye",
+    [
+     "Bushbaby",
+     "bush baby",
+     "galago"
+    ],
+    "Indri",
+    "Sifaka",
+    "Three-toed sloth",
+    "Two-toed sloth",
+    "Anteater",
+    "Giant anteater",
+    "Tamandua",
+    "Silky anteater",
+    "Armadillo",
+    "Pangolin",
+    "Porcupine",
+    "Agouti",
+    "Paca",
+    "Coati",
+    "Kinkajou",
+    [
+     "Opossum",
+     "possum"
+    ],
+    "Peccary",
+    "Bush pig",
+    "Red river hog",
+    "Giant otter",
+    "River dolphin",
+    [
+     "Amazon river dolphin",
+     "pink dolphin",
+     "boto"
+    ],
+    "Manatee",
+    "Amazonian manatee",
+    [
+     "Pygmy hippo",
+     "pygmy hippopotamus"
+    ],
+    [
+     "Forest elephant",
+     "African forest elephant"
+    ],
+    [
+     "Asian elephant",
+     "Indian elephant"
+    ],
+    [
+     "Sumatran rhino",
+     "Sumatran rhinoceros"
+    ],
+    [
+     "Javan rhino",
+     "Javan rhinoceros"
+    ],
+    "Tree kangaroo",
+    "Cuscus",
+    "Sugar glider",
+    "Sun bear",
+    [
+     "Binturong",
+     "bearcat"
+    ],
+    "Civet",
+    "Genet",
+    "Bongo",
+    "Duiker",
+    [
+     "Mouse deer",
+     "chevrotain"
+    ],
+    "Muntjac",
+    "Flying squirrel",
+    [
+     "Colugo",
+     "flying lemur"
+    ],
+    "Tree shrew",
+    "Rat",
+    "Mouse",
+    "Squirrel",
+    "Fossa",
+    "Tenrec",
+    "Cassowary",
+    "Wild boar",
+    "Scarlet macaw",
+    [
+     "Blue and yellow macaw",
+     "blue-and-yellow macaw",
+     "blue and gold macaw"
+    ],
+    "Hyacinth macaw",
+    "Amazon parrot",
+    [
+     "African grey parrot",
+     "African grey"
+    ],
+    "Cockatoo",
+    "Lorikeet",
+    "Parakeet",
+    "Toco toucan",
+    "Keel-billed toucan",
+    "Toucanet",
+    "Aracari",
+    "Quetzal",
+    "Trogon",
+    "Motmot",
+    "Bird of paradise",
+    "Cock-of-the-rock",
+    "Manakin",
+    "Hoatzin",
+    "Oilbird",
+    "Potoo",
+    "Sunbird",
+    "Kingfisher",
+    "Bowerbird",
+    [
+     "Crowned pigeon",
+     "Victoria crowned pigeon"
+    ],
+    [
+     "Peacock",
+     "peafowl"
+    ],
+    "Congo peafowl",
+    "Pheasant",
+    "Argus pheasant",
+    [
+     "Junglefowl",
+     "red junglefowl"
+    ],
+    "Owl",
+    "Vulture",
+    "King vulture",
+    "Hawk",
+    "Kite",
+    "Woodpecker",
+    "Cuckoo",
+    "Turaco",
+    "Barbet",
+    "Tanager",
+    "Honeycreeper",
+    [
+     "Ant bird",
+     "antbird"
+    ],
+    "Electric eel",
+    [
+     "Arapaima",
+     "pirarucu"
+    ],
+    "Catfish",
+    [
+     "Stingray",
+     "freshwater stingray"
+    ],
+    "Arowana",
+    "Tetra",
+    "Neon tetra",
+    "Discus",
+    "Angelfish",
+    "Oscar",
+    [
+     "Leafcutter ant",
+     "leaf-cutter ant"
+    ],
+    "Army ant",
+    "Bullet ant",
+    "Fire ant",
+    "Weaver ant",
+    "Termite",
+    "Bee",
+    "Stingless bee",
+    "Orchid bee",
+    "Wasp",
+    "Hornet",
+    [
+     "Morpho butterfly",
+     "blue morpho",
+     "morpho"
+    ],
+    [
+     "Birdwing butterfly",
+     "birdwing"
+    ],
+    "Glasswing butterfly",
+    "Owl butterfly",
+    "Atlas moth",
+    "Moth",
+    "Goliath beetle",
+    "Hercules beetle",
+    [
+     "Rhinoceros beetle",
+     "rhino beetle"
+    ],
+    "Titan beetle",
+    "Stag beetle",
+    "Dung beetle",
+    "Cicada",
+    "Cricket",
+    "Grasshopper",
+    "Katydid",
+    "Leaf insect",
+    "Orchid mantis",
+    "Firefly",
+    "Cockroach",
+    "Dragonfly",
+    "Damselfly",
+    [
+     "Lantern bug",
+     "lanternfly"
+    ],
+    "Goliath birdeater",
+    "Bird-eating spider",
+    "Huntsman spider",
+    [
+     "Wandering spider",
+     "Brazilian wandering spider"
+    ],
+    "Orb weaver",
+    "Jumping spider",
+    "Golden orb weaver",
+    "Worm",
+    "Earthworm",
+    "Snail",
+    "Slug",
+    [
+     "Giant snail",
+     "giant African land snail"
+    ],
+    "Crab",
+    "Land crab",
+    "Freshwater crab"
+   ]
+  },
+  {
+   "id": "d7s-desert",
+   "tags": [
+    "nature"
+   ],
+   "text": "Name an animal that lives in the desert",
+   "answers": [
+    "Camel",
+    "Snake",
+    "Scorpion",
+    "Lizard",
+    "Rattlesnake",
+    "Meerkat",
+    [
+     "Fennec fox",
+     "fennec"
+    ],
+    "Coyote",
+    "Vulture",
+    [
+     "Tortoise",
+     "desert tortoise"
+    ],
+    "Roadrunner",
+    [
+     "Dromedary",
+     "dromedary camel",
+     "Arabian camel"
+    ],
+    "Bactrian camel",
+    "Gerbil",
+    "Spider",
+    "Tarantula",
+    "Jerboa",
+    "Kangaroo rat",
+    "Gila monster",
+    "Ostrich",
+    [
+     "Thorny devil",
+     "thorny dragon",
+     "mountain devil"
+    ],
+    "Jackrabbit",
+    "Hare",
+    "Rabbit",
+    "Fox",
+    "Jackal",
+    "Hyena",
+    "Oryx",
+    "Arabian oryx",
+    "Gazelle",
+    "Addax",
+    "Antelope",
+    [
+     "Camel spider",
+     "sun spider",
+     "wind scorpion"
+    ],
+    "Beetle",
+    "Dung beetle",
+    "Locust",
+    "Ant",
+    "Lion",
+    "Cheetah",
+    "Sand cat",
+    "Caracal",
+    "Lynx",
+    "Bobcat",
+    [
+     "Puma",
+     "cougar",
+     "mountain lion"
+    ],
+    "Wolf",
+    "Arabian wolf",
+    "Sidewinder",
+    "Horned viper",
+    "Sand viper",
+    "Saw-scaled viper",
+    "Desert viper",
+    "Cobra",
+    "Egyptian cobra",
+    "Black mamba",
+    "Puff adder",
+    "Viper",
+    [
+     "Inland taipan",
+     "fierce snake"
+    ],
+    [
+     "King brown snake",
+     "mulga snake"
+    ],
+    "Brown snake",
+    "Death adder",
+    [
+     "Diamondback rattlesnake",
+     "western diamondback"
+    ],
+    "Mojave rattlesnake",
+    "Gopher snake",
+    "Kingsnake",
+    "Coral snake",
+    "Boa",
+    "Sand boa",
+    "Gecko",
+    "Skink",
+    [
+     "Sandfish",
+     "sandfish skink"
+    ],
+    "Monitor lizard",
+    "Desert monitor",
+    "Goanna",
+    [
+     "Frilled lizard",
+     "frill-necked lizard"
+    ],
+    "Bearded dragon",
+    "Chuckwalla",
+    [
+     "Horned lizard",
+     "horned toad"
+    ],
+    "Desert iguana",
+    [
+     "Spiny-tailed lizard",
+     "uromastyx"
+    ],
+    "Agama",
+    "Perentie",
+    "Collared lizard",
+    "Fringe-toed lizard",
+    "Chameleon",
+    "Namaqua chameleon",
+    "Kangaroo",
+    "Red kangaroo",
+    "Dingo",
+    "Emu",
+    "Bilby",
+    "Marsupial mole",
+    "Echidna",
+    "Hopping mouse",
+    "Mulgara",
+    "Dunnart",
+    "Wombat",
+    "Elf owl",
+    "Burrowing owl",
+    "Owl",
+    "Hawk",
+    "Red-tailed hawk",
+    [
+     "Harris's hawk",
+     "Harris hawk"
+    ],
+    "Falcon",
+    "Eagle",
+    "Golden eagle",
+    "Buzzard",
+    "Sandgrouse",
+    "Quail",
+    "Dove",
+    "Mourning dove",
+    "Cactus wren",
+    "Woodpecker",
+    "Gila woodpecker",
+    "Raven",
+    "Crow",
+    [
+     "Budgie",
+     "budgerigar"
+    ],
+    "Zebra finch",
+    "Galah",
+    "Pigeon",
+    "Lark",
+    "Wheatear",
+    "Bustard",
+    "Secretary bird",
+    "Mouse",
+    "Pocket mouse",
+    "Cactus mouse",
+    "Rat",
+    [
+     "Pack rat",
+     "woodrat"
+    ],
+    "Squirrel",
+    "Ground squirrel",
+    "Antelope squirrel",
+    "Gopher",
+    "Prairie dog",
+    "Gundi",
+    "Jird",
+    "Sand rat",
+    "Spiny mouse",
+    "Hedgehog",
+    "Desert hedgehog",
+    "Long-eared hedgehog",
+    "Shrew",
+    "Mole rat",
+    "Naked mole rat",
+    "Porcupine",
+    "Hyrax",
+    "Bat",
+    "Pallid bat",
+    "Kit fox",
+    "Swift fox",
+    [
+     "Rüppell's fox",
+     "Ruppells fox",
+     "sand fox"
+    ],
+    "Pale fox",
+    "Bat-eared fox",
+    "Cape fox",
+    "Aardwolf",
+    [
+     "Honey badger",
+     "ratel"
+    ],
+    "Badger",
+    "Skunk",
+    [
+     "Ringtail",
+     "ringtail cat"
+    ],
+    "Coati",
+    [
+     "Javelina",
+     "peccary",
+     "collared peccary"
+    ],
+    "Bighorn sheep",
+    "Desert bighorn",
+    "Mountain goat",
+    "Ibex",
+    "Nubian ibex",
+    "Goat",
+    [
+     "Donkey",
+     "burro"
+    ],
+    "Wild ass",
+    "Horse",
+    [
+     "Wild horse",
+     "mustang"
+    ],
+    "Springbok",
+    "Gemsbok",
+    "Kudu",
+    "Elephant",
+    "Desert elephant",
+    "Giraffe",
+    "Rhino",
+    "Black rhino",
+    "Zebra",
+    "Wildebeest",
+    "Pronghorn",
+    "Mule deer",
+    "Mongoose",
+    "Warthog",
+    "Baboon",
+    "Fly",
+    "Moth",
+    "Butterfly",
+    "Bee",
+    "Wasp",
+    "Tarantula hawk",
+    "Termite",
+    "Cricket",
+    "Grasshopper",
+    [
+     "Darkling beetle",
+     "stenocara",
+     "Namib desert beetle"
+    ],
+    "Fog-basking beetle",
+    [
+     "Silver ant",
+     "Saharan silver ant"
+    ],
+    "Fire ant",
+    "Harvester ant",
+    "Honeypot ant",
+    "Cockroach",
+    "Centipede",
+    "Millipede",
+    [
+     "Deathstalker",
+     "deathstalker scorpion"
+    ],
+    "Bark scorpion",
+    "Fat-tailed scorpion",
+    "Black widow",
+    "Wolf spider",
+    "Solifuge",
+    "Toad",
+    "Spadefoot toad",
+    [
+     "Desert frog",
+     "water-holding frog"
+    ],
+    [
+     "Pupfish",
+     "desert pupfish"
+    ],
+    "Snail",
+    "Desert locust"
+   ]
+  },
+  {
+   "id": "d7s-shell",
+   "tags": [
+    "nature"
+   ],
+   "text": "Name an animal with a shell",
+   "answers": [
+    "Snail",
+    "Tortoise",
+    "Turtle",
+    "Crab",
+    "Lobster",
+    "Oyster",
+    [
+     "Mussel",
+     "muscle"
+    ],
+    "Clam",
+    "Hermit crab",
+    "Armadillo",
+    "Terrapin",
+    "Scallop",
+    "Cockle",
+    "Prawn",
+    "Shrimp",
+    "Whelk",
+    [
+     "Periwinkle",
+     "winkle"
+    ],
+    "Limpet",
+    [
+     "Crayfish",
+     "crawfish",
+     "crawdad"
+    ],
+    "Barnacle",
+    "Snapping turtle",
+    "Sea turtle",
+    [
+     "Giant tortoise",
+     "Galapagos tortoise",
+     "Galapagos giant tortoise",
+     "Aldabra tortoise"
+    ],
+    "Garden snail",
+    "Sea snail",
+    [
+     "Giant African land snail",
+     "giant African snail",
+     "African land snail"
+    ],
+    "Pond snail",
+    "Water snail",
+    [
+     "Roman snail",
+     "escargot"
+    ],
+    "Apple snail",
+    [
+     "Ramshorn snail",
+     "ram's horn snail"
+    ],
+    "Mystery snail",
+    "Nerite snail",
+    "Banded snail",
+    "Cone snail",
+    "Moon snail",
+    "Land snail",
+    "Conch",
+    "Cowrie",
+    [
+     "Abalone",
+     "ormer",
+     "paua"
+    ],
+    [
+     "Razor clam",
+     "razor shell",
+     "razorfish"
+    ],
+    "Nautilus",
+    "Ammonite",
+    [
+     "Argonaut",
+     "paper nautilus"
+    ],
+    "Murex",
+    "Top shell",
+    "Dog whelk",
+    "Tellin",
+    "Venus clam",
+    "Quahog",
+    "Geoduck",
+    "Giant clam",
+    "Zebra mussel",
+    "Green-lipped mussel",
+    "Freshwater mussel",
+    "Pearl oyster",
+    "Native oyster",
+    "Pacific oyster",
+    [
+     "Queen scallop",
+     "queenie"
+    ],
+    "Tusk shell",
+    "Chiton",
+    "Slipper limpet",
+    "Triton",
+    "Auger shell",
+    "Sea butterfly",
+    [
+     "Brachiopod",
+     "lamp shell"
+    ],
+    [
+     "Edible crab",
+     "brown crab"
+    ],
+    "Spider crab",
+    "King crab",
+    "Snow crab",
+    "Blue crab",
+    "Fiddler crab",
+    [
+     "Coconut crab",
+     "robber crab"
+    ],
+    [
+     "Shore crab",
+     "green crab"
+    ],
+    [
+     "Velvet crab",
+     "velvet swimming crab"
+    ],
+    "Horseshoe crab",
+    "Dungeness crab",
+    [
+     "Mitten crab",
+     "Chinese mitten crab"
+    ],
+    "Japanese spider crab",
+    "Ghost crab",
+    "Land crab",
+    "Pea crab",
+    "Soft-shell crab",
+    [
+     "Langoustine",
+     "Norway lobster",
+     "scampi",
+     "Dublin Bay prawn"
+    ],
+    [
+     "Spiny lobster",
+     "rock lobster"
+    ],
+    "Squat lobster",
+    "European lobster",
+    [
+     "American lobster",
+     "Maine lobster"
+    ],
+    "Slipper lobster",
+    "Signal crayfish",
+    "Mantis shrimp",
+    "Tiger prawn",
+    "King prawn",
+    "Krill",
+    [
+     "Leatherback turtle",
+     "leatherback"
+    ],
+    [
+     "Loggerhead turtle",
+     "loggerhead"
+    ],
+    [
+     "Green turtle",
+     "green sea turtle"
+    ],
+    [
+     "Hawksbill turtle",
+     "hawksbill"
+    ],
+    [
+     "Olive ridley turtle",
+     "olive ridley"
+    ],
+    "Kemp's ridley turtle",
+    "Box turtle",
+    [
+     "Red-eared slider",
+     "red-eared terrapin"
+    ],
+    "Map turtle",
+    "Musk turtle",
+    [
+     "Softshell turtle",
+     "soft-shelled turtle"
+    ],
+    "Alligator snapping turtle",
+    "Mata mata",
+    "Painted turtle",
+    "Pond turtle",
+    "Hermann's tortoise",
+    [
+     "Spur-thighed tortoise",
+     "Greek tortoise"
+    ],
+    "Leopard tortoise",
+    [
+     "Sulcata tortoise",
+     "African spurred tortoise"
+    ],
+    [
+     "Russian tortoise",
+     "Horsfield's tortoise"
+    ],
+    "Star tortoise",
+    "Gopher tortoise",
+    "Desert tortoise",
+    "Pancake tortoise",
+    "Red-footed tortoise",
+    "Nine-banded armadillo",
+    "Pink fairy armadillo",
+    "Giant armadillo",
+    "Three-banded armadillo",
+    "Glyptodon",
+    "Sea urchin",
+    "Sand dollar",
+    [
+     "Woodlouse",
+     "woodlice"
+    ]
+   ]
+  },
+  {
+   "id": "d7s-black-and-white",
+   "tags": [
+    "nature"
+   ],
+   "text": "Name an animal that's black and white",
+   "answers": [
+    "Zebra",
+    [
+     "Panda",
+     "giant panda",
+     "panda bear"
+    ],
+    "Penguin",
+    "Skunk",
+    "Badger",
+    "Magpie",
+    [
+     "Orca",
+     "killer whale"
+    ],
+    "Dalmatian",
+    "Cow",
+    [
+     "Friesian cow",
+     "Friesian",
+     "Holstein",
+     "Holstein Friesian",
+     "Holstein cow"
+    ],
+    "Puffin",
+    [
+     "Border collie",
+     "collie"
+    ],
+    [
+     "Husky",
+     "Siberian husky"
+    ],
+    [
+     "Black and white cat",
+     "tuxedo cat",
+     "tuxedo"
+    ],
+    "Lemur",
+    [
+     "Honey badger",
+     "ratel"
+    ],
+    [
+     "Colobus monkey",
+     "colobus",
+     "black-and-white colobus"
+    ],
+    [
+     "Malayan tapir",
+     "tapir"
+    ],
+    [
+     "Ruffed lemur",
+     "black-and-white ruffed lemur"
+    ],
+    "Ring-tailed lemur",
+    "Indri",
+    "Sifaka",
+    "White tiger",
+    [
+     "Dall's porpoise",
+     "Dalls porpoise"
+    ],
+    [
+     "Commerson's dolphin",
+     "Commersons dolphin",
+     "panda dolphin"
+    ],
+    "Emperor penguin",
+    "King penguin",
+    [
+     "Adelie penguin",
+     "Adélie penguin"
+    ],
+    "Gentoo penguin",
+    "Chinstrap penguin",
+    "Rockhopper penguin",
+    "Macaroni penguin",
+    [
+     "African penguin",
+     "jackass penguin"
+    ],
+    "Humboldt penguin",
+    "Magellanic penguin",
+    "Little penguin",
+    [
+     "Guillemot",
+     "common murre"
+    ],
+    "Razorbill",
+    "Little auk",
+    "Oystercatcher",
+    [
+     "Pied wagtail",
+     "white wagtail"
+    ],
+    [
+     "Lapwing",
+     "peewit"
+    ],
+    "Avocet",
+    [
+     "Black-winged stilt",
+     "stilt"
+    ],
+    "Great spotted woodpecker",
+    "Pied flycatcher",
+    "Gannet",
+    "Tern",
+    "Kittiwake",
+    "Snowy owl",
+    [
+     "White stork",
+     "stork"
+    ],
+    "Sacred ibis",
+    "Saddle-billed stork",
+    "Black-and-white warbler",
+    "Tufted duck",
+    "Goldeneye",
+    [
+     "Eider",
+     "eider duck"
+    ],
+    "Smew",
+    "Great black-backed gull",
+    "Pied crow",
+    "Magpie goose",
+    [
+     "Magpie lark",
+     "peewee"
+    ],
+    [
+     "Hornbill",
+     "pied hornbill"
+    ],
+    "House martin",
+    "Boston terrier",
+    [
+     "Alaskan malamute",
+     "malamute"
+    ],
+    "Great Dane",
+    [
+     "Springer spaniel",
+     "English springer spaniel"
+    ],
+    "English setter",
+    "Pointer",
+    "Japanese chin",
+    "Shih tzu",
+    "Old English sheepdog",
+    "Papillon",
+    "Cocker spaniel",
+    "Jack Russell",
+    [
+     "Newfoundland",
+     "Landseer"
+    ],
+    [
+     "Staffordshire bull terrier",
+     "Staffie",
+     "Staffy"
+    ],
+    [
+     "French bulldog",
+     "Frenchie"
+    ],
+    "Pit bull",
+    "Belted Galloway",
+    "Jacob sheep",
+    [
+     "Saddleback pig",
+     "British Saddleback",
+     "Wessex Saddleback"
+    ],
+    "Hampshire pig",
+    [
+     "Piebald horse",
+     "piebald",
+     "pinto",
+     "paint horse"
+    ],
+    "Appaloosa",
+    "Dutch rabbit",
+    "English spot rabbit",
+    "Rabbit",
+    "Guinea pig",
+    [
+     "Rat",
+     "hooded rat"
+    ],
+    "Mouse",
+    "Goat",
+    "Sheep",
+    "Horse",
+    "Pony",
+    [
+     "Chicken",
+     "hen"
+    ],
+    "Light Sussex",
+    "Silkie",
+    "Duck",
+    "Giant leopard moth",
+    "Magpie moth",
+    "Peppered moth",
+    [
+     "Marbled white",
+     "marbled white butterfly"
+    ],
+    "Zebra swallowtail",
+    "Zebra spider",
+    "Black-and-white jumping spider",
+    [
+     "Zebrafish",
+     "zebra danio"
+    ],
+    "Convict cichlid",
+    [
+     "Humbug damselfish",
+     "four-stripe damselfish"
+    ],
+    [
+     "Banded sea krait",
+     "sea krait"
+    ],
+    [
+     "California kingsnake",
+     "kingsnake"
+    ],
+    [
+     "Argentine tegu",
+     "tegu",
+     "black and white tegu"
+    ],
+    "Spotted eagle ray",
+    "Mountain zebra",
+    [
+     "Grevy's zebra",
+     "Grevys zebra"
+    ],
+    [
+     "Plains zebra",
+     "common zebra",
+     "Burchell's zebra"
+    ],
+    "Quagga"
+   ]
+  },
+  {
+   "id": "d7s-plant-parts",
+   "tags": [
+    "nature"
+   ],
+   "text": "Name a part of a plant or flower",
+   "answers": [
+    [
+     "Leaf",
+     "leaves"
+    ],
+    "Stem",
+    [
+     "Root",
+     "roots"
+    ],
+    "Petal",
+    [
+     "Flower",
+     "bloom"
+    ],
+    "Seed",
+    "Stalk",
+    "Pollen",
+    "Thorn",
+    "Bud",
+    "Branch",
+    "Trunk",
+    "Bark",
+    "Stamen",
+    "Sepal",
+    "Pistil",
+    "Stigma",
+    "Anther",
+    "Ovary",
+    "Style",
+    "Filament",
+    "Nectar",
+    "Fruit",
+    "Twig",
+    "Bulb",
+    "Shoot",
+    "Carpel",
+    "Ovule",
+    "Root hair",
+    "Xylem",
+    "Phloem",
+    "Chlorophyll",
+    "Chloroplast",
+    [
+     "Stomata",
+     "stoma",
+     "stomata pore"
+    ],
+    [
+     "Cuticle",
+     "waxy cuticle"
+    ],
+    [
+     "Vein",
+     "leaf vein"
+    ],
+    "Midrib",
+    [
+     "Petiole",
+     "leaf stalk"
+    ],
+    "Node",
+    "Internode",
+    "Tuber",
+    "Rhizome",
+    "Corm",
+    [
+     "Runner",
+     "stolon"
+    ],
+    "Tendril",
+    [
+     "Taproot",
+     "tap root"
+    ],
+    [
+     "Cotyledon",
+     "seed leaf"
+    ],
+    [
+     "Seed coat",
+     "testa"
+    ],
+    "Embryo",
+    "Endosperm",
+    "Radicle",
+    "Plumule",
+    "Receptacle",
+    "Calyx",
+    "Corolla",
+    "Perianth",
+    "Tepal",
+    "Bract",
+    "Pedicel",
+    "Peduncle",
+    "Inflorescence",
+    "Nectary",
+    "Catkin",
+    [
+     "Cone",
+     "pine cone",
+     "fir cone"
+    ],
+    [
+     "Needle",
+     "pine needle"
+    ],
+    "Spine",
+    "Prickle",
+    "Sap",
+    "Pith",
+    "Cambium",
+    "Epidermis",
+    "Mesophyll",
+    [
+     "Palisade layer",
+     "palisade mesophyll",
+     "palisade cells"
+    ],
+    [
+     "Spongy layer",
+     "spongy mesophyll"
+    ],
+    "Guard cell",
+    "Cell wall",
+    "Vacuole",
+    "Vascular bundle",
+    "Lenticel",
+    "Heartwood",
+    "Sapwood",
+    [
+     "Growth ring",
+     "tree ring",
+     "annual ring",
+     "tree rings"
+    ],
+    [
+     "Leaf blade",
+     "blade",
+     "lamina"
+    ],
+    "Stipule",
+    [
+     "Axil",
+     "leaf axil"
+    ],
+    [
+     "Axillary bud",
+     "lateral bud",
+     "side bud"
+    ],
+    [
+     "Terminal bud",
+     "apical bud"
+    ],
+    [
+     "Meristem",
+     "apical meristem"
+    ],
+    [
+     "Trichome",
+     "plant hair"
+    ],
+    "Root cap",
+    "Lateral root",
+    [
+     "Fibrous roots",
+     "fibrous root"
+    ],
+    "Aerial root",
+    "Adventitious root",
+    [
+     "Root nodule",
+     "nodule"
+    ],
+    [
+     "Pod",
+     "seed pod"
+    ],
+    "Husk",
+    "Shell",
+    "Nut",
+    "Kernel",
+    "Pip",
+    [
+     "Stone",
+     "pit"
+    ],
+    "Berry",
+    [
+     "Skin",
+     "peel"
+    ],
+    "Rind",
+    [
+     "Pulp",
+     "flesh"
+    ],
+    "Core",
+    [
+     "Seed head",
+     "flower head",
+     "flowerhead"
+    ],
+    "Floret",
+    "Frond",
+    "Blossom",
+    "Canopy",
+    "Crown",
+    "Sucker",
+    "Clove",
+    "Spur",
+    "Awn",
+    [
+     "Ear",
+     "ear of corn",
+     "ear of wheat"
+    ],
+    "Hull",
+    "Tassel",
+    [
+     "Corn silk",
+     "silk"
+    ],
+    "Spadix",
+    "Spathe",
+    "Ray floret",
+    "Disc floret",
+    "Pappus",
+    [
+     "Hip",
+     "rose hip"
+    ],
+    "Capsule",
+    "Spore",
+    "Rosette",
+    "Gynoecium",
+    "Androecium",
+    "Placenta",
+    [
+     "Funicle",
+     "funiculus"
+    ],
+    "Micropyle",
+    "Hilum",
+    "Pollen tube",
+    "Pollen sac",
+    [
+     "Egg cell",
+     "ovum"
+    ],
+    "Hypocotyl",
+    "Epicotyl",
+    "Pericarp",
+    "Exocarp",
+    "Mesocarp",
+    "Endocarp",
+    [
+     "Phylloclade",
+     "cladode"
+    ],
+    "Scape",
+    "Pseudostem",
+    "Culm",
+    "Haulm",
+    "Bulbil",
+    "Offset",
+    "Pseudobulb",
+    "Corona",
+    "Nectar guide",
+    "Scale leaf",
+    "Bud scale",
+    "Leaflet",
+    "Phyllode",
+    [
+     "Sheath",
+     "leaf sheath"
+    ],
+    "Ligule",
+    "Cortex",
+    "Endodermis",
+    "Pericycle",
+    "Periderm",
+    [
+     "Cork",
+     "phellem"
+    ],
+    "Xylem vessel",
+    "Sieve tube",
+    "Companion cell",
+    "Tracheid",
+    "Resin duct",
+    "Latex",
+    "Gum",
+    "Resin",
+    "Wood"
+   ]
+  },
+  {
+   "id": "d7s-burrow",
+   "tags": [
+    "nature"
+   ],
+   "text": "Name an animal that lives underground or in a burrow",
+   "answers": [
+    [
+     "Rabbit",
+     "bunny"
+    ],
+    "Mole",
+    [
+     "Worm",
+     "worms"
+    ],
+    "Earthworm",
+    "Badger",
+    "Fox",
+    "Meerkat",
+    "Ant",
+    "Prairie dog",
+    "Gopher",
+    [
+     "Groundhog",
+     "woodchuck"
+    ],
+    "Wombat",
+    "Armadillo",
+    "Aardvark",
+    "Naked mole rat",
+    "Mole rat",
+    "Rat",
+    [
+     "Mouse",
+     "mice"
+    ],
+    "Vole",
+    "Hamster",
+    "Gerbil",
+    "Chipmunk",
+    "Ground squirrel",
+    "Marmot",
+    "Platypus",
+    "Puffin",
+    "Termite",
+    "Tarantula",
+    "Snake",
+    "Scorpion",
+    "Spider",
+    "Echidna",
+    "Kingfisher",
+    "Sand martin",
+    "Bee-eater",
+    "Burrowing owl",
+    "Penguin",
+    "Magellanic penguin",
+    [
+     "Little penguin",
+     "fairy penguin"
+    ],
+    "African penguin",
+    [
+     "Manx shearwater",
+     "shearwater"
+    ],
+    [
+     "Storm petrel",
+     "petrel"
+    ],
+    "Tortoise",
+    "Gopher tortoise",
+    "Desert tortoise",
+    "Lizard",
+    "Skink",
+    "Caecilian",
+    "Spadefoot toad",
+    "Toad",
+    "Burrowing frog",
+    "Salamander",
+    "Beetle",
+    "Dung beetle",
+    "Cicada",
+    "Mining bee",
+    [
+     "Bumblebee",
+     "bumble bee"
+    ],
+    "Wasp",
+    "Digger wasp",
+    "Trapdoor spider",
+    "Wolf spider",
+    "Funnel-web spider",
+    "Centipede",
+    "Millipede",
+    "Leatherjacket",
+    "Wireworm",
+    "Grub",
+    [
+     "Cockchafer",
+     "maybug"
+    ],
+    "Mole cricket",
+    [
+     "Ant lion",
+     "antlion"
+    ],
+    "Mole crab",
+    "Lugworm",
+    "Ragworm",
+    "Razor clam",
+    "Mantis shrimp",
+    "Ghost crab",
+    "Fiddler crab",
+    "Crab",
+    "Crayfish",
+    "Lungfish",
+    "Sand eel",
+    "Eel",
+    "Garden eel",
+    "Clam",
+    "Water vole",
+    "Otter",
+    "Mink",
+    "Polecat",
+    "Ferret",
+    "Weasel",
+    "Stoat",
+    "Wolf",
+    "Coyote",
+    "Jackal",
+    "Hyena",
+    "Fennec fox",
+    "Kit fox",
+    "Arctic fox",
+    "Red fox",
+    "Bear",
+    "Grizzly bear",
+    "Skunk",
+    "Honey badger",
+    "American badger",
+    "European badger",
+    "Pangolin",
+    "Kangaroo rat",
+    "Jerboa",
+    "Pocket gopher",
+    "Tuco-tuco",
+    "Viscacha",
+    "Pika",
+    "Bilby",
+    "Bandicoot",
+    "Marsupial mole",
+    "Golden mole",
+    "Star-nosed mole",
+    "Shrew",
+    [
+     "Dormouse",
+     "dormice"
+    ],
+    "Chinchilla",
+    "Degu",
+    "Mongoose",
+    "Banded mongoose",
+    "Warthog",
+    "Porcupine",
+    "Rattlesnake",
+    [
+     "Blind snake",
+     "worm snake"
+    ],
+    [
+     "Worm lizard",
+     "amphisbaenian"
+    ],
+    [
+     "Slow worm",
+     "slowworm"
+    ],
+    "Adder",
+    "Gila monster",
+    "Monitor lizard",
+    "Bearded dragon",
+    "Iguana",
+    "Crocodile",
+    "Alligator",
+    "Gopher snake",
+    [
+     "Sandfish",
+     "sandfish skink"
+    ],
+    [
+     "Nematode",
+     "roundworm"
+    ]
+   ]
+  }
+ ]
+}
