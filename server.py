@@ -268,7 +268,8 @@ def add_prompt(pid, text, cat, tags, deep, answers, era_only=None, kind=None, ta
 
 
 # "Name a word that rhymes with dog" takes single words only: "hotdog" or "yo-yo", never "guard dog".
-ONE_WORD = re.compile(r"\brhymes? with\b", re.I)
+# Words that only reuse the prompt's own word ("lifeboat" for boat) sit in the prompt's "wrong" list.
+ONE_WORD = re.compile(r"\brhymes? with (\w+)", re.I)
 
 
 def too_many_words(pid, raw):
@@ -277,6 +278,18 @@ def too_many_words(pid, raw):
     if not PROMPTS[pid]["one_word"] or len(re.sub(r"^(the|a|an)\s+", "", str(raw).strip(), flags=re.I).split()) < 2:
         return False
     return "-" not in LOOKUP[pid].get(norm(raw), "")
+
+
+def rhyme_miss(pid, raw):
+    """Why a rhyming prompt turned an answer down, when there's more to say than "not on the list"; else None."""
+    if not PROMPTS[pid]["one_word"]:
+        return None
+    if too_many_words(pid, raw):
+        return "One word only for this prompt"
+    word, n = norm(ONE_WORD.search(PROMPTS[pid]["text"])[1]), norm(raw)
+    if n == word or (n in PROMPTS[pid]["wrong"] and n.endswith(word)):
+        return f"That just repeats \"{word}\", it doesn't rhyme with it"
+    return None
 
 
 def match_detail(pid, raw):
@@ -703,7 +716,7 @@ def record(pid, name, raw):
             FAM[k] = FAM.get(k, 0) + 1
     else:
         key = norm(raw)
-        if key and not too_many_words(pid, raw):   # a phrase on a one-word prompt is never worth reviewing
+        if key and not rhyme_miss(pid, raw):   # breaks the rhyming rules: never worth reviewing
             DB.execute("INSERT INTO suggestions VALUES (?, ?, ?, 1) "
                        "ON CONFLICT (prompt_id, key) DO UPDATE SET count = count + 1", (pid, key, str(raw)[:60]))
     DB.commit()
@@ -717,6 +730,8 @@ def judge(pid, raw, counts=None):
     if name:
         out.update(canonical=name, points=points_for(counts, name), share=share_for(counts, name),
                    outlier=name in outliers_for(counts))
+    elif raw:
+        out["why"] = rhyme_miss(pid, raw)
     return out
 
 
@@ -1184,7 +1199,7 @@ def review_queue(limit):
                       "ORDER BY s.count DESC, s.prompt_id LIMIT ?", (limit,)).fetchall()
     out = []
     for pid, key, raw, count in rows:
-        if pid in PROMPTS and not match(pid, raw) and not too_many_words(pid, raw):   # already fixed by a deploy: nothing to review
+        if pid in PROMPTS and not match(pid, raw) and not rhyme_miss(pid, raw):   # already fixed by a deploy: nothing to review
             out.append({"promptId": pid, "prompt": PROMPTS[pid]["text"], "key": key, "typed": raw, "times": count,
                         "baseId": pid.split("--")[0], "answers": len(PROMPTS[pid]["names"])})
     return {"items": out}
@@ -2618,7 +2633,7 @@ def potato_answer(room, token, raw):
     r = judge(pid, raw)
     if not r["valid"]:
         record(pid, None, raw)
-        return "One word only for this prompt" if too_many_words(pid, raw) else "Not on the list"
+        return rhyme_miss(pid, raw) or "Not on the list"
     if r["canonical"] in room["said"]:
         return f"{r['canonical']} has already been said"
     record(pid, r["canonical"], raw)
@@ -3077,7 +3092,7 @@ def api_post(path, body):
             name = near_miss(pid, raw)   # offered as "Did you mean ...?", never scored as typed
         if not name:
             record(pid, None, raw)   # rejected attempts still queue for review
-        return {"suggest": name, "exact": exact, "oneWord": too_many_words(pid, raw)}
+        return {"suggest": name, "exact": exact, "why": None if name else rhyme_miss(pid, raw)}
     if path == "/api/review/done":
         return review_done(body)
     if path == "/api/review/retire":

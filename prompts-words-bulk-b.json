@@ -5274,11 +5274,6 @@
     "Jill",
     "Phil",
     "Until",
-    "Uphill",
-    "Downhill",
-    "Anthill",
-    "Molehill",
-    "Foothill",
     "Windmill",
     "Treadmill",
     "Sawmill",
@@ -5310,8 +5305,6 @@
      "'Til"
     ],
     "Crossbill",
-    "Dunghill",
-    "Dunhill",
     "Grille",
     "Pigswill",
     "Shill",
@@ -5322,7 +5315,6 @@
     "Doorsill",
     "Whippoorwill",
     "Overfill",
-    "Haverhill",
     "Handbill",
     "Waybill",
     "Spoonbill",
@@ -5338,7 +5330,15 @@
     "Churchill",
     "Codicil",
     "Daffodil",
-    "Mandrill"
+    "Mandrill",
+    "Uphill",
+    "Downhill",
+    "Anthill",
+    "Molehill",
+    "Foothill",
+    "Dunghill",
+    "Dunhill",
+    "Haverhill"
    ]
   },
   {
@@ -5385,11 +5385,6 @@
      "togs"
     ],
     "Agog",
-    "Hotdog",
-    "Bulldog",
-    "Sheepdog",
-    "Underdog",
-    "Watchdog",
     "Hedgehog",
     "Warthog",
     "Groundhog",
@@ -5423,11 +5418,6 @@
     "Demagogue",
     "Pedagogue",
     "Ideologue",
-    "Lapdog",
-    "Gundog",
-    "Firedog",
-    "Hangdog",
-    "Sundog",
     "Roadhog",
     "Sprog",
     "Prog",
@@ -5450,6 +5440,18 @@
     "Zog",
     "Changelog",
     "Tagalog"
+   ],
+   "wrong": [
+    "Hotdog",
+    "Bulldog",
+    "Sheepdog",
+    "Underdog",
+    "Watchdog",
+    "Lapdog",
+    "Gundog",
+    "Firedog",
+    "Hangdog",
+    "Sundog"
    ]
   },
   {
@@ -5570,10 +5572,6 @@
     "Uproar",
     "Downpour",
     "Outpour",
-    "Indoor",
-    "Outdoor",
-    "Trapdoor",
-    "Backdoor",
     "Eyesore",
     "Bedsore",
     "Footsore",
@@ -5723,7 +5721,11 @@
     "Tandoor",
     "Tour",
     "Unsure",
-    "Velour"
+    "Velour",
+    "Indoor",
+    "Outdoor",
+    "Trapdoor",
+    "Backdoor"
    ]
   },
   {
@@ -7099,7 +7101,6 @@
     "Cling",
     "Fling",
     "Sling",
-    "Wring",
     "Bling",
     "Ding",
     "Ping",
@@ -7107,11 +7108,8 @@
     "Ting",
     "Anything",
     "Everything",
-    "Earring",
-    "Keyring",
     "Plaything",
     "Offspring",
-    "Bullring",
     "Ming",
     "Singh",
     [
@@ -7165,7 +7163,11 @@
     "Nothing",
     "Something",
     "Viking",
-    "Vikings"
+    "Vikings",
+    "Wring",
+    "Earring",
+    "Keyring",
+    "Bullring"
    ]
   },
   {
@@ -7229,6 +7231,23 @@
     "Redcoat",
     "Peacoat",
     "Sugarcoat",
+    "Scapegoat",
+    [
+     "Cutthroat",
+     "Cut-throat"
+    ],
+    "Creosote",
+    "Zygote",
+    "Asymptote",
+    "Ghostwrote",
+    "Underwrote",
+    "Cote",
+    "Dovecote",
+    "Sheepcote",
+    "Overwrote"
+   ],
+   "wrong": [
+    "Compote",
     "Motorboat",
     "Sailboat",
     "Rowboat",
@@ -7245,25 +7264,8 @@
     "Dreamboat",
     "Tugboat",
     "Ferryboat",
-    "Scapegoat",
-    [
-     "Cutthroat",
-     "Cut-throat"
-    ],
-    "Creosote",
-    "Zygote",
-    "Asymptote",
-    "Ghostwrote",
-    "Underwrote",
-    "Cote",
-    "Dovecote",
-    "Sheepcote",
     "Powerboat",
-    "Flatboat",
-    "Overwrote"
-   ],
-   "wrong": [
-    "Compote"
+    "Flatboat"
    ]
   },
   {
@@ -7324,25 +7326,6 @@
     "Ingrown",
     "Windblown",
     "Overblown",
-    "Smartphone",
-    "Cellphone",
-    "Telephone",
-    "Payphone",
-    "Headphone",
-    "Earphone",
-    "Microphone",
-    "Megaphone",
-    "Speakerphone",
-    "Saxophone",
-    "Xylophone",
-    "Gramophone",
-    "Sousaphone",
-    "Vibraphone",
-    "Dictaphone",
-    "Francophone",
-    "Anglophone",
-    "Homophone",
-    "iPhone",
     [
      "Chaperone",
      "Chaperon"
@@ -7425,10 +7408,6 @@
     "Unbeknown",
     "Unsewn",
     "Overthrown",
-    "Answerphone",
-    "Entryphone",
-    "Vodafone",
-    "Videophone",
     "Yellowstone",
     "Flintstone",
     "Ironstone",
@@ -7442,6 +7421,31 @@
     "Halftone",
     "Intone",
     "Stallone"
+   ],
+   "wrong": [
+    "Smartphone",
+    "Cellphone",
+    "Telephone",
+    "Payphone",
+    "Headphone",
+    "Earphone",
+    "Microphone",
+    "Megaphone",
+    "Speakerphone",
+    "Saxophone",
+    "Xylophone",
+    "Gramophone",
+    "Sousaphone",
+    "Vibraphone",
+    "Dictaphone",
+    "Francophone",
+    "Anglophone",
+    "Homophone",
+    "iPhone",
+    "Answerphone",
+    "Entryphone",
+    "Vodafone",
+    "Videophone"
    ]
   },
   {
@@ -7537,7 +7541,6 @@
     "Chock-a-block",
     "Spock",
     "Glock",
-    "Windsock",
     "Hitchcock",
     "Hancock",
     "Unblock",
@@ -7552,6 +7555,9 @@
     "Haydock",
     "Matlock",
     "Lough"
+   ],
+   "wrong": [
+    "Windsock"
    ]
   },
   {

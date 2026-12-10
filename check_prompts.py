@@ -3,7 +3,7 @@
 
 Checks JSON shape, unique ids across all files, valid tags, a minimum number of answers,
 that no spelling (name or alias) inside one question points at two different answers, and that
-"rhymes with" questions only hold single words (hyphens are fine, spaces are not).
+"rhymes with" questions only hold single words (hyphens are fine, spaces are not) and none of their "wrong" words.
 """
 import glob
 import json
@@ -84,6 +84,9 @@ def main():
             if ONE_WORD.search(p["text"]):
                 for s in (s for a in answers for s in a if len(s.split()) > 1):
                     problems.append(f"{name} {pid}: '{s}' is more than one word; rhyming questions take single words only")
+                ruled_out = {norm(w) for w in p.get("wrong", [])}
+                for s in (s for a in answers for s in a if norm(s) in ruled_out):
+                    problems.append(f"{name} {pid}: '{s}' is in the question's wrong list (it doesn't rhyme, or just repeats the word)")
             keys = {}
             for a in answers:   # canonical names first, exactly as the game does
                 keys.setdefault(norm(a[0]), a[0])

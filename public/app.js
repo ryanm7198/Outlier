@@ -563,7 +563,7 @@ function trailHTML(lanes, max) {
 // The result starts at +0 with the whole crowd lit; buildUp() then counts it up.
 function resultHTML(res) {
   const line = res.valid ? `You said <b>${esc(res.canonical)}</b>`
-    : res.given ? `<span class="strike">${esc(res.given)}</span> isn't on the list yet.${/rhymes with/.test(res.prompt || '') && /\s/.test(res.given.trim()) ? ' This prompt takes one word only.' : " We've noted it for review."}`
+    : res.given ? `<span class="strike">${esc(res.given)}</span> ${res.why ? `doesn't count. ${esc(res.why)}.` : "isn't on the list yet. We've noted it for review."}`
       : 'You skipped this one.';
   return `<div class="result" id="result">
     <div class="pts" id="pts">+0</div>
@@ -793,7 +793,7 @@ function wireAnswer(promptId, send) {
     checking = false;
     if (sent) return;
     if (check.suggest === null) {   // not on the list: say so and let them try again while the clock runs
-      miss.textContent = check.oneWord ? 'One word only for this prompt. Try another answer.' : `"${text}" isn't on the list. Try another answer.`;
+      miss.textContent = check.why ? `${check.why}. Try another answer.` : `"${text}" isn't on the list. Try another answer.`;
       sfx.play('nope');
       miss.hidden = false;
       input.select();
