@@ -253,6 +253,7 @@ def add_prompt(pid, text, cat, tags, deep, answers, era_only=None, kind=None, ta
         return
     PROMPTS[pid] = {"id": pid, "text": text, "cat": cat, "tags": tags, "deep": deep, "era_only": era_only,
                     "names": [a[0] for a in answers], "input": kind, "target": target,
+                    "one_word": bool(ONE_WORD.search(text)),
                     "wrong": {norm(w) for w in wrong or ()}}   # wrong answers one typo from a right one
     LOOKUP[pid], BAGS[pid] = {}, {}
     if code_for(pid) in CODES:
@@ -266,8 +267,22 @@ def add_prompt(pid, text, cat, tags, deep, answers, era_only=None, kind=None, ta
             add_key(pid, norm(alias), a[0])
 
 
+# "Name a word that rhymes with dog" takes single words only: "hotdog" or "yo-yo", never "guard dog".
+ONE_WORD = re.compile(r"\brhymes? with\b", re.I)
+
+
+def too_many_words(pid, raw):
+    """True when a one-word prompt gets a phrase. A leading "the" or "a" doesn't count, and nor does a gap typed
+    in place of an answer's own hyphen ("x ray" for X-ray)."""
+    if not PROMPTS[pid]["one_word"] or len(re.sub(r"^(the|a|an)\s+", "", str(raw).strip(), flags=re.I).split()) < 2:
+        return False
+    return "-" not in LOOKUP[pid].get(norm(raw), "")
+
+
 def match_detail(pid, raw):
     """Return (answer, exact). exact is False when only a near-miss spelling matched."""
+    if too_many_words(pid, raw):
+        return None, False
     if PROMPTS[pid].get("input") == "darts":   # a route, in any order: no spelling slack, it adds up or it doesn't
         route = checkouts.parse(raw, PROMPTS[pid]["target"])
         hit = route and LOOKUP[pid].get(norm(route))
@@ -388,7 +403,7 @@ def near_miss(pid, raw):
     2. a few more typos than the normal match allows;
     3. a fragment that sits inside exactly one answer ("ronaldinh")."""
     n = norm(raw)
-    if len(n) < 3 or PROMPTS[pid].get("input") or n in PROMPTS[pid]["wrong"]:
+    if len(n) < 3 or PROMPTS[pid].get("input") or n in PROMPTS[pid]["wrong"] or too_many_words(pid, raw):
         return None
     words = [w for w in n.split() if w not in HINT_STOP]
     if words and all(len(w) >= 3 for w in words):
@@ -688,7 +703,7 @@ def record(pid, name, raw):
             FAM[k] = FAM.get(k, 0) + 1
     else:
         key = norm(raw)
-        if key:
+        if key and not too_many_words(pid, raw):   # a phrase on a one-word prompt is never worth reviewing
             DB.execute("INSERT INTO suggestions VALUES (?, ?, ?, 1) "
                        "ON CONFLICT (prompt_id, key) DO UPDATE SET count = count + 1", (pid, key, str(raw)[:60]))
     DB.commit()
@@ -1169,7 +1184,7 @@ def review_queue(limit):
                       "ORDER BY s.count DESC, s.prompt_id LIMIT ?", (limit,)).fetchall()
     out = []
     for pid, key, raw, count in rows:
-        if pid in PROMPTS and not match(pid, raw):   # already fixed by a deploy: nothing to review
+        if pid in PROMPTS and not match(pid, raw) and not too_many_words(pid, raw):   # already fixed by a deploy: nothing to review
             out.append({"promptId": pid, "prompt": PROMPTS[pid]["text"], "key": key, "typed": raw, "times": count,
                         "baseId": pid.split("--")[0], "answers": len(PROMPTS[pid]["names"])})
     return {"items": out}
@@ -2603,7 +2618,7 @@ def potato_answer(room, token, raw):
     r = judge(pid, raw)
     if not r["valid"]:
         record(pid, None, raw)
-        return "Not on the list"
+        return "One word only for this prompt" if too_many_words(pid, raw) else "Not on the list"
     if r["canonical"] in room["said"]:
         return f"{r['canonical']} has already been said"
     record(pid, r["canonical"], raw)
@@ -3062,7 +3077,7 @@ def api_post(path, body):
             name = near_miss(pid, raw)   # offered as "Did you mean ...?", never scored as typed
         if not name:
             record(pid, None, raw)   # rejected attempts still queue for review
-        return {"suggest": name, "exact": exact}
+        return {"suggest": name, "exact": exact, "oneWord": too_many_words(pid, raw)}
     if path == "/api/review/done":
         return review_done(body)
     if path == "/api/review/retire":

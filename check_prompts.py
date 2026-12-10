@@ -2,14 +2,15 @@
 """Validate question files.  python check_prompts.py [file ...]   (no args = every prompts-*.json)
 
 Checks JSON shape, unique ids across all files, valid tags, a minimum number of answers,
-and that no spelling (name or alias) inside one question points at two different answers.
+that no spelling (name or alias) inside one question points at two different answers, and that
+"rhymes with" questions only hold single words (hyphens are fine, spaces are not).
 """
 import glob
 import json
 import os
 import sys
 
-from server import ERAS, MIN_ANSWERS, norm
+from server import ERAS, MIN_ANSWERS, ONE_WORD, norm
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 WANT = 12   # new questions should have at least this many answers
@@ -80,6 +81,9 @@ def main():
                 undated = len(names - set(p["eras"]))
                 if undated:
                     print(f"note  {name} {pid}: {undated} answers have no decade")
+            if ONE_WORD.search(p["text"]):
+                for s in (s for a in answers for s in a if len(s.split()) > 1):
+                    problems.append(f"{name} {pid}: '{s}' is more than one word; rhyming questions take single words only")
             keys = {}
             for a in answers:   # canonical names first, exactly as the game does
                 keys.setdefault(norm(a[0]), a[0])
