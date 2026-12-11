@@ -319,7 +319,8 @@
     ],
     [
      "Trachea",
-     "windpipe"
+     "windpipe",
+     "air pipe"
     ],
     [
      "Bronchi",
@@ -419,7 +420,145 @@
     "Type I pneumocytes",
     "Type II pneumocytes",
     "Alveolar macrophages",
-    "Phrenic nerve"
+    "Phrenic nerve",
+    "Chest",
+    "Chest wall",
+    [
+     "Airways",
+     "airway"
+    ],
+    "Air passages",
+    "Upper respiratory tract",
+    "Lower respiratory tract",
+    "Respiratory tract",
+    "Bronchial tree",
+    [
+     "Nostril",
+     "naris",
+     "nares"
+    ],
+    "Capillaries",
+    "Pulmonary capillaries",
+    "Alveolar capillaries",
+    "Mucus",
+    "Mucous membrane",
+    "Respiratory muscles",
+    "Abdominal muscles",
+    "External intercostal muscles",
+    "Internal intercostal muscles",
+    "Accessory muscles",
+    "Bronchopulmonary segments",
+    "Lingula",
+    "Fissures",
+    "Base of the lung",
+    "Root of the lung",
+    "Pulmonary arterioles",
+    "Bronchial arteries",
+    "Pulmonary lobule",
+    [
+     "Acinus",
+     "pulmonary acinus"
+    ],
+    "Pores of Kohn",
+    [
+     "Respiratory membrane",
+     "blood-air barrier",
+     "blood-gas barrier"
+    ],
+    "Pleural fluid",
+    "Mediastinal pleura",
+    "Mediastinum",
+    [
+     "Thoracic cavity",
+     "chest cavity"
+    ],
+    [
+     "Sternum",
+     "breastbone"
+    ],
+    [
+     "Frontal sinus",
+     "frontal sinuses"
+    ],
+    [
+     "Maxillary sinus",
+     "maxillary sinuses"
+    ],
+    [
+     "Sphenoid sinus",
+     "sphenoidal sinus"
+    ],
+    [
+     "Ethmoid sinus",
+     "ethmoid sinuses",
+     "ethmoidal air cells"
+    ],
+    "Superior nasal concha",
+    "Middle nasal concha",
+    "Inferior nasal concha",
+    "Middle meatus",
+    "Inferior meatus",
+    "Nasal meatus",
+    "Choanae",
+    "Nasal vestibule",
+    "Olfactory epithelium",
+    "Olfactory region",
+    "Respiratory epithelium",
+    "Respiratory mucosa",
+    "Pseudostratified columnar epithelium",
+    "Hard palate",
+    "Soft palate",
+    "Arytenoid cartilage",
+    "Cricothyroid ligament",
+    [
+     "Vestibular folds",
+     "false vocal cords"
+    ],
+    "Rima glottidis",
+    "Laryngeal inlet",
+    "Laryngeal prominence",
+    "Hyoid bone",
+    "Segmental bronchi",
+    "Lobar bronchi",
+    [
+     "Main bronchi",
+     "main bronchus"
+    ],
+    "Right main bronchus",
+    "Left main bronchus",
+    [
+     "Club cells",
+     "Clara cells"
+    ],
+    "Ciliated cells",
+    "Basal cells",
+    "Pulmonary neuroendocrine cells",
+    "Submucosal glands",
+    "Smooth muscle",
+    "Elastic fibres",
+    [
+     "Respiratory centre",
+     "respiratory center"
+    ],
+    "Medulla oblongata",
+    "Pons",
+    "Chemoreceptors",
+    [
+     "Laryngeal nerve",
+     "recurrent laryngeal nerve"
+    ],
+    "Vagus nerve",
+    "Lung tissue",
+    "Lung parenchyma",
+    "Central tendon",
+    "Pharyngeal tonsil",
+    "Uvula",
+    [
+     "Alae",
+     "wings of the nose"
+    ],
+    "Nasal bone",
+    "Costal cartilage"
    ]
   },
   {
@@ -1162,23 +1301,30 @@
     [
      "Influenza",
      "flu",
-     "the flu"
+     "the flu",
+     "seasonal flu",
+     "grippe"
     ],
     [
      "Common cold",
      "cold",
-     "colds"
+     "colds",
+     "head cold",
+     "man cold",
+     "sniffles"
     ],
     [
      "Chickenpox",
      "chicken pox",
-     "varicella"
+     "varicella",
+     "pox"
     ],
     [
      "HIV",
      "aids",
      "hiv/aids",
-     "hiv aids"
+     "hiv aids",
+     "acquired immunodeficiency syndrome"
     ],
     [
      "Measles",
@@ -1219,19 +1365,28 @@
     [
      "Verrucas",
      "verruca",
-     "plantar wart"
+     "plantar wart",
+     "plantar warts"
     ],
     [
      "Bird flu",
      "avian flu",
      "H5N1"
     ],
-    "Swine flu",
+    [
+     "Swine flu",
+     "swine influenza"
+    ],
     [
      "Spanish flu",
      "Spanish influenza"
     ],
-    "Stomach bug",
+    [
+     "Stomach bug",
+     "tummy bug",
+     "stomach flu",
+     "gastric flu"
+    ],
     "Viral meningitis",
     [
      "Roseola",
@@ -1264,7 +1419,8 @@
     ],
     [
      "Herpes",
-     "herpes simplex"
+     "herpes simplex",
+     "HSV"
     ],
     [
      "RSV",
@@ -1289,7 +1445,10 @@
      "Hand, foot and mouth disease",
      "hand foot and mouth"
     ],
-    "Croup",
+    [
+     "Croup",
+     "laryngotracheobronchitis"
+    ],
     "Bronchiolitis",
     [
      "West Nile virus",
@@ -1403,12 +1562,14 @@
     "Genital warts",
     [
      "Cold sores",
-     "cold sore"
+     "cold sore",
+     "fever blister"
     ],
     "Genital herpes",
     [
      "Foot-and-mouth disease",
-     "foot and mouth"
+     "foot and mouth",
+     "hoof and mouth"
     ],
     "Bluetongue",
     [
@@ -1459,7 +1620,111 @@
      "Schmallenberg virus",
      "schmallenberg"
     ],
-    "Kennel cough"
+    "Kennel cough",
+    "Sore throat",
+    "Laryngitis",
+    "Bronchitis",
+    "Pneumonia",
+    "Hepatitis G",
+    "Cervical cancer",
+    [
+     "Canine influenza",
+     "dog flu"
+    ],
+    [
+     "Feline calicivirus",
+     "feline viral rhinotracheitis"
+    ],
+    "Vesicular stomatitis",
+    [
+     "Pseudorabies",
+     "Aujeszky's disease"
+    ],
+    [
+     "Porcine reproductive and respiratory syndrome",
+     "blue-ear disease",
+     "PRRS"
+    ],
+    [
+     "Bovine viral diarrhoea",
+     "BVD"
+    ],
+    "Marek's disease",
+    "Psittacine beak and feather disease",
+    "Tanapox",
+    "Canine hepatitis",
+    "Phocine distemper",
+    "Sacbrood",
+    "Myocarditis",
+    "Pericarditis",
+    "Burkitt lymphoma",
+    "Merkel cell carcinoma",
+    "Nasopharyngeal carcinoma",
+    "Ramsay Hunt syndrome",
+    "Herpetic whitlow",
+    "Herpes simplex encephalitis",
+    "Neonatal herpes",
+    "Eczema herpeticum",
+    [
+     "Gingivostomatitis",
+     "herpetic gingivostomatitis"
+    ],
+    "Hepatocellular carcinoma",
+    [
+     "Enteroviral infection",
+     "enterovirus"
+    ],
+    "Echovirus",
+    "Astrovirus",
+    "Torovirus",
+    "Condyloma",
+    "Epidermodysplasia verruciformis",
+    [
+     "Focal epithelial hyperplasia",
+     "Heck's disease"
+    ],
+    "Severe fever with thrombocytopenia syndrome",
+    "Heartland virus",
+    "Bourbon virus",
+    [
+     "Guanarito",
+     "Venezuelan haemorrhagic fever"
+    ],
+    [
+     "Sabia",
+     "Brazilian haemorrhagic fever"
+    ],
+    "Bwamba fever",
+    [
+     "Sindbis fever",
+     "Pogosta disease",
+     "Sindbis"
+    ],
+    "Semliki Forest",
+    "California encephalitis",
+    "Jamestown Canyon",
+    "Louping ill",
+    "Toscana virus",
+    "Tahyna",
+    "Wesselsbron",
+    "Simian foamy",
+    [
+     "Monkey B virus",
+     "B virus infection"
+    ],
+    [
+     "Human T-lymphotropic virus",
+     "HTLV",
+     "HTLV-1"
+    ],
+    "H7N9",
+    "H3N2",
+    "H2N2",
+    "Influenza A",
+    "Congenital varicella syndrome",
+    "JC virus",
+    "Primary effusion lymphoma",
+    "Malignant catarrhal fever"
    ]
   },
   {
@@ -1518,8 +1783,14 @@
    "text": "Name a branch of mathematics",
    "answers": [
     "Algebra",
-    "Geometry",
-    "Calculus",
+    [
+     "Geometry",
+     "shapes"
+    ],
+    [
+     "Calculus",
+     "calc"
+    ],
     [
      "Trigonometry",
      "trig"
@@ -1529,9 +1800,19 @@
      "stats"
     ],
     "Probability",
-    "Arithmetic",
-    "Number theory",
-    "Topology",
+    [
+     "Arithmetic",
+     "sums",
+     "basic maths"
+    ],
+    [
+     "Number theory",
+     "higher arithmetic"
+    ],
+    [
+     "Topology",
+     "rubber-sheet geometry"
+    ],
     "Set theory",
     [
      "Logic",
@@ -1552,7 +1833,10 @@
     ],
     "Differential equations",
     "Complex analysis",
-    "Numerical analysis",
+    [
+     "Numerical analysis",
+     "numerical computation"
+    ],
     "Differential geometry",
     "Algebraic geometry",
     "Measure theory",
@@ -1783,7 +2067,194 @@
     "Topological graph theory",
     "Spectral graph theory",
     "Algebraic graph theory",
-    "Probability theory"
+    "Probability theory",
+    "Number",
+    "Fractions",
+    "Ratio and proportion",
+    "Measurement",
+    "Addition",
+    "Subtraction",
+    "Multiplication",
+    "Division",
+    "Functions",
+    "Graphs",
+    "Sets",
+    "Equations",
+    "Logarithms",
+    "Proof",
+    "Integration",
+    "Differentiation",
+    "Number systems",
+    "Mathematical statistics",
+    "Foundations of mathematics",
+    "Elementary algebra",
+    "Elementary arithmetic",
+    "Elementary mathematics",
+    "Higher mathematics",
+    [
+     "Further mathematics",
+     "further maths"
+    ],
+    "Engineering mathematics",
+    "Experimental mathematics",
+    "Metamathematics",
+    "Constructive mathematics",
+    "Constructive analysis",
+    "Reverse mathematics",
+    "Infinitesimal calculus",
+    "Fractional calculus",
+    "Malliavin calculus",
+    "Umbral calculus",
+    "Ricci calculus",
+    "Exterior algebra",
+    "Computational topology",
+    "Digital geometry",
+    "General topology",
+    "Combinatorial topology",
+    "Algebraic analysis",
+    "Algebraic K-theory",
+    "Topological K-theory",
+    "Operator K-theory",
+    "Algebraic logic",
+    "Categorical logic",
+    "First-order logic",
+    "Higher-order logic",
+    "Symbolic logic",
+    "Axiomatic set theory",
+    "Naive set theory",
+    "Infinitary combinatorics",
+    "Combinatorial set theory",
+    "Combinatorial group theory",
+    "Computational group theory",
+    "Topological combinatorics",
+    "Geometric combinatorics",
+    "Arithmetic combinatorics",
+    "Polyhedral combinatorics",
+    "Combinatorial design theory",
+    "Finite model theory",
+    "Singularity theory",
+    "Bifurcation theory",
+    "Nonlinear analysis",
+    "Quaternionic analysis",
+    "Clifford analysis",
+    "Hypercomplex analysis",
+    "p-adic analysis",
+    "Matrix theory",
+    "Vector analysis",
+    "Tensor analysis",
+    "Tensor algebra",
+    "Geometric analysis",
+    "Geometric measure theory",
+    "Geometric function theory",
+    "Geometric number theory",
+    [
+     "Wavelets",
+     "wavelet analysis"
+    ],
+    "Fourier series",
+    "Integral equations",
+    "Difference equations",
+    "Perturbation theory",
+    "Set-theoretic topology",
+    "Symbolic dynamics",
+    "Symbolic computation",
+    "Arithmetic dynamics",
+    "Classical mechanics",
+    "Statistical mechanics",
+    "Fluid mechanics",
+    "Solid mechanics",
+    [
+     "Mathematical optimisation",
+     "mathematical optimization",
+     "mathematical programming"
+    ],
+    "Optimal control",
+    "Extremal graph theory",
+    "Geometric graph theory",
+    "Social choice theory",
+    "Large deviations theory",
+    "Estimation theory",
+    "Sampling theory",
+    "Statistical inference",
+    "Statistical modelling",
+    "Regression analysis",
+    [
+     "Experimental design",
+     "design of experiments"
+    ],
+    "Computational statistics",
+    "Robust statistics",
+    "Probability and statistics",
+    "Data analysis",
+    "Psychometrics",
+    "Chemometrics",
+    "Theoretical computer science",
+    "Algorithms",
+    "Error-correcting codes",
+    "Computational complexity",
+    "Nevanlinna theory",
+    "Iwasawa theory",
+    "Class field theory",
+    "Hodge theory",
+    "Morse theory",
+    "Intersection theory",
+    "Cobordism theory",
+    [
+     "Cohomology theory",
+     "cohomology"
+    ],
+    [
+     "Homology theory",
+     "homology"
+    ],
+    "Character theory",
+    "Modular representation theory",
+    "Ideal theory",
+    "Valuation theory",
+    "Topos theory",
+    "Higher category theory",
+    "Domain theory",
+    "Sieve theory",
+    "Diophantine approximation",
+    "Diophantine analysis",
+    "Multiplicative number theory",
+    "Analytic combinatorics",
+    "Cartesian geometry",
+    "Ordered geometry",
+    "Conformal geometry",
+    "Inversive geometry",
+    "Lobachevskian geometry",
+    "Kähler geometry",
+    "Finsler geometry",
+    "Contact geometry",
+    "Spectral geometry",
+    "Systolic geometry",
+    "Metric geometry",
+    "Taxicab geometry",
+    "Toric geometry",
+    "Real algebraic geometry",
+    "Birational geometry",
+    "Information geometry",
+    "Quantum geometry",
+    "Noncommutative algebra",
+    "Noncommutative harmonic analysis",
+    "Surgery theory",
+    "Rough set theory",
+    "Fuzzy set theory",
+    "Quantum calculus",
+    "Time-scale calculus",
+    "Discrete differential geometry",
+    [
+     "Conics",
+     "conic sections"
+    ],
+    "Euclidean plane geometry",
+    "Projective differential geometry",
+    "Hyperbolic trigonometry",
+    "Mathematical sociology",
+    "Lie algebra theory",
+    "Polyhedra",
+    "Tessellation"
    ]
   },
   {
@@ -1796,11 +2267,13 @@
     [
      "Prime",
      "prime number",
-     "primes"
+     "primes",
+     "prime numbers"
     ],
     [
      "Composite",
-     "composite number"
+     "composite number",
+     "non-prime"
     ],
     [
      "Even",
@@ -1817,11 +2290,13 @@
     ],
     [
      "Cube",
-     "cube number"
+     "cube number",
+     "cubes"
     ],
     [
      "Triangular",
-     "triangular number"
+     "triangular number",
+     "triangle number"
     ],
     [
      "Fibonacci",
@@ -1830,13 +2305,18 @@
     [
      "Natural",
      "natural number",
-     "counting number"
+     "counting number",
+     "natural numbers",
+     "counting numbers"
     ],
     [
      "Whole",
      "whole number"
     ],
-    "Integer",
+    [
+     "Integer",
+     "integral number"
+    ],
     [
      "Rational",
      "rational number"
@@ -1866,22 +2346,42 @@
      "negative number"
     ],
     "Decimal number",
-    "Binary",
+    [
+     "Binary",
+     "binary number",
+     "base 2"
+    ],
     "Surd",
-    "Recurring decimal",
+    [
+     "Recurring decimal",
+     "repeating decimal",
+     "recurring number"
+    ],
     "Proper fraction",
     "Unit fraction",
-    "Hexadecimal",
+    [
+     "Hexadecimal",
+     "hex",
+     "hexadecimal number",
+     "base 16"
+    ],
     [
      "Roman numeral",
-     "roman numerals"
+     "roman numerals",
+     "Roman number"
     ],
     [
      "Positive",
      "positive number"
     ],
-    "Decimal",
-    "Fraction",
+    [
+     "Decimal",
+     "decimals"
+    ],
+    [
+     "Fraction",
+     "fractions"
+    ],
     [
      "Transcendental",
      "transcendental number"
@@ -1917,13 +2417,17 @@
     ],
     [
      "Deficient",
-     "deficient number"
+     "deficient number",
+     "defective number"
     ],
     [
      "Twin prime",
      "twin primes"
     ],
-    "Mixed number",
+    [
+     "Mixed number",
+     "mixed fraction"
+    ],
     "Improper fraction",
     [
      "Armstrong",
@@ -2027,7 +2531,11 @@
     "Multiple",
     "Factor",
     "Prime factor",
-    "Octal",
+    [
+     "Octal",
+     "octal number",
+     "base 8"
+    ],
     "Duodecimal",
     [
      "Floating-point number",
@@ -2097,7 +2605,131 @@
      "Regular number",
      "Hamming number",
      "5-smooth number"
-    ]
+    ],
+    "Whole numbers",
+    "Cubic number",
+    [
+     "Denary number",
+     "denary"
+    ],
+    "Digit",
+    "Single digit",
+    "Terminating decimal",
+    "Infinite decimal",
+    "Infinity",
+    "Base ten",
+    "Quaternary",
+    "Vigesimal",
+    "Sexagesimal",
+    "Unary",
+    [
+     "Arabic numeral",
+     "Arabic numerals",
+     "Hindu-Arabic numeral"
+    ],
+    "Egyptian fraction",
+    [
+     "Dyadic rational",
+     "dyadic fraction"
+    ],
+    "Decimal fraction",
+    "Simple fraction",
+    "Top-heavy fraction",
+    "Continued fraction",
+    "Constant",
+    "Mathematical constant",
+    "Large number",
+    "Random number",
+    [
+     "Coprime",
+     "co-prime numbers",
+     "relatively prime"
+    ],
+    "Non-negative integer",
+    "Positive integer",
+    "Negative integer",
+    "Factorial",
+    "Factorion",
+    "Magic number",
+    "Primitive abundant number",
+    "Primitive semiperfect number",
+    "Primary pseudoperfect number",
+    "Quasiperfect number",
+    "Almost perfect number",
+    "Hyperperfect number",
+    "Unitary perfect number",
+    "Friendly number",
+    "Arithmetic number",
+    "Harmonic number",
+    "Highly cototient number",
+    "Highly totient number",
+    "Noncototient",
+    "Nontotient",
+    "Almost prime",
+    "Probable prime",
+    "Strong pseudoprime",
+    "Fermat pseudoprime",
+    "Euler pseudoprime",
+    "Lucas pseudoprime",
+    "Proth prime",
+    "Primorial prime",
+    "Permutable prime",
+    "Lucky prime",
+    "Illegal prime",
+    "Unique prime",
+    "Motzkin number",
+    "Jacobsthal number",
+    "Double Mersenne number",
+    "Mersenne number",
+    "Eisenstein prime",
+    "Full reptend prime",
+    "Pierpont prime",
+    "Prime quadruplet",
+    "Giuga number",
+    "Blum integer",
+    "Euclid number",
+    "Primeval number",
+    "Definable number",
+    "Quadratic irrational",
+    "Algebraic irrational",
+    "Complex conjugate",
+    "Profinite integer",
+    "Supernatural number",
+    "Superreal number",
+    "Infinite ordinal",
+    "Infinite cardinal",
+    [
+     "Aleph number",
+     "aleph"
+    ],
+    "Limit ordinal",
+    "Split-quaternion",
+    "Split-octonion",
+    "Biquaternion",
+    "Bicomplex number",
+    "Trigintaduonion",
+    "Hypercomplex",
+    "Surds",
+    [
+     "Nonagonal number",
+     "enneagonal number"
+    ],
+    "Hendecagonal number",
+    "Dodecagonal number",
+    "Pyramidal number",
+    "Pentagonal pyramidal number",
+    "Hexagonal pyramidal number",
+    "Heptagonal pyramidal number",
+    "Fourth power",
+    "Fifth power",
+    "Power of two",
+    "Power of three",
+    "Power of ten",
+    "Trapezoidal number",
+    "Perfect digital invariant",
+    "Perfect digit-to-digit invariant",
+    "Interprime",
+    "Wagstaff prime"
    ]
   },
   {
@@ -2110,19 +2742,35 @@
     [
      "Mean",
      "average",
-     "arithmetic mean"
+     "arithmetic mean",
+     "avg"
     ],
-    "Median",
-    "Mode",
-    "Range",
+    [
+     "Median",
+     "middle value",
+     "middle number"
+    ],
+    [
+     "Mode",
+     "modal"
+    ],
+    [
+     "Range",
+     "statistical range"
+    ],
     [
      "Standard deviation",
-     "sd"
+     "sd",
+     "std dev",
+     "stdev",
+     "sigma"
     ],
     "Variance",
     [
      "Interquartile range",
-     "iqr"
+     "iqr",
+     "midspread",
+     "middle fifty"
     ],
     [
      "Quartile",
@@ -2144,7 +2792,8 @@
     ],
     [
      "Skewness",
-     "skew"
+     "skew",
+     "Pearson's skewness"
     ],
     "Kurtosis",
     [
@@ -2271,7 +2920,102 @@
     "Geometric standard deviation",
     "Hazard ratio",
     "Likelihood ratio",
-    "Number needed to treat"
+    "Number needed to treat",
+    [
+     "Sample size",
+     "n"
+    ],
+    "Largest value",
+    "Smallest value",
+    "Spread",
+    "Geometric median",
+    "Medoid",
+    "Centroid",
+    "Arithmetic-geometric mean",
+    "Heronian mean",
+    "Lehmer mean",
+    "Fréchet mean",
+    "Cubic mean",
+    "Interquartile mean",
+    "Root mean square deviation",
+    [
+     "Mean square",
+     "mean squared"
+    ],
+    "Central moment",
+    "Raw moment",
+    [
+     "Standardised moment",
+     "standardized moment"
+    ],
+    "L-moment",
+    "Cumulant",
+    "Excess kurtosis",
+    "Entropy",
+    [
+     "Variance-to-mean ratio",
+     "Fano factor"
+    ],
+    "Quartile coefficient of dispersion",
+    [
+     "Gini mean difference",
+     "mean absolute difference",
+     "relative mean absolute difference"
+    ],
+    "Percentile rank",
+    [
+     "Quantile",
+     "quantiles"
+    ],
+    "Goodman and Kruskal's lambda",
+    "Somers' D",
+    "Phi coefficient",
+    "Cramér's V",
+    "Point-biserial correlation coefficient",
+    "Intraclass correlation",
+    "Partial correlation",
+    "Autocorrelation",
+    "Distance correlation",
+    "Concordance correlation coefficient",
+    "Correlation ratio",
+    "Cohen's kappa",
+    "Akaike information criterion",
+    "Bayesian information criterion",
+    "Likelihood",
+    "U statistic",
+    [
+     "Z-statistic",
+     "Z-test"
+    ],
+    "Test statistic",
+    "Order statistic",
+    "Sample maximum",
+    "Degrees of freedom",
+    "Signal-to-noise ratio",
+    "Incidence rate",
+    "Prevalence",
+    "Mortality rate",
+    "Absolute risk",
+    "Absolute risk reduction",
+    "Relative risk reduction",
+    "Risk difference",
+    "Sensitivity",
+    "Specificity",
+    "Credible interval",
+    "Prediction interval",
+    "Slope",
+    "Intercept",
+    [
+     "Product-moment correlation coefficient",
+     "PMCC"
+    ],
+    "Herfindahl index",
+    "Population variance",
+    "Population standard deviation",
+    "Weighted arithmetic mean",
+    "Multiple correlation",
+    "Fisher information",
+    "Mahalanobis distance"
    ]
   },
   {
@@ -2284,19 +3028,27 @@
     [
      "Bar chart",
      "bar graph",
-     "bar"
+     "bar",
+     "bar diagram",
+     "vertical bar chart",
+     "simple bar chart"
     ],
     [
      "Pie chart",
      "pie graph",
-     "pie"
+     "pie",
+     "circle chart"
     ],
     [
      "Line graph",
      "line chart",
-     "line"
+     "line",
+     "line diagram"
     ],
-    "Histogram",
+    [
+     "Histogram",
+     "histograph"
+    ],
     [
      "Scatter graph",
      "scatter plot",
@@ -2457,7 +3209,10 @@
     "Arc diagram",
     "Alluvial diagram",
     "Parallel coordinates",
-    "Streamgraph",
+    [
+     "Streamgraph",
+     "theme river"
+    ],
     "Stacked area chart",
     [
      "Ridgeline plot",
@@ -2546,7 +3301,76 @@
     "Swimlane diagram",
     "Desire line map",
     "Radial bar chart",
-    "Spider diagram"
+    "Spider diagram",
+    "Table",
+    "Frequency table",
+    "Curve",
+    "Map",
+    "Circle graph",
+    "Star plot",
+    "Polar chart",
+    "Multi-level pie chart",
+    "Radial tree",
+    "Phylogenetic tree",
+    "Cladogram",
+    "Organogram",
+    "Flow diagram",
+    "Data flow diagram",
+    "Cause-and-effect diagram",
+    "Concept map",
+    "Argument map",
+    "Fan chart",
+    "Span chart",
+    "Proportional area chart",
+    "Spaghetti plot",
+    "Bagplot",
+    "Stripe graphic",
+    "Bubble map",
+    "Connection map",
+    "Dot density map",
+    [
+     "Dot matrix chart",
+     "dot matrix"
+    ],
+    "Isotype",
+    "Topographic map",
+    "Star map",
+    "Connected scatter plot",
+    "3D scatter plot",
+    "Vector field",
+    "Correlation matrix",
+    [
+     "Matrix diagram",
+     "matrix chart"
+    ],
+    "Phase diagram",
+    "Recurrence plot",
+    "Galbraith plot",
+    "Dalitz plot",
+    "Gauge",
+    "Progress bar",
+    "Function graph",
+    "Trend line",
+    [
+     "Ichimoku",
+     "Ichimoku cloud"
+    ],
+    "Stock chart",
+    "Open-high-low-close chart",
+    "Sociogram",
+    "Node-link diagram",
+    "Parallel sets",
+    "Mekko chart",
+    [
+     "Trellis plot",
+     "trellis chart",
+     "lattice plot",
+     "small multiples"
+    ],
+    "Chernoff faces",
+    "Fishbone",
+    "Clustered bar chart",
+    "Dot chart"
    ]
   },
   {
@@ -3109,7 +3933,8 @@
     ],
     [
      "CSA",
-     "canadian space agency"
+     "canadian space agency",
+     "Agence spatiale canadienne"
     ],
     [
      "UKSA",
@@ -3134,18 +3959,26 @@
     ],
     [
      "KARI",
-     "korea aerospace research institute"
+     "korea aerospace research institute",
+     "South Korean space agency"
     ],
     [
      "KASA",
      "korea aerospace administration"
     ],
-    "Israel Space Agency",
+    [
+     "Israel Space Agency",
+     "ISA"
+    ],
     [
      "UAE Space Agency",
-     "emirates space agency"
+     "emirates space agency",
+     "United Arab Emirates Space Agency"
     ],
-    "Australian Space Agency",
+    [
+     "Australian Space Agency",
+     "ASA"
+    ],
     [
      "AEB",
      "brazilian space agency",
@@ -3170,7 +4003,10 @@
      "NASRDA",
      "nigerian space research and development agency"
     ],
-    "Egyptian Space Agency",
+    [
+     "Egyptian Space Agency",
+     "EgSA"
+    ],
     [
      "SANSA",
      "south african national space agency"
@@ -3225,7 +4061,8 @@
     ],
     [
      "Romanian Space Agency",
-     "ROSA"
+     "ROSA",
+     "Agentia Spatiala Romana"
     ],
     "Czech Space Office",
     "Hungarian Space Office",
@@ -3244,13 +4081,19 @@
      "Saudi Space Agency",
      "Saudi Space Commission"
     ],
-    "Kenya Space Agency",
+    [
+     "Kenya Space Agency",
+     "KSA"
+    ],
     "Ethiopian Space Science and Technology Institute",
     "Rwanda Space Agency",
     "African Space Agency",
     "Ghana Space Science and Technology Institute",
     "Zimbabwe National Geospatial and Space Agency",
-    "Algerian Space Agency",
+    [
+     "Algerian Space Agency",
+     "ASAL"
+    ],
     "Moroccan Royal Centre for Remote Sensing",
     [
      "Bolivarian Agency for Space Activities",
@@ -3321,7 +4164,60 @@
     [
      "Latin American and Caribbean Space Agency",
      "ALCE"
-    ]
+    ],
+    [
+     "Soviet space program",
+     "Soviet space programme"
+    ],
+    "Croatian Space Agency",
+    "Space Research and Technology Agency",
+    [
+     "Tunisian space agency",
+     "CNCT"
+    ],
+    [
+     "Turkmenistan National Space Agency",
+     "Turkmenistan Space Agency"
+    ],
+    "Syrian Space Agency",
+    [
+     "Bolivian Space Agency",
+     "ABE"
+    ],
+    [
+     "Danish Space Research Institute",
+     "DTU Space"
+    ],
+    "Norwegian Space Centre",
+    [
+     "European Union Agency for the Space Programme",
+     "EUSPA"
+    ],
+    "European Space Research Organisation",
+    "European Launcher Development Organisation",
+    "Pakistan Space and Upper Atmosphere Research Commission",
+    [
+     "Indian National Committee for Space Research",
+     "INCOSPAR"
+    ],
+    [
+     "Instituto Nacional de Pesquisas Espaciais",
+     "INPE",
+     "National Institute for Space Research"
+    ],
+    [
+     "Instituto Nacional de Técnica Aeroespacial",
+     "INTA"
+    ],
+    [
+     "Comisión Nacional de Investigaciones Espaciales",
+     "CNIE"
+    ],
+    [
+     "Mohammed bin Rashid Space Centre",
+     "MBRSC"
+    ],
+    "Geo-Informatics and Space Technology Development Agency"
    ]
   },
   {

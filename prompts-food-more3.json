@@ -40,7 +40,10 @@
     "Ridgeview",
     "Gusbourne",
     "Camel Valley",
-    "Henkell",
+    [
+     "Henkell",
+     "Henkell Trocken"
+    ],
     "Codorníu",
     "Lambrusco Rosso",
     "Lambrusco di Sorbara",
@@ -50,7 +53,10 @@
     "Crémant du Jura",
     "Crémant de Die",
     "Crémant de Savoie",
-    "Crémant de Luxembourg",
+    [
+     "Crémant de Luxembourg",
+     "Luxembourg Crémant"
+    ],
     "Champagne Blanc de Blancs",
     "Vintage Champagne",
     "Cava Rosado",
@@ -66,14 +72,30 @@
     "Sekt b.A.",
     "Winzersekt",
     "Österreichischer Sekt",
-    "Sovetskoye Shampanskoye",
+    [
+     "Sovetskoye Shampanskoye",
+     "Soviet Champagne",
+     "Sovetskoye"
+    ],
     "Russian sparkling wine",
     "Tasmanian sparkling",
     "Sparkling Chardonnay",
     "Sparkling Riesling",
     "Sparkling Vouvray",
+    [
+     "Non-vintage",
+     "NV"
+    ],
+    "Semi-Seco",
+    "Montlouis",
+    "Gaillac",
+    "Saint-Péray",
+    "Espumoso",
     "Montlouis pétillant",
-    "Bugey Cerdon",
+    [
+     "Bugey Cerdon",
+     "Cerdon"
+    ],
     "Gaillac mousseux",
     "Méthode ancestrale",
     "Cuvée",
@@ -91,7 +113,11 @@
     "Pol Roger",
     "Piper-Heidsieck",
     "Perrier-Jouët",
-    "Mumm",
+    [
+     "Mumm",
+     "G.H. Mumm",
+     "GH Mumm"
+    ],
     "Ruinart",
     "Canard-Duchêne",
     "Nicolas Feuillatte",
@@ -102,11 +128,13 @@
     "Martini Asti",
     [
      "Cap Classique",
-     "Méthode Cap Classique"
+     "Méthode Cap Classique",
+     "MCC"
     ],
     [
      "English Sparkling Wine",
-     "English Sparkling"
+     "English Sparkling",
+     "English Fizz"
     ],
     [
      "Moscato d'Asti",
@@ -134,7 +162,8 @@
     "Crémant de Loire",
     [
      "Saumur Mousseux",
-     "Saumur"
+     "Saumur",
+     "Sparkling Saumur"
     ],
     "Vouvray Mousseux",
     "Crémant d'Alsace",
@@ -210,7 +239,10 @@
      "Armand de Brignac",
      "Ace of Spades"
     ],
-    "Moët Ice Impérial",
+    [
+     "Moët Ice Impérial",
+     "Moet Ice"
+    ],
     [
      "Jacques Selosse",
      "Selosse"
@@ -238,7 +270,10 @@
     "Cinzano Prosecco",
     "Cinzano Asti",
     "Gancia",
-    "I Heart Prosecco",
+    [
+     "I Heart Prosecco",
+     "I Heart"
+    ],
     "Cordon Negro",
     "Segura Viudas",
     "Jaume Serra",
@@ -248,33 +283,63 @@
     ],
     "Gramona",
     "Raventós i Blanc",
-    "Castillo Perelada",
+    [
+     "Castillo Perelada",
+     "Perelada"
+    ],
     "Anna de Codorníu",
     "Hambledon",
     "Exton Park",
-    "Wiston",
-    "Hattingley Valley",
+    [
+     "Wiston",
+     "Wiston Estate"
+    ],
+    [
+     "Hattingley Valley",
+     "Hattingley"
+    ],
     "Rathfinny",
-    "Bolney",
-    "Furleigh",
+    [
+     "Bolney",
+     "Bolney Estate"
+    ],
+    [
+     "Furleigh",
+     "Furleigh Estate"
+    ],
     "Coates & Seely",
-    "Digby",
+    [
+     "Digby",
+     "Digby Fine English"
+    ],
     "Harrow & Hope",
-    "Simpsons",
+    [
+     "Simpsons",
+     "Simpsons Wine Estate"
+    ],
     "Black Chalk",
     "Balfour",
     "Hush Heath",
     "Denbies",
     "Three Choirs",
     "Breaky Bottom",
-    "Bluebell",
-    "Sugrue",
+    [
+     "Bluebell",
+     "Bluebell Vineyard"
+    ],
+    [
+     "Sugrue",
+     "Sugrue South Downs"
+    ],
     "Greyfriars",
     "Squerryes",
     "Jenkyn Place",
     "Graham Beck",
     "Pongrácz",
-    "Simonsig Kaapse Vonkel",
+    [
+     "Simonsig Kaapse Vonkel",
+     "Kaapse Vonkel"
+    ],
     [
      "Chandon",
      "Domaine Chandon"
@@ -294,7 +359,10 @@
     "Cook's",
     "Barefoot Bubbly",
     "Rotkäppchen",
-    "Söhnlein Brillant",
+    [
+     "Söhnlein Brillant",
+     "Söhnlein"
+    ],
     "Kupferberg",
     "Faber",
     "Schlumberger",
@@ -364,7 +432,10 @@
     "Cuvée Prestige",
     "Louis Roederer Cristal",
     "Krug Grande Cuvée",
-    "Laurent-Perrier Rosé",
+    [
+     "Laurent-Perrier Rosé",
+     "Laurent-Perrier Cuvée Rosé"
+    ],
     "Bollinger Special Cuvée",
     [
      "Veuve Clicquot Yellow Label",
@@ -373,7 +444,135 @@
     [
      "Moët Brut Impérial",
      "Brut Impérial"
-    ]
+    ],
+    "Bohemia Sekt",
+    [
+     "House of Arras",
+     "Arras"
+    ],
+    "Chandon Garden Spritz",
+    "Jacob's Creek Sparkling",
+    "Hardys Crest",
+    [
+     "Roederer Quartet",
+     "Quartet"
+    ],
+    "Gruet",
+    [
+     "Moët Nectar Impérial",
+     "Nectar Imperial"
+    ],
+    "La Grande Dame",
+    "Veuve Clicquot Rich",
+    "Veuve Clicquot Rosé",
+    [
+     "Bollinger La Grande Année",
+     "La Grande Année"
+    ],
+    [
+     "Krug Clos du Mesnil",
+     "Clos du Mesnil"
+    ],
+    "Laurent-Perrier La Cuvée",
+    "Grand Siècle",
+    "Laurent-Perrier Ultra Brut",
+    [
+     "Pol Roger Sir Winston Churchill",
+     "Sir Winston Churchill"
+    ],
+    [
+     "Taittinger Comtes de Champagne",
+     "Comtes de Champagne"
+    ],
+    "Taittinger Prestige Rosé",
+    "Belle Époque",
+    [
+     "Mumm Cordon Rouge",
+     "Cordon Rouge"
+    ],
+    "Heidsieck",
+    "Dom Ruinart",
+    "Ruinart Blanc de Blancs",
+    "Ruinart Rosé",
+    [
+     "Lanson Black Label",
+     "Lanson Black"
+    ],
+    "Lanson Rosé",
+    "Mercier",
+    "Clos des Goisses",
+    "De Castellane",
+    "De Saint Gall",
+    "Barons de Rothschild",
+    "Boizel",
+    "Cattier",
+    "Chanoine",
+    [
+     "Pierre Gimonnet",
+     "Gimonnet"
+    ],
+    "Vilmart",
+    "Chartogne-Taillet",
+    "Lallier",
+    "Vranken-Pommery",
+    "Charles Lafitte",
+    [
+     "Charles de Cazanove",
+     "De Cazanove"
+    ],
+    [
+     "Dopff au Moulin",
+     "Dopff"
+    ],
+    "Bernard-Massard",
+    "La Gioiosa",
+    "Bottega",
+    [
+     "Bottega Rosé",
+     "Bottega Pink"
+    ],
+    [
+     "Della Vite",
+     "Della Vite Prosecco"
+    ],
+    [
+     "Kylie Minogue",
+     "Kylie Prosecco",
+     "Kylie Minogue Prosecco Rosé"
+    ],
+    [
+     "Thomson & Scott Noughty",
+     "Noughty"
+    ],
+    "Cinzano",
+    "Ferrari",
+    "Ferrari Trento",
+    "Nyetimber Classic Cuvée",
+    "Nyetimber Rosé",
+    "Chapel Down Brut",
+    [
+     "Langham",
+     "Langham Estate"
+    ],
+    "Roebuck",
+    "Henners",
+    "Raimes",
+    [
+     "Louis Pommery England",
+     "Louis Pommery"
+    ],
+    "The Uncommon",
+    "Cricova",
+    "Nozeco",
+    "Wild Idol",
+    [
+     "Alcohol-free Sparkling Wine",
+     "Alcohol-free Prosecco"
+    ],
+    "French Bloom",
+    "McGuigan Black Label",
+    "Canti Prosecco",
+    "Mirabeau La Folie"
    ]
   },
   {
@@ -386,7 +585,8 @@
     "Johnnie Walker",
     [
      "The Famous Grouse",
-     "Famous Grouse"
+     "Famous Grouse",
+     "Grouse"
     ],
     [
      "Bell's",
@@ -412,7 +612,8 @@
     ],
     [
      "Grant's",
-     "Grants"
+     "Grants",
+     "William Grant's"
     ],
     [
      "Teacher's",
@@ -420,7 +621,8 @@
     ],
     [
      "J&B",
-     "JB"
+     "JB",
+     "J&B Rare"
     ],
     [
      "Whyte & Mackay",
@@ -450,7 +652,10 @@
      "The Balvenie",
      "Balvenie"
     ],
-    "Cardhu",
+    [
+     "Cardhu",
+     "Cardow"
+    ],
     "Oban",
     "Aberlour",
     "Glen Grant",
@@ -466,7 +671,10 @@
     "Royal Lochnagar",
     "Glenkinchie",
     "Bladnoch",
-    "Fettercairn",
+    [
+     "Fettercairn",
+     "Old Fettercairn"
+    ],
     "Tullibardine",
     "Glen Scotia",
     "Kilkerran",
@@ -483,14 +691,25 @@
     "anCnoc",
     "Balblair",
     "Wolfburn",
-    "Raasay",
+    [
+     "Raasay",
+     "Isle of Raasay"
+    ],
     "Torabhaig",
-    "Lindores Abbey",
+    [
+     "Lindores Abbey",
+     "Lindores"
+    ],
     "Daftmill",
     "Ardnamurchan",
     "Ailsa Bay",
     "Kingsbarns",
     "Annandale",
+    "Smoky Black",
+    "Grant's Triple Wood",
+    "Chivas Regal 18",
+    "Chivas Regal Extra",
+    "High Commissioner",
     "Ncn'ean",
     "Port Charlotte",
     "Octomore",
@@ -499,7 +718,10 @@
     "Pig's Nose",
     "Shackleton",
     "Naked Malt",
-    "Naked Grouse",
+    [
+     "Naked Grouse",
+     "Naked"
+    ],
     "The Black Grouse",
     "Claymore",
     "Grand Old Parr",
@@ -530,7 +752,10 @@
     "Douglas Laing",
     "Gordon & MacPhail",
     "Cadenhead's",
-    "Signatory",
+    [
+     "Signatory",
+     "Signatory Vintage"
+    ],
     "SMWS",
     "Ballechin",
     "Craigellachie",
@@ -541,7 +766,10 @@
     "Glen Ord",
     "Singleton of Dufftown",
     "Talisker Storm",
-    "Johnnie Walker Double Black",
+    [
+     "Johnnie Walker Double Black",
+     "Double Black"
+    ],
     "Bell's Original",
     "Auchentoshan",
     "Bunnahabhain",
@@ -641,21 +869,36 @@
     "Lochnagar",
     "Ardnahoe",
     "Lagg",
-    "Kilchoman Machir Bay",
+    [
+     "Kilchoman Machir Bay",
+     "Machir Bay"
+    ],
     "Port Askaig",
     "Smokehead",
     "Elements of Islay",
     "Ileach",
     "Finlaggan",
     "Islay Storm",
-    "Laphroaig Quarter Cask",
-    "Ardbeg Uigeadail",
+    [
+     "Laphroaig Quarter Cask",
+     "Quarter Cask"
+    ],
+    [
+     "Ardbeg Uigeadail",
+     "Uigeadail"
+    ],
     "Lagavulin 16",
     "Talisker 10",
     "Macallan 12",
     "Glenfiddich 12",
-    "Glenlivet Founder's Reserve",
-    "Highland Park 12",
+    [
+     "Glenlivet Founder's Reserve",
+     "Founder's Reserve"
+    ],
+    [
+     "Highland Park 12",
+     "Viking Honour"
+    ],
     "The Deveron",
     "The Glen Grant Major's Reserve",
     "Bell's Special Reserve",
@@ -687,31 +930,50 @@
     "Queen Margot",
     "Scottish Leader",
     "Muirhead's",
-    "Stewart's Cream of the Barley",
+    [
+     "Stewart's Cream of the Barley",
+     "Cream of the Barley"
+    ],
     "Grand Macnish",
     "Inver House",
     "King Robert II",
     "Clan MacGregor",
     "Hankey Bannister",
-    "Usher's",
+    [
+     "Usher's",
+     "Usher's Green Stripe"
+    ],
     "Something Special",
     "Long John",
     "Catto's",
     [
      "Dimple",
-     "Pinch"
+     "Pinch",
+     "Haig Dimple"
     ],
     "Haig Gold Label",
-    "Crawford's",
+    [
+     "Crawford's",
+     "Crawford's 3 Star"
+    ],
     "Johnnie Walker Swing",
-    "Bailie Nicol Jarvie",
+    [
+     "Bailie Nicol Jarvie",
+     "BNJ"
+    ],
     "Mackinlay's Rare Old Highland",
     "Duncan Taylor",
     "Hunter Laing",
-    "That Boutique-y Whisky Company",
+    [
+     "That Boutique-y Whisky Company",
+     "That Boutique-y"
+    ],
     "Adelphi",
     "Murray McDavid",
-    "Berry Bros & Rudd",
+    [
+     "Berry Bros & Rudd",
+     "Berry Bros"
+    ],
     "Gordon & MacPhail Connoisseurs Choice",
     "The Character of Islay",
     [
@@ -751,11 +1013,26 @@
     "Bell's Signature",
     "Teacher's Origin",
     "Ballantine's Finest",
-    "Glenmorangie Original",
-    "Glenmorangie Signet",
-    "Glenmorangie Lasanta",
-    "Glenmorangie Quinta Ruban",
-    "Glenmorangie Nectar d'Or",
+    [
+     "Glenmorangie Original",
+     "Glenmorangie 10"
+    ],
+    [
+     "Glenmorangie Signet",
+     "Signet"
+    ],
+    [
+     "Glenmorangie Lasanta",
+     "Lasanta"
+    ],
+    [
+     "Glenmorangie Quinta Ruban",
+     "Quinta Ruban"
+    ],
+    [
+     "Glenmorangie Nectar d'Or",
+     "Nectar d'Or"
+    ],
     "Dalmore 12",
     [
      "Balvenie DoubleWood",
@@ -777,7 +1054,120 @@
     "Glenkinchie 12",
     "Clynelish 14",
     "Singleton of Glendullan",
-    "Singleton of Glen Ord"
+    "Singleton of Glen Ord",
+    "Glen's",
+    "Glen Deveron",
+    "Glenfarclas 105",
+    "Glengyle",
+    "Glenlivet 12",
+    "Ardbeg 10",
+    [
+     "Ardbeg Corryvreckan",
+     "Corryvreckan"
+    ],
+    [
+     "Ardbeg Wee Beastie",
+     "Wee Beastie"
+    ],
+    [
+     "Ardbeg An Oa",
+     "An Oa"
+    ],
+    "Lochranza",
+    "Machrie Moor",
+    "Robert Burns",
+    "Balvenie Caribbean Cask",
+    [
+     "Balvenie PortWood",
+     "PortWood"
+    ],
+    "Ben Wyvis",
+    [
+     "Bruichladdich Classic Laddie",
+     "Classic Laddie"
+    ],
+    "Black Art",
+    "Islay Barley",
+    [
+     "Bunnahabhain Stiuireadair",
+     "Stiuireadair"
+    ],
+    "Dalmore 15",
+    [
+     "Dalmore Cigar Malt",
+     "Cigar Malt"
+    ],
+    [
+     "Dalmore King Alexander III",
+     "King Alexander III"
+    ],
+    "Deanston Virgin Oak",
+    "Dunphail",
+    "Highland Park 18",
+    "Inverleven",
+    "Jura Seven Wood",
+    "Jura 10",
+    "Lagavulin 8",
+    "Laphroaig Select",
+    "Laphroaig Triple Wood",
+    "Laphroaig Lore",
+    "Ledaig",
+    "Longmorn",
+    "North Port",
+    "Old Pulteney 12",
+    "Port Dundas",
+    "Pulteney",
+    "Roseisle",
+    "Spey",
+    "Strathclyde",
+    "Peat Monster",
+    [
+     "Compass Box Spice Tree",
+     "Spice Tree"
+    ],
+    "Great King Street",
+    "Scallywag",
+    [
+     "Rock Oyster",
+     "Rock Island"
+    ],
+    "Timorous Beastie",
+    "The Epicurean",
+    "Double Barrel",
+    "Connoisseurs Choice",
+    "Old Malt Cask",
+    "Scarabus",
+    "Cask Islay",
+    [
+     "McClelland's",
+     "McClelland"
+    ],
+    "Black Barrel",
+    "Antiquary",
+    "Highland Nectar",
+    "Old St Andrews",
+    "Angus Dundee",
+    "White Heather",
+    "William Grant & Sons",
+    "Copper Dog",
+    "Ian Macleod",
+    "Isle of Barra",
+    "Isle of Tiree",
+    "The Woodsman",
+    "Woven",
+    "Mossburn",
+    "Carn Mor",
+    "Single Malts of Scotland",
+    [
+     "Crabbie",
+     "Crabbie's"
+    ],
+    "John Crabbie",
+    "Port of Leith",
+    "Bonnington",
+    "Brave New Spirits",
+    "North Star",
+    "Lady of the Glen"
    ]
   },
   {
@@ -821,7 +1211,10 @@
     "Minor Figures",
     "Califia Farms",
     "Plenish",
-    "Koko",
+    [
+     "Koko",
+     "Koko Dairy Free"
+    ],
     "Mighty Pea",
     "Bonsoy",
     "Silk",
@@ -832,6 +1225,9 @@
     "Banana",
     "Pumpkin seed",
     "Sunflower",
+    "Pistachio milk",
+    "Peanut milk",
+    "Banana milk",
     "Pecan",
     "Millet",
     "Buckwheat",
@@ -856,7 +1252,10 @@
      "Macadamia",
      "Macadamia milk"
     ],
-    "Flax",
+    [
+     "Flax",
+     "Flaxseed"
+    ],
     [
      "Lupin",
      "Lupine"
@@ -891,7 +1290,8 @@
     "So Delicious",
     [
      "Blue Diamond",
-     "Almond Breeze"
+     "Almond Breeze",
+     "Blue Diamond Almond Breeze"
     ],
     "Ripple",
     "Elmhurst",
@@ -911,7 +1311,8 @@
     "Plenish Cashew",
     [
      "Glebe Farm",
-     "PureOaty"
+     "PureOaty",
+     "Glebe Farm PureOaty"
     ],
     [
      "Dug",
@@ -939,7 +1340,10 @@
     "Grain milk",
     "Legume milk",
     "Chickpea milk",
-    "Fava bean milk",
+    [
+     "Fava bean milk",
+     "Faba bean milk"
+    ],
     "Lentil milk",
     "Mung bean milk",
     "Black soybean milk",
@@ -966,10 +1370,96 @@
     ],
     [
      "Innocent",
-     "Innocent dairy free"
+     "Innocent dairy free",
+     "Innocent Oat"
     ],
     "Rebel Kitchen",
-    "Plamil"
+    "Plamil",
+    "Pecan milk",
+    "Corn milk",
+    "Organic oat milk",
+    "Unsweetened almond milk",
+    "Barista soya",
+    "Barista almond",
+    "Barista coconut",
+    "Alpro Barista",
+    "Alpro Chocolate",
+    "Minor Figures Barista",
+    "Plenish Oat",
+    "Nush",
+    "Sojade",
+    "Coconut Collaborative",
+    "Biona",
+    "Plant milk",
+    "Blended plant milk",
+    "Amazake",
+    "Oatly Fibre",
+    "Oatly Matcha Latte",
+    "Alpro Soya No Sugar",
+    "Alpro Oat No Sugar",
+    "Alpro Organic Soya",
+    "Alpro Barista Almond",
+    "Alpro Barista Coconut",
+    "Alpro Barista Caramel",
+    "Alpro Barista Vanilla",
+    [
+     "Alpro Cinnamon Roll",
+     "alpro barista cinnamon roll"
+    ],
+    [
+     "Califia Farms Oat",
+     "califia farms oat barista"
+    ],
+    [
+     "Califia Farms Pumpkin Spice",
+     "pumpkin spice oat milk",
+     "oat pumpkin spice"
+    ],
+    [
+     "Minor Figures Organic",
+     "minor figures barista organic oat",
+     "minor figures organic barista oat"
+    ],
+    "Minor Figures Everyday Oat",
+    "Moma Pistachio",
+    "Moma Toffee Nut",
+    "Moma Extra Creamy",
+    "Moma Salted Caramel Banoffee",
+    "Moma Pistachio Matcha",
+    [
+     "Plenish Soya",
+     "plenish organic soya"
+    ],
+    [
+     "Plenish Coconut",
+     "plenish organic coconut"
+    ],
+    [
+     "Plenish Barista",
+     "plenish barista oat",
+     "plenish organic barista oat"
+    ],
+    "Plenish Enriched Oat",
+    "Rude Health Hazelnut",
+    "Rude Health Barista Oat",
+    "Rude Health Barista Almond",
+    "Almond Breeze Unsweetened",
+    [
+     "Whole oat milk",
+     "whole oat drink"
+    ],
+    [
+     "Semi oat milk",
+     "oat drink semi"
+    ],
+    [
+     "Gluten-free oat milk",
+     "gluten free oat drink"
+    ],
+    "Coconut milk powder",
+    "Blue Dragon coconut milk",
+    "Biona coconut milk",
+    "Dunn's River"
    ]
   },
   {
@@ -995,11 +1485,17 @@
     ],
     "Orval",
     "Westmalle",
-    "Rochefort",
+    [
+     "Rochefort",
+     "Trappistes Rochefort"
+    ],
     "Westvleteren",
     "Kriek",
     "Leffe Blonde",
-    "Leffe Brune",
+    [
+     "Leffe Brune",
+     "Leffe Brown"
+    ],
     "Duvel Moortgat",
     "Chimay Bleue",
     "Rochefort 10",
@@ -1025,9 +1521,15 @@
     "Gouden Carolus",
     [
      "St. Bernardus",
-     "St Bernardus"
+     "St Bernardus",
+     "Saint Bernardus"
     ],
-    "Bush",
+    [
+     "Bush",
+     "Scaldis",
+     "Bush Ambrée",
+     "Bush Amber"
+    ],
     "Corsendonk",
     "Vedett",
     "Brugse Zot",
@@ -1038,7 +1540,10 @@
      "Dupont"
     ],
     "Rodenbach",
-    "Boon",
+    [
+     "Boon",
+     "Brouwerij Boon"
+    ],
     "Mort Subite",
     "Primus",
     "Haacht",
@@ -1052,14 +1557,29 @@
     "Hapkin",
     "Ename",
     "Achel",
-    "Val-Dieu",
+    [
+     "Vedett Extra Blond",
+     "Vedett Blond"
+    ],
+    "Maredsous Brune",
+    "Maredsous Tripel",
+    [
+     "Val-Dieu",
+     "Abbaye du Val-Dieu"
+    ],
     "Floreffe",
     "Maredsous",
     "Tongerlo",
     "Postel",
     "Ciney",
-    "Bon Secours",
-    "Duchesse de Bourgogne",
+    [
+     "Bon Secours",
+     "Bon Secours Blonde"
+    ],
+    [
+     "Duchesse de Bourgogne",
+     "Duchesse"
+    ],
     "Petrus",
     "Oud Beersel",
     "3 Fonteinen",
@@ -1075,24 +1595,45 @@
     "Zinnebir",
     "De Koninck",
     "Bolleke",
-    "Seef",
+    [
+     "Seef",
+     "Seefbier"
+    ],
     "Gueuze",
     "Lambic",
-    "Kasteel Rouge",
+    [
+     "Kasteel Rouge",
+     "Kasteel Cru Rouge"
+    ],
     "Rodenbach Grand Cru",
     "Kwaremont",
-    "Omer",
+    [
+     "Omer",
+     "OMER. Traditional Blond"
+    ],
     "Hopus",
     "Malheur",
     "Pauwel Kwak",
     "Tripel d'Anvers",
     "Westvleteren 12",
-    "St. Feuillien",
-    "Gordon Finest",
+    [
+     "St. Feuillien",
+     "Saint-Feuillien"
+    ],
+    [
+     "Gordon Finest",
+     "Gordon Finest Scotch"
+    ],
     "Bourgogne des Flandres",
     "Bacchus",
-    "Vedett Extra White",
-    "Moinette",
+    [
+     "Vedett Extra White",
+     "Vedett White"
+    ],
+    [
+     "Moinette",
+     "Moinette Blonde"
+    ],
     "Silly",
     "Brasserie Dupont",
     "Lefebvre",
@@ -1104,7 +1645,10 @@
     "Augustijn",
     "Grimbergen Blonde",
     "Affligem Blond",
-    "Hoegaarden Rosée",
+    [
+     "Hoegaarden Rosée",
+     "Hoegaarden Rosé"
+    ],
     "Jupiler 0.0",
     "Martin's",
     "Bavik",
@@ -1116,11 +1660,17 @@
     "Mongozo",
     "Boon Kriek",
     "Lindemans Framboise",
-    "Liefmans Fruitesse",
+    [
+     "Liefmans Fruitesse",
+     "Fruitesse"
+    ],
     "Mort Subite Kriek",
     "McChouffe",
     "Houblon Chouffe",
-    "Duvel Tripel Hop",
+    [
+     "Duvel Tripel Hop",
+     "Tripel Hop"
+    ],
     "Maes Pils",
     "Cristal",
     "Leffe Ruby",
@@ -1150,7 +1700,8 @@
     "Brugse Zot Dubbel",
     [
      "Brugs",
-     "Brugs Tarwebier"
+     "Brugs Tarwebier",
+     "Brugs Witbier"
     ],
     "Dentergems",
     "Straffe Hendrik Quadrupel",
@@ -1178,11 +1729,15 @@
     ],
     [
      "Struise",
-     "De Struise Brouwers"
+     "De Struise Brouwers",
+     "De Struise"
     ],
     "Fantôme",
     "Abbaye des Rocs",
-    "Blaugies",
+    [
+     "Blaugies",
+     "Brasserie de Blaugies"
+    ],
     "Lupulus",
     [
      "Goliath",
@@ -1191,18 +1746,25 @@
     "Caracole",
     "Nostradamus",
     "Steenbrugge",
-    "St. Feuillien Tripel",
+    [
+     "St. Feuillien Tripel",
+     "St Feuillien Triple"
+    ],
     "Averbode",
     [
      "Keizer Karel",
-     "Charles Quint"
+     "Charles Quint",
+     "Emperor Charles"
     ],
     "Kasteel Donker",
     "Kasteel Tripel",
     "Wilderen",
     "Het Kapittel",
     "Pannepot",
-    "Liefmans Goudenband",
+    [
+     "Liefmans Goudenband",
+     "Goudenband"
+    ],
     "Liefmans Kriek-Brut",
     "Boon Oude Geuze",
     "De Cam",
@@ -1216,7 +1778,10 @@
     "Timmermans Kriek",
     "Petrus Aged Pale",
     "Petrus Red",
-    "Cantillon Rosé de Gambrinus",
+    [
+     "Cantillon Rosé de Gambrinus",
+     "Rosé de Gambrinus"
+    ],
     "3 Fonteinen Oude Kriek",
     "Jupiler Blue",
     "Stella Artois 0.0",
@@ -1224,12 +1789,16 @@
     "Brigand",
     "Bornem",
     "Quintine",
-    "Rulles",
+    [
+     "Rulles",
+     "La Rulles"
+    ],
     "Bink",
     "Kerel",
     [
      "Hommelbier",
-     "Poperings Hommelbier"
+     "Poperings Hommelbier",
+     "Poperings"
     ],
     "Van Eecke",
     [
@@ -1320,7 +1889,235 @@
      "Alvinne"
     ],
     "De Ryck",
-    "Timmermans Faro"
+    "Timmermans Faro",
+    "Deus",
+    "Rodenbach Vintage",
+    "Rodenbach Caractère Rouge",
+    "Palm Speciale",
+    "Boon Framboise",
+    "Faro",
+    "St Bernardus Prior 8",
+    [
+     "Gauloise",
+     "La Gauloise"
+    ],
+    "Ciney Blonde",
+    "Ciney Brune",
+    "Judas",
+    [
+     "Witkap",
+     "Witkap Pater"
+    ],
+    "Roman",
+    "Gordon",
+    "Vieux Temps",
+    "Piedboeuf",
+    "Grisette",
+    "Arabier",
+    [
+     "Ellezelloise",
+     "Brasserie Ellezelloise"
+    ],
+    [
+     "Hercule",
+     "Hercule Stout"
+    ],
+    "Gruut",
+    "Dulle Griet",
+    "Malheur Bière Brut",
+    "DeuS Brut des Flandres",
+    "Bosteels",
+    "Buffalo",
+    "De Block",
+    [
+     "Dendermonde",
+     "Dendermonde Tripel"
+    ],
+    [
+     "La Binchoise",
+     "Binchoise"
+    ],
+    [
+     "Tripel Van de Garre",
+     "Garre"
+    ],
+    "Adelardus",
+    "Boelens",
+    "Grottenbier",
+    [
+     "Abdij van 't Park",
+     "Park Abbey"
+    ],
+    "Heverlee",
+    [
+     "Ramée",
+     "La Ramée"
+    ],
+    [
+     "Watou's Wit",
+     "Watou's Witbier"
+    ],
+    "Adriaen Brouwer",
+    "Antigoon",
+    "Arend Tripel",
+    "Belgoo",
+    "Bersalis",
+    "Blanche des Honnelles",
+    "Blanche de Bruges",
+    "Boerinneken",
+    [
+     "Boon Geuze Mariage Parfait",
+     "mariage parfait"
+    ],
+    "Boon Oude Kriek",
+    [
+     "Bush Pêche Mel",
+     "pêche mel bush"
+    ],
+    "Bush Prestige",
+    "Bush de Nuits",
+    "Campus",
+    [
+     "Cantillon Fou' Foune",
+     "fou foune"
+    ],
+    "Chapeau",
+    "Chapeau Banana",
+    "Chouffe Houblon",
+    "Corsendonk Christmas",
+    "Corsendonk Rousse",
+    "Cuvée Van de Keizer",
+    "Cuvée De Ranke",
+    "Cuvée du Château",
+    "Delirium Black",
+    "De Graal",
+    "De Leite",
+    "Fagnes",
+    "Flandrien",
+    [
+     "Floreffe Tripel",
+     "floreffe triple"
+    ],
+    "Floris Passion",
+    [
+     "Floris Fraise",
+     "floris strawberry"
+    ],
+    "Floris Framboise",
+    "Gentse Tripel",
+    "Gouden Carolus Christmas",
+    [
+     "Gouden Carolus Hopsinjoor",
+     "hopsinjoor"
+    ],
+    "Gouden Carolus Ambrio",
+    "Gouden Carolus Whisky Infused",
+    [
+     "Grimbergen Optimo Bruno",
+     "optimo bruno"
+    ],
+    "Gulden Draak 9000",
+    "Gulden Draak Brewmaster",
+    "Super 8",
+    "Jacobins",
+    "Jacobins Kriek",
+    "Joup",
+    "Kapittel Pater",
+    "Kapittel Watou",
+    "Kriek Max",
+    "La Divine",
+    "Liefmans Cuvée Brut",
+    [
+     "Liefmans Glühkriek",
+     "glühkriek"
+    ],
+    "Lindemans Faro",
+    "Lindemans Gueuze",
+    [
+     "Lindemans Oude Gueuze Cuvée René",
+     "cuvée rené"
+    ],
+    "Malheur 10",
+    "Malheur 12",
+    "Maneblusser",
+    "Moeder Overste",
+    "Monk's Café",
+    "Monk's Stout",
+    "Mystic",
+    "Palm Royale",
+    "Pater Lieven",
+    "Petrus Blond",
+    "Petrus Dubbel",
+    "Piraat Triple Hop",
+    "Postel Tripel",
+    "Reinaert",
+    "Rodenbach Alexander",
+    "Saison Voisin",
+    "Saison 1900",
+    [
+     "Saint-Feuillien Blonde",
+     "st feuillien blonde"
+    ],
+    [
+     "St Feuillien Grand Cru",
+     "saint-feuillien grand cru"
+    ],
+    "St Feuillien Saison",
+    "St Feuillien Cuvée de Noël",
+    "Satan Gold",
+    "Scotch Silly",
+    "St Bernardus Pater 6",
+    [
+     "St Bernardus Wit",
+     "st. bernardus witbier"
+    ],
+    [
+     "St Bernardus Christmas Ale",
+     "st bernardus christmas"
+    ],
+    "St Idesbald",
+    "St Louis Gueuze",
+    [
+     "St Louis Pêche",
+     "st louis premium peche"
+    ],
+    "St Paul",
+    "St Sebastiaan",
+    "Steenbrugge Tripel",
+    "Stille Nacht",
+    "Stouterik",
+    "Tempelier",
+    [
+     "Ter Dolen",
+     "ter dolen blond"
+    ],
+    "Timmermans Framboise",
+    "Timmermans Pêche",
+    "Tournay",
+    "Triple Moine",
+    "Troubadour",
+    "Troubadour Magma",
+    "Troubadour Obscura",
+    "Urthel",
+    "Urthel Hop-It",
+    "Val-Dieu Blonde",
+    "Val-Dieu Brune",
+    "Viven",
+    "Viven Imperial IPA",
+    "Vicaris",
+    "Vicaris Tripel",
+    "Waase Wolf",
+    "Witkap Pater Tripel",
+    "Witkap Pater Stimulo",
+    "Vichtenaar",
+    "Curtius",
+    "Jambe de Bois",
+    "Bière du Corsaire",
+    "Deugniet",
+    "Paljas",
+    "Paljas Blond",
+    "Pilaarbijter",
+    "Troublette"
    ]
   },
   {
@@ -1953,7 +2750,10 @@
     "Paceña",
     "Huari",
     "Taquiña",
-    "Cusqueña Negra",
+    [
+     "Cusqueña Negra",
+     "Cusqueña Malta"
+    ],
     "Arequipeña",
     "Trujillo",
     "Pilsener",
@@ -1966,6 +2766,7 @@
     "Colón",
     "Bavaria",
     "Costeña",
+    "Pacifico Clara",
     "Águila Light",
     "Club Colombia Dorada",
     "Polar Light",
@@ -1984,7 +2785,10 @@
     "Imperial Costa Rica",
     "Pilsen Costa Rica",
     "Bavaria Costa Rica",
-    "Gallo",
+    [
+     "Gallo",
+     "Famosa"
+    ],
     "Moza",
     "Cabro",
     "Salva Vida",
@@ -2007,7 +2811,10 @@
     "Wadadli",
     "Hairoun",
     "Original Skol",
-    "Antarctica Original",
+    [
+     "Antarctica Original",
+     "Original"
+    ],
     "Bohemia Brazil",
     "Petra",
     "Serramalte",
@@ -2124,7 +2931,11 @@
      "Imperial Silver"
     ],
     "Atlas Golden Light",
-    "Bucanero Max"
+    "Bucanero Max",
+    "Modelo Light",
+    "San Juan",
+    "Costeñita",
+    "Pilsen Trujillo"
    ]
   },
   {
@@ -2349,6 +3160,7 @@
     "Northern Ireland",
     "Italy",
     "Norway",
+    "Indonesia",
     "Iceland",
     "Poland",
     "Slovakia",
@@ -2769,7 +3581,8 @@
     "Martini Rosso",
     [
      "San Pellegrino",
-     "Pellegrino"
+     "Pellegrino",
+     "S.Pellegrino"
     ],
     [
      "Birra Moretti",
@@ -2790,11 +3603,17 @@
     "Luxardo Maraschino",
     "Martini Bianco",
     "Carpano",
-    "Antica Formula",
+    [
+     "Antica Formula",
+     "Carpano Antica Formula"
+    ],
     "Cocchi",
     "Segafredo",
     "Kimbo",
-    "Vergnano",
+    [
+     "Vergnano",
+     "Caffè Vergnano"
+    ],
     "Acqua Panna",
     "San Benedetto",
     "Levissima",
@@ -2806,11 +3625,20 @@
     "Oransoda",
     "Chinotto Neri",
     "Spuma",
-    "Gassosa",
+    [
+     "Gassosa",
+     "Gazzosa"
+    ],
     "Estathé",
     "Amaro Montenegro",
-    "Amaro Nonino",
-    "Amaro Lucano",
+    [
+     "Amaro Nonino",
+     "Nonino"
+    ],
+    [
+     "Amaro Lucano",
+     "Lucano"
+    ],
     "Amaro del Capo",
     "Braulio",
     [
@@ -2819,11 +3647,28 @@
     ],
     "Branca Menta",
     "Jefferson Amaro",
-    "Amaro Ciociaro",
+    [
+     "Amaro Ciociaro",
+     "CioCiaro"
+    ],
     "Vecchio Amaro del Capo",
+    "Disaronno Velvet",
+    "Black Sambuca",
+    "Luxardo Amaretto",
+    "Luxardo Sambuca",
+    "Luxardo Limoncello",
+    "Luxardo Aperitivo",
+    "Luxardo Bitter",
+    [
+     "Antica Sambuca",
+     "Antica"
+    ],
     "Mirto",
     "Mirto di Sardegna",
-    "Genepì",
+    [
+     "Genepì",
+     "Genepy"
+    ],
     "Nardini",
     "Grappa Nonino",
     "Bortolo Nardini",
@@ -2845,18 +3690,28 @@
     "Rosolio",
     "Martini Bitter",
     "Select Aperitivo",
-    "Cappelletti",
+    [
+     "Cappelletti",
+     "Aperitivo Cappelletti"
+    ],
     "Contratto",
     "Biancosarti",
     "Rabarbaro Zucca",
     "Zucca",
-    "China Martini",
+    [
+     "China Martini",
+     "Elixir di China"
+    ],
     "Cynar 70",
     "Vermouth di Torino",
     "Peroni Gran Riserva",
     "Birra Messina",
     "Forst",
-    "Poretti",
+    [
+     "Poretti",
+     "Angelo Poretti",
+     "Birrificio Angelo Poretti"
+    ],
     "Raffo",
     "Pedavena",
     "Theresianer",
@@ -2875,7 +3730,10 @@
     "Americano",
     "Milano-Torino",
     "Sgroppino",
-    "Hugo",
+    [
+     "Hugo",
+     "Hugo Spritz"
+    ],
     "Limoncino",
     "Meloncello",
     "Crema di limoncello",
@@ -2890,7 +3748,10 @@
     "Affogato",
     "Granita",
     "Chinotto San Pellegrino",
-    "Aranciata Rossa",
+    [
+     "Aranciata Rossa",
+     "San Pellegrino Aranciata Rossa"
+    ],
     "Strega",
     [
      "Fernet-Branca",
@@ -2952,10 +3813,16 @@
     "Vov",
     "Bombardino",
     "Alchermes",
-    "Centerbe",
+    [
+     "Centerbe",
+     "Centerba"
+    ],
     "Genziana",
     "Italicus",
-    "Malfy",
+    [
+     "Malfy",
+     "Malfy Gin"
+    ],
     "Engine Gin",
     [
      "Grappa Berta",
@@ -3040,7 +3907,8 @@
     ],
     [
      "Cioccolata calda",
-     "Italian hot chocolate"
+     "Italian hot chocolate",
+     "Hot Chocolate"
     ],
     "Cappuccino freddo",
     "Ammazzacaffè",
@@ -3075,10 +3943,161 @@
     ],
     [
      "Crema di pistacchio",
-     "Pistachio liqueur"
+     "Pistachio liqueur",
+     "Pistacchio"
     ],
     "Crema di melone",
-    "Nocino di Modena"
+    "Nocino di Modena",
+    "Aperitivo",
+    "Limoncé",
+    "Bottega",
+    "Arancello",
+    [
+     "Gianduiotto",
+     "Gianduja Liqueur"
+    ],
+    "Sassolino",
+    "Ratafia",
+    "Galliano Vanilla",
+    "Galliano Ristretto",
+    "Vermouth",
+    "Martini Riserva",
+    "Cinzano Extra Dry",
+    "Gancia",
+    "O'ndina",
+    "Roberto Cavalli",
+    "Amaretto Sour",
+    "Tiziano",
+    "Latte",
+    "Doppio",
+    "Espresso Doppio",
+    [
+     "Americano Coffee",
+     "Caffè Americano"
+    ],
+    [
+     "Caffè Crema",
+     "Crema di Caffè"
+    ],
+    "Espressino",
+    [
+     "San Pellegrino Clementina",
+     "Clementina"
+    ],
+    "San Pellegrino Zero",
+    "Brio",
+    [
+     "Latte di Mandorla",
+     "Almond Milk"
+    ],
+    "Barbajada",
+    "Birra",
+    [
+     "Moretti Sale di Mare",
+     "Birra Moretti Sale di Mare"
+    ],
+    "Peroni Red",
+    "Collesi",
+    "Moretti Lager",
+    "Rinomato",
+    "ISOLABELLA",
+    "Amaro dell'Erborista",
+    [
+     "Amaretto Adriatico",
+     "Adriatico"
+    ],
+    "Lazzaroni Amaretto",
+    [
+     "Antica Raspberry",
+     "Raspberry Sambuca"
+    ],
+    "San Pellegrino Essenza",
+    "Amaro Tosolini",
+    "Amaro Bràulio",
+    [
+     "Amaro Quintessentia",
+     "quintessentia"
+    ],
+    "Amaro Santoni",
+    "Amaro Camatti",
+    "Cardamaro",
+    "Barolo Chinato",
+    "Cocchi Barolo Chinato",
+    "Carpano Classico",
+    "Carpano Bianco",
+    [
+     "Gozio",
+     "amaretto gozio"
+    ],
+    [
+     "Sambuca Vaccari",
+     "vaccari"
+    ],
+    "Sambuca dei Cesari",
+    "Isolabella Sambuca",
+    "Toschi",
+    "Luxardo Espresso",
+    "Luxardo Sour Cherry Gin",
+    "Luxardo Passione Nera",
+    "Gran Gala",
+    "Vecchia Romagna Etichetta Nera",
+    "Caffo",
+    "Grappa Bianca",
+    "Grappa di Moscato",
+    "Grappa di Amarone",
+    "Grappa di Brunello",
+    "Grappa Julia",
+    "Jacopo Poli",
+    "Nonino Grappa",
+    "Marzadro",
+    "Segnana",
+    "Peroni Nastro Azzurro",
+    "Birra Morena",
+    "Quaglia",
+    "Bitter Bianco",
+    "Spritz Veneziano",
+    [
+     "Negroni Bianco",
+     "white negroni"
+    ],
+    "Bicicletta",
+    "Acqua minerale",
+    "Caffè leccese",
+    [
+     "Moka",
+     "moka coffee"
+    ],
+    "Acquavite",
+    "Mirto Rosso",
+    "Zedda Piras",
+    "Rosolio di Bergamotto",
+    "Malfy Con Limone",
+    "Malfy Con Arancia",
+    "Malfy Originale",
+    "Villa Ascenti",
+    [
+     "Portofino Gin",
+     "portofino dry gin"
+    ],
+    [
+     "Sabatini Gin",
+     "sabatini"
+    ],
+    "Bordiga",
+    [
+     "Vodka Keglevich",
+     "keglevich"
+    ],
+    "Bottega Limoncino",
+    "Bottega Pistacchio",
+    "Bottega Gianduia",
+    "Villa Massa Limoncello",
+    "Rabarbaro",
+    "Amalfi Spritz",
+    [
+     "Sarti Rosa",
+     "sarti"
+    ]
    ]
   },
   {
@@ -3108,29 +4127,56 @@
     "Promise",
     "BFree",
     "Newburn Bakehouse",
+    [
+     "Yorkshire Baking Co",
+     "The Yorkshire Baking Company"
+    ],
+    [
+     "Dillon Organic",
+     "Dillon"
+    ],
     "Mission",
     "Patak's naan",
     "Deli Kitchen",
     "St Pierre",
-    "Brioche Pasquier",
+    [
+     "Brioche Pasquier",
+     "Pasquier"
+    ],
     "La Boulangère",
     "Jason's Sourdough",
-    "Bertinet",
+    [
+     "Bertinet",
+     "The Bertinet Bakery"
+    ],
     "Paul Hollywood",
     "Baker Street",
     "The Rustik Bakery",
-    "Hovis Seed Sensations",
+    [
+     "Hovis Seed Sensations",
+     "Seed Sensations"
+    ],
     "Allied Bakeries",
     "Rathbones",
-    "Morton's",
+    [
+     "Morton's",
+     "Mortons Rolls"
+    ],
     "Ormo",
     "Brennans",
     "Pat the Baker",
     "Irish Pride",
-    "Johnston Mooney & O'Brien",
+    [
+     "Johnston Mooney & O'Brien",
+     "Johnston Mooney"
+    ],
     "Nevis Bakery",
     "Thomas's",
-    "New York Bakery Co",
+    [
+     "New York Bakery Co",
+     "New York Bakery",
+     "New York Bagel"
+    ],
     "Lightbody",
     "Sunblest Thins",
     "Crosta & Mollica",
@@ -3157,7 +4203,11 @@
     "Discovery",
     "Santa Maria",
     "Sharwood's naan",
-    "Irwin's",
+    [
+     "Irwin's",
+     "Irwin's Nutty Krust",
+     "Nutty Krust"
+    ],
     "Jones Village Bakery",
     "Livwell",
     "Juvela",
@@ -3201,7 +4251,41 @@
      "H.W. Nevill's",
      "HW Nevills",
      "Nevills"
-    ]
+    ],
+    "Fitbakes",
+    "Pågen",
+    "Celtic Bakers",
+    "Good Grain Bakery",
+    "Dina",
+    "Regal",
+    "Paul",
+    "Nairn's",
+    "Patak's",
+    "Sharwood's",
+    "Geeta's",
+    "Shana",
+    [
+     "Signature Flatbreads",
+     "Signature"
+    ],
+    "Duchy Organic",
+    "Doves Farm",
+    "Freee",
+    "Polarbröd",
+    "Leksands",
+    "Finn Crisp",
+    "Warburtons Wholemeal",
+    "Warburtons Medium",
+    [
+     "Warburtons Half and Half",
+     "Half and Half"
+    ],
+    "Warburtons Protein",
+    "Warburtons Gluten Free",
+    "Warburtons Milk Roll",
+    "Sunnyvale",
+    "Everfresh",
+    "Heylo"
    ]
   },
   {
@@ -3255,6 +4339,24 @@
     "Colston Bassett",
     "Cropwell Bishop",
     "Cambozola",
+    "Philadelphia Light",
+    "Philadelphia Original",
+    "Cathedral City Extra Mature",
+    "Cathedral City Lighter",
+    "Babybel Light",
+    "Mini Babybel Light",
+    "Dairylea Dunkers",
+    "Dairylea Snackers",
+    "Seriously Spreadable",
+    "Eatlean",
+    "Bannisters Farm",
+    "Longley Farm",
+    "Snowdonia",
+    "Attack A Snak",
+    "Piątnica",
+    "Łowicz",
+    "Mlekpol",
+    "President Emmental",
     "Stinking Bishop",
     "Quickes",
     "Keen's",
@@ -3392,7 +4494,159 @@
      "Dragon",
      "Dragon Wales"
     ],
-    "Isle of Wight Cheese Company"
+    "Isle of Wight Cheese Company",
+    "Pilgrims Choice Extra Mature",
+    "Barber's Farmhouse",
+    "Galbani Mozzarella",
+    "Arla Lactofree",
+    "Cornish Cruncher",
+    [
+     "Waitrose Duchy Organic",
+     "Duchy Organic"
+    ],
+    "Yeo Valley",
+    "Yeo Valley Organic",
+    "Daylesford",
+    "Daylesford Organic",
+    [
+     "Neal's Yard Dairy",
+     "Neal's Yard"
+    ],
+    "The Cheese Geek",
+    "The Fine Cheese Co",
+    "Odysea",
+    "Epiros",
+    "Pittas",
+    "High Weald Dairy",
+    "High Weald",
+    "Brighton Blue",
+    "Tunworth",
+    "Winslade",
+    "Bath Soft Cheese",
+    "Bath Blue",
+    "Wyfe of Bath",
+    "Y Fenni",
+    "Pantysgawn",
+    "South Caernarfon Creameries",
+    "Calon Wen",
+    "Hafod",
+    [
+     "Red Fox",
+     "Belton Red Fox"
+    ],
+    "Clawson",
+    "Colston Bassett Stilton",
+    "Stichelton",
+    "Leicestershire Handmade Cheese",
+    "Shropshire Blue",
+    "Blue Stilton",
+    "Yorkshire Wensleydale",
+    "Butlers",
+    "Blacksticks",
+    "Cheddar Gorge",
+    "Keen's Cheddar",
+    "Wild Garlic Yarg",
+    "Ticklemore",
+    "Harbourne Blue",
+    "Beenleigh Blue",
+    "Devon Blue",
+    "Exmoor Blue",
+    [
+     "Rosary",
+     "Rosary Goats Cheese"
+    ],
+    "Golden Cross",
+    "Wigmore",
+    "Barkham Blue",
+    "Village Maid",
+    "Two Hoots",
+    "Oxford Blue",
+    "Single Gloucester",
+    "Charles Martell",
+    "Hereford Hop",
+    "Suffolk Gold",
+    "Northumberland Cheese Company",
+    "Doddington",
+    "Swaledale Cheese Company",
+    "Ribblesdale",
+    "Harrogate Blue",
+    "Yorkshire Blue",
+    "Lanark Blue",
+    "Errington",
+    "Strathdon Blue",
+    "Blue Murder",
+    "Highland Fine Cheeses",
+    "Caboc",
+    "Minger",
+    "St Andrews Farmhouse",
+    "Hebridean Blue",
+    "Dunlop",
+    "Dart Mountain",
+    "Cashel Blue",
+    "Crozier Blue",
+    "Durrus",
+    "Coolea",
+    "Cooleeney",
+    "Coolattin",
+    "St Tola",
+    "Uniekaas",
+    "Appenzeller",
+    "Etorki",
+    "Ossau-Iraty",
+    "Saint-Nectaire",
+    "Bresse Bleu",
+    "Bleu d'Auvergne",
+    "Fourme d'Ambert",
+    "Brillat-Savarin",
+    "Delice de Bourgogne",
+    "Saint-Félicien",
+    "Chaource",
+    "Langres",
+    [
+     "Époisses",
+     "Berthaut"
+    ],
+    [
+     "Isigny Sainte-Mère",
+     "Isigny Ste Mère"
+    ],
+    "Isigny",
+    "Gillot",
+    "Le Rustique Camembert",
+    "St Helen's Farm",
+    [
+     "Delamere Dairy",
+     "Delamere"
+    ],
+    [
+     "Capricorn",
+     "Capricorn Goats Cheese"
+    ],
+    "Welsh Goat",
+    "Mahón",
+    "La Serena",
+    "Auricchio",
+    "Granarolo",
+    "Sacla",
+    "Laughing Cow Light",
+    "Primula Original",
+    "Snøfrisk",
+    "Lye Cross",
+    "The Organic Herd",
+    [
+     "Anchor Cheddar",
+     "Anchor"
+    ],
+    "Violife Original",
+    "Honestly Tasty",
+    "La Fauxmagerie",
+    "Palace Culture",
+    "Bonsan",
+    "Free & Easy",
+    "Strathdon",
+    "Cornish Kern",
+    "Whalesborough",
+    "Tesyn"
    ]
   },
   {
@@ -3429,6 +4683,24 @@
     "Biotiful Kefir",
     "Bio&Me",
     "Nomadic",
+    "Müller Corner Strawberry",
+    [
+     "Müller Protein",
+     "Muller X Myprotein",
+     "Müller Myprotein"
+    ],
+    "Activia Kefir",
+    "Activia Strawberry",
+    [
+     "Danone GetPro",
+     "GetPro"
+    ],
+    "Alpro Greek Style",
+    "Yeo Valley Kefir",
+    [
+     "Yeo Valley Little Yeos",
+     "Little Yeos"
+    ],
     "Graham's",
     "St Helen's Farm",
     "Chobani Flip",
@@ -3559,7 +4831,83 @@
     "Chivers",
     "Arla",
     "Nestlé",
-    "Benecol"
+    "Benecol",
+    "Yeo Valley Greek",
+    "Onken Natural Set",
+    "Lactofree",
+    "Nestlé Rolo",
+    [
+     "Lindahls Kvarg",
+     "Kvarg"
+    ],
+    "Milkybar",
+    "Rolo Desserts",
+    "Cadbury Dairy Milk Buttons",
+    [
+     "Cadbury Pots of Joy",
+     "Pots of Joy"
+    ],
+    "Lindt Creation dessert",
+    "Bonne Maman Crème Caramel",
+    "Bonne Maman Chocolate Mousse",
+    "Yoplait Skyr",
+    "Yollies",
+    "Piccolo",
+    "Ella's Kitchen",
+    "Little Freddie",
+    [
+     "HiPP",
+     "Hipp Organic"
+    ],
+    "Organix",
+    "Ambrosia Custard",
+    "Ambrosia Rice Pudding",
+    "Ambrosia Devon Custard",
+    "Ambrosia Deluxe",
+    "Ambrosia Creamed Rice",
+    "Bird's Custard Powder",
+    "Angel Delight Butterscotch",
+    [
+     "Pearce Duff's",
+     "Pearce Duff"
+    ],
+    [
+     "Zott Monte",
+     "Monte"
+    ],
+    "Zott",
+    "Olympus",
+    "Piątnica",
+    "Mlekovita",
+    "Łowicz",
+    "Lancashire Farm Natural",
+    "Lancashire Farm Greek",
+    "Tideford",
+    "Tims Dairy",
+    "Tims Dairy Greek",
+    "Killowen",
+    [
+     "The Collective Suckies",
+     "Suckies"
+    ],
+    "Woodlands Dairy",
+    "Daylesford",
+    "The Estate Dairy",
+    "Coconut Collab",
+    "Nush",
+    "Koko",
+    "Sojade",
+    "Wibble",
+    "Biotiful Gut Health",
+    "Matthew Walker",
+    "Gü Spanish Lemon Cheesecake",
+    "The English Cheesecake Company",
+    "Tesco Finest",
+    "Morrisons The Best",
+    "Carnation",
+    "Carnation Caramel Dessert",
+    "Waitrose Duchy",
+    "Fuel10K"
    ]
   },
   {
@@ -3598,11 +4946,33 @@
     "Carte d'Or",
     "Magnum",
     "Viennetta",
-    "Young's Gastro",
+    [
+     "Young's Gastro",
+     "Gastro"
+    ],
     "Saucy Fish Co",
     [
+     "Birds Eye Potato Waffles",
+     "Potato Waffles"
+    ],
+    "Birds Eye Garden Peas",
+    "Calippo",
+    "Twister",
+    "Fab",
+    "Nobbly Bobbly",
+    "Feast",
+    "Nuii",
+    "Del Monte",
+    [
+     "Birds Eye Green Cuisine",
+     "green cuisine"
+    ],
+    "Whitby Seafoods",
+    "Mini Milk",
+    [
      "Greggs",
-     "greggs frozen"
+     "greggs frozen",
+     "Iceland Greggs"
     ],
     "Linda McCartney Foods",
     "Gardein",
@@ -3616,13 +4986,19 @@
     "Bernard Matthews",
     "Turkey Dinosaurs",
     "Ginsters",
-    "Pukka",
+    [
+     "Pukka",
+     "Pukka Pies"
+    ],
     "Holland's",
     "Wrights",
     "Charlie Bigham's",
     "Cook",
     "Wiltshire Farm Foods",
-    "Oakhouse Foods",
+    [
+     "Oakhouse Foods",
+     "Oakhouse"
+    ],
     "Chef's Larder",
     "Iceland's Luxury",
     "Kerry Foods",
@@ -3676,14 +5052,18 @@
     "Wagamama",
     "Kirsty's",
     "Lean Cuisine",
-    "Weight Watchers",
+    [
+     "Weight Watchers",
+     "WW"
+    ],
     [
      "Iceland Slimming World",
      "Slimming World"
     ],
     [
      "Fry's",
-     "Fry Family Food"
+     "Fry Family Food",
+     "Fry's Family"
     ],
     "VBites",
     "Meatless Farm",
@@ -3700,7 +5080,84 @@
     "Grom",
     "Roskilly's",
     "Purbeck",
-    "Bibigo"
+    "Bibigo",
+    [
+     "Young's Chip Shop",
+     "Chip Shop"
+    ],
+    [
+     "McCain Home Chips",
+     "Home Chips"
+    ],
+    [
+     "McCain Oven Chips",
+     "Oven Chips"
+    ],
+    "McCain Crispy French Fries",
+    "McCain Gastro",
+    "McCain Naked Oven Chips",
+    "Goodfella's Stonebaked",
+    "Chicago Town Takeaway",
+    "Chicago Town Deep Dish",
+    "Chicago Town Tiger Crust",
+    "Northern Dough Co",
+    "White Rabbit",
+    "TGI Fridays",
+    "Cathedral City",
+    "Tahira",
+    [
+     "Southern Fried Chicken",
+     "SFC"
+    ],
+    "Picard",
+    "Yutaka",
+    "Little Dish",
+    "Ella's Kitchen",
+    "Mash Direct",
+    "Real Yorkshire Pudding Co",
+    [
+     "Big Night",
+     "Big Night Food"
+    ],
+    "Alpro",
+    [
+     "Cadbury ice cream",
+     "cadbury flake 99"
+    ],
+    "Vimto",
+    "Barratt",
+    "Pieminister",
+    "Birds Eye Chicken Shop",
+    "Shana",
+    "Humza",
+    "Ashoka",
+    "Najma",
+    "Shazans",
+    "Pip Organic",
+    "Yeo Valley",
+    "Booja Booja",
+    "Coconut Collaborative",
+    [
+     "McCain Smiles",
+     "potato smiles"
+    ],
+    [
+     "Birds Eye Alphabites",
+     "alphabites"
+    ],
+    [
+     "Yo!",
+     "yo sushi"
+    ],
+    "The Vegetarian Butcher",
+    [
+     "Fruit Pastille lollies",
+     "rowntrees fruit pastilles",
+     "fruit pastille"
+    ],
+    "Doughlicious",
+    "Wheyhey",
+    "Oatly"
    ]
   },
   {
@@ -3765,6 +5222,22 @@
      "Ocean Spray",
      "ocean spray cranberry sauce"
     ],
+    "Bragg",
+    "Aspall",
+    [
+     "Mary Berry",
+     "Mary Berry's"
+    ],
+    "Filippo Berio",
+    "Eaten Alive",
+    "Briannas",
+    "Chimac",
+    "Belazu",
+    "Hunter & Gather",
+    [
+     "Willy's",
+     "Willy's ACV"
+    ],
     "Opies",
     "Garners",
     "Bick's",
@@ -3798,7 +5271,10 @@
     "Sweet Baby Ray's",
     "Stubb's",
     "Kühne",
-    "Hela",
+    [
+     "Hela",
+     "Hela Curry Ketchup"
+    ],
     "Develey",
     "Zeisner",
     "Mr Organic",
@@ -3822,7 +5298,9 @@
     "Chef",
     [
      "OK Sauce",
-     "O.K. Sauce"
+     "O.K. Sauce",
+     "O.K.",
+     "OK"
     ],
     "Crosse & Blackwell",
     "Baxters",
@@ -3846,7 +5324,10 @@
     "Mrs Bridges",
     "Epicure",
     "Pan Yan",
-    "Burgess",
+    [
+     "Burgess",
+     "Burgess Horseradish"
+    ],
     "Elsenham",
     "Lao Gan Ma",
     "Fly By Jing",
@@ -3861,7 +5342,106 @@
     "Hot-Headz",
     "Wiltshire Chilli Farm",
     "Capsicana",
-    "Wilkin & Sons"
+    "Wilkin & Sons",
+    "Crucials",
+    "Mizkan",
+    [
+     "Cardini",
+     "Cardini's"
+    ],
+    "Ashoka",
+    "Heera",
+    "Delouis",
+    "Pudliszki",
+    "Kenko",
+    "Hazlemere",
+    "Bay Tree",
+    "Pommery",
+    "Martin Pouret",
+    [
+     "Giuseppe Giusti",
+     "Giusti"
+    ],
+    "Dr Will's",
+    "Halen Môn",
+    "Pimp Your Mayo",
+    [
+     "Fallot",
+     "Edmond Fallot"
+    ],
+    "Foraging Fox",
+    "Truff",
+    "Mazzetti",
+    "Gymkhana",
+    "Wagamama",
+    "Newman's Own",
+    "Loyd Grossman",
+    "Daylesford",
+    "Tropical Sun",
+    "Crespo",
+    "Hartley's",
+    "Sauce Shop",
+    "Dr Oetker",
+    "Saxa",
+    "Maldon",
+    "Cornish Sea Salt",
+    "Schwartz",
+    "Bart",
+    "Hellmann's Light",
+    "Tiparos",
+    [
+     "Squid Brand",
+     "Squid"
+    ],
+    "Bulldog Tonkatsu",
+    "La Costeña",
+    "Tabasco Chipotle",
+    "Thiccc Sauce",
+    "The Chilli Jam Man",
+    "Old El Paso",
+    "Santa Maria",
+    [
+     "Cool Chile",
+     "Cool Chile Co"
+    ],
+    "Meridian",
+    [
+     "Gentleman's Relish",
+     "Patum Peperium"
+    ],
+    [
+     "Ballymaloe",
+     "Ballymaloe Relish"
+    ],
+    "Mayflower",
+    "Marmite",
+    "Bovril",
+    [
+     "Hawkshead Relish",
+     "Hawkshead Relish Company"
+    ],
+    "Womersley",
+    "Shaws",
+    "Mrs Darlington's",
+    "Moutarde de Meaux",
+    "Mutti",
+    "Cirio",
+    "Napolina",
+    "Sacla",
+    [
+     "Al'Fez",
+     "Al Fez"
+    ],
+    "Ottolenghi",
+    "TGI Fridays",
+    "Wagamama Katsu",
+    "Itsu",
+    "Old Bay",
+    [
+     "Essence Cuisine",
+     "Essential Cuisine"
+    ],
+    "Vadasz"
    ]
   },
   {
@@ -3900,6 +5480,16 @@
     "Nando's",
     "Bart",
     "Kikkoman",
+    "Potts",
+    "Gymkhana",
+    "Saucerer",
+    "Rempapa",
+    "Aagrah",
+    [
+     "Comptons",
+     "Compton's Gravy Salt"
+    ],
+    "Harry Ramsden's",
     "Goldenfry",
     "Lee Kum Kee",
     "Wing Yip",
@@ -3930,7 +5520,10 @@
     "Encona",
     "Dunn's River",
     "Grace",
-    "Ainsley Harriott",
+    [
+     "Ainsley Harriott",
+     "Ainsley"
+    ],
     "Goldfish",
     "Mayflower",
     "Maggi Juicy",
@@ -3970,8 +5563,76 @@
      "Simply Cook"
     ],
     "Bramwells",
-    "Borough Broth",
-    "Al'Fez"
+    [
+     "Borough Broth",
+     "Borough Broth Co"
+    ],
+    "Al'Fez",
+    "Kohinoor",
+    "Biona",
+    "Mr Organic",
+    "Itsu",
+    "Ayam",
+    "Pizza Express",
+    [
+     "La Famiglia Rana",
+     "Giovanni Rana",
+     "Rana"
+    ],
+    "Belazu",
+    "Ottolenghi",
+    "Tropical Sun",
+    "Baxters",
+    "Heinz",
+    "Dolmio Pasta Bake",
+    "Homepride Curry",
+    "Cooks' Ingredients",
+    "Suma",
+    "Meridian",
+    "Free & Easy",
+    "Zest",
+    "Clearspring",
+    "Winiary",
+    "Kallo Organic",
+    "Freja",
+    "Ossa",
+    "Ossa Organic",
+    "Daylesford",
+    "Atkins & Potts",
+    "Yorkshire Provender",
+    "Spice Kitchen",
+    "Ashoka",
+    "Golden Curry",
+    "Bibigo",
+    "Ottogi",
+    "Sempio",
+    "Miso Tasty",
+    "Mizkan",
+    "Bisto Cheese Sauce",
+    "Bisto Onion Gravy",
+    "Bisto Chip Shop Curry",
+    [
+     "Knorr Stock Pot",
+     "Stock Pot"
+    ],
+    [
+     "Knorr Aromat",
+     "Aromat"
+    ],
+    "Knorr Rich Beef",
+    "Tate & Lyle",
+    "Branston",
+    "HP",
+    "Dolmio Bolognese",
+    "Dolmio Lasagne",
+    "Dolmio Stir-in",
+    [
+     "Batchelors Pasta 'n' Sauce",
+     "Pasta 'n' Sauce"
+    ],
+    "Bull's-Eye",
+    "Frank's RedHot",
+    "Plant Kitchen"
    ],
    "wrong": [
     "atora",
@@ -4043,6 +5704,14 @@
     "Baci",
     "Perugina",
     "Ferrero Rocher",
+    "Hamlet",
+    "Chocolat Factory",
+    "François Doucet",
+    "Mazet",
+    "iChoc",
+    "Land",
+    "Friis-Holm",
+    "Sabadì",
     [
      "M&M's",
      "mms"
@@ -4082,7 +5751,10 @@
     "Alter Eco",
     "Taza",
     "Dick Taylor",
-    "Mast",
+    [
+     "Mast",
+     "Mast Brothers"
+    ],
     "Hu",
     "Daim",
     "Kex",
@@ -4160,7 +5832,10 @@
     "Tobler",
     "Cémoi",
     "Poulain",
-    "Michel Cluizel",
+    [
+     "Michel Cluizel",
+     "Cluizel"
+    ],
     "Bonnat",
     "La Maison du Chocolat",
     "Patrick Roger",
@@ -4174,7 +5849,10 @@
     "Corné Port-Royal",
     "Daskalidès",
     "Jeff de Bruges",
-    "Duc d'O",
+    [
+     "Duc d'O",
+     "Duc d'O Truffles"
+    ],
     "Libeert",
     "Belvas",
     "Dolfin",
@@ -4224,7 +5902,10 @@
     "Guittard",
     "Endangered Species",
     "Theo",
-    "Vosges",
+    [
+     "Vosges",
+     "Vosges Haut-Chocolat"
+    ],
     "Lake Champlain",
     "Whitman's",
     "Fannie May",
@@ -4233,7 +5914,10 @@
     "Ibarra",
     "Abuelita",
     "Luker",
-    "El Rey",
+    [
+     "El Rey",
+     "Chocolates El Rey"
+    ],
     "Glico",
     "Amul",
     "Beryl's",
@@ -4245,7 +5929,10 @@
     "Beyers",
     "Whitakers",
     "Beech's",
-    "Holdsworth",
+    [
+     "Holdsworth",
+     "Holdsworth Chocolates"
+    ],
     "Love Cocoa",
     "Artisan du Chocolat",
     "Choc on Choc",
@@ -4253,7 +5940,84 @@
     "Kinnerton",
     "Choceur",
     "J.D. Gross",
-    "Fin Carré"
+    "Fin Carré",
+    "Babbi",
+    "Maglio",
+    "Pariani",
+    "Amatller",
+    "Omnom",
+    "Korkunov",
+    [
+     "FIX",
+     "Fix Dessert Chocolatier"
+    ],
+    "Mirzam",
+    "Dandelion",
+    "Askinosie",
+    "Feastables",
+    "Lily's",
+    "Tcho",
+    "Amano",
+    "Laura Secord",
+    "Marou",
+    "Manam",
+    "57 Chocolate",
+    "Grenada Chocolate Company",
+    "Firetree",
+    [
+     "Islands Chocolate",
+     "Islands"
+    ],
+    "Plamil",
+    [
+     "H!P",
+     "HiP"
+    ],
+    "Vego",
+    "Buttermilk",
+    "Playin Choc",
+    "Enjoy!",
+    "Chocolate Tree",
+    "Ocelot",
+    "Mackie's",
+    "Wickedly Welsh",
+    "York Cocoa Works",
+    "Lir",
+    "Hazel Mountain",
+    "Tony's",
+    "Rhythm 108",
+    "Salcombe Dairy",
+    "Brompton House",
+    "TruFru",
+    "James Chocolates",
+    "J Cocoa",
+    "Cadbury Roses",
+    "Cadbury Dairy Milk",
+    "Cadbury Bournville",
+    "Bahlsen",
+    "Chocolate Society",
+    "Knoops",
+    "Demarquette",
+    "Damian Allsop",
+    "Amelia Rope",
+    "Republica del Cacao",
+    "Casa Cacao",
+    "Hoja Verde",
+    "J.S. Fry & Sons",
+    "Needler's",
+    "Paynes",
+    "Famous Names",
+    "Black Magic",
+    "Milk Tray",
+    "Dairy Box",
+    [
+     "All Gold",
+     "Terry's All Gold"
+    ],
+    "Matchmakers",
+    "Gü",
+    "Ion",
+    "Lacta"
    ]
   },
   {
@@ -4308,12 +6072,22 @@
     "Clipper Coffee",
     "Little's",
     "Lyons Coffee",
-    "Taylors Hot Lava Java",
+    [
+     "Taylors Hot Lava Java",
+     "Hot Lava Java"
+    ],
     [
      "Ringtons",
      "Ringtons Coffee"
     ],
     "Rich Roast",
+    "TrueStart",
+    "Ueshima",
+    "London Nootropics",
+    "Spacegoods",
+    "Huel",
+    "Exalt",
+    "Sant'Eustachio",
     "Blend 37",
     "Senseo",
     "Melitta",
@@ -4339,12 +6113,18 @@
     "Volcano Coffee Works",
     "Hasbean",
     "Mount Hagen",
-    "Café Bustelo",
+    [
+     "Café Bustelo",
+     "Bustelo"
+    ],
     "Chock full o'Nuts",
     "Tim Hortons",
     "Dunkin' Coffee",
     "Jimmy's Iced Coffee",
-    "Starbucks Frappuccino",
+    [
+     "Starbucks Frappuccino",
+     "Frappuccino"
+    ],
     "Emmi Caffè Latte",
     "Arctic Coffee",
     "Moment",
@@ -4401,7 +6181,10 @@
      "Barissimo"
     ],
     "Workshop Coffee",
-    "Monmouth",
+    [
+     "Monmouth",
+     "Monmouth Coffee"
+    ],
     "Caravan",
     "Ozone",
     "Assembly",
@@ -4427,7 +6210,10 @@
     ],
     "Red Mountain",
     "Bru",
-    "Davidoff",
+    [
+     "Davidoff",
+     "Davidoff Café"
+    ],
     [
      "Café Najjar",
      "Najjar"
@@ -4454,10 +6240,89 @@
      "Cru Kafe",
      "CRU"
     ],
-    "Roastworks",
+    [
+     "Roastworks",
+     "Roastworks Coffee"
+    ],
     "Bialetti",
     "Lost Sheep Coffee",
-    "Perky Blenders"
+    "Perky Blenders",
+    "Goldstone",
+    "Bushido",
+    "Beanies",
+    "Suma",
+    "Barleycup",
+    [
+     "Nescafé 3 in 1",
+     "3 in 1"
+    ],
+    "Nescafé Espresso",
+    [
+     "Kenco Rich",
+     "Kenco Really Rich"
+    ],
+    "Kenco Decaff",
+    "Pure Gold",
+    [
+     "Cafédirect Machu Picchu",
+     "Machu Picchu"
+    ],
+    "Clipper",
+    [
+     "Taylors Rich Italian",
+     "Rich Italian"
+    ],
+    [
+     "Taylors Lazy Sunday",
+     "Lazy Sunday"
+    ],
+    "Taylors After Dark",
+    [
+     "Lyons",
+     "Lyons Coffee Bags"
+    ],
+    "Rombouts",
+    [
+     "Lavazza Qualità Rossa",
+     "Qualità Rossa"
+    ],
+    [
+     "Lavazza Qualità Oro",
+     "Qualità Oro"
+    ],
+    [
+     "Lavazza Crema e Gusto",
+     "Crema e Gusto"
+    ],
+    [
+     "Caffè Borbone",
+     "Borbone"
+    ],
+    "Delta",
+    "Sical",
+    "Juan Valdez",
+    "Mövenpick",
+    "Kopiko",
+    "Costa Coffee",
+    [
+     "Starbucks Doubleshot",
+     "Doubleshot"
+    ],
+    "Origin",
+    "Extract",
+    "Coaltown",
+    "Blue Goose",
+    "Betty's",
+    "Farrer's",
+    "Thomsons",
+    "Miles",
+    "Stumptown",
+    "Blue Bottle",
+    "Kiss the Hippo",
+    "Sainsbury's Taste the Difference",
+    "Hundred House",
+    "Bad Hand",
+    "Cadbury Mocha"
    ]
   },
   {
@@ -4503,6 +6368,14 @@
     "Blue Band",
     "Trex",
     "Dairylea",
+    "Yeo Valley",
+    "Lurpak Lighter",
+    "Lurpak Slightly Salted",
+    "Lurpak Unsalted",
+    "Lurpak Garlic",
+    "Lurpak Plant Based",
+    "Anchor Spreadable",
+    "Flora Original",
     "The Laughing Cow",
     "Cookeen",
     "Yeo Valley butter",
@@ -4568,12 +6441,16 @@
     "Gales",
     "Smucker's",
     "Président",
-    "Graham's",
+    [
+     "Graham's",
+     "Graham's The Family Dairy"
+    ],
     "Arla",
     "Lactofree",
     [
      "Isigny Sainte-Mère",
-     "Isigny"
+     "Isigny",
+     "Isigny Ste Mère"
     ],
     "Échiré",
     "Cornish Country",
@@ -4594,7 +6471,10 @@
      "Rigoni di Asiago",
      "Fiordifrutta"
     ],
-    "Nocciolata",
+    [
+     "Nocciolata",
+     "Rigoni di Asiago Nocciolata"
+    ],
     "Nutkao",
     "Comvita",
     "Manuka Doctor",
@@ -4605,7 +6485,8 @@
     "Primula",
     [
      "Heinz Sandwich Spread",
-     "Heinz"
+     "Heinz",
+     "Sandwich Spread"
     ],
     "Biona",
     "Mrs Darlington's",
@@ -4615,7 +6496,79 @@
      "Dale Farm"
     ],
     "Stute",
-    "Proper Nutty"
+    "Proper Nutty",
+    "Flora Plant Butter",
+    "Hilltop",
+    "Deliciously Ella",
+    "All Things Butter",
+    "La Vieja Fabrica",
+    "Seriously Spreadable",
+    "Longley Farm",
+    "Castle Dairies",
+    [
+     "JimJams",
+     "Jim Jams"
+    ],
+    "WowButter",
+    "KTC",
+    "Cornish Dairy Co",
+    "Diablo",
+    "Daylesford",
+    "Mymouné",
+    "Scottish Bee Company",
+    "Egmont",
+    "Melora",
+    "Reese's",
+    "Yumello",
+    "Bonne Maman Hazelnut",
+    "Cottage Delight",
+    [
+     "Rosebud",
+     "Rosebud Preserves"
+    ],
+    "London Borough of Jam",
+    "Welsh Lady",
+    "Clearspring",
+    "Suma",
+    "Sunita",
+    "Cypressa",
+    "Al'Fez",
+    "Belazu",
+    "Carley's",
+    "Rowse Honey",
+    "Black Bee",
+    "Cadbury",
+    "Galaxy",
+    [
+     "Maltesers Spread",
+     "Maltesers"
+    ],
+    [
+     "Ovaltine",
+     "Crunchy Ovaltine"
+    ],
+    "Green & Black's",
+    "Hotel Chocolat",
+    "Lindt",
+    "Plamil",
+    "Vego",
+    "Mr Organic",
+    "Myprotein",
+    "Freda's",
+    "Vitalite Dairy Free",
+    "Berkeley Farm",
+    "Calon Wen",
+    "Dragon",
+    "Shirgar",
+    "Abernethy",
+    "Organic Herd",
+    [
+     "The Edinburgh Butter Co",
+     "Edinburgh Butter Company",
+     "Edinburgh Butter"
+    ],
+    "Delamere",
+    "Alpro"
    ]
   },
   {
@@ -4642,15 +6595,24 @@
      "Ben's Original"
     ],
     "Pasta n Sauce",
-    "Batchelors",
+    [
+     "Batchelors",
+     "Batchelors Pasta 'n' Sauce"
+    ],
     "Jamie Oliver",
     "Gordon Ramsay",
     "Classico",
     "Prego",
     "Mezzetta",
     "Rao's",
+    "Marshalls",
+    "Colman's",
+    "The Saucerer",
     "Carbone",
-    "Lidl Combino",
+    [
+     "Lidl Combino",
+     "Combino"
+    ],
     "La Molisana",
     "Voiello",
     "Cocco",
@@ -4662,7 +6624,10 @@
     "Pastificio Di Martino",
     "Pasta Lensi",
     "Banza",
-    "Explore Cuisine",
+    [
+     "Explore Cuisine",
+     "Explore Asian"
+    ],
     "Doves Farm",
     "Dell'Ugo",
     "La Tua Pasta",
@@ -4677,7 +6642,10 @@
     "Zafferano",
     "Knorr",
     "Annie's",
-    "Kraft Mac & Cheese",
+    [
+     "Kraft Mac & Cheese",
+     "Kraft"
+    ],
     "Cucina",
     "Seeds of Change",
     "Homepride",
@@ -4685,7 +6653,8 @@
     "Garofalo",
     [
      "Giovanni Rana",
-     "Rana"
+     "Rana",
+     "La Famiglia Rana"
     ],
     "Agnesi",
     "Rummo",
@@ -4713,14 +6682,20 @@
     "Verrigni",
     "Liguori",
     "Pasta Reggia",
-    "Antonio Amato",
+    [
+     "Antonio Amato",
+     "Amato"
+    ],
     "Pastificio dei Campi",
     "La Fabbrica della Pasta",
     "Profusion",
     "Orgran",
     "Schär",
     "Mr Organic",
-    "Gino D'Acampo",
+    [
+     "Gino D'Acampo",
+     "Gino"
+    ],
     "Belazu",
     "Pot Pasta",
     "Mug Shot",
@@ -4740,7 +6715,60 @@
     [
      "The Fresh Pasta Co",
      "Fresh Pasta Company"
-    ]
+    ],
+    "Amisa",
+    "Biofair",
+    "Branston",
+    "Northern Pasta Co",
+    "Filotea",
+    [
+     "Morelli",
+     "Pastificio Morelli"
+    ],
+    [
+     "Armando",
+     "Pasta Armando"
+    ],
+    "Le Veneziane",
+    "Dalla Costa",
+    "Delizia",
+    "Daylesford",
+    "Organico",
+    "Suma",
+    [
+     "Pastificio Gentile",
+     "Gentile"
+    ],
+    "Gerardo di Nola",
+    "La Campofilone",
+    "Di Martino",
+    "Zest",
+    "Meridian",
+    "Le Veneziane Gluten Free",
+    [
+     "Bare Naked",
+     "Bare Naked Pasta"
+    ],
+    [
+     "Essential Trading",
+     "Essential"
+    ],
+    "Melissa",
+    "Dolmio Pasta Bake",
+    "Dolmio Stir In",
+    "Homepride Pasta Bake",
+    "Ella's Kitchen",
+    "Little Dish",
+    "Peppa Pig Pasta",
+    "Pasta Garofalo",
+    "Potts",
+    [
+     "Pasta Toscana",
+     "Toscana"
+    ],
+    "Campofilone",
+    "Pasta Cuomo",
+    "Vicidomini"
    ],
    "wrong": [
     "old el paso"
@@ -4779,6 +6807,12 @@
     "Epicure",
     "Biona",
     "Blue Dragon",
+    [
+     "Farrow's",
+     "Farrow's Marrowfat Peas"
+    ],
+    "Harry Ramsden's",
+    "Grant's",
     "Suma",
     "Mr Organic",
     "Westlers",
@@ -4797,7 +6831,10 @@
     "Happy Shopper",
     "Kingfisher",
     "Ocean's",
-    "Ortiz",
+    [
+     "Ortiz",
+     "Brindisa Ortiz"
+    ],
     "Connétable",
     "Brunswick",
     "Saupiquet",
@@ -4825,7 +6862,10 @@
     "Del Monte",
     "Dole",
     "Hormel",
-    "Glenryck",
+    [
+     "Glenryck",
+     "Glenryck Pilchards"
+    ],
     "Bonduelle",
     [
      "Green Giant",
@@ -4835,7 +6875,11 @@
      "HP Beans",
      "HP Baked Beans"
     ],
-    "Ye Olde Oak",
+    [
+     "Ye Olde Oak",
+     "Olde Oak",
+     "Ye Olde Oak Ham"
+    ],
     "King Oscar",
     "Smedley's",
     "Chesswood",
@@ -4857,7 +6901,51 @@
     [
      "Hertford Fine Foods",
      "Hertford"
-    ]
+    ],
+    "Princes Corned Beef",
+    "Parmentier",
+    "Rockfish",
+    "Sea Sisters",
+    "Graal",
+    "Centonze",
+    "Laila",
+    "Geo Organics",
+    "Hodmedod's",
+    [
+     "Bold Bean Co",
+     "Bold Bean"
+    ],
+    "Belazu",
+    "Brindisa",
+    "Navarrico",
+    "Perelló",
+    "Crespo",
+    "Fragata",
+    "Odysea",
+    "Cypressa",
+    "Muraglia",
+    "Natco",
+    "D'Aucy",
+    "Ambrosia Rice Pudding",
+    "Princes Tuna",
+    "Princes Stewed Steak",
+    "Free & Easy",
+    [
+     "Branston Beans",
+     "Branston Baked Beans"
+    ],
+    [
+     "Whole Earth Baked Beans",
+     "Whole Earth"
+    ],
+    "Weight Watchers",
+    [
+     "Marigold",
+     "Marigold Braised Tofu"
+    ],
+    "Thai Taste",
+    "La Costeña",
+    "Gran Luchito"
    ]
   },
   {

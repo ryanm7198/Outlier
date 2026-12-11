@@ -3150,23 +3150,31 @@
     [
      "Hip",
      "Hip joint",
-     "Acetabulofemoral joint"
+     "Acetabulofemoral joint",
+     "coxal joint",
+     "coxofemoral joint"
     ],
     "Shoulder",
     [
      "Elbow",
      "Elbow joint"
     ],
-    "Wrist",
+    [
+     "Wrist",
+     "wrist joint"
+    ],
     "Ankle",
     [
      "Knuckle",
-     "Knuckles"
+     "Knuckles",
+     "knuckle bones"
     ],
     [
      "Jaw",
      "Temporomandibular joint",
-     "TMJ"
+     "TMJ",
+     "jaw joint",
+     "jaw hinge"
     ],
     [
      "Neck",
@@ -3179,13 +3187,15 @@
     [
      "Thumb joint",
      "Basal thumb joint",
-     "Thumb CMC joint"
+     "Thumb CMC joint",
+     "CMC joint of the thumb"
     ],
     "Finger joint",
     "Toe joint",
     [
      "Sacroiliac joint",
-     "Sacroiliac"
+     "Sacroiliac",
+     "SI joint"
     ],
     [
      "Acromioclavicular joint",
@@ -3224,10 +3234,16 @@
     "Toe",
     "Finger",
     "Big toe joint",
-    "Vertebrae",
+    [
+     "Vertebrae",
+     "vertebra"
+    ],
     "Facet joint",
     "Intervertebral disc",
-    "Metacarpophalangeal joint",
+    [
+     "Metacarpophalangeal joint",
+     "MCP joint"
+    ],
     "Carpometacarpal joint",
     "Intercarpal joint",
     "Tarsometatarsal joint",
@@ -3254,7 +3270,10 @@
     "Cartilaginous joint",
     "Synovial joint",
     "Gomphosis",
-    "Syndesmosis",
+    [
+     "Syndesmosis",
+     "syndesmoses"
+    ],
     "Symphysis",
     "Synchondrosis",
     "Cricothyroid joint",
@@ -3270,8 +3289,14 @@
     "Talonavicular joint",
     "Lisfranc joint",
     "Chopart's joint",
-    "Interphalangeal joint",
-    "Metatarsophalangeal joint",
+    [
+     "Interphalangeal joint",
+     "IP joint"
+    ],
+    [
+     "Metatarsophalangeal joint",
+     "MTP joint"
+    ],
     [
      "Distal interphalangeal joint",
      "DIP joint"
@@ -3302,7 +3327,42 @@
     "Synarthrosis",
     "Amphiarthrosis",
     "Diarthrosis",
-    "Stapediovestibular joint"
+    "Stapediovestibular joint",
+    "First carpometacarpal joint",
+    "Trapeziometacarpal joint",
+    "Cuneonavicular joint",
+    "Talocalcaneonavicular joint",
+    "Transverse tarsal joint",
+    "Intercuneiform joint",
+    "Tarsal joint",
+    "Sternal angle",
+    "Vertebral joints",
+    "Coronal suture",
+    "Sagittal suture",
+    "Lambdoid suture",
+    [
+     "Squamosal suture",
+     "squamous suture"
+    ],
+    [
+     "Metopic suture",
+     "frontal suture"
+    ],
+    "Frontoethmoidal suture",
+    "Palatomaxillary suture",
+    "Primary cartilaginous joint",
+    "Secondary cartilaginous joint",
+    [
+     "Multiaxial joint",
+     "polyaxial joint"
+    ],
+    "Condylar joint",
+    "Foot joints",
+    [
+     "Sternoclavicular",
+     "SC joint"
+    ],
+    "Fontanelle"
    ]
   },
   {
@@ -3312,11 +3372,16 @@
    ],
    "text": "Name a fluid produced by or found in the human body",
    "answers": [
-    "Blood",
+    [
+     "Blood",
+     "claret"
+    ],
     [
      "Saliva",
      "Spit",
-     "Spittle"
+     "Spittle",
+     "slaver",
+     "gob"
     ],
     [
      "Sweat",
@@ -3326,7 +3391,10 @@
      "Urine",
      "Wee",
      "Pee",
-     "Piss"
+     "Piss",
+     "piddle",
+     "number one",
+     "widdle"
     ],
     [
      "Tears",
@@ -3335,7 +3403,12 @@
     [
      "Mucus",
      "Snot",
-     "Phlegm"
+     "Phlegm",
+     "flem",
+     "snotter",
+     "snotters",
+     "bogie",
+     "boogers"
     ],
     [
      "Bile",
@@ -3350,11 +3423,17 @@
      "Ejaculate",
      "Seminal fluid",
      "Spunk",
-     "Cum"
+     "Cum",
+     "spaff",
+     "jizz",
+     "come",
+     "ejaculation"
     ],
     [
      "Breast milk",
-     "Milk"
+     "Milk",
+     "human milk",
+     "mother's milk"
     ],
     [
      "Plasma",
@@ -3384,7 +3463,10 @@
      "Amniotic fluid",
      "Waters"
     ],
-    "Pus",
+    [
+     "Pus",
+     "matter"
+    ],
     [
      "Vitreous humour",
      "Vitreous humor"
@@ -3395,7 +3477,8 @@
     ],
     [
      "Earwax",
-     "Cerumen"
+     "Cerumen",
+     "wax"
     ],
     [
      "Interstitial fluid",
@@ -3424,7 +3507,11 @@
      "Poo",
      "Feces",
      "Stool",
-     "Poop"
+     "Poop",
+     "shit",
+     "crap",
+     "number two",
+     "diarrhea"
     ],
     [
      "Vomit",
@@ -3457,7 +3544,10 @@
      "Eye gunk"
     ],
     "Blister fluid",
-    "Serous fluid",
+    [
+     "Serous fluid",
+     "serous exudate"
+    ],
     "Intracellular fluid",
     "Extracellular fluid",
     "Transcellular fluid",
@@ -3483,7 +3573,34 @@
     "Catarrh",
     "Glomerular filtrate",
     "Tubular fluid",
-    "Gingival crevicular fluid"
+    "Gingival crevicular fluid",
+    "Oil",
+    [
+     "Lubrication",
+     "vaginal lubrication",
+     "arousal fluid",
+     "wet"
+    ],
+    "Vaginal discharge",
+    [
+     "Nasal mucus",
+     "nasal discharge",
+     "nasal secretions"
+    ],
+    "Arterial blood",
+    "Venous blood",
+    "Seminal plasma",
+    "Prostatic secretion",
+    "Cytosol",
+    [
+     "Surfactant",
+     "pulmonary surfactant",
+     "lung surfactant"
+    ],
+    "Eccrine sweat",
+    "Apocrine sweat",
+    "Menses",
+    "Lymphatic fluid"
    ]
   },
   {
@@ -3495,11 +3612,14 @@
    "answers": [
     [
      "Breast",
-     "Breast cancer"
+     "Breast cancer",
+     "boob",
+     "breasts"
     ],
     [
      "Lung",
-     "Lung cancer"
+     "Lung cancer",
+     "lungs"
     ],
     [
      "Bowel",
@@ -3512,21 +3632,28 @@
     "Rectal",
     [
      "Prostate",
-     "Prostate cancer"
+     "Prostate cancer",
+     "prostate gland"
     ],
     [
      "Skin",
      "Skin cancer",
-     "Melanoma"
+     "Melanoma",
+     "melanoma skin cancer"
     ],
     [
      "Leukaemia",
-     "Leukemia"
+     "Leukemia",
+     "ALL"
     ],
     [
      "Lymphoma",
      "Hodgkin lymphoma",
-     "Non-Hodgkin lymphoma"
+     "Non-Hodgkin lymphoma",
+     "Hodgkin's lymphoma",
+     "Hodgkin's disease",
+     "Hodgkins",
+     "Non-Hodgkin's lymphoma"
     ],
     [
      "Pancreatic",
@@ -3549,23 +3676,33 @@
     "Bladder",
     [
      "Kidney",
-     "Renal"
+     "Renal",
+     "kidneys"
     ],
-    "Liver",
+    [
+     "Liver",
+     "hepatic"
+    ],
     [
      "Stomach",
-     "Gastric"
+     "Gastric",
+     "tummy"
     ],
     [
      "Oesophageal",
      "Esophageal",
      "Oesophagus",
-     "Gullet"
+     "Gullet",
+     "food pipe"
     ],
     "Thyroid",
     [
      "Testicular",
-     "Testis"
+     "Testis",
+     "testicle",
+     "ball",
+     "testes",
+     "testicles"
     ],
     [
      "Mouth",
@@ -3607,7 +3744,10 @@
     "Nasal",
     "Thymus",
     "Adrenal",
-    "Blood",
+    [
+     "Blood",
+     "haematological"
+    ],
     "Tongue",
     "Lip",
     "Pharyngeal",
@@ -3756,7 +3896,138 @@
     "Brain stem glioma",
     "Optic glioma",
     "Ganglioglioma",
-    "Clear cell renal"
+    "Clear cell renal",
+    "Bile duct cancer",
+    "Malignant melanoma",
+    "Uterine sarcoma",
+    "Rectum",
+    "Childhood cancer",
+    "Soft tissue sarcoma",
+    "Bone sarcoma",
+    [
+     "Skin lymphoma",
+     "cutaneous T-cell lymphoma"
+    ],
+    [
+     "Gestational trophoblastic disease",
+     "GTD",
+     "molar pregnancy",
+     "persistent trophoblastic disease"
+    ],
+    "Bone marrow",
+    "Lymph node",
+    "Placenta",
+    "Scrotal",
+    "Nipple",
+    "Eyelid",
+    "Scalp",
+    "Nasal cavity",
+    "Paranasal sinus",
+    "Palate",
+    "Trachea",
+    "Pleural",
+    "Acute leukaemia",
+    "Lymphocytic leukaemia",
+    "Myeloid leukaemia",
+    "B-cell lymphoma",
+    "Anaplastic large cell lymphoma",
+    "Peripheral T-cell lymphoma",
+    "Angioimmunoblastic T-cell lymphoma",
+    "Enteropathy-associated T-cell lymphoma",
+    "Hepatosplenic T-cell lymphoma",
+    "Lymphoplasmacytic lymphoma",
+    "Primary mediastinal B-cell lymphoma",
+    "Primary effusion lymphoma",
+    "Splenic marginal zone lymphoma",
+    "Nodular lymphocyte predominant Hodgkin lymphoma",
+    "NK cell lymphoma",
+    "AIDS-related lymphoma",
+    "Post-transplant lymphoproliferative disorder",
+    "Myeloid sarcoma",
+    "Histiocytic sarcoma",
+    [
+     "Systemic mastocytosis",
+     "mastocytosis"
+    ],
+    "Myeloproliferative neoplasm",
+    [
+     "Haemangiopericytoma",
+     "hemangiopericytoma"
+    ],
+    "Germinoma",
+    "Pineocytoma",
+    "Anaplastic astrocytoma",
+    "Pilocytic astrocytoma",
+    [
+     "Choroid plexus carcinoma",
+     "choroid plexus tumour"
+    ],
+    "Paraganglioma",
+    "Glucagonoma",
+    "VIPoma",
+    "Somatostatinoma",
+    "Adenoid cystic carcinoma",
+    "Adenosquamous carcinoma",
+    "Mucinous carcinoma",
+    "Medullary carcinoma",
+    "Tubular carcinoma",
+    "Papillary carcinoma",
+    "Cribriform carcinoma",
+    [
+     "Invasive ductal carcinoma",
+     "invasive ductal"
+    ],
+    [
+     "Invasive lobular carcinoma",
+     "invasive lobular"
+    ],
+    "Carcinoma in situ",
+    "Bowen's disease",
+    "Extramammary Paget's disease",
+    "Sebaceous carcinoma",
+    "Spindle cell carcinoma",
+    "Giant cell carcinoma",
+    [
+     "Large cell carcinoma",
+     "large cell lung"
+    ],
+    "Small cell carcinoma",
+    "Squamous cell lung",
+    "Bronchial",
+    "Clear cell carcinoma",
+    "Serous carcinoma",
+    "Epithelial ovarian",
+    "Granulosa cell tumour",
+    "Dysgerminoma",
+    "Embryonal carcinoma",
+    "Leydig cell tumour",
+    "Sertoli cell tumour",
+    "Primary peritoneal",
+    "Pseudomyxoma peritonei",
+    "Epithelioid sarcoma",
+    "Clear cell sarcoma",
+    "Alveolar soft part sarcoma",
+    "Alveolar rhabdomyosarcoma",
+    "Embryonal rhabdomyosarcoma",
+    [
+     "Undifferentiated pleomorphic sarcoma",
+     "malignant fibrous histiocytoma"
+    ],
+    "Myxosarcoma",
+    "Adamantinoma",
+    "Carcinosarcoma",
+    "Blastoma",
+    "Renal pelvis",
+    "Metastatic breast",
+    "Hurthle cell",
+    "Conjunctival melanoma",
+    "Keratoacanthoma",
+    "Rhabdoid tumour",
+    "Clear cell sarcoma of the kidney",
+    "Mesoblastic nephroma",
+    "Brain metastases",
+    "Small bowel",
+    "Oral cavity"
    ]
   },
   {
@@ -3841,12 +4112,15 @@
    "answers": [
     [
      "X-ray",
-     "Xray"
+     "Xray",
+     "radiograph",
+     "radiography"
     ],
     [
      "MRI",
      "MRI scan",
-     "Magnetic resonance imaging"
+     "Magnetic resonance imaging",
+     "MR scan"
     ],
     [
      "CT scan",
@@ -3857,12 +4131,16 @@
     [
      "Ultrasound",
      "Ultrasound scan",
-     "Sonogram"
+     "Sonogram",
+     "ultrasonography",
+     "sonography"
     ],
     [
      "ECG",
      "EKG",
-     "Electrocardiogram"
+     "Electrocardiogram",
+     "heart trace",
+     "heart tracing"
     ],
     [
      "EEG",
@@ -3874,10 +4152,14 @@
     ],
     "Biopsy",
     "Endoscopy",
-    "Colonoscopy",
+    [
+     "Colonoscopy",
+     "camera up the bum"
+    ],
     [
      "Mammogram",
-     "Mammography"
+     "Mammography",
+     "breast X-ray"
     ],
     [
      "PET scan",
@@ -3888,15 +4170,21 @@
      "Cervical screening",
      "Pap smear",
      "Smear",
-     "Pap test"
+     "Pap test",
+     "cervical smear"
     ],
     [
      "Blood pressure test",
-     "Blood pressure check"
+     "Blood pressure check",
+     "blood pressure reading",
+     "BP"
     ],
     [
      "Urine test",
-     "Urinalysis"
+     "Urinalysis",
+     "wee test",
+     "pee test",
+     "urine sample"
     ],
     [
      "Angiogram",
@@ -3913,15 +4201,24 @@
     ],
     [
      "DEXA scan",
-     "Bone density scan"
+     "Bone density scan",
+     "DXA scan",
+     "bone density test",
+     "bone density"
     ],
-    "Cholesterol test",
+    [
+     "Cholesterol test",
+     "cholesterol check"
+    ],
     [
      "Blood sugar test",
      "Glucose test",
      "HbA1c",
      "Blood glucose test",
-     "Finger prick test"
+     "Finger prick test",
+     "blood sugar",
+     "diabetes test",
+     "blood glucose"
     ],
     "Allergy test",
     "Skin prick test",
@@ -3930,15 +4227,18 @@
      "Eye exam",
      "Eye examination",
      "Optician's eye test",
-     "Sight test"
+     "Sight test",
+     "vision test"
     ],
     [
      "Hearing test",
-     "Audiogram"
+     "Audiogram",
+     "audiometry"
     ],
     [
      "Lumbar puncture",
-     "Spinal tap"
+     "Spinal tap",
+     "spinal tap test"
     ],
     [
      "Stress test",
@@ -3946,15 +4246,24 @@
     ],
     [
      "Echocardiogram",
-     "Echo"
+     "Echo",
+     "heart ultrasound"
     ],
     "Bone marrow biopsy",
-    "Amniocentesis",
+    [
+     "Amniocentesis",
+     "amnio"
+    ],
     [
      "Gastroscopy",
-     "OGD"
+     "OGD",
+     "upper endoscopy",
+     "camera down the throat"
     ],
-    "Cystoscopy",
+    [
+     "Cystoscopy",
+     "bladder camera"
+    ],
     "Sigmoidoscopy",
     [
      "Barium meal",
@@ -3963,9 +4272,16 @@
     [
      "Faecal immunochemical test",
      "FIT test",
-     "Bowel screening"
+     "Bowel screening",
+     "FIT",
+     "bowel cancer test"
     ],
-    "PSA test",
+    [
+     "PSA test",
+     "prostate test",
+     "prostate check",
+     "PSA"
+    ],
     "Pregnancy test",
     "Lateral flow test",
     "HIV test",
@@ -3984,19 +4300,30 @@
     "PCR test",
     "Temperature check",
     "Pulse check",
-    "Heart rate",
-    "BMI",
+    [
+     "Heart rate",
+     "heart rate monitor"
+    ],
+    [
+     "BMI",
+     "BMI check",
+     "body mass index"
+    ],
     "Weighing",
     "Height check",
     "Peak flow test",
     "Breathalyser",
     [
      "Drug test",
-     "Drug screen"
+     "Drug screen",
+     "drugs test"
     ],
     [
      "Stool sample",
-     "Stool test"
+     "Stool test",
+     "poo test",
+     "poo sample",
+     "faecal test"
     ],
     [
      "Sperm test",
@@ -4094,11 +4421,23 @@
      "Mole check",
      "Skin check"
     ],
-    "Breast exam",
-    "Testicular exam",
+    [
+     "Breast exam",
+     "breast check",
+     "breast examination"
+    ],
+    [
+     "Testicular exam",
+     "testicle check"
+    ],
     "HPV test",
     "Chlamydia test",
-    "STI test",
+    [
+     "STI test",
+     "STD test",
+     "sexual health test",
+     "sexual health screen"
+    ],
     "Hepatitis test",
     "Troponin test",
     "D-dimer",
@@ -4122,7 +4461,11 @@
     "Skin biopsy",
     "Liver biopsy",
     "Kidney biopsy",
-    "Covid test",
+    [
+     "Covid test",
+     "coronavirus test",
+     "covid-19 test"
+    ],
     "HbA1c test",
     [
      "Urea and electrolytes",
@@ -4175,7 +4518,11 @@
     "Coombs test",
     "Sickle cell test",
     "Thalassaemia screen",
-    "Newborn blood spot test",
+    [
+     "Newborn blood spot test",
+     "blood spot test",
+     "newborn screening"
+    ],
     "Newborn physical examination",
     "Apgar score",
     "Growth check",
@@ -4261,7 +4608,10 @@
     "Coeliac blood test",
     "Tissue transglutaminase test",
     "Antibody test",
-    "ANA test",
+    [
+     "ANA test",
+     "antinuclear antibody"
+    ],
     "Rheumatoid factor test",
     "HLA-B27 test",
     "Uric acid test",
@@ -4277,9 +4627,15 @@
      "Eye pressure test",
      "Tonometry"
     ],
-    "Puff test",
+    [
+     "Puff test",
+     "air puff test"
+    ],
     "Slit lamp examination",
-    "Fundoscopy",
+    [
+     "Fundoscopy",
+     "ophthalmoscopy"
+    ],
     "Dilated eye exam",
     "Corneal topography",
     "Visual acuity test",
@@ -4327,7 +4683,10 @@
     "Rapid strep test",
     "Flu test",
     "RSV test",
-    "Syphilis test",
+    [
+     "Syphilis test",
+     "VDRL"
+    ],
     "Gonorrhoea test",
     "Hepatitis C test",
     "Hepatitis B test",
@@ -4337,11 +4696,17 @@
     "Interferon-gamma release assay",
     "Sputum test",
     "Chest CT",
-    "Lung cancer screening",
+    [
+     "Lung cancer screening",
+     "lung health check"
+    ],
     "Bowel cancer screening",
     "Diabetic foot check",
     "Foot pulse check",
-    "Ankle brachial pressure index",
+    [
+     "Ankle brachial pressure index",
+     "ABPI"
+    ],
     "Capillary refill test",
     "Continuous glucose monitoring",
     "Ovulation scan",
@@ -4370,9 +4735,89 @@
     "Creatinine test",
     [
      "Urine albumin test",
-     "ACR test"
+     "ACR test",
+     "albumin creatinine ratio"
     ],
-    "Microalbumin test"
+    "Microalbumin test",
+    [
+     "Check-up",
+     "medical",
+     "physical"
+    ],
+    [
+     "Physical examination",
+     "physical exam"
+    ],
+    "Blood pressure",
+    [
+     "Brain scan",
+     "head scan"
+    ],
+    "Heart scan",
+    [
+     "Liver scan",
+     "FibroScan",
+     "elastography"
+    ],
+    "Glasgow Coma Scale",
+    "Pure tone audiometry",
+    "Auditory brainstem response",
+    "Electronystagmography",
+    "Laryngoscopy",
+    "Straight leg raise",
+    "McMurray test",
+    "Drawer test",
+    "Arthrogram",
+    "Antigen test",
+    "Serology",
+    "ELISA",
+    "Western blot",
+    "Sputum culture",
+    "Cardiotocography",
+    "Creatinine clearance",
+    [
+     "Urea test",
+     "blood urea nitrogen"
+    ],
+    "Protein test",
+    "Creatine kinase test",
+    "LDH test",
+    "Procalcitonin",
+    "Ceruloplasmin",
+    "White blood cell count",
+    "Platelet count",
+    "Bleeding time",
+    "APTT",
+    "Prothrombin time",
+    "Protein electrophoresis",
+    "Flow cytometry",
+    [
+     "Karyotype",
+     "karyotyping"
+    ],
+    "AFP test",
+    "Anoscopy",
+    "Thoracentesis",
+    "Mediastinoscopy",
+    "Lymph node biopsy",
+    "Breast biopsy",
+    "Cytology",
+    "Intravascular ultrasound",
+    "KUB",
+    "Ureteroscopy",
+    "DMSA scan",
+    "Octreotide scan",
+    "Magnetoencephalography",
+    [
+     "Babinski sign",
+     "plantar reflex"
+    ],
+    "Oximetry",
+    [
+     "Post-mortem",
+     "autopsy"
+    ],
+    "Diabetes screening"
    ]
   },
   {
@@ -4391,24 +4836,31 @@
     [
      "Oncologist",
      "Cancer specialist",
-     "Cancer doctor"
+     "Cancer doctor",
+     "oncology consultant"
     ],
     [
      "Dermatologist",
      "Skin specialist",
-     "Skin doctor"
+     "Skin doctor",
+     "dermo",
+     "skin cancer doctor"
     ],
     [
      "Paediatrician",
      "Pediatrician",
      "Children's doctor",
-     "Child doctor"
+     "Child doctor",
+     "kids' doctor",
+     "children's specialist"
     ],
     [
      "GP",
      "General practitioner",
      "Family doctor",
-     "Family physician"
+     "Family physician",
+     "local doctor",
+     "family GP"
     ],
     "Surgeon",
     "Radiologist",
@@ -4418,31 +4870,59 @@
      "Anesthetist",
      "Anaesthesiologist"
     ],
-    "Psychiatrist",
+    [
+     "Psychiatrist",
+     "shrink",
+     "mental health doctor"
+    ],
     [
      "Gynaecologist",
-     "Gynecologist"
+     "Gynecologist",
+     "gynae",
+     "lady doctor"
     ],
-    "Obstetrician",
-    "Urologist",
+    [
+     "Obstetrician",
+     "baby doctor"
+    ],
+    [
+     "Urologist",
+     "bladder specialist"
+    ],
     [
      "Orthopaedic surgeon",
      "Orthopedic surgeon",
-     "Orthopaedist"
+     "Orthopaedist",
+     "orthopaedic consultant",
+     "orthopaedic doctor",
+     "bone surgeon",
+     "orthopaedics"
     ],
     [
      "Ophthalmologist",
      "Eye specialist",
-     "Eye doctor"
+     "Eye doctor",
+     "ophthalmic physician"
     ],
     [
      "ENT specialist",
      "ENT surgeon",
      "Otolaryngologist",
-     "ENT"
+     "ENT",
+     "otorhinolaryngologist",
+     "ear nose and throat specialist",
+     "ENT doctor",
+     "ear nose and throat doctor"
     ],
-    "Gastroenterologist",
-    "Endocrinologist",
+    [
+     "Gastroenterologist",
+     "gastro doctor",
+     "bowel specialist"
+    ],
+    [
+     "Endocrinologist",
+     "endocrine specialist"
+    ],
     [
      "Haematologist",
      "Hematologist"
@@ -4493,14 +4973,24 @@
     "Optician",
     "Optometrist",
     "Psychologist",
-    "Physiotherapist",
-    "Chiropractor",
+    [
+     "Physiotherapist",
+     "physio",
+     "physical therapist"
+    ],
+    [
+     "Chiropractor",
+     "chiro"
+    ],
     "Osteopath",
     "A&E doctor",
     "Emergency medicine doctor",
     "Intensivist",
     "Hepatologist",
-    "Proctologist",
+    [
+     "Proctologist",
+     "bum doctor"
+    ],
     "Andrologist",
     "Sexologist",
     "Audiologist",
@@ -4508,7 +4998,10 @@
     "Rhinologist",
     "Laryngologist",
     "Ear, nose and throat surgeon",
-    "Maxillofacial surgeon",
+    [
+     "Maxillofacial surgeon",
+     "jaw surgeon"
+    ],
     "Oral surgeon",
     "Periodontist",
     "Endodontist",
@@ -4694,7 +5187,44 @@
     "Pain management consultant",
     "Gynaecological surgeon",
     "Hernia surgeon",
-    "GP registrar"
+    "GP registrar",
+    "Midwife",
+    "Pharmacist",
+    "Radiographer",
+    "Sonographer",
+    [
+     "Dietitian",
+     "dietician"
+    ],
+    "Occupational therapist",
+    [
+     "Resident doctor",
+     "resident"
+    ],
+    "Intern",
+    "Medical officer",
+    "Medical director",
+    [
+     "Emergency doctor",
+     "emergency physician",
+     "casualty doctor"
+    ],
+    "Attending physician",
+    [
+     "Foot doctor",
+     "foot specialist",
+     "chiropodist"
+    ],
+    "Coroner",
+    "Medical scientist",
+    "Clinical psychologist",
+    "Orthoptist",
+    "Orthotist",
+    "Prosthetist",
+    "Anatomist",
+    "Physiologist",
+    "Radiotherapist",
+    "Surgeon general"
    ]
   },
   {
@@ -4719,11 +5249,16 @@
     ],
     [
      "Palate",
-     "Roof of the mouth"
+     "Roof of the mouth",
+     "roof"
     ],
     "Hard palate",
     "Soft palate",
-    "Uvula",
+    [
+     "Uvula",
+     "dangly bit",
+     "dangly thing"
+    ],
     [
      "Tonsils",
      "Tonsil"
@@ -4732,7 +5267,10 @@
      "Cheeks",
      "Cheek"
     ],
-    "Frenulum",
+    [
+     "Frenulum",
+     "frenum"
+    ],
     [
      "Salivary glands",
      "Salivary gland"
@@ -4786,7 +5324,10 @@
     "Labial frenulum",
     "Tongue tip",
     "Back of the tongue",
-    "Fauces",
+    [
+     "Fauces",
+     "isthmus of the fauces"
+    ],
     "Palatine tonsils",
     "Lingual tonsil",
     "Palatoglossal arch",
@@ -4802,7 +5343,10 @@
      "Upper jaw"
     ],
     "Alveolar ridge",
-    "Gingiva",
+    [
+     "Gingiva",
+     "gingivae"
+    ],
     "Cementum",
     [
      "Root",
@@ -4878,7 +5422,94 @@
     "Mucogingival junction",
     "Hyoglossus",
     "Styloglossus",
-    "Palatoglossus"
+    "Palatoglossus",
+    "Jaw muscles",
+    "Pharynx",
+    [
+     "Central incisors",
+     "central incisor"
+    ],
+    [
+     "Lateral incisors",
+     "lateral incisor"
+    ],
+    "First molars",
+    "Second molars",
+    "Third molars",
+    "Bottom teeth",
+    "Lower teeth",
+    "Upper teeth",
+    "Tonsillar fossa",
+    "Pharyngeal arches",
+    "Posterior pharyngeal wall",
+    [
+     "Dorsum of the tongue",
+     "dorsal surface of the tongue"
+    ],
+    "Ventral surface of the tongue",
+    "Lingual artery",
+    [
+     "Sublingual papilla",
+     "sublingual caruncle"
+    ],
+    "Sublingual fold",
+    [
+     "Fimbriated fold",
+     "plica fimbriata"
+    ],
+    "Glossoepiglottic folds",
+    "Minor salivary glands",
+    "Von Ebner's glands",
+    "Alveolar mucosa",
+    "Masticatory mucosa",
+    "Oral mucosa",
+    "Gingival margin",
+    "Palatine raphe",
+    "Palatine bone",
+    "Palatine tonsil",
+    "Palatoglossus muscle",
+    "Palatopharyngeus",
+    "Musculus uvulae",
+    "Tensor veli palatini",
+    "Levator veli palatini",
+    "Incisive foramen",
+    "Alveolar process",
+    "Mental foramen",
+    "Intrinsic muscles",
+    "Extrinsic muscles",
+    "Geniohyoid",
+    "Digastric",
+    "Temporalis",
+    "Medial pterygoid",
+    "Lateral pterygoid",
+    "Zygomaticus major",
+    "Depressor anguli oris",
+    "Mentalis",
+    "Lingual septum",
+    "Lingual tonsils",
+    "Oral cavity proper",
+    "Dental pulp",
+    "Alveolar bone",
+    "Cementoenamel junction",
+    [
+     "Tooth neck",
+     "neck"
+    ],
+    "Dentinal tubules",
+    "Apical foramen",
+    "Trigeminal nerve",
+    "Facial nerve",
+    "Glossopharyngeal nerve",
+    "Chorda tympani",
+    "Inferior alveolar nerve",
+    "Buccal nerve",
+    [
+     "Lip tubercle",
+     "tubercle"
+    ],
+    "Maxillary teeth",
+    "Mandibular teeth",
+    "Buccal fat pad"
    ]
   },
   {
@@ -4888,9 +5519,16 @@
    ],
    "text": "Name a common childhood illness or infection",
    "answers": [
-    "Measles",
+    [
+     "Measles",
+     "rubeola"
+    ],
     "Mumps",
-    "Chickenpox",
+    [
+     "Chickenpox",
+     "varicella",
+     "the pox"
+    ],
     [
      "Rubella",
      "German measles"
@@ -4920,14 +5558,16 @@
     [
      "Glandular fever",
      "Mononucleosis",
-     "Mono"
+     "Mono",
+     "kissing disease"
     ],
     "Diphtheria",
     [
      "Head lice",
      "Nits",
      "Headlice",
-     "Lice"
+     "Lice",
+     "beasties"
     ],
     [
      "Slapped cheek syndrome",
@@ -4941,7 +5581,8 @@
     ],
     [
      "Conjunctivitis",
-     "Pink eye"
+     "Pink eye",
+     "conjunctivitus"
     ],
     [
      "Ear infection",
@@ -4956,7 +5597,10 @@
     "Meningitis",
     [
      "Cold",
-     "Common cold"
+     "Common cold",
+     "sniffles",
+     "snotty nose",
+     "colds"
     ],
     [
      "Flu",
@@ -4966,11 +5610,17 @@
      "Tummy bug",
      "Gastroenteritis",
      "Vomiting bug",
-     "Stomach bug"
+     "Stomach bug",
+     "stomach flu",
+     "sick bug",
+     "sickness bug",
+     "sickness and diarrhoea",
+     "gastric flu"
     ],
     [
      "Verruca",
-     "Verrucas"
+     "Verrucas",
+     "veruca"
     ],
     "Ringworm",
     "Scabies",
@@ -4980,17 +5630,27 @@
     ],
     "Colic",
     "Teething",
-    "Nappy rash",
+    [
+     "Nappy rash",
+     "diaper rash"
+    ],
     "Cradle cap",
     "Reflux",
     "Constipation",
-    "Diarrhoea",
+    [
+     "Diarrhoea",
+     "diarrhea",
+     "the runs"
+    ],
     "Rotavirus",
     "RSV",
     "Cough",
     "Sore throat",
     "Strep throat",
-    "Earache",
+    [
+     "Earache",
+     "sore ear"
+    ],
     [
      "Sinusitis",
      "Sinus infection"
@@ -5012,13 +5672,21 @@
     "Fever",
     [
      "Febrile convulsion",
-     "Febrile seizure"
+     "Febrile seizure",
+     "fits",
+     "febrile seizures"
     ],
-    "Molluscum contagiosum",
+    [
+     "Molluscum contagiosum",
+     "molluscum"
+    ],
     "Warts",
     "Cold sores",
     "Thrush",
-    "Oral thrush",
+    [
+     "Oral thrush",
+     "baby thrush"
+    ],
     "Sticky eye",
     "Stye",
     "Tuberculosis",
@@ -5029,7 +5697,11 @@
     "Sepsis",
     "Septicaemia",
     "Appendicitis",
-    "Tummy ache",
+    [
+     "Tummy ache",
+     "sore tummy",
+     "tummy pain"
+    ],
     "Worms",
     "Coxsackie virus",
     "Enterovirus",
@@ -5048,7 +5720,11 @@
     "Growing pains",
     "Sickle cell crisis",
     "Type 1 diabetes",
-    "Hives",
+    [
+     "Hives",
+     "urticaria",
+     "nettle rash"
+    ],
     [
      "Heat rash",
      "Prickly heat"
@@ -5081,9 +5757,13 @@
     "Gingivostomatitis",
     [
      "Travel sickness",
-     "Motion sickness"
+     "Motion sickness",
+     "car sickness"
     ],
-    "Nosebleeds",
+    [
+     "Nosebleeds",
+     "nose bleed"
+    ],
     "Migraine",
     "Abdominal migraine",
     "Coeliac disease",
@@ -5100,8 +5780,14 @@
      "Jaundice"
     ],
     "Blocked tear duct",
-    "Squint",
-    "Lazy eye",
+    [
+     "Squint",
+     "strabismus"
+    ],
+    [
+     "Lazy eye",
+     "amblyopia"
+    ],
     "Irritable hip",
     "Perthes disease",
     "Osgood-Schlatter disease",
@@ -5133,7 +5819,86 @@
     [
      "Tooth decay",
      "Cavities"
-    ]
+    ],
+    "Runny nose",
+    [
+     "High temperature",
+     "temperature"
+    ],
+    [
+     "Vomiting",
+     "being sick",
+     "sickness"
+    ],
+    "Rash",
+    "Headache",
+    "Dehydration",
+    "Hernia",
+    "Balanitis",
+    "Scalded skin syndrome",
+    "Abscess",
+    "Blisters",
+    "Chilblains",
+    "Insect bites",
+    "Sunburn",
+    "Contact dermatitis",
+    "Pityriasis rosea",
+    "Angioedema",
+    "Anaphylaxis",
+    "Milk allergy",
+    "Allergic reaction",
+    "Diabetes",
+    "Rickets",
+    "Malnutrition",
+    "ADHD",
+    "Kidney infection",
+    "Cystitis",
+    "Nephrotic syndrome",
+    "Osteomyelitis",
+    "Scoliosis",
+    "Flat feet",
+    "Ingrown toenail",
+    "Paronychia",
+    "Whitlow",
+    "Orbital cellulitis",
+    "Periorbital cellulitis",
+    "Dacryocystitis",
+    "Blepharitis",
+    "Epiglottitis",
+    "Bronchiectasis",
+    "Hepatitis",
+    "Toxoplasmosis",
+    "Toxocariasis",
+    "Roundworm",
+    "Tapeworm",
+    "Hookworm",
+    [
+     "Shigella",
+     "dysentery"
+    ],
+    "Viral infection",
+    "Fungal infection",
+    "Skin infection",
+    "MRSA",
+    "Haemophilus influenzae type b",
+    "Hand eczema",
+    "Herpes simplex",
+    "Herpes",
+    "Herpetic whitlow",
+    "Shingles",
+    "Cytomegalovirus",
+    [
+     "Human metapneumovirus",
+     "HMPV"
+    ],
+    "Rhinovirus",
+    "Pleurisy",
+    "Dental abscess",
+    "Cyclical vomiting syndrome",
+    "Irritable bowel syndrome",
+    "Acne",
+    "Sleep apnoea",
+    "Perforated eardrum"
    ]
   },
   {
@@ -5155,16 +5920,27 @@
     [
      "Torn ACL",
      "ACL",
-     "Cruciate ligament"
+     "Cruciate ligament",
+     "anterior cruciate ligament",
+     "anterior cruciate ligament injury",
+     "ruptured ACL"
     ],
     [
      "Hamstring injury",
      "Hamstring",
-     "Pulled hamstring"
+     "Pulled hamstring",
+     "hammy",
+     "tight hamstring"
     ],
     "Tennis elbow",
-    "Shin splints",
-    "Concussion",
+    [
+     "Shin splints",
+     "sore shins"
+    ],
+    [
+     "Concussion",
+     "head knock"
+    ],
     [
      "Fracture",
      "Broken bone",
@@ -5179,15 +5955,25 @@
      "Achilles tendonitis",
      "Achilles tendon injury",
      "Torn Achilles",
-     "Ruptured Achilles"
+     "Ruptured Achilles",
+     "Achilles injury",
+     "Achilles"
     ],
     "Whiplash",
     [
      "Bruise",
-     "Contusion"
+     "Contusion",
+     "bruises",
+     "bruising"
     ],
-    "Blister",
-    "Runner's knee",
+    [
+     "Blister",
+     "blisters"
+    ],
+    [
+     "Runner's knee",
+     "jogger's knee"
+    ],
     "Golfer's elbow",
     [
      "Groin strain",
@@ -5199,19 +5985,30 @@
     ],
     [
      "Cramp",
-     "Muscle cramp"
+     "Muscle cramp",
+     "cramps",
+     "leg cramp"
     ],
-    "Plantar fasciitis",
+    [
+     "Plantar fasciitis",
+     "policeman's heel"
+    ],
     [
      "Cartilage tear",
      "Torn meniscus"
     ],
     "Stress fracture",
-    "Black eye",
+    [
+     "Black eye",
+     "shiner"
+    ],
     [
      "Cut",
      "Graze",
-     "Laceration"
+     "Laceration",
+     "cuts",
+     "grazes",
+     "cuts and bruises"
     ],
     [
      "Tendonitis",
@@ -5232,7 +6029,12 @@
     ],
     "Broken nose",
     "Cauliflower ear",
-    "Dead leg",
+    [
+     "Dead leg",
+     "thigh bruise",
+     "quad contusion",
+     "corked thigh"
+    ],
     "Hip flexor strain",
     "Turf toe",
     "Frozen shoulder",
@@ -5262,7 +6064,8 @@
     ],
     [
      "Twisted ankle",
-     "Ankle sprain"
+     "Ankle sprain",
+     "inversion sprain"
     ],
     [
      "Torn muscle",
@@ -5317,7 +6120,10 @@
     "Gamekeeper's thumb",
     "Trigger finger",
     "Carpal tunnel syndrome",
-    "Iliotibial band syndrome",
+    [
+     "Iliotibial band syndrome",
+     "ITBS"
+    ],
     "IT band syndrome",
     "Patellar tendonitis",
     "Osgood-Schlatter disease",
@@ -5370,7 +6176,10 @@
      "Perforated eardrum"
     ],
     "Winded",
-    "Stitch",
+    [
+     "Stitch",
+     "side stitch"
+    ],
     "Muscle soreness",
     "DOMS",
     "Medial tibial stress syndrome",
@@ -5510,7 +6319,77 @@
     "Finger sprain",
     "Bruised ribs",
     "Cracked rib",
-    "Fractured vertebra"
+    "Fractured vertebra",
+    "Torn ligaments",
+    "Back pain",
+    "Knee pain",
+    "Shoulder pain",
+    "Neck pain",
+    "Foot pain",
+    "Heel pain",
+    "Shoulder injury",
+    "Ankle injury",
+    "Elbow injury",
+    "Hand injury",
+    "Muscle injury",
+    "Nerve injury",
+    "Nerve damage",
+    "Burn",
+    [
+     "Broken kneecap",
+     "patella fracture",
+     "fractured patella"
+    ],
+    [
+     "Broken thigh",
+     "femur fracture",
+     "broken femur"
+    ],
+    "Wrist fracture",
+    "Ankle fracture",
+    "Hip fracture",
+    "Tibial fracture",
+    "Humerus fracture",
+    "Maisonneuve fracture",
+    "Rolando fracture",
+    [
+     "Ulnar collateral ligament injury",
+     "UCL injury",
+     "UCL tear"
+    ],
+    "Patellofemoral pain syndrome",
+    "Tendinopathy",
+    "Tendinosis",
+    "Tenosynovitis",
+    "Tendon rupture",
+    "Intersection syndrome",
+    "Calcific tendinitis",
+    "Adhesive capsulitis",
+    "Thoracic outlet syndrome",
+    "Radial tunnel syndrome",
+    "Muscle spasm",
+    "Heat illness",
+    "Frostbite",
+    "Post-concussion syndrome",
+    [
+     "Chronic traumatic encephalopathy",
+     "CTE"
+    ],
+    "Traumatic brain injury",
+    "Punch drunk",
+    [
+     "Repetitive strain injury",
+     "RSI"
+    ],
+    "Stress reaction",
+    "Blood blister",
+    [
+     "Sore muscles",
+     "aching muscles",
+     "aches and pains",
+     "stiffness",
+     "muscle stiffness"
+    ]
    ]
   },
   {
@@ -5520,19 +6399,42 @@
    ],
    "text": "Name a medicine you can buy over the counter in the UK, from a pharmacy or supermarket (generic or brand)",
    "answers": [
-    "Paracetamol",
-    "Ibuprofen",
+    [
+     "Paracetamol",
+     "parecetamol",
+     "paracetemol"
+    ],
+    [
+     "Ibuprofen",
+     "ibruprofen"
+    ],
     "Aspirin",
     "Nurofen",
-    "Calpol",
-    "Lemsip",
+    [
+     "Calpol",
+     "baby paracetamol"
+    ],
+    [
+     "Lemsip",
+     "lemsips"
+    ],
     "Anadin",
     "Panadol",
-    "Strepsils",
+    [
+     "Strepsils",
+     "strepsil"
+    ],
     "Sudafed",
     "Piriton",
-    "Gaviscon",
-    "Rennie",
+    [
+     "Gaviscon",
+     "Gaviscon tablets",
+     "Gaviscon liquid"
+    ],
+    [
+     "Rennie",
+     "Rennies"
+    ],
     "Cetirizine",
     [
      "Loratadine",
@@ -5548,14 +6450,16 @@
     "Fexofenadine",
     [
      "Loperamide",
-     "Imodium"
+     "Imodium",
+     "Immodium"
     ],
     "Omeprazole",
     "Beechams",
     "Benylin",
     [
      "Dioralyte",
-     "Oral rehydration salts"
+     "Oral rehydration salts",
+     "diarolyte"
     ],
     "Buscopan",
     "Canesten",
@@ -5563,19 +6467,37 @@
      "Olbas Oil",
      "Olbas"
     ],
-    "Vicks",
+    [
+     "Vicks",
+     "Vicks vapour rub"
+    ],
     "TCP",
-    "Deep Heat",
-    "Voltarol",
+    [
+     "Deep Heat",
+     "deep heat rub"
+    ],
+    [
+     "Voltarol",
+     "voltarol gel"
+    ],
     "Zirtek",
     "Clarityn",
     "Piriteze",
     "Bonjela",
-    "Anusol",
-    "Senokot",
+    [
+     "Anusol",
+     "piles cream"
+    ],
+    [
+     "Senokot",
+     "sennokot"
+    ],
     "Dulcolax",
     "Movicol",
-    "Night Nurse",
+    [
+     "Night Nurse",
+     "night nurse capsules"
+    ],
     "Day Nurse",
     "Covonia",
     "Hedrin",
@@ -5601,14 +6523,24 @@
      "Alka Seltzer"
     ],
     "Setlers",
-    "Milk of Magnesia",
+    [
+     "Milk of Magnesia",
+     "milk of magnesium"
+    ],
     "Cough syrup",
     "Cough medicine",
-    "Throat lozenges",
+    [
+     "Throat lozenges",
+     "lozenges"
+    ],
     "Ibuleve",
     "Gaviscon Advance",
     "Rennie Deflatine",
-    "Pepto-Bismol",
+    [
+     "Pepto-Bismol",
+     "Pepto Bismal",
+     "Pepto"
+    ],
     "Bisacodyl",
     "Lactulose",
     "Fybogel",
@@ -5667,7 +6599,10 @@
     "Teetha",
     "Ashton and Parsons",
     "Kalms",
-    "Nytol",
+    [
+     "Nytol",
+     "Night time Nytol"
+    ],
     "Sominex",
     "Kwells",
     "Stugeron",
@@ -5676,7 +6611,11 @@
     "Nicorette",
     "NiQuitin",
     "Nicotine patches",
-    "Morning-after pill",
+    [
+     "Morning-after pill",
+     "emergency contraceptive pill",
+     "Plan B"
+    ],
     "Levonelle",
     "ellaOne",
     "Multivitamins",
@@ -5762,7 +6701,11 @@
     "Acidex",
     "Maalox",
     "Bisodol",
-    "Andrews Liver Salts",
+    [
+     "Andrews Liver Salts",
+     "Andrews",
+     "Andrews salts"
+    ],
     "Eno",
     "Diocalm",
     "Arret",
@@ -5932,7 +6875,90 @@
     "Ferrous fumarate",
     "Vitamin A",
     "Vitamin E",
-    "Kids' vitamins"
+    "Kids' vitamins",
+    "Antihistamines",
+    "Laxatives",
+    "Antiseptic",
+    "Vitamins",
+    "Mouthwash",
+    [
+     "Contraceptive pill",
+     "mini pill"
+    ],
+    "Antacids",
+    "Dihydrocodeine",
+    "Caffeine",
+    "Panadol Extra",
+    "Hedex",
+    "Calpol Infant",
+    "Calpol Night",
+    "Lemsip Max",
+    "Contac",
+    "Actifed",
+    "Dymista",
+    "Zantac",
+    "Nexium Control",
+    "Tums",
+    "Magnesium hydroxide",
+    "Calcium carbonate",
+    [
+     "Sodium bicarbonate",
+     "bicarbonate of soda"
+    ],
+    "Bismuth subsalicylate",
+    "Macrogol",
+    "Epsom salts",
+    [
+     "Buccastem",
+     "prochlorperazine"
+    ],
+    [
+     "Lidocaine",
+     "lignocaine"
+    ],
+    "Scholl",
+    "Iodine",
+    "Chlorhexidine",
+    "CeraVe",
+    "Zeroderma",
+    "Sun cream",
+    "Bio-Oil",
+    "Compeed",
+    "Biotene",
+    "Sensodyne",
+    "Fluoride",
+    "Abidec",
+    "Vitabiotics",
+    "Iron",
+    "Selenium",
+    "Probiotics",
+    "Potassium",
+    "Vitamin K",
+    "Niacin",
+    "Vitamin B6",
+    "Chondroitin",
+    "Herbal remedies",
+    "Elderberry",
+    "Nicotine",
+    "Orlistat",
+    "Alli",
+    "Viagra",
+    [
+     "Cialis Together",
+     "Cialis"
+    ],
+    "Regaine",
+    "Diclofenac",
+    "Deep Relief",
+    "Ibugel",
+    "Methyl salicylate",
+    "Jungle Formula",
+    "Insect repellent",
+    "Derbac-M",
+    "Driclor",
+    "Perspirex",
+    "Odaban",
+    "Lansinoh"
    ]
   },
   {
@@ -5945,74 +6971,111 @@
     [
      "Plus",
      "Addition sign",
-     "Plus sign"
+     "Plus sign",
+     "add sign"
     ],
     [
      "Minus",
      "Subtraction sign",
-     "Minus sign"
+     "Minus sign",
+     "take away"
     ],
     [
      "Times",
      "Multiplication sign",
      "Multiply",
-     "Multiplication"
+     "Multiplication",
+     "multiply sign",
+     "multiplied by",
+     "x sign"
     ],
     [
      "Divide",
      "Division sign",
      "Obelus",
-     "Division"
+     "Division",
+     "divided by"
     ],
     [
      "Equals",
      "Equal sign",
-     "Equals sign"
+     "Equals sign",
+     "equal",
+     "is equal to",
+     "same as"
     ],
-    "Less than",
-    "Greater than",
+    [
+     "Less than",
+     "crocodile mouth"
+    ],
+    [
+     "Greater than",
+     "more than",
+     "bigger than"
+    ],
     [
      "Not equal to",
      "Not equals"
     ],
     "Pi",
-    "Infinity",
+    [
+     "Infinity",
+     "sideways eight"
+    ],
     [
      "Square root",
      "Radical",
      "Root",
      "Radical sign",
-     "Root sign"
+     "Root sign",
+     "square root sign",
+     "surd"
     ],
     [
      "Percent",
      "Per cent",
      "Percentage",
-     "Percentage sign"
+     "Percentage sign",
+     "percent sign",
+     "per cent sign"
     ],
     [
      "Sigma",
      "Summation",
      "Sum"
     ],
-    "Integral",
-    "Delta",
+    [
+     "Integral",
+     "integral symbol",
+     "integration sign"
+    ],
+    [
+     "Delta",
+     "change in"
+    ],
     [
      "Factorial",
-     "Exclamation mark"
+     "Exclamation mark",
+     "bang",
+     "shriek"
     ],
     [
      "Brackets",
      "Parentheses",
-     "Round brackets"
+     "Round brackets",
+     "bracket"
     ],
     [
      "Degree",
-     "Degrees"
+     "Degrees",
+     "degree sign",
+     "degrees sign"
     ],
     [
      "Plus-minus",
-     "Plus or minus"
+     "Plus or minus",
+     "plus minus sign",
+     "give or take"
     ],
     "Therefore",
     [
@@ -6021,7 +7084,9 @@
     ],
     [
      "Approximately equal to",
-     "Approx equals"
+     "Approx equals",
+     "roughly equal to",
+     "about equal to"
     ],
     "Less than or equal to",
     "Greater than or equal to",
@@ -6031,8 +7096,14 @@
     ],
     "Theta",
     "Partial derivative",
-    "Union",
-    "Intersection",
+    [
+     "Union",
+     "cup"
+    ],
+    [
+     "Intersection",
+     "cap"
+    ],
     "Subset",
     [
      "Element of",
@@ -6060,7 +7131,11 @@
     "Dot",
     "Asterisk",
     "Caret",
-    "Exponent",
+    [
+     "Exponent",
+     "index",
+     "indices"
+    ],
     "Power",
     "Squared",
     "Cubed",
@@ -6121,7 +7196,11 @@
     "Vector",
     "Hat",
     "Bar",
-    "Tilde",
+    [
+     "Tilde",
+     "swung dash",
+     "twiddle"
+    ],
     "Floor",
     "Ceiling",
     "Factorial sign",
@@ -6300,7 +7379,166 @@
     "Kappa",
     "Nu",
     "Omicron",
-    "Upsilon"
+    "Upsilon",
+    "Addition",
+    "Fraction",
+    "Positive",
+    "Negative",
+    [
+     "Hash",
+     "number sign",
+     "hashtag"
+    ],
+    "Ampersand",
+    "At sign",
+    "Backslash",
+    "Hyphen",
+    "Semicolon",
+    "Star",
+    "Rectangle",
+    "Basis point",
+    "Fraction slash",
+    "Division slash",
+    "Long division",
+    [
+     "Interpunct",
+     "middle dot",
+     "centred dot"
+    ],
+    "Proper subset",
+    "Proper superset",
+    "Not a subset of",
+    "Such that",
+    "Cartesian product",
+    "Symmetric difference",
+    "Power set",
+    "Cardinality",
+    "Universal set",
+    "Blackboard bold",
+    "Universal quantifier",
+    "Existential quantifier",
+    [
+     "There does not exist",
+     "does not exist"
+    ],
+    "There exists exactly one",
+    "Negation",
+    [
+     "Conjunction",
+     "logical conjunction",
+     "wedge"
+    ],
+    [
+     "Disjunction",
+     "logical disjunction",
+     "vee"
+    ],
+    "Logical and",
+    "Logical or",
+    "Material conditional",
+    [
+     "Tautology",
+     "top"
+    ],
+    [
+     "Contradiction",
+     "bottom",
+     "falsum"
+    ],
+    "Up tack",
+    [
+     "Entails",
+     "entailment"
+    ],
+    "Proves",
+    "Turned A",
+    "Congruence",
+    "Almost equal to",
+    "Asymptotic",
+    [
+     "Equivalence",
+     "identity"
+    ],
+    "Corresponds to",
+    "Not parallel",
+    "Much greater",
+    "Integration",
+    "Differentiation",
+    "Differential",
+    "Volume integral",
+    "Total derivative",
+    "Second derivative",
+    "Capital pi",
+    "Capital sigma",
+    "Coproduct",
+    "Direct product",
+    "Semidirect product",
+    "Wreath product",
+    "Hadamard product",
+    "Normal subgroup",
+    "Laplace transform",
+    "Fourier transform",
+    "Ceiling brackets",
+    "Floor brackets",
+    "Dagger",
+    "Function composition",
+    "Inverse function",
+    [
+     "Secant",
+     "sec"
+    ],
+    [
+     "Cotangent",
+     "cot"
+    ],
+    [
+     "Arccosine",
+     "arccos"
+    ],
+    [
+     "Arctangent",
+     "arctan"
+    ],
+    [
+     "Hyperbolic cosine",
+     "cosh"
+    ],
+    [
+     "Exponential function",
+     "exp"
+    ],
+    "Gamma function",
+    "Beta function",
+    "Riemann zeta function",
+    "Sample mean",
+    "Covariance",
+    "Euler-Mascheroni constant",
+    "Catalan's constant",
+    "Radian",
+    "Gradian",
+    "Spherical angle",
+    "Diameter",
+    [
+     "Beth number",
+     "beth"
+    ],
+    "Iverson bracket",
+    "Legendre symbol",
+    "Christoffel symbol",
+    "Circumflex",
+    "Underscore",
+    "Bullet",
+    [
+     "Circled plus",
+     "oplus"
+    ],
+    "Circled times",
+    [
+     "Bowtie",
+     "join"
+    ],
+    "Assignment",
+    "Subtraction"
    ]
   },
   {
@@ -6968,13 +8206,22 @@
    ],
    "text": "Name a type of angle or angle relationship",
    "answers": [
-    "Acute",
+    [
+     "Acute",
+     "acute angled"
+    ],
     "Obtuse",
     [
      "Right",
-     "Right angle"
+     "Right angle",
+     "square angle",
+     "square corner",
+     "perpendicular"
     ],
-    "Reflex",
+    [
+     "Reflex",
+     "reflexive"
+    ],
     [
      "Straight",
      "Straight angle"
@@ -7014,7 +8261,11 @@
      "Full rotation",
      "Revolution",
      "Full angle",
-     "Round angle"
+     "Round angle",
+     "complete turn",
+     "whole turn",
+     "full circle",
+     "complete rotation"
     ],
     [
      "Zero angle",
@@ -7080,8 +8331,14 @@
     "Angle of reflection",
     "Angle of refraction",
     "Critical angle",
-    "Half turn",
-    "Quarter turn",
+    [
+     "Half turn",
+     "180 degree turn"
+    ],
+    [
+     "Quarter turn",
+     "90 degree turn"
+    ],
     "Three-quarter turn",
     "Exterior angle of a polygon",
     "Interior opposite angles",
@@ -7099,7 +8356,57 @@
     "Angle of rotation",
     "Angle between two lines",
     "Angle between a line and a plane",
-    "Angle between two planes"
+    "Angle between two planes",
+    "Right-angled",
+    [
+     "Angles round a point",
+     "angles around a point"
+    ],
+    "Interior angles",
+    "Exterior angles",
+    "Angle bisector",
+    "Vertex angle",
+    "Apex angle",
+    "Base angle",
+    "Opposite angle",
+    [
+     "90 degrees",
+     "90 degree angle"
+    ],
+    [
+     "180 degrees",
+     "180 degree angle"
+    ],
+    [
+     "360 degrees",
+     "360 degree angle"
+    ],
+    "Consecutive angles",
+    "Plane angle",
+    [
+     "Curvilinear angle",
+     "curved angle"
+    ],
+    "Golden angle",
+    "Magic angle",
+    "Angle of attack",
+    "Bearing",
+    [
+     "Azimuth",
+     "azimuth angle"
+    ],
+    "Zenith angle",
+    "Angular diameter",
+    "Exterior angle of a triangle",
+    "Principal angle",
+    "Half angle",
+    "Supplement",
+    "Complement",
+    "Explement",
+    "Signed angle",
+    "Internal angle",
+    "External angle",
+    "Horn angle"
    ]
   },
   {
@@ -7117,7 +8424,9 @@
     [
      "Centimetre",
      "Centimeter",
-     "cm"
+     "cm",
+     "centimetres",
+     "centi"
     ],
     [
      "Metre",
@@ -7127,7 +8436,10 @@
     [
      "Kilometre",
      "Kilometer",
-     "km"
+     "km",
+     "klick",
+     "K",
+     "kilometres"
     ],
     [
      "Milligram",
@@ -7143,30 +8455,40 @@
      "Kilogram",
      "Kilo",
      "kg",
-     "Kilogramme"
+     "Kilogramme",
+     "kilos"
     ],
     [
      "Tonne",
      "Metric ton",
-     "t"
+     "t",
+     "tonnes"
     ],
     [
      "Millilitre",
      "Milliliter",
-     "ml"
+     "ml",
+     "mil",
+     "mls",
+     "mils"
     ],
     [
      "Centilitre",
-     "cl"
+     "cl",
+     "centiliter"
     ],
     [
      "Litre",
      "Liter",
-     "l"
+     "l",
+     "litres"
     ],
     [
      "Cubic metre",
-     "m3"
+     "m3",
+     "cubic meter",
+     "metre cubed",
+     "metres cubed"
     ],
     [
      "Hectare",
@@ -7174,16 +8496,23 @@
     ],
     [
      "Square metre",
-     "m2"
+     "m2",
+     "square meter",
+     "metre squared",
+     "metres squared",
+     "sq m"
     ],
     [
      "Square kilometre",
-     "km2"
+     "km2",
+     "square kilometer",
+     "kilometre squared"
     ],
     [
      "Cubic centimetre",
      "cc",
-     "cm3"
+     "cm3",
+     "cubic centimeter"
     ],
     [
      "Micrometre",
@@ -7208,7 +8537,8 @@
     ],
     [
      "Decimetre",
-     "dm"
+     "dm",
+     "decimeter"
     ],
     [
      "Decametre",
@@ -7217,20 +8547,33 @@
     ],
     [
      "Square centimetre",
-     "cm2"
+     "cm2",
+     "square centimeter",
+     "centimetre squared",
+     "centimetres squared"
     ],
     [
      "Microgram",
-     "mcg"
+     "mcg",
+     "microgramme"
     ],
     [
      "Centigram",
      "cg"
     ],
-    "Cubic millimetre",
+    [
+     "Cubic millimetre",
+     "mm3"
+    ],
     "Cubic kilometre",
-    "Cubic decimetre",
-    "Square millimetre",
+    [
+     "Cubic decimetre",
+     "dm3"
+    ],
+    [
+     "Square millimetre",
+     "mm2"
+    ],
     "Square decimetre",
     "Are",
     "Decare",
@@ -7244,8 +8587,15 @@
     "Ångström",
     "Nanogram",
     "Picogram",
-    "Decagram",
-    "Hectogram",
+    [
+     "Decagram",
+     "dag",
+     "dekagram"
+    ],
+    [
+     "Hectogram",
+     "hg"
+    ],
     "Megagram",
     "Gigagram",
     "Kilotonne",
@@ -7283,7 +8633,42 @@
     "Square nanometre",
     "Cubic hectometre",
     "Cubic decametre",
-    "Square decametre"
+    "Square decametre",
+    "Ronnametre",
+    "Quettametre",
+    "Rontometre",
+    "Quectometre",
+    "Ronnagram",
+    "Quettagram",
+    "Rontogram",
+    "Myriametre",
+    "Deciare",
+    "Teralitre",
+    "Petalitre",
+    "Attolitre",
+    "Zeptolitre",
+    "Exalitre",
+    [
+     "Cubic micrometre",
+     "cubic micron"
+    ],
+    "Cubic nanometre",
+    "Cubic megametre",
+    "Cubic gigametre",
+    "Cubic picometre",
+    "Square megametre",
+    "Square picometre",
+    "Square femtometre",
+    "Square gigametre",
+    [
+     "Dalton",
+     "atomic mass unit",
+     "unified atomic mass unit"
+    ],
+    "X unit",
+    "Grave",
+    "Dunam",
+    "Stremma"
    ]
   },
   {
@@ -7293,27 +8678,46 @@
    ],
    "text": "Name a word for a specific number of things (like dozen)",
    "answers": [
-    "Dozen",
-    "Score",
-    "Gross",
+    [
+     "Dozen",
+     "doz"
+    ],
+    [
+     "Score",
+     "20"
+    ],
+    [
+     "Gross",
+     "dozen dozen",
+     "12 dozen",
+     "144"
+    ],
     [
      "Pair",
      "Brace"
     ],
-    "Couple",
+    [
+     "Couple",
+     "couple of",
+     "pair of"
+    ],
     [
      "Trio",
      "Triplet"
     ],
     "Quartet",
     "Quintet",
-    "Century",
+    [
+     "Century",
+     "hundred runs"
+    ],
     "Decade",
     "Millennium",
     [
      "Baker's dozen",
      "Bakers dozen",
-     "Long dozen"
+     "Long dozen",
+     "thirteen"
     ],
     [
      "Half-dozen",
@@ -7352,18 +8756,37 @@
     "Quintuplets",
     "Sextuplets",
     "Octuplets",
-    "Hat-trick",
+    [
+     "Hat-trick",
+     "three goals"
+    ],
     "Triple",
-    "Double",
+    [
+     "Double",
+     "two times"
+    ],
     "Quadruple",
     "Quintuple",
     "Half",
     "Quarter",
     "Third",
-    "Ton",
-    "Grand",
-    "Pony",
-    "Monkey",
+    [
+     "Ton",
+     "hundred quid"
+    ],
+    [
+     "Grand",
+     "K",
+     "G"
+    ],
+    [
+     "Pony",
+     "25 quid"
+    ],
+    [
+     "Monkey",
+     "500 quid"
+    ],
     "Bicentenary",
     "Centenary",
     "Sesquicentennial",
@@ -7480,7 +8903,95 @@
     "Ace",
     "Deuce",
     "Trey",
-    "Mole"
+    "Mole",
+    "One",
+    "Two",
+    "Three",
+    "Four",
+    "Five",
+    "Six",
+    "Seven",
+    "Eight",
+    "Nine",
+    "Ten",
+    "Eleven",
+    "Twelve",
+    "Both",
+    "Unity",
+    "Once",
+    "Twice",
+    "Thrice",
+    "Singleton",
+    "Tuple",
+    "Decuple",
+    "Pentuple",
+    "Doublet",
+    "Duplicate",
+    "Quintuplicate",
+    "Sextuplet",
+    "Septuplet",
+    "Octuplet",
+    "Nonuplet",
+    "Duodecet",
+    [
+     "Dectet",
+     "decet",
+     "tentet"
+    ],
+    "Duad",
+    "Vigintennial",
+    "Semicentennial",
+    "Quasquicentennial",
+    "Dodransbicentennial",
+    "Quadricentennial",
+    "Quincentennial",
+    "Sexcentenary",
+    [
+     "Septcentenary",
+     "septuacentennial"
+    ],
+    [
+     "Octocentenary",
+     "octocentennial"
+    ],
+    "Demisemiseptcentennial",
+    "Quindecennial",
+    "Vicennial",
+    "Two dozen",
+    "Dozens",
+    "Twofold",
+    "Fourfold",
+    "Nelson",
+    "Double Nelson",
+    "Triple Nelson",
+    [
+     "Five-for",
+     "five-wicket haul",
+     "michelle"
+    ],
+    "Turkey",
+    "Four of a kind",
+    "Three of a kind",
+    "Man alive",
+    "Pack",
+    "Deck",
+    "Fifth",
+    "Sixth",
+    "Eighth",
+    "Tenth",
+    "Hundredth",
+    "Quarter century",
+    "Cock and hen",
+    "Mil",
+    "Yard",
+    "Arab",
+    "Kharab",
+    "Octodecillion",
+    "Undecillion",
+    "Duodecillion",
+    "Tredecillion",
+    "Vigintillion",
+    "Singles"
    ]
   },
   {
@@ -7492,33 +9003,61 @@
    "answers": [
     [
      "Bunsen burner",
-     "Bunsen"
+     "Bunsen",
+     "gas burner",
+     "gas bunsen",
+     "burner"
     ],
-    "Test tube",
+    [
+     "Test tube",
+     "ignition tube",
+     "test tubes",
+     "tubes"
+    ],
     "Beaker",
     [
      "Conical flask",
-     "Erlenmeyer flask"
+     "Erlenmeyer flask",
+     "titration flask"
     ],
-    "Pipette",
-    "Burette",
+    [
+     "Pipette",
+     "pipet"
+    ],
+    [
+     "Burette",
+     "buret"
+    ],
     "Tripod",
     [
      "Gauze",
      "Wire gauze",
      "Gauze mat"
     ],
-    "Crucible",
+    [
+     "Crucible",
+     "crucibles"
+    ],
     "Tongs",
     [
      "Measuring cylinder",
-     "Graduated cylinder"
+     "Graduated cylinder",
+     "measuring tube"
     ],
-    "Petri dish",
-    "Microscope",
+    [
+     "Petri dish",
+     "petri dishes",
+     "petrie dish"
+    ],
+    [
+     "Microscope",
+     "microscopes"
+    ],
     [
      "Balance",
-     "Scales"
+     "Scales",
+     "weighing scales",
+     "weighing balance"
     ],
     [
      "Clamp stand",
@@ -7540,7 +9079,9 @@
      "Safety goggles",
      "Goggles",
      "Safety glasses",
-     "Safety specs"
+     "Safety specs",
+     "safety googles",
+     "eye protection"
     ],
     [
      "Glass rod",
@@ -7577,9 +9118,13 @@
     [
      "Bung",
      "Stopper",
-     "Rubber bung"
+     "Rubber bung",
+     "test tube bung"
     ],
-    "Lab coat",
+    [
+     "Lab coat",
+     "white coat"
+    ],
     [
      "Fume cupboard",
      "Fume hood"
@@ -7594,7 +9139,10 @@
      "Splint",
      "Wooden splint"
     ],
-    "Litmus paper",
+    [
+     "Litmus paper",
+     "litmus"
+    ],
     "Indicator paper",
     "Universal indicator",
     [
@@ -7850,11 +9398,15 @@
     "Viscosity tube",
     [
      "Displacement can",
-     "Eureka can"
+     "Eureka can",
+     "overflow can"
     ],
     "Density bottle",
     "Hydrometer",
-    "Manometer",
+    [
+     "Manometer",
+     "U-tube manometer"
+    ],
     "Barometer",
     "U-tube",
     "Bourdon gauge",
@@ -7874,7 +9426,10 @@
     "Sieve",
     "Ring stand",
     "Iron ring",
-    "Face shield",
+    [
+     "Face shield",
+     "visor"
+    ],
     "Lab apron",
     "Latex gloves",
     "Nitrile gloves",
@@ -7893,12 +9448,106 @@
     "Weighing paper",
     "Funnel stand",
     "Suction pump",
-    "Aspirator",
+    [
+     "Aspirator",
+     "water aspirator"
+    ],
     "Rotary evaporator",
     "First aid kit",
     "Spill kit",
     "Sharps bin",
-    "Broken glass bin"
+    "Broken glass bin",
+    "Scissors",
+    "Apron",
+    "Tap",
+    "Calculator",
+    "Safety shower",
+    "Scoopula",
+    "Magnet",
+    "Electromagnet",
+    "Battery",
+    "Wires",
+    "Circuit board",
+    "Motor",
+    "Solar cell",
+    "Candle",
+    "Periodic table",
+    "Telescope",
+    "Hygrometer",
+    "Anemometer",
+    "Rain gauge",
+    "Seismometer",
+    "Pressure gauge",
+    "Analytical balance",
+    "Gyroscope",
+    "Bimetallic strip",
+    [
+     "Electrodes",
+     "electrode"
+    ],
+    "Schlenk flask",
+    "Vigreux column",
+    "Soxhlet extractor",
+    "Cold finger",
+    "Separatory funnel",
+    "Furnace",
+    "Refrigerator",
+    "Freezer",
+    "Gas chromatograph",
+    [
+     "PCR machine",
+     "thermal cycler"
+    ],
+    "Mass spectrometer",
+    "Spectrophotometer",
+    "Cuvette",
+    "Refractometer",
+    "Viscometer",
+    "Vortex mixer",
+    "Shaker",
+    "Electron microscope",
+    "Agar",
+    "Bioreactor",
+    "Capacitor",
+    "Transformer",
+    "Soldering iron",
+    "Fuse",
+    [
+     "Magnetic compass",
+     "compass"
+    ],
+    "Glass jar",
+    "Glass plate",
+    "Vial",
+    [
+     "Alcohol burner",
+     "alcohol lamp"
+    ],
+    "Teclu burner",
+    [
+     "Gas lighter",
+     "flint lighter",
+     "spark lighter",
+     "striker"
+    ],
+    "Oxygen sensor",
+    "Carbon dioxide sensor",
+    "Pressure sensor",
+    "Accelerometer",
+    "Laptop",
+    "Computer",
+    "Pipette tip",
+    "Eudiometer",
+    [
+     "Pycnometer",
+     "relative density bottle",
+     "specific gravity bottle"
+    ],
+    "Barograph",
+    "Thermocouple",
+    "Infrared thermometer",
+    "Liquid crystal thermometer",
+    "Alcohol thermometer"
    ]
   },
   {
@@ -7910,28 +9559,45 @@
    "answers": [
     [
      "Kinetic",
-     "Movement energy"
+     "Movement energy",
+     "moving energy",
+     "Kinetic energy"
     ],
     [
      "Potential",
-     "Potential energy"
+     "Potential energy",
+     "PE"
     ],
     [
      "Thermal",
      "Heat",
-     "Heat energy"
+     "Heat energy",
+     "warmth"
     ],
-    "Chemical",
+    [
+     "Chemical",
+     "Chemical energy"
+    ],
     [
      "Electrical",
-     "Electric"
+     "Electric",
+     "electricity"
     ],
-    "Nuclear",
+    [
+     "Nuclear",
+     "atomic energy"
+    ],
     [
      "Light",
-     "Radiant"
+     "Radiant",
+     "luminous energy",
+     "Light energy"
     ],
-    "Sound",
+    [
+     "Sound",
+     "noise energy",
+     "Sound energy"
+    ],
     [
      "Gravitational",
      "Gravitational potential",
@@ -7953,7 +9619,10 @@
     "Motion",
     "Stored energy",
     "Chemical potential",
-    "Solar",
+    [
+     "Solar",
+     "sun"
+    ],
     "Atomic",
     "Kinetic store",
     "Thermal store",
@@ -7968,7 +9637,10 @@
     "Acoustic",
     "Ionisation",
     "Dark energy",
-    "Mass energy",
+    [
+     "Mass energy",
+     "mass"
+    ],
     "Rest energy",
     "Zero-point energy",
     "Vacuum energy",
@@ -7976,7 +9648,65 @@
     "Electric potential energy",
     "Surface energy",
     "Seismic energy",
-    "Photon energy"
+    "Photon energy",
+    "Wind",
+    "Wind energy",
+    "Wave",
+    "Wave energy",
+    "Tidal",
+    "Hydroelectric",
+    "Geothermal",
+    "Biomass",
+    [
+     "Electrochemical",
+     "electrochemical energy"
+    ],
+    "Free energy",
+    "Gibbs free energy",
+    "Helmholtz free energy",
+    "Exergy",
+    [
+     "Latent heat",
+     "latent"
+    ],
+    "Sensible heat",
+    "Specific heat",
+    "Electromagnetic radiation",
+    [
+     "Translational",
+     "translational kinetic energy",
+     "translational energy"
+    ],
+    "Hydraulic",
+    "Pneumatic",
+    "Bond energy",
+    "Activation energy",
+    "Lattice energy",
+    "Nuclear binding energy",
+    "Nuclear fission",
+    "Nuclear fusion",
+    "Fusion energy",
+    "Geothermal energy",
+    "Hydro",
+    "Elastic strain",
+    "Electrical potential",
+    "Infrared",
+    "Microwave",
+    "Ultraviolet",
+    "X-ray",
+    "Radiation",
+    "Radioactive",
+    "Interaction energy",
+    "Gravitational binding energy",
+    "Photovoltaic",
+    "Vibration",
+    [
+     "Biological",
+     "biochemical"
+    ],
+    "Magnetic potential energy",
+    "Pressure energy",
+    "Nuclear potential energy"
    ]
   },
   {
@@ -7986,53 +9716,81 @@
    ],
    "text": "Name a source of energy used to generate electricity",
    "answers": [
-    "Coal",
+    [
+     "Coal",
+     "black coal",
+     "burning coal"
+    ],
     [
      "Gas",
-     "Natural gas"
+     "Natural gas",
+     "gas power station",
+     "gas turbines"
     ],
     "Oil",
     [
      "Nuclear",
-     "Nuclear power"
+     "Nuclear power",
+     "nuclear energy",
+     "atomic energy"
     ],
     [
      "Wind",
      "Wind power",
-     "Wind turbines"
+     "Wind turbines",
+     "windmill",
+     "wind energy",
+     "windmills"
     ],
     [
      "Solar",
      "Solar power",
      "Solar panels",
      "Photovoltaic",
-     "Solar PV"
+     "Solar PV",
+     "solar energy"
     ],
     [
      "Hydroelectric",
      "Hydro",
      "Hydropower",
-     "Hydroelectricity"
+     "Hydroelectricity",
+     "hydroelectric dam",
+     "water power"
     ],
     [
      "Tidal",
-     "Tidal power"
+     "Tidal power",
+     "tidal energy"
     ],
     [
      "Wave",
-     "Wave power"
+     "Wave power",
+     "wave energy",
+     "sea waves"
     ],
-    "Geothermal",
-    "Biomass",
+    [
+     "Geothermal",
+     "geothermal energy"
+    ],
+    [
+     "Biomass",
+     "organic matter",
+     "plant matter"
+    ],
     "Biofuel",
     "Hydrogen",
     "Peat",
     [
      "Waste",
      "Energy from waste",
-     "Incineration"
+     "Incineration",
+     "refuse"
     ],
-    "Pumped storage",
+    [
+     "Pumped storage",
+     "pumped hydro"
+    ],
     "Diesel",
     [
      "Wood",
@@ -8121,7 +9879,128 @@
     "Petrol generator",
     "Petrol",
     "Hand crank",
-    "Bicycle dynamo"
+    "Bicycle dynamo",
+    [
+     "Sun",
+     "sunlight"
+    ],
+    "Water",
+    "Battery",
+    "Steam",
+    "Heat",
+    "Anthracite",
+    "Bituminous coal",
+    "Coke",
+    "Charcoal",
+    "Oil shale",
+    [
+     "Tar sands",
+     "oil sands"
+    ],
+    "Petroleum coke",
+    [
+     "LNG",
+     "liquefied natural gas"
+    ],
+    [
+     "LPG",
+     "liquefied petroleum gas",
+     "propane"
+    ],
+    "Butane",
+    "Gas oil",
+    "Jet fuel",
+    "Blast furnace gas",
+    [
+     "Syngas",
+     "synthesis gas"
+    ],
+    "Wood gas",
+    "Compressed air",
+    "Compressed air energy storage",
+    "Flywheel",
+    "Solar cell",
+    "Rooftop solar",
+    "Floating solar",
+    "Solar chimney",
+    "Solar furnace",
+    "Parabolic trough",
+    "Solar pond",
+    "Molten salt",
+    "Hot dry rock",
+    "Enhanced geothermal system",
+    "Dry steam",
+    "Binary cycle",
+    "Hot springs",
+    "Tidal range",
+    [
+     "Ocean currents",
+     "marine current power"
+    ],
+    "Marine energy",
+    "Ocean energy",
+    "Wave farm",
+    "Small hydro",
+    "Pico hydro",
+    "Dynamic tidal power",
+    "River",
+    "Waterfall",
+    "Geothermal heat",
+    "Biodegradable waste",
+    "Food waste",
+    "Agricultural waste",
+    [
+     "Municipal waste",
+     "household rubbish",
+     "rubbish"
+    ],
+    "Industrial waste",
+    [
+     "Manure",
+     "slurry"
+    ],
+    "Energy crops",
+    "Miscanthus",
+    "Switchgrass",
+    "Corn",
+    "Maize",
+    "Sugar cane",
+    "Sawdust",
+    "Algae",
+    "Jatropha",
+    "Tallow",
+    "Used cooking oil",
+    "Wood waste",
+    "Biochar",
+    "Green hydrogen",
+    "Methanol",
+    "Ethanol",
+    "Biomethane",
+    "Microbial fuel cell",
+    "Enriched uranium",
+    "Uranium-235",
+    "MOX fuel",
+    "Deuterium",
+    "Tritium",
+    "Fast breeder reactor",
+    "Pressurised water reactor",
+    "Molten salt reactor",
+    "Radioactive decay",
+    "Plutonium-238",
+    "Strontium-90",
+    "Kinetic energy",
+    "Chemical energy",
+    "Thermophotovoltaic",
+    "Triboelectric",
+    "Vibration",
+    "Lightning",
+    "Waste heat",
+    "Cogeneration",
+    "Gas turbine",
+    "Steam turbine",
+    "Microturbine",
+    "Dynamo",
+    "Electrochemical cell"
    ]
   },
   {
@@ -8131,16 +10010,28 @@
    ],
    "text": "Name a component used in an electric circuit",
    "answers": [
-    "Resistor",
+    [
+     "Resistor",
+     "resister"
+    ],
     "Capacitor",
     "Diode",
-    "Transistor",
+    [
+     "Transistor",
+     "NPN",
+     "PNP"
+    ],
     [
      "Battery",
      "Cell",
-     "Power supply"
+     "Power supply",
+     "batteries"
     ],
-    "Switch",
+    [
+     "Switch",
+     "on off switch",
+     "electrical switch"
+    ],
     [
      "Bulb",
      "Lamp",
@@ -8148,13 +10039,18 @@
     ],
     [
      "LED",
-     "Light-emitting diode"
+     "Light-emitting diode",
+     "LED light"
     ],
     "Fuse",
     "Ammeter",
     "Voltmeter",
     "Motor",
-    "Buzzer",
+    [
+     "Buzzer",
+     "sounder",
+     "beeper"
+    ],
     [
      "LDR",
      "Light-dependent resistor",
@@ -8164,9 +10060,13 @@
     [
      "Variable resistor",
      "Rheostat",
-     "Potentiometer"
+     "Potentiometer",
+     "pot"
     ],
-    "Wire",
+    [
+     "Wire",
+     "electrical wire"
+    ],
     [
      "Inductor",
      "Coil"
@@ -8183,7 +10083,9 @@
     [
      "Integrated circuit",
      "Chip",
-     "Microchip"
+     "Microchip",
+     "IC",
+     "computer chip"
     ],
     "Logic gate",
     "Crystal oscillator",
@@ -8292,7 +10194,10 @@
     "Magnet",
     "Reed relay",
     "Contactor",
-    "Encoder",
+    [
+     "Encoder",
+     "rotary encoder"
+    ],
     "Stepper motor",
     "Servo",
     "Solar cell",
@@ -8399,7 +10304,215 @@
     "Earth leakage circuit breaker",
     "Fuse box",
     "Consumer unit",
-    "Junction box"
+    "Junction box",
+    "Power supply unit",
+    "DC power supply",
+    "AC power supply",
+    "Dry cell",
+    "Alkaline battery",
+    "Lithium-ion battery",
+    "Galvanic cell",
+    "Fan",
+    "Alarm",
+    [
+     "Heating element",
+     "heater coil"
+    ],
+    "Electric heater",
+    [
+     "Push button",
+     "button",
+     "push-button switch"
+    ],
+    "Limit switch",
+    "Light switch",
+    "Knife switch",
+    "Mercury switch",
+    [
+     "Single-pole single-throw switch",
+     "SPST"
+    ],
+    "Solid-state relay",
+    "Motion sensor",
+    "Gas sensor",
+    "Pressure sensor",
+    "Proximity sensor",
+    "Magnetic sensor",
+    "Hall effect sensor",
+    "Magnetometer",
+    "Voltage divider",
+    "Attenuator",
+    "Surface mount resistor",
+    "Shunt",
+    "Current limiting resistor",
+    "NTC thermistor",
+    [
+     "Mica capacitor",
+     "silver mica capacitor"
+    ],
+    "Paper capacitor",
+    "Decoupling capacitor",
+    "Coupling capacitor",
+    "Tuning capacitor",
+    "Air core inductor",
+    "Toroidal inductor",
+    "Step-up transformer",
+    "Step-down transformer",
+    "Audio transformer",
+    "Voltage transformer",
+    "Toroidal transformer",
+    "Flyback transformer",
+    "Balun",
+    "Filter",
+    "Low-pass filter",
+    "High-pass filter",
+    "Resonator",
+    "Ceramic resonator",
+    "Power diode",
+    "Avalanche photodiode",
+    "Constant-current diode",
+    "Germanium diode",
+    [
+     "Crystal diode",
+     "cat's whisker"
+    ],
+    "Selenium rectifier",
+    "Silicon controlled rectifier",
+    "NPN transistor",
+    [
+     "Field-effect transistor",
+     "FET"
+    ],
+    "Junction transistor",
+    "Unijunction transistor",
+    "Insulated-gate bipolar transistor",
+    "Power transistor",
+    "Thin-film transistor",
+    "CMOS",
+    "Triode",
+    "Tetrode",
+    "Pentode",
+    "Vacuum diode",
+    "Thyratron",
+    "Klystron",
+    "Magnetron",
+    "Travelling-wave tube",
+    [
+     "Fluorescent tube",
+     "fluorescent lamp"
+    ],
+    "Incandescent lamp",
+    "Starter",
+    "Dot matrix display",
+    "Liquid crystal display",
+    "Plasma display",
+    "Vacuum fluorescent display",
+    "LED matrix",
+    "Meter",
+    "Oscilloscope",
+    "Signal generator",
+    "Multivibrator",
+    "Inverter",
+    "Converter",
+    "DC-to-DC converter",
+    "Switched-mode power supply",
+    "Uninterruptible power supply",
+    "Charger",
+    "Charge pump",
+    "Adder",
+    "Buffer",
+    "Register",
+    "Clock",
+    "Memory",
+    "DRAM",
+    "CPU",
+    "GPU",
+    "System on a chip",
+    "Application-specific integrated circuit",
+    "Digital signal processor",
+    "CPLD",
+    "Programmable logic device",
+    "Timer",
+    "Audio amplifier",
+    "Differential amplifier",
+    "Instrumentation amplifier",
+    "Mixer",
+    "Modulator",
+    "Phase-locked loop",
+    "Waveguide",
+    "Coaxial cable",
+    "Copper wire",
+    "Fuse wire",
+    "Insulated wire",
+    "Conductor",
+    "Insulator",
+    "Electrode",
+    "Anode",
+    "Cathode",
+    [
+     "Stripboard",
+     "Veroboard"
+    ],
+    "Perfboard",
+    "Circuit board",
+    "Motherboard",
+    "Test point",
+    "Via",
+    "Solder joint",
+    "Crimp connector",
+    [
+     "Phone connector",
+     "jack plug",
+     "audio jack",
+     "headphone jack"
+    ],
+    "D-sub",
+    "Pin header",
+    "Binding post",
+    "Screw terminal",
+    "Extension lead",
+    "Wall socket",
+    "Dimmer",
+    "Residual current circuit breaker",
+    "MCCB",
+    [
+     "Polyfuse",
+     "resettable fuse"
+    ],
+    "Gas discharge tube",
+    "Lightning arrester",
+    "Snubber",
+    "Metal-oxide varistor",
+    "Thermal cutoff",
+    [
+     "Ground",
+     "earth connection"
+    ],
+    "Digital potentiometer",
+    "Slider",
+    "Induction motor",
+    "Commutator",
+    "Armature",
+    "Induction coil",
+    "Rotor",
+    "Delay line",
+    "Charge-coupled device",
+    "Image sensor",
+    "Radio receiver",
+    "Transmitter",
+    "Laser",
+    "Thermoelectric generator",
+    "Bimetallic strip",
+    "Motor driver",
+    "H-bridge",
+    "Voltage source",
+    "Current source",
+    "Dependent source",
+    "Gyrator",
+    "Circulator",
+    "Coupler",
+    "Splitter",
+    "Battery pack"
    ]
   },
   {
@@ -8412,35 +10525,50 @@
     [
      "Gravity",
      "Gravitational force",
-     "Gravitational pull"
+     "Gravitational pull",
+     "gravitational attraction",
+     "gravity pull"
     ],
-    "Friction",
-    "Tension",
+    [
+     "Friction",
+     "rubbing"
+    ],
+    [
+     "Tension",
+     "pulling tight"
+    ],
     [
      "Upthrust",
-     "Buoyancy"
+     "Buoyancy",
+     "upward thrust"
     ],
     [
      "Air resistance",
      "Drag",
-     "Wind resistance"
+     "Wind resistance",
+     "air drag"
     ],
     "Thrust",
     [
      "Normal reaction",
      "Reaction force",
      "Normal force",
-     "Normal contact force"
+     "Normal contact force",
+     "normal"
     ],
     [
      "Magnetic force",
-     "Magnetism"
+     "Magnetism",
+     "magnet"
     ],
     [
      "Electrostatic force",
      "Electrostatic"
     ],
-    "Weight",
+    [
+     "Weight",
+     "weight force"
+    ],
     "Lift",
     [
      "Centripetal force",
@@ -8452,13 +10580,18 @@
     ],
     [
      "Applied force",
-     "Push"
+     "Push",
+     "pushing"
     ],
     [
      "Pull",
-     "Pulling force"
+     "Pulling force",
+     "pulling"
     ],
-    "Compression",
+    [
+     "Compression",
+     "compressive"
+    ],
     [
      "Strong nuclear force",
      "Strong force"
@@ -8473,13 +10606,17 @@
     ],
     [
      "Centrifugal force",
-     "Centrifugal"
+     "Centrifugal",
+     "reactive centrifugal force"
     ],
     "Surface tension",
     "Water resistance",
     "Contact force",
     "Non-contact force",
-    "Electric force",
+    [
+     "Electric force",
+     "electricity"
+    ],
     "Electrical force",
     "Static",
     "Buoyant force",
@@ -8558,7 +10695,80 @@
     "Electroweak force",
     "Residual strong force",
     "Gyroscopic force",
-    "Load"
+    "Load",
+    "Electric",
+    "Gravitational",
+    "Nuclear",
+    "Stretch",
+    "Action",
+    "Action and reaction",
+    "Traction",
+    "Resistance",
+    "Retarding force",
+    "Attractive force",
+    "Repulsive force",
+    "Gravitation",
+    "Electromagnetic",
+    "Fundamental force",
+    "Conservative force",
+    "Central force",
+    "Body force",
+    "Surface force",
+    "External force",
+    "Internal force",
+    "Mechanical force",
+    "Physical force",
+    "Inertia",
+    "Shear",
+    "Shear stress",
+    "Stress",
+    "Couple",
+    "Bending moment",
+    "Pressure drag",
+    "Parasitic drag",
+    [
+     "Skin friction",
+     "skin friction drag"
+    ],
+    "Aerodynamic drag",
+    "Internal friction",
+    "Sliding friction",
+    "Lateral force",
+    [
+     "Magnus force",
+     "Magnus effect"
+    ],
+    "Stokes drag",
+    "Air pressure",
+    "Atmospheric pressure",
+    "Hydrostatic pressure",
+    "Osmotic pressure",
+    "Degeneracy pressure",
+    "Propulsion",
+    "Elasticity",
+    "Coulomb force",
+    "Hydrogen bond",
+    "Electrostatic repulsion",
+    "Gradient force",
+    "Wind load",
+    "Effort",
+    "Four-force",
+    [
+     "Generalized force",
+     "generalised force"
+    ],
+    "Apparent weight",
+    "Capillary action",
+    "Air friction",
+    [
+     "Upward force",
+     "upwards force"
+    ],
+    "Downward force",
+    [
+     "Tensional force",
+     "tension force"
+    ]
    ]
   },
   {
@@ -9300,21 +11510,36 @@
    ],
    "text": "Name a type of rock (like granite)",
    "answers": [
-    "Granite",
-    "Basalt",
+    [
+     "Granite",
+     "granite rock"
+    ],
+    [
+     "Basalt",
+     "basalt lava"
+    ],
     "Limestone",
     "Sandstone",
-    "Slate",
+    [
+     "Slate",
+     "roof slate"
+    ],
     "Marble",
     "Chalk",
     "Shale",
     "Obsidian",
-    "Pumice",
+    [
+     "Pumice",
+     "pumice stone"
+    ],
     "Quartzite",
     "Gneiss",
     "Schist",
     "Flint",
-    "Coal",
+    [
+     "Coal",
+     "black coal"
+    ],
     "Conglomerate",
     "Gabbro",
     [
@@ -9326,7 +11551,10 @@
     "Tuff",
     "Mudstone",
     "Siltstone",
-    "Dolomite",
+    [
+     "Dolomite",
+     "dolomite rock"
+    ],
     "Diorite",
     "Peridotite",
     "Breccia",
@@ -9602,15 +11830,146 @@
     "Listvenite",
     "Tactite",
     "Enderbite",
-    "Sedimentary rock",
-    "Igneous rock",
-    "Metamorphic rock",
+    [
+     "Sedimentary rock",
+     "sedimentary"
+    ],
+    [
+     "Igneous rock",
+     "igneous"
+    ],
+    [
+     "Metamorphic rock",
+     "metamorphic"
+    ],
     "Plutonic rock",
     "Extrusive rock",
     "Intrusive rock",
     "Clastic rock",
     "Carbonate rock",
-    "Pyroclastic rock"
+    "Pyroclastic rock",
+    "Meteorite",
+    "Moon rock",
+    "Alabaster",
+    "Onyx",
+    "Lapis lazuli",
+    "Jade",
+    "Jasper",
+    "Agate",
+    "Chalcedony",
+    "Novaculite",
+    "Brownstone",
+    "Freestone",
+    "Fieldstone",
+    "Red sandstone",
+    "White marble",
+    "Black marble",
+    "Green marble",
+    "Parian marble",
+    "Pentelic marble",
+    "Aberdeen granite",
+    "Black granite",
+    "Quartz diorite",
+    "Quartzolite",
+    "Quartz schist",
+    "Blue lias",
+    "Lias",
+    "Magnesian limestone",
+    "Portland limestone",
+    "Dolomitic limestone",
+    "Dolostone",
+    "Clipsham stone",
+    "Ancaster stone",
+    "Beer stone",
+    "Jerusalem stone",
+    "Pietra serena",
+    "Peperino",
+    "Tuffeau",
+    "Indiana limestone",
+    "Sylvinite",
+    "Whiteschist",
+    "Calcflinta",
+    "Metapelite",
+    "Fault breccia",
+    "Volcanic breccia",
+    "Impact breccia",
+    "Diamictite",
+    "Melange",
+    "Fanglomerate",
+    "Orthoquartzite",
+    "Grit",
+    "Lithic sandstone",
+    "Ganister",
+    "Bentonite",
+    "Black shale",
+    "Burgess shale",
+    "Taconite",
+    "Itabirite",
+    "Iron ore",
+    "Chromitite",
+    "Speleothem",
+    "Basaltic andesite",
+    "Trachyandesite",
+    "Trachybasalt",
+    "Basaltic trachyandesite",
+    "Rhyodacite",
+    "Pantellerite",
+    "Comendite",
+    "Nephelinite",
+    "Tephrite",
+    "Foidolite",
+    "Essexite",
+    "Theralite",
+    "Teschenite",
+    "Shonkinite",
+    "Monzodiorite",
+    "Monzogabbro",
+    "Alkali feldspar granite",
+    "Syenogranite",
+    "Trondhjemite",
+    "Mangerite",
+    "Leucogranite",
+    "Blairmorite",
+    "Kenyte",
+    "Harzburgite",
+    "Lherzolite",
+    "Wehrlite",
+    "Websterite",
+    "Orthopyroxenite",
+    "Clinopyroxenite",
+    "Hornblende gabbro",
+    "Minette",
+    "Appinite",
+    "Ankaramite",
+    "Flood basalt",
+    "Olivine basalt",
+    "Picrite basalt",
+    "Litchfieldite",
+    "Rhomb porphyry",
+    "Ultramafic rock",
+    "Mafic rock",
+    "Felsic rock",
+    "Chondrite",
+    "Achondrite",
+    "Carbonaceous chondrite",
+    "Ordinary chondrite",
+    "Pallasite",
+    "Iron meteorite",
+    "Stony meteorite",
+    "Stony-iron meteorite",
+    "Shergottite",
+    "Eucrite",
+    "Howardite",
+    "Diogenite",
+    "Ureilite",
+    "Aubrite",
+    "Lunar meteorite",
+    "Martian meteorite",
+    "Epidosite",
+    "Listwanite",
+    "Unakite",
+    "Llanite",
+    "Lumachelle"
    ]
   },
   {
@@ -9629,7 +11988,10 @@
     ],
     [
      "Brown trout",
-     "Trout"
+     "Trout",
+     "brownie",
+     "brownies",
+     "wild brown trout"
     ],
     "Roach",
     [
@@ -9639,16 +12001,25 @@
     "Rainbow trout",
     [
      "Eel",
-     "European eel"
+     "European eel",
+     "freshwater eel",
+     "common eel"
     ],
     [
      "Bream",
      "Common bream",
      "Bronze bream"
     ],
-    "Tench",
+    [
+     "Tench",
+     "tinca"
+    ],
     "Chub",
-    "Minnow",
+    [
+     "Minnow",
+     "minnows",
+     "Eurasian minnow"
+    ],
     [
      "Three-spined stickleback",
      "Stickleback"
@@ -9660,18 +12031,36 @@
      "Skimmer bream"
     ],
     "Dace",
-    "Barbel",
+    [
+     "Barbel",
+     "barbus"
+    ],
     "Gudgeon",
-    "Bleak",
+    [
+     "Bleak",
+     "common bleak"
+    ],
     "Ten-spined stickleback",
     [
      "Bullhead",
-     "Miller's thumb"
+     "Miller's thumb",
+     "sculpin"
     ],
-    "Stone loach",
+    [
+     "Stone loach",
+     "loach"
+    ],
     "Spined loach",
-    "Sea trout",
-    "Grayling",
+    [
+     "Sea trout",
+     "sewin",
+     "peal",
+     "finnock"
+    ],
+    [
+     "Grayling",
+     "lady of the stream"
+    ],
     [
      "Arctic charr",
      "Char",
@@ -9689,7 +12078,8 @@
     [
      "Zander",
      "Pike-perch",
-     "Pikeperch"
+     "Pikeperch",
+     "sander"
     ],
     [
      "Wels catfish",
@@ -9717,7 +12107,10 @@
      "Shad"
     ],
     "Twaite shad",
-    "Pumpkinseed",
+    [
+     "Pumpkinseed",
+     "pumpkinseed sunfish"
+    ],
     "Sunbleak",
     "Bitterling",
     "Goldfish",
@@ -9739,7 +12132,35 @@
     "Golden tench",
     "Ghost carp",
     "Gillaroo",
-    "Sonaghen"
+    "Sonaghen",
+    "Fathead minnow",
+    [
+     "Sturgeon",
+     "common sturgeon",
+     "European sturgeon",
+     "Atlantic sturgeon"
+    ],
+    "Burbot",
+    "Tiger trout",
+    "Parr",
+    [
+     "Black bass",
+     "largemouth bass"
+    ],
+    "Rock bass",
+    "Black bullhead",
+    "Channel catfish",
+    "Guppy",
+    "Grey mullet",
+    [
+     "Sea bass",
+     "bass"
+    ],
+    "Common dace",
+    "Common rudd",
+    "European bullhead",
+    "Common minnow",
+    "Crucian"
    ]
   },
   {
@@ -9749,16 +12170,23 @@
    ],
    "text": "Name a primate (a type of monkey, ape, lemur or other primate)",
    "answers": [
-    "Gorilla",
+    [
+     "Gorilla",
+     "gorrilla"
+    ],
     [
      "Chimpanzee",
      "Chimp",
-     "Common chimpanzee"
+     "Common chimpanzee",
+     "chimps",
+     "monkey chimp"
     ],
     [
      "Orangutan",
      "Orang-utan",
-     "Orangutan"
+     "Orangutan",
+     "orangatang",
+     "orang"
     ],
     [
      "Bonobo",
@@ -9775,7 +12203,10 @@
      "Howler monkey",
      "Howler"
     ],
-    "Spider monkey",
+    [
+     "Spider monkey",
+     "black spider monkey"
+    ],
     "Mandrill",
     "Colobus",
     "Langur",
@@ -9787,7 +12218,13 @@
     [
      "Human",
      "Homo sapiens",
-     "Man"
+     "Man",
+     "people",
+     "person",
+     "humans",
+     "us",
+     "woman",
+     "men"
     ],
     "Siamang",
     [
@@ -9934,7 +12371,10 @@
     "Tufted capuchin",
     "Weeper capuchin",
     "Mouse lemur",
-    "Grey mouse lemur",
+    [
+     "Grey mouse lemur",
+     "Gray mouse lemur"
+    ],
     "Madame Berthe's mouse lemur",
     "Dwarf lemur",
     "Fat-tailed dwarf lemur",
@@ -9956,7 +12396,11 @@
     "Angwantibo",
     "Philippine tarsier",
     "Spectral tarsier",
-    "Neanderthal",
+    [
+     "Neanderthal",
+     "Neanderthal man",
+     "Homo neanderthalensis"
+    ],
     "Simian",
     "Prosimian",
     "Strepsirrhine",
@@ -10005,7 +12449,10 @@
     "Myanmar snub-nosed monkey",
     "Pig-tailed langur",
     "Black-shanked douc",
-    "Grey-shanked douc",
+    [
+     "Grey-shanked douc",
+     "Gray-shanked douc"
+    ],
     "Zanzibar red colobus",
     "Olive colobus",
     "King colobus",
@@ -10069,7 +12516,461 @@
     "Dwarf galago",
     "Western tarsier",
     "Horsfield's tarsier",
-    "Pygmy tarsier"
+    "Pygmy tarsier",
+    "Titi monkey",
+    "Saki monkey",
+    "Leaf monkey",
+    "Surili",
+    "Lutung",
+    "White-bellied spider monkey",
+    "White-cheeked spider monkey",
+    "Red-faced spider monkey",
+    "Colobus monkey",
+    "Old World monkey",
+    "New World monkey",
+    "Lesser ape",
+    "Capuchin monkey",
+    [
+     "Silverback gorilla",
+     "silverback"
+    ],
+    "Red-handed howler",
+    "Black-crested mangabey",
+    "White-eyelid mangabey",
+    "Tana River mangabey",
+    [
+     "Australopithecus",
+     "Lucy"
+    ],
+    "Homo erectus",
+    "Homo habilis",
+    [
+     "Homo floresiensis",
+     "hobbit"
+    ],
+    "Homo heidelbergensis",
+    "Homo naledi",
+    "Homo antecessor",
+    "Homo ergaster",
+    "Homo rudolfensis",
+    "Homo luzonensis",
+    "Denisovan",
+    "Paranthropus",
+    "Ardipithecus",
+    "Australopithecus afarensis",
+    "Australopithecus africanus",
+    "Australopithecus sediba",
+    "Gigantopithecus",
+    "Proconsul",
+    "Sahelanthropus",
+    "Orrorin",
+    "Kenyanthropus",
+    "Dryopithecus",
+    "Sivapithecus",
+    "Oreopithecus",
+    [
+     "Darwinius",
+     "Ida"
+    ],
+    "Megaladapis",
+    "Archaeoindris",
+    "Palaeopropithecus",
+    "Mesopithecus",
+    "Aegyptopithecus",
+    "Nyanzapithecus",
+    "Pierolapithecus",
+    "Ouranopithecus",
+    "Nakalipithecus",
+    "Afropithecus",
+    "Notharctus",
+    "Theropithecus",
+    "Hominid",
+    "Hominin",
+    "Hominoid",
+    "Haplorhine",
+    "Catarrhine",
+    "Platyrrhine",
+    "Lorisid",
+    "Avahi",
+    "Needle-clawed bushbaby",
+    "Roloway monkey",
+    "Dent's mona monkey",
+    "Sykes' monkey",
+    "Tantalus monkey",
+    "Malbrouck",
+    "Bale Mountains vervet",
+    "Preuss's monkey",
+    "Hamlyn's monkey",
+    "Sun-tailed monkey",
+    "Putty-nosed monkey",
+    "Terrestrial guenon",
+    "Dwarf gibbon",
+    "Atlantic Forest marmoset",
+    "Lion tamarin",
+    "Gracile capuchin monkey",
+    "Robust capuchin monkey",
+    "Atlantic Forest titi monkey",
+    "Widow titi monkey",
+    "True lemur",
+    "Western dwarf galago",
+    "Eastern dwarf galago",
+    "Squirrel galago",
+    "Eastern hoolock gibbon",
+    "Western hoolock gibbon",
+    "Bornean white-bearded gibbon",
+    "Eastern grey gibbon",
+    "Müller's gibbon",
+    "Western grey gibbon",
+    "Eastern black crested gibbon",
+    "Hainan black crested gibbon",
+    "Northern buffed-cheeked gibbon",
+    "Southern white-cheeked gibbon",
+    "Yellow-cheeked gibbon",
+    "Azara's night monkey",
+    "Black-headed night monkey",
+    "Brumback's night monkey",
+    [
+     "Grey-bellied night monkey",
+     "Gray-bellied night monkey"
+    ],
+    [
+     "Grey-handed night monkey",
+     "Gray-handed night monkey"
+    ],
+    "Hernández-Camacho's night monkey",
+    "Nancy Ma's night monkey",
+    "Panamanian night monkey",
+    "Peruvian night monkey",
+    "Spix's night monkey",
+    "Three-striped night monkey",
+    "Amazon black howler",
+    "Bolivian red howler",
+    "Colombian red howler",
+    "Guyanan red howler",
+    "Maranhão red-handed howler",
+    "Spix's red-handed howler",
+    "Ursine howler",
+    "Yucatán black howler",
+    "Common woolly monkey",
+    "Buffy-headed marmoset",
+    "White-headed marmoset",
+    "Wied's marmoset",
+    "Eastern pygmy marmoset",
+    "Western pygmy marmoset",
+    "Andean saddle-back tamarin",
+    "Cruz Lima's saddle-back tamarin",
+    "Geoffroy's saddle-back tamarin",
+    "Illiger's saddle-back tamarin",
+    "Lesson's saddle-back tamarin",
+    "Red-mantled saddle-back tamarin",
+    "Weddell's saddle-back tamarin",
+    "Superagüi lion tamarin",
+    "Black-headed marmoset",
+    "Black-tailed marmoset",
+    "Emilia's marmoset",
+    "Hershkovitz's marmoset",
+    "Marca's marmoset",
+    "Maués marmoset",
+    "Munduruku marmoset",
+    "Rio Acarí marmoset",
+    "Rondon's marmoset",
+    "Roosmalens' dwarf marmoset",
+    "Santarem marmoset",
+    "Satéré marmoset",
+    "Schneider's marmoset",
+    "White marmoset",
+    "Brown-mantled tamarin",
+    "Black-mantled tamarin",
+    "Black tamarin",
+    "Eastern black-handed tamarin",
+    "Geoffroy's tamarin",
+    "Golden-handed tamarin",
+    "Golden-mantled tamarin",
+    "Martins's tamarin",
+    "Mottle-faced tamarin",
+    "Red-capped tamarin",
+    "White-footed tamarin",
+    "White-lipped tamarin",
+    "White-mantled tamarin",
+    "Colombian white-faced capuchin",
+    "Kaapori capuchin",
+    "Wedge-capped capuchin",
+    "Humboldt's white-fronted capuchin",
+    "Black capuchin",
+    "Azaras's capuchin",
+    "Black-striped capuchin",
+    "Blond capuchin",
+    "Crested capuchin",
+    "Bare-eared squirrel monkey",
+    "Black squirrel monkey",
+    "Central American squirrel monkey",
+    "Collins' squirrel monkey",
+    "Guianan squirrel monkey",
+    "Humboldt's squirrel monkey",
+    "Atlantic titi monkey",
+    "Barbara Brown's titi monkey",
+    "Black-fronted titi monkey",
+    "Coastal black-handed titi monkey",
+    "Coimbra Filho's titi monkey",
+    "Black titi monkey",
+    "Collared titi monkey",
+    "Colombian black-handed titi monkey",
+    "Lucifer titi monkey",
+    "Red-headed titi monkey",
+    "Ashy black titi monkey",
+    "Baptista Lake titi monkey",
+    "Brown titi monkey",
+    "Caquetá titi monkey",
+    "Chestnut-bellied titi monkey",
+    "Coppery titi monkey",
+    "Hershkovitz's titi monkey",
+    "Hoffmanns's titi monkey",
+    "Madidi titi monkey",
+    "Milton's titi monkey",
+    "Olalla brothers' titi monkey",
+    "Ornate titi monkey",
+    "Prince Bernhard's titi monkey",
+    "Red-bellied titi monkey",
+    "Rio Beni titi monkey",
+    "Rio Mayo titi monkey",
+    "Stephen Nash's titi monkey",
+    "Toppin's titi monkey",
+    "Urubamba brown titi monkey",
+    "Vieira's titi monkey",
+    "White-coated titi monkey",
+    "White-eared titi monkey",
+    "White-tailed titi monkey",
+    "Aracá uakari",
+    "Golden-backed uakari",
+    "Neblina uakari",
+    "Novae's bald-headed uakari",
+    "Red bald-headed uakari",
+    "Ucayali bald-headed uakari",
+    "White bald-headed uakari",
+    "Black bearded saki",
+    "Reddish-brown bearded saki",
+    "Red-backed bearded saki",
+    "Uta Hick's bearded saki",
+    "White-nosed saki",
+    "Burnished saki",
+    "Cazuza's saki",
+    "Equatorial saki",
+    "Hairy saki",
+    "Isabel's saki",
+    "Miller's saki",
+    "Napo saki",
+    "Rio Tapajós saki",
+    "Vanzolini's bald-faced saki",
+    "White-footed saki",
+    "Collared mangabey",
+    "Sanje mangabey",
+    "White-naped mangabey",
+    "Crested mona monkey",
+    "Lowe's mona monkey",
+    "Moustached guenon",
+    "Sclater's guenon",
+    "White-throated guenon",
+    "Blue Nile patas monkey",
+    "Common patas monkey",
+    "Southern patas monkey",
+    "Arunachal macaque",
+    "Booted macaque",
+    "Gorontalo macaque",
+    "Heck's macaque",
+    "Muna-Buton macaque",
+    "Northern pig-tailed macaque",
+    "Pagai Island macaque",
+    "Siberut macaque",
+    "Southern pig-tailed macaque",
+    "Tonkean macaque",
+    "White-cheeked macaque",
+    "Angolan talapoin",
+    "Gabon talapoin",
+    "Angola colobus",
+    "Black colobus",
+    "Ursine colobus",
+    "Bouvier's red colobus",
+    "Foa's red colobus",
+    "Lomami red colobus",
+    "Lang's red colobus",
+    "Miss Waldron's red colobus",
+    "Niger Delta red colobus",
+    "Oustalet's red colobus",
+    "Pennant's colobus",
+    "Preuss's red colobus",
+    "Semliki red colobus",
+    "Tana River red colobus",
+    "Thollon's red colobus",
+    "Udzungwa red colobus",
+    "Ugandan red colobus",
+    "Western red colobus",
+    "Black Sumatran langur",
+    "Black-crested Sumatran langur",
+    "East Sumatran banded langur",
+    "Hose's langur",
+    "Javan surili",
+    "Maroon leaf monkey",
+    "Siberut langur",
+    "Mentawai langur",
+    "Miller's langur",
+    "Mitered langur",
+    "Natuna Island surili",
+    "Raffles' banded langur",
+    "Robinson's banded langur",
+    "Sabah grizzled langur",
+    "Sarawak surili",
+    "Thomas's langur",
+    "White-fronted surili",
+    "White-thighed surili",
+    [
+     "Grey snub-nosed monkey",
+     "Gray snub-nosed monkey"
+    ],
+    [
+     "Black-footed grey langur",
+     "Black-footed gray langur"
+    ],
+    [
+     "Kashmir grey langur",
+     "Kashmir gray langur"
+    ],
+    [
+     "Nepal grey langur",
+     "Nepal gray langur"
+    ],
+    [
+     "Northern plains grey langur",
+     "Northern plains gray langur"
+    ],
+    [
+     "Tarai grey langur",
+     "Tarai gray langur"
+    ],
+    [
+     "Tufted grey langur",
+     "Tufted gray langur"
+    ],
+    "Annamese langur",
+    "Cat Ba langur",
+    "Delacour's langur",
+    "East Javan langur",
+    "Gee's golden langur",
+    "Germain's langur",
+    "Hatinh langur",
+    "Indochinese black langur",
+    "Indochinese grey langur",
+    "Laotian langur",
+    "Phayre's leaf monkey",
+    "Popa langur",
+    "Shortridge's langur",
+    "Selangor silvered langur",
+    "Silvery lutung",
+    "Tenasserim lutung",
+    "West Javan langur",
+    "White-headed langur",
+    "Ankarana dwarf lemur",
+    "Furry-eared dwarf lemur",
+    "Greater dwarf lemur",
+    "Groves' dwarf lemur",
+    "Lavasoa dwarf lemur",
+    [
+     "Lesser iron-grey dwarf lemur",
+     "Lesser iron-gray dwarf lemur"
+    ],
+    "Montagne d'Ambre dwarf lemur",
+    "Sibree's dwarf lemur",
+    "Thomas' dwarf lemur",
+    "Anosy mouse lemur",
+    "Arnhold's mouse lemur",
+    "Bemanasy mouse lemur",
+    "Bongolava mouse lemur",
+    "Brown mouse lemur",
+    "Claire's mouse lemur",
+    "Danfoss's mouse lemur",
+    "Ganzhorn's mouse lemur",
+    "Gerp's mouse lemur",
+    "Golden-brown mouse lemur",
+    "Goodman's mouse lemur",
+    "Jolly's mouse lemur",
+    "MacArthur's mouse lemur",
+    "Margot Marsh's mouse lemur",
+    "Marohita mouse lemur",
+    "Jonah's mouse lemur",
+    "Northern rufous mouse lemur",
+    "Nosy Boraha mouse lemur",
+    [
+     "Reddish-grey mouse lemur",
+     "Reddish-gray mouse lemur"
+    ],
+    "Simmons' mouse lemur",
+    "Coquerel's giant mouse lemur",
+    "Northern giant mouse lemur",
+    "Amber Mountain fork-marked lemur",
+    "Masoala fork-marked lemur",
+    "Pale fork-marked lemur",
+    "Pariente's fork-marked lemur",
+    "Bemaraha woolly lemur",
+    "Betsileo woolly lemur",
+    "Eastern woolly lemur",
+    "Moore's woolly lemur",
+    "Peyrieras's woolly lemur",
+    "Ramanantsoavana's woolly lemur",
+    "Sambirano woolly lemur",
+    "Southern woolly lemur",
+    "Western woolly lemur",
+    "Milne-Edwards's sifaka",
+    "Perrier's sifaka",
+    "Von der Decken's sifaka",
+    "Common brown lemur",
+    [
+     "Grey-headed lemur",
+     "Gray-headed lemur"
+    ],
+    "Red lemur",
+    "Red-fronted lemur",
+    "Sanford's brown lemur",
+    "White-headed lemur",
+    "Eastern lesser bamboo lemur",
+    "Southern lesser bamboo lemur",
+    "Western lesser bamboo lemur",
+    "AEECL's sportive lemur",
+    "Ahmanson's sportive lemur",
+    "Ankarana sportive lemur",
+    "Betsileo sportive lemur",
+    "Daraina sportive lemur",
+    "Fleurete's sportive lemur",
+    [
+     "Grey-backed sportive lemur",
+     "Gray-backed sportive lemur"
+    ],
+    "Grewcock's sportive lemur",
+    "Hawks' sportive lemur",
+    "Holland's sportive lemur",
+    "Hubbard's sportive lemur",
+    "James' sportive lemur",
+    "Milne-Edwards' sportive lemur",
+    "Northern sportive lemur",
+    "Otto's sportive lemur",
+    "Petter's sportive lemur",
+    "Randrianasolo's sportive lemur",
+    "Red-tailed sportive lemur",
+    "Sahamalaza sportive lemur",
+    "Scott's sportive lemur",
+    "Seal's sportive lemur",
+    "Small-toothed sportive lemur",
+    "Weasel sportive lemur",
+    "White-footed sportive lemur",
+    "Wright's sportive lemur",
+    "Dian's tarsier",
+    "Gursky's spectral tarsier",
+    "Jatna's tarsier",
+    "Lariang tarsier",
+    "Makassar tarsier",
+    "Niemitz's tarsier",
+    "Peleng tarsier",
+    "Sangihe tarsier",
+    "Siau Island tarsier",
+    "Wallace's tarsier"
    ]
   },
   {
@@ -10082,14 +12983,20 @@
     [
      "Kangaroo",
      "Red kangaroo",
-     "Roo"
+     "Roo",
+     "jack kangaroo",
+     "kangaroos"
     ],
     "Wallaby",
-    "Koala",
+    [
+     "Koala",
+     "koala bear"
+    ],
     "Wombat",
     [
      "Tasmanian devil",
-     "Devil"
+     "Devil",
+     "Taz"
     ],
     [
      "Possum",
@@ -10235,7 +13142,10 @@
     "Ningaui",
     "Common opossum",
     "Woolly opossum",
-    "Grey short-tailed opossum",
+    [
+     "Grey short-tailed opossum",
+     "Gray short-tailed opossum"
+    ],
     "Four-eyed opossum",
     "Thick-tailed opossum",
     "Lutrine opossum",
@@ -10324,14 +13234,203 @@
     "White-eared opossum",
     "Bare-tailed woolly opossum",
     "Black-shouldered opossum",
-    "Grey four-eyed opossum",
+    [
+     "Grey four-eyed opossum",
+     "Gray four-eyed opossum"
+    ],
     "Brown four-eyed opossum",
     "Slender mouse opossum",
     "Pygmy short-tailed opossum",
     "Fat-tailed dwarf opossum",
     "Elegant fat-tailed mouse opossum",
     "Chilean shrew opossum",
-    "Ecuadorian shrew opossum"
+    "Ecuadorian shrew opossum",
+    "Nailtail wallaby",
+    "Glider",
+    "Phalanger",
+    "Dasyure",
+    "Dorcopsis",
+    "Scrub wallaby",
+    "Brush wallaby",
+    "Echymipera",
+    "Palorchestes",
+    "Sthenurus",
+    "Simosthenurus",
+    "Protemnodon",
+    "Propleopus",
+    "Phascolonus",
+    "Wakaleo",
+    "Nimbacinus",
+    "Djarthia",
+    "Antilopine wallaroo",
+    "New Guinean quoll",
+    "Bronze quoll",
+    "Brown dorcopsis",
+    "White-striped dorcopsis",
+    "Black dorcopsis",
+    "Macleay's dorcopsis",
+    "Striped bandicoot",
+    "Long-tailed dunnart",
+    "Hairy-footed dunnart",
+    "Little long-tailed dunnart",
+    "Ooldea dunnart",
+    "Red-cheeked dunnart",
+    "White-footed dunnart",
+    "Pilbara ningaui",
+    "Southern ningaui",
+    "Common planigale",
+    "Narrow-nosed planigale",
+    "Subtropical antechinus",
+    "Fawn antechinus",
+    "Cinnamon antechinus",
+    "Atherton antechinus",
+    "Biak glider",
+    "Savanna glider",
+    "Krefft's glider",
+    "Golden-mantled tree-kangaroo",
+    "Seri's tree-kangaroo",
+    [
+     "Tenkile",
+     "Scott's tree-kangaroo"
+    ],
+    "Wondiwoi tree-kangaroo",
+    "Ursine tree-kangaroo",
+    "Lowlands tree-kangaroo",
+    "Calaby's pademelon",
+    "Mountain pademelon",
+    "Brown's pademelon",
+    "Purple-necked rock-wallaby",
+    "Cape York rock-wallaby",
+    "Godman's rock-wallaby",
+    "Herbert's rock-wallaby",
+    "Rothschild's rock-wallaby",
+    "Unadorned rock-wallaby",
+    "Lesser hairy-footed dunnart",
+    "Buff-footed antechinus",
+    "Mainland dusky antechinus",
+    "Tasman Peninsula dusky antechinus",
+    "Tropical antechinus",
+    "Black-tailed dasyure",
+    "Broad-striped dasyure",
+    "Habbema dasyure",
+    "Long-nosed dasyure",
+    "Short-furred dasyure",
+    "Tate's three-striped dasyure",
+    "Three-striped dasyure",
+    "Wallace's dasyure",
+    "Woolley's three-striped dasyure",
+    "Speckled dasyure",
+    "Northern brush-tailed phascogale",
+    "Narrow-striped marsupial shrew",
+    "Red-bellied marsupial shrew",
+    "Alexandria false antechinus",
+    "Fat-tailed false antechinus",
+    "Ningbing false antechinus",
+    "Rory Cooper's false antechinus",
+    "Sandstone false antechinus",
+    "Woolley's false antechinus",
+    "Cracking-clay Pilbara planigale",
+    "New Guinean planigale",
+    "Orange-headed Pilbara planigale",
+    "Paucident planigale",
+    "Carpentarian dunnart",
+    "Chestnut dunnart",
+    "Gilbert's dunnart",
+    "Grey-bellied dunnart",
+    "Kakadu dunnart",
+    "Slender-tailed dunnart",
+    "Sooty dunnart",
+    "White-tailed dunnart",
+    "Feather-tailed possum",
+    "Wrist-winged glider",
+    "Southern greater glider",
+    "Rock-haunting ringtail possum",
+    "Dwarf cuscus",
+    "Seram bandicoot",
+    "Brown-eared woolly opossum",
+    "Derby's woolly opossum",
+    "Chacoan pygmy opossum",
+    "Agricola's gracile opossum",
+    "Chacoan gracile opossum",
+    "Guahiba gracile opossum",
+    "Unduavi gracile opossum",
+    "Andean white-eared opossum",
+    "Big-eared opossum",
+    "Guianan white-eared opossum",
+    "Aceramarca gracile opossum",
+    "Agile gracile opossum",
+    "Brazilian gracile opossum",
+    "Emilia's gracile opossum",
+    "Northern gracile opossum",
+    "Wood sprite gracile opossum",
+    "Big lutrine opossum",
+    "Massoia's lutrine opossum",
+    "Bare-tailed woolly mouse opossum",
+    "Guajira mouse opossum",
+    "Heavy-browed mouse opossum",
+    "Linnaeus's mouse opossum",
+    "Little woolly mouse opossum",
+    "Mexican mouse opossum",
+    "Quechuan mouse opossum",
+    "Red mouse opossum",
+    "Robinson's mouse opossum",
+    "Rufous mouse opossum",
+    "Tate's woolly mouse opossum",
+    "Tyler's mouse opossum",
+    "White-bellied woolly mouse opossum",
+    "Woolly mouse opossum",
+    "Andean Slender Mouse Opossum",
+    "Bishop's slender opossum",
+    "Brazilian slender opossum",
+    "Creighton's slender opossum",
+    "Delicate slender opossum",
+    "Dusky slender opossum",
+    [
+     "Grey slender opossum",
+     "Gray slender opossum"
+    ],
+    "Handley's slender opossum",
+    "Junin slender opossum",
+    "Narrow-headed slender opossum",
+    "Neblina slender opossum",
+    "Panama slender opossum",
+    "Pantepui slender opossum",
+    "Pinheiro's slender opossum",
+    "Spectacled slender opossum",
+    "Tschudi's slender opossum",
+    "White-bellied slender opossum",
+    "Amazonian red-sided opossum",
+    "Emilia's short-tailed opossum",
+    "Handley's short-tailed opossum",
+    "Hooded red-sided opossum",
+    "Ihering's three-striped opossum",
+    "Long-nosed short-tailed opossum",
+    "Northern red-sided opossum",
+    "Northern three-striped opossum",
+    "One-striped opossum",
+    "Osgood's short-tailed opossum",
+    "Peruvian short-tailed opossum",
+    "Reig's opossum",
+    "Ronald's opossum",
+    "Sepia short-tailed opossum",
+    "Yellow-sided opossum",
+    "Anderson's four-eyed opossum",
+    "Deltaic four-eyed opossum",
+    "McIlhenny's four-eyed opossum",
+    "Southeastern four-eyed opossum",
+    "Argentine fat-tailed mouse opossum",
+    "Buff-bellied fat-tailed mouse opossum",
+    "Dwarf fat-tailed mouse opossum",
+    "Karimi's fat-tailed mouse opossum",
+    "Paraguayan fat-tailed mouse opossum",
+    "Tate's fat-tailed mouse opossum",
+    "White-bellied fat-tailed mouse opossum",
+    [
+     "Greyish mouse opossum",
+     "Grayish mouse opossum"
+    ],
+    "Bushy-tailed opossum",
+    "Kalinowski's mouse opossum"
    ]
   },
   {

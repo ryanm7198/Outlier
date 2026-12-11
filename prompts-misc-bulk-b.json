@@ -725,7 +725,8 @@
      "No stopping clearway",
      "Red route",
      "No stopping red route",
-     "No stopping at any time"
+     "No stopping at any time",
+     "urban clearway"
     ],
     [
      "Crossroads",
@@ -823,6 +824,50 @@
      "Risk of skidding",
      "Slippery surface"
     ],
+    "15 mph",
+    "End of speed limit",
+    "Parking restricted",
+    [
+     "Blind people",
+     "blind pedestrians"
+    ],
+    "Disabled children",
+    "Blind children",
+    "Deaf children",
+    "Variable speed limit",
+    "Bridleway",
+    [
+     "Public footpath",
+     "footpath"
+    ],
+    "Golf course",
+    "Theme park",
+    "Zoo",
+    "Nature reserve",
+    "Football ground",
+    "Cricket ground",
+    "Rugby ground",
+    "Race course",
+    "Heavy plant crossing",
+    [
+     "Oncoming vehicles in middle of road",
+     "oncoming traffic in middle of road"
+    ],
+    "Junction on bend",
+    [
+     "No entry except cycles",
+     "except cycles"
+    ],
+    [
+     "No entry except buses",
+     "except buses"
+    ],
+    "Except buses and cycles",
+    [
+     "Low emission zone",
+     "ultra low emission zone",
+     "ulez"
+    ],
     [
      "Uneven road",
      "Uneven road ahead",
@@ -854,7 +899,8 @@
      "Height limit",
      "Maximum height",
      "Available headroom",
-     "Headroom"
+     "Headroom",
+     "no vehicles over height shown"
     ],
     [
      "Width restriction",
@@ -1099,7 +1145,8 @@
      "Priority to oncoming traffic",
      "Priority sign",
      "Give way to oncoming traffic",
-     "Oncoming traffic has priority"
+     "Oncoming traffic has priority",
+     "give priority to vehicles from opposite direction"
     ],
     [
      "Road works",
@@ -1281,7 +1328,8 @@
      "Wild ponies",
      "Wild horses",
      "Horse and rider",
-     "Pony"
+     "Pony",
+     "accompanied horses"
     ],
     [
      "Sheep",
@@ -1329,7 +1377,8 @@
      "Motorway ahead",
      "Motorway junction",
      "Blue sign",
-     "Blue motorway sign"
+     "Blue motorway sign",
+     "motorway ends"
     ],
     [
      "Motorway services",
@@ -1568,12 +1617,14 @@
     [
      "Police stop",
      "Police",
-     "Stop police"
+     "Stop police",
+     "police ahead"
     ],
     [
      "Except for loading",
      "Loading only",
-     "Except loading"
+     "Except loading",
+     "loading bay"
     ],
     [
      "Except for access",
@@ -1700,7 +1751,228 @@
     [
      "Drive on the left",
      "Drive on left"
-    ]
+    ],
+    [
+     "Electric vehicle charging point",
+     "electric vehicle recharging point",
+     "ev charging"
+    ],
+    [
+     "New roundabout ahead",
+     "new roundabout"
+    ],
+    [
+     "Changed priorities ahead",
+     "changed priorities"
+    ],
+    "New traffic signals",
+    "New one way system",
+    "New zebra crossing",
+    "New traffic islands",
+    "Signal timing changed",
+    [
+     "Petrol station",
+     "filling station"
+    ],
+    "Permit holders parking",
+    [
+     "Coach parking",
+     "parking for coaches",
+     "coaches only"
+    ],
+    [
+     "Goods vehicle parking",
+     "lorry parking"
+    ],
+    "Cycle parking",
+    "Cycle crossing",
+    "Farm traffic",
+    "Tractors turning",
+    "Wide vehicles",
+    "Blasting",
+    "Rising bollards",
+    "Smoke",
+    "Fallen tree",
+    "Frost damage",
+    "Snowdrifts",
+    "Sudden aircraft noise",
+    "Ice or snowdrifts",
+    "Risk of fog",
+    "Supervised cattle crossing",
+    [
+     "Maximum headroom",
+     "safe height"
+    ],
+    "Vehicle inspection",
+    "Weight check",
+    [
+     "Traffic census",
+     "census point"
+    ],
+    "Narrow lanes",
+    "Use hard shoulder",
+    "Stay in lane",
+    "Get in lane",
+    "Event traffic",
+    "Police cameras",
+    "Bus lane cameras",
+    "Bus stand",
+    "Please drive carefully",
+    [
+     "Twin town",
+     "twinned with"
+    ],
+    [
+     "Welcome to",
+     "county boundary"
+    ],
+    "Castle",
+    "Historic house",
+    "National Trust",
+    "Viewpoint",
+    "Youth hostel",
+    "Beach",
+    "Aquarium",
+    "Safari park",
+    "Wildlife park",
+    "Farm park",
+    "Country park",
+    "Bird garden",
+    "Butterfly farm",
+    "Vineyard",
+    "Cider farm",
+    [
+     "Brewery museum",
+     "brewing museum"
+    ],
+    "Lighthouse",
+    "Windmill",
+    "Watermill",
+    "Cathedral",
+    [
+     "Historic church",
+     "church"
+    ],
+    "Roman remains",
+    "Battlefield",
+    "Museum",
+    "Art gallery",
+    "Theatre",
+    "Cinema",
+    "Sports centre",
+    "Swimming pool",
+    "Ice skating",
+    "Roller skating",
+    "Ski slope",
+    "Ten pin bowling",
+    "Fishing",
+    "Boat hire",
+    "Cycle hire",
+    "Canoeing",
+    "Motor museum",
+    [
+     "Steam railway",
+     "preserved railway",
+     "tourist railway"
+    ],
+    "Air museum",
+    "Military museum",
+    "Prehistoric site",
+    "Pottery",
+    "Craft centre",
+    [
+     "Garden",
+     "flower garden"
+    ],
+    "Equestrian centre",
+    "Heavy horse centre",
+    "Birds of prey centre",
+    "Woodland walk",
+    "Restaurant",
+    [
+     "Café",
+     "light refreshments"
+    ],
+    "Hotel",
+    "Forestry Commission",
+    "Historic Scotland",
+    "Antiques centre",
+    "Motor sport",
+    "No vehicles over width",
+    "No track-laying vehicles",
+    [
+     "Stop children",
+     "stop children crossing"
+    ],
+    "End of pedestrian zone",
+    "End of bus lane",
+    "End of controlled parking zone",
+    "Pedestrian zone",
+    [
+     "No loading",
+     "no loading at any time"
+    ],
+    "Motorway closed",
+    "Leave motorway at next exit",
+    "Exit closed",
+    "Road ahead closed",
+    "Footpath closed",
+    "Pedestrians look left",
+    [
+     "Emergency refuge area",
+     "emergency area"
+    ],
+    "Telephone at level crossing",
+    "Another train coming",
+    "Stop when lights show",
+    "Part time signals",
+    "Gap closed",
+    "Cyclists dismount",
+    [
+     "Toll",
+     "toll road"
+    ],
+    "Airport",
+    [
+     "Railway station",
+     "train station"
+    ],
+    "Ferry",
+    "Park and ride",
+    [
+     "Disabled parking",
+     "disabled badge holders only",
+     "blue badge holders only"
+    ],
+    [
+     "Taxi rank",
+     "taxis only"
+    ],
+    "Tramway",
+    "Hard shoulder",
+    "No smoking",
+    "National park",
+    "Town centre",
+    "Snow",
+    "Fog",
+    "Road closed",
+    [
+     "Skidding",
+     "skid risk"
+    ],
+    "Oncoming traffic",
+    "Long vehicles",
+    "Light signals",
+    "Playground",
+    "Parking meter",
+    "Goods vehicles",
+    "Local traffic only",
+    "Blind summit",
+    "Zig zag lines",
+    "Bus stop",
+    "Tram stop",
+    "Gated road",
+    "Airfield"
    ]
   },
   {
@@ -1772,6 +2044,17 @@
      "Eye test",
      "Read the number plate"
     ],
+    "Reversing into a parking space",
+    "Driving forward into a parking bay",
+    "Parking",
+    [
+     "Moving off",
+     "pulling away"
+    ],
+    "Moving off on a hill",
+    "Checking your mirrors",
+    "Checking blind spots",
+    "Signalling",
     [
      "Show me tell me",
      "Show me tell me questions",
@@ -1982,7 +2265,53 @@
      "General driving ability",
      "Driving on different roads",
      "Driving in traffic"
-    ]
+    ],
+    "Roundabouts",
+    "Changing lanes",
+    "Overtaking",
+    "Changing gear",
+    "Clutch control",
+    "Steering",
+    "Stopping",
+    "Using the handbrake",
+    [
+     "Showing your licence",
+     "provisional licence"
+    ],
+    "Following road signs",
+    "Following directions",
+    "Driving on a dual carriageway",
+    [
+     "Dealing with junctions",
+     "junctions"
+    ],
+    "Right turns",
+    "Left turns",
+    "Crossroads",
+    "Traffic lights",
+    "Pedestrian crossings",
+    "Keeping to the speed limit",
+    "Stopping distances",
+    "Road signs questions",
+    "Highway Code questions",
+    "Case study",
+    "Video clips",
+    "First aid questions",
+    "Motorway rules questions",
+    "Braking distance",
+    "Reversing in a straight line",
+    "Hand signals",
+    "Driving at night questions",
+    "Checking the washer fluid",
+    "Checking lights",
+    "Checking the tyres",
+    "Checking the engine",
+    "Checking the seat",
+    "Adjusting the mirrors",
+    "Putting on your seatbelt",
+    "Cockpit drill",
+    "Lifting the bonnet",
+    "Two-second rule"
    ]
   },
   {
@@ -2196,6 +2525,30 @@
      "Vlogging",
      "Video blog"
     ],
+    "Password",
+    "Log in",
+    "Log out",
+    "Upload",
+    "Download",
+    "Delete",
+    "Edit",
+    "Search",
+    "Wall",
+    "Home page",
+    "Page",
+    "Event",
+    "Invite",
+    "Friends list",
+    "Views",
+    "Subscription",
+    "Channel",
+    "Playlist",
+    "Video",
+    "Photo",
+    "Picture",
+    "Album",
+    "Image",
+    "Public account",
     [
      "Blog",
      "Blogger",
@@ -2874,7 +3227,466 @@
     ],
     [
      "Mashup"
-    ]
+    ],
+    "Business account",
+    "Fake account",
+    "Burner account",
+    "Alt account",
+    "Second account",
+    "Anonymous",
+    "Admin",
+    [
+     "Moderator",
+     "mod"
+    ],
+    "Post button",
+    "Comment section",
+    "Upvote",
+    "Downvote",
+    "Dislike",
+    "Heart",
+    "Love",
+    "Thumbs up",
+    "Haha",
+    "Share button",
+    "Report",
+    "Ban",
+    "Banned",
+    "Suspended",
+    "Restrict",
+    "Hidden",
+    "Archive",
+    "Draft",
+    "Schedule",
+    "Scheduled post",
+    "Advertising",
+    "Influencer marketing",
+    "Promotion",
+    [
+     "Promo code",
+     "discount code"
+    ],
+    "Discount",
+    "Giveaway",
+    "Competition",
+    "Sponsor",
+    "Sponsorship",
+    "Brand deal",
+    [
+     "Ambassador",
+     "brand ambassador"
+    ],
+    "Partnership",
+    "Freebie",
+    "Gifted",
+    "Haul",
+    "Review",
+    "Tutorial",
+    [
+     "Hack",
+     "life hack"
+    ],
+    "Dance",
+    "Sound",
+    "Audio",
+    "Trending sound",
+    "Voiceover",
+    "Lip sync",
+    "Transition",
+    "Green screen",
+    "Slideshow",
+    "Streamer",
+    "Streaming",
+    "Gifting",
+    "Group chat",
+    "Voice note",
+    "Video call",
+    "Last seen",
+    "Seen",
+    "Read receipt",
+    "Online",
+    "Offline",
+    "Active",
+    "Typing",
+    "Ping",
+    "Scroll",
+    "Scrolling",
+    "Swipe",
+    "Swipe up",
+    "Swipe right",
+    "Swipe left",
+    "Tap",
+    "Click",
+    "Wink",
+    "ROFL",
+    "BRB",
+    "OMG",
+    "WTF",
+    "BFF",
+    "BAE",
+    "JK",
+    "IDK",
+    "NGL",
+    "FTW",
+    "FYI",
+    "GTG",
+    "TTYL",
+    "XOXO",
+    "WCW",
+    "MCM",
+    "NVM",
+    "LMK",
+    "IKR",
+    "ASL",
+    "DW",
+    "ILY",
+    "HMU",
+    "WYD",
+    "FR",
+    "ISTG",
+    "RN",
+    "ATM",
+    "AFK",
+    "FFS",
+    "STFU",
+    "GG",
+    "ELI5",
+    "CTA",
+    "CTR",
+    "ROI",
+    "KPI",
+    "SEO",
+    "CPC",
+    "CPM",
+    "PR",
+    "MT",
+    "Tweetstorm",
+    "Subtweet",
+    "Tweeter",
+    "Ratio",
+    "Ratioed",
+    "Shitpost",
+    "Copypasta",
+    "Flame war",
+    "Flaming",
+    "Cyberbullying",
+    "Online abuse",
+    "Harassment",
+    "Stalking",
+    "Scam",
+    "Scammer",
+    "Phishing",
+    "Hacked",
+    "Hacker",
+    "Privacy settings",
+    "Privacy",
+    "Screenshot",
+    "Screen time",
+    "Addiction",
+    "Echo chamber",
+    "Filter bubble",
+    "Conspiracy theory",
+    "Propaganda",
+    "Community guidelines",
+    "Community notes",
+    "Terms and conditions",
+    "Fact check",
+    "Content warning",
+    "Trigger warning",
+    "Spoiler alert",
+    "Spoiler",
+    "Thirst trap",
+    "Simp",
+    "Karen",
+    "Boomer",
+    "Millennial",
+    "Gen Z",
+    "Zoomer",
+    "Snowflake",
+    "Woke",
+    "Gaslighting",
+    "Red flag",
+    "Green flag",
+    "Beige flag",
+    "Situationship",
+    "Breadcrumbing",
+    "Soft launch",
+    "Hard launch",
+    "Glow up",
+    "Flex",
+    "Humblebrag",
+    "Bougie",
+    "Extra",
+    "Lit",
+    "Savage",
+    "Salty",
+    "Shook",
+    "Dead",
+    "I'm dead",
+    "Iconic",
+    "Queen",
+    "King",
+    "Bestie",
+    "Bro",
+    "Sis",
+    "Fam",
+    "Squad",
+    "Squad goals",
+    "Goals",
+    "Couple goals",
+    "Relationship goals",
+    "Inspo",
+    "Wanderlust",
+    "Blessed",
+    "No filter",
+    "Fitspo",
+    "Foodie",
+    "Food porn",
+    "Selfie stick",
+    "Belfie",
+    "Ussie",
+    "Duck face",
+    "Photobomb",
+    "Mirror selfie",
+    "Group selfie",
+    "Flashback Friday",
+    "Motivation Monday",
+    "Travel Tuesday",
+    "Sunday scaries",
+    "Hot girl summer",
+    "Girl dinner",
+    "Girl math",
+    "Girlboss",
+    "Tradwife",
+    "Clean girl",
+    "That girl",
+    "Cottagecore",
+    "Dark academia",
+    "Coquette",
+    "Era",
+    "In my era",
+    "Delulu",
+    "Gyat",
+    "Skibidi",
+    "Sigma",
+    "Alpha",
+    "Beta",
+    "Ohio",
+    "Fanum tax",
+    [
+     "Six seven",
+     "6 7"
+    ],
+    "Aura",
+    "Aura farming",
+    "Aura points",
+    "Mewing",
+    "Looksmaxxing",
+    "Mogging",
+    "Crash out",
+    "Cooked",
+    "Let him cook",
+    "Cook",
+    "Ate",
+    "Understood the assignment",
+    "It's giving",
+    "Rent free",
+    "Living rent free",
+    "Drip",
+    "Bussin",
+    "Fire",
+    "Dank",
+    "Pog",
+    "Poggers",
+    "Pogchamp",
+    "Cringe",
+    "Cheugy",
+    "Basic",
+    "Basic bitch",
+    "Based opinion",
+    "Copium",
+    "Cope",
+    "Doomer",
+    "Incel",
+    "Chad",
+    "Virgin",
+    "Wojak",
+    "Pepe",
+    "Rickroll",
+    "Doge",
+    "Grumpy Cat",
+    "Distracted boyfriend",
+    "Side eye",
+    "Tea",
+    "Spill the tea",
+    "Shade",
+    "Throw shade",
+    "Clap back",
+    "Drag",
+    "Roast",
+    "Call out",
+    "Apology video",
+    "Notes app apology",
+    "Beef",
+    "Drama",
+    "Receipts",
+    "Exposed",
+    "Leak",
+    "Parasocial",
+    "Parasocial relationship",
+    "Fandom",
+    "Ship",
+    "Shipping",
+    "Fancam",
+    "Fan account",
+    "Fan page",
+    "Canon",
+    "Headcanon",
+    "Edit video",
+    "ASMR",
+    "Mukbang",
+    "Story time",
+    "What I eat in a day",
+    "Try-on haul",
+    "Get the look",
+    "Dupe",
+    "Link in comments",
+    "Tag a friend",
+    "Like and subscribe",
+    "Smash that like button",
+    "Hit the bell",
+    "Comment below",
+    [
+     "Follow for follow",
+     "f4f"
+    ],
+    [
+     "Like for like",
+     "l4l"
+    ],
+    "Follow back",
+    "Follow train",
+    "Friend suggestion",
+    "People you may know",
+    "Suggested post",
+    "Discover",
+    "Trending hashtag",
+    "Viral post",
+    "Viral video",
+    "Viral challenge",
+    "Ice bucket challenge",
+    "Chain post",
+    "Copy and paste",
+    "Poll",
+    "Quiz",
+    "Q&A",
+    "Question box",
+    "Countdown sticker",
+    "Location",
+    "Map",
+    "Swipe up link",
+    [
+     "Streak",
+     "snapstreak"
+    ],
+    "Dog filter",
+    "Face filter",
+    "Beauty filter",
+    "Facetune",
+    "Photoshop",
+    "Photoshopped",
+    "Airbrushed",
+    "Editing",
+    "Crop",
+    "Resolution",
+    "Thumbnail",
+    "Feed post",
+    "Clip",
+    "Long form",
+    "Podcast",
+    "YouTuber",
+    "TikToker",
+    "Instagrammer",
+    "Creator fund",
+    "Ad revenue",
+    "AdSense",
+    "Niche",
+    "Brand",
+    "Personal brand",
+    "Branding",
+    "Storytelling",
+    "Campaign",
+    "Target audience",
+    "Demographic",
+    "Conversion",
+    "Metrics",
+    "Social listening",
+    "Content calendar",
+    "Content strategy",
+    "Content",
+    "Curate",
+    "Curated",
+    "Macro-influencer",
+    "Mega-influencer",
+    "Kidfluencer",
+    "Finfluencer",
+    "Granfluencer",
+    "Virtual influencer",
+    "AI influencer",
+    "AI slop",
+    "Slop",
+    "Bot account",
+    "Fake followers",
+    "Buy followers",
+    "Engagement bait",
+    "Engagement farming",
+    "Rage farming",
+    "Untag",
+    "Unlike",
+    "Unblock",
+    "Unmute",
+    "Unsubscribe",
+    "Unread",
+    "Deactivate",
+    "Delete account",
+    "Digital footprint",
+    "Oversharing",
+    "Sharenting",
+    "Vaguebooking",
+    "Sadfishing",
+    "Virtue signalling",
+    "Slacktivism",
+    "Hashtag activism",
+    "Influencing",
+    "De-influencing",
+    "Underconsumption core",
+    "BookTok",
+    "FoodTok",
+    "CleanTok",
+    "Bluesky post",
+    "Skeet",
+    "Toot",
+    "Board",
+    "Snapstory",
+    "Superlike",
+    "Match",
+    "Server",
+    "Discord mod",
+    "Karma",
+    "Cake day",
+    "Necropost",
+    "Bump",
+    "Forum",
+    "Community",
+    "Follow request",
+    "Nudge",
+    "Wave",
+    "Re-upload",
+    "Reshare",
+    "Remix",
+    "Template",
+    "Trend jacking",
+    "Trend alert"
    ]
   },
   {
@@ -2995,6 +3807,19 @@
     [
      "Loewe"
     ],
+    "Pilot Radio",
+    "Pam",
+    "Invicta",
+    "Regentone",
+    "Kuba",
+    "Dual",
+    "Andrea",
+    "Capehart",
+    "Stromberg-Carlson",
+    "Sentinel",
+    "Muntz",
+    "Setchell Carlson",
+    "Packard Bell",
     [
      "Thomson"
     ],
@@ -3278,7 +4103,8 @@
      "Kent Television"
     ],
     [
-     "AWA"
+     "AWA",
+     "Amalgamated Wireless"
     ],
     [
      "Tandy",
@@ -3380,7 +4206,120 @@
     [
      "Fidelity",
      "fidelity radio"
-    ]
+    ],
+    "Airline",
+    "Silvertone",
+    "Truetone",
+    "Bendix",
+    "Hoffman",
+    "Olympic",
+    "Raytheon",
+    "Scott",
+    "Sparton",
+    "Stewart-Warner",
+    "Arvin",
+    "Planar",
+    "Supersonic",
+    "Regal",
+    "Tesla",
+    "Vision",
+    "Union",
+    "Simply",
+    "STC",
+    "Stromberg",
+    "Radiola",
+    "Pathé",
+    "Grammont",
+    "Fisher",
+    "Montgomery Ward",
+    "Sears",
+    "Action",
+    "Emerson Radio",
+    "ProVision",
+    "Adelphi",
+    "Ambassador",
+    "Argosy",
+    "Banner",
+    "Beethoven",
+    "Brunswick",
+    "Champion",
+    "Columbia",
+    [
+     "Defiant",
+     "Co-op Defiant"
+    ],
+    "Doric",
+    "Etronic",
+    "Falcon",
+    "Mayfair",
+    "McMichael",
+    "Mullard",
+    "Nera",
+    "Pageant",
+    "Peto Scott",
+    "Plessey",
+    "Radio Rentals",
+    "Raymond",
+    [
+     "RGD",
+     "Radio Gramophone Development"
+    ],
+    "Rogers Majestic",
+    "Rogers",
+    "Scophony",
+    "Stanley",
+    "Truphonic",
+    "Valradio",
+    "Westminster",
+    "White Ibbotson",
+    "Wired Radio Service",
+    "Aren",
+    "Air King",
+    "Automatic",
+    "Belmont",
+    "Conrac",
+    "Fleetwood",
+    "Electromatic",
+    "Espey",
+    "FADA",
+    "Capehart-Farnsworth",
+    "Firestone",
+    "Freed",
+    "Garod",
+    "Jerrold",
+    "Majestic",
+    "Wilcox-Gay",
+    "Meck",
+    "Midwest",
+    "Norelco",
+    "Pacific Mercury",
+    "Radio Craftsman",
+    "Republic",
+    "Snaider",
+    "Sonora",
+    "Tele King",
+    "Telekit",
+    [
+     "Tele-Tone",
+     "Teletone"
+    ],
+    "Temple",
+    [
+     "Tradiovision",
+     "Trad"
+    ],
+    "Transvision",
+    "Western Auto",
+    "Viewtone",
+    "Videodyne",
+    "United States Television",
+    "Rembrandt",
+    "CBS-Columbia",
+    "Leningrad",
+    "Fernseh",
+    "Watt",
+    "Jenkins",
+    "Pilot"
    ],
    "wrong": [
     "Apple",
@@ -3962,6 +4901,42 @@
      "Broken gearbox",
      "Gearbox gone"
     ],
+    "Broken headlight",
+    "Indicator not working",
+    [
+     "Wheel falling off",
+     "tyre falling off"
+    ],
+    [
+     "Loose wheel nuts",
+     "loose wheel"
+    ],
+    [
+     "Stolen car",
+     "car theft",
+     "being stolen"
+    ],
+    "Broken into",
+    "Exhaust falling off",
+    "Hole in the exhaust",
+    [
+     "Car fire",
+     "engine fire",
+     "catching fire"
+    ],
+    [
+     "Snapped clutch cable",
+     "broken clutch cable"
+    ],
+    "Burnt out clutch",
+    "Stolen wheels",
+    "Timing chain",
+    [
+     "Accelerator cable",
+     "snapped accelerator cable"
+    ],
+    "Stuck accelerator",
+    "Steering failure",
     [
      "Slipping gears",
      "Jumping out of gear",
@@ -4308,7 +5283,8 @@
      "Hit a pothole",
      "Buckled wheel",
      "Bent wheel",
-     "Cracked alloy"
+     "Cracked alloy",
+     "bent alloy"
     ],
     [
      "Power steering failure",
@@ -4399,7 +5375,8 @@
      "Knocking",
      "Knocking noise",
      "Engine knocking",
-     "Knocking engine"
+     "Knocking engine",
+     "engine knock"
     ],
     [
      "Rattling",
@@ -4502,7 +5479,8 @@
      "Damp",
      "Wet carpets",
      "Leaks",
-     "Rain getting in"
+     "Rain getting in",
+     "mould"
     ],
     [
      "Leaking sunroof",
@@ -4527,7 +5505,226 @@
      "Petrol cap",
      "Gas cap",
      "Missing fuel cap"
-    ]
+    ],
+    [
+     "Steering wheel shaking",
+     "vibration",
+     "steering wobble"
+    ],
+    [
+     "Locked keys in the car",
+     "locked out"
+    ],
+    "Immobiliser fault",
+    [
+     "Faulty alarm",
+     "alarm going off"
+    ],
+    "Broken door handle",
+    "Door won't shut",
+    [
+     "Boot won't open",
+     "boot won't close"
+    ],
+    [
+     "Bonnet flying up",
+     "bonnet won't open"
+    ],
+    [
+     "Broken seatbelt",
+     "seatbelt stuck"
+    ],
+    "Seat stuck",
+    "Horn not working",
+    "Radio not working",
+    "Sat nav not working",
+    "Speedometer not working",
+    "Fuel gauge not working",
+    "Heater not working",
+    "Heated rear window not working",
+    [
+     "Windscreen steaming up",
+     "condensation"
+    ],
+    "Frozen windscreen",
+    "Frozen doors",
+    [
+     "Out of screen wash",
+     "no screen wash"
+    ],
+    "Blocked washer jets",
+    "Worn wiper blades",
+    "Leaking windscreen",
+    "Bad smell",
+    "Burning smell",
+    [
+     "Fuel leak",
+     "petrol leak",
+     "smell of petrol"
+    ],
+    [
+     "Contaminated fuel",
+     "water in the fuel"
+    ],
+    [
+     "Loss of power",
+     "power loss"
+    ],
+    "Limp mode",
+    "Poor acceleration",
+    "Poor fuel economy",
+    "Rough idle",
+    "Backfiring",
+    [
+     "Struggling to start",
+     "hard to start"
+    ],
+    "Battery drain",
+    "Corroded battery terminals",
+    "Loose battery",
+    "Parking sensor fault",
+    "Tyre pressure warning light",
+    [
+     "ABS fault",
+     "abs light"
+    ],
+    [
+     "Airbag light",
+     "airbag fault"
+    ],
+    "Software glitch",
+    "Touchscreen not working",
+    "Broken aerial",
+    [
+     "Lost number plate",
+     "broken number plate"
+    ],
+    [
+     "Cloudy headlights",
+     "faded headlights"
+    ],
+    "Chipped paint",
+    [
+     "Broken bumper",
+     "bumper falling off"
+    ],
+    "Hail damage",
+    "Bird poo",
+    "Flood damage",
+    [
+     "Rodent damage",
+     "mice chewing wires"
+    ],
+    "Rusty wheel arches",
+    "Rusty sills",
+    "Broken axle",
+    [
+     "CV joint",
+     "broken driveshaft",
+     "driveshaft"
+    ],
+    "Split CV boot",
+    [
+     "Wishbone",
+     "broken suspension arm"
+    ],
+    "Anti-roll bar",
+    [
+     "Worn bushes",
+     "bushes"
+    ],
+    "Crankshaft",
+    "Camshaft",
+    [
+     "Pistons",
+     "piston rings"
+    ],
+    "Bent valves",
+    "Cracked cylinder head",
+    [
+     "Thrown rod",
+     "con rod"
+    ],
+    "Oil light",
+    "Oil pump",
+    "Oil filter",
+    [
+     "Air filter",
+     "blocked air filter"
+    ],
+    [
+     "Cracked sump",
+     "sump damage"
+    ],
+    "Carburettor",
+    "Choke",
+    "Distributor",
+    [
+     "Ignition coil",
+     "coil pack"
+    ],
+    [
+     "Ignition",
+     "ignition barrel"
+    ],
+    "Intercooler",
+    [
+     "Belt tensioner",
+     "tensioner"
+    ],
+    "Torque converter",
+    "Differential",
+    "Prop shaft",
+    "Transmission fluid leak",
+    "Power steering leak",
+    "Wheel balancing",
+    "Warped brake discs",
+    "Brake servo",
+    "Spongy brakes",
+    "Stuck in mud",
+    "Stuck in snow",
+    "Aquaplaning",
+    "Skidding",
+    "Broken roof rack",
+    "Broken tow bar",
+    "Catalytic converter theft",
+    [
+     "Electric car battery degradation",
+     "loss of range"
+    ],
+    [
+     "Won't charge",
+     "charging fault"
+    ],
+    "Recall",
+    [
+     "Fuel pump relay",
+     "relay"
+    ],
+    "Broken sun visor",
+    [
+     "Stained seats",
+     "torn seats"
+    ],
+    "Broken heated seats",
+    [
+     "Dead headlight bulb",
+     "headlight bulb"
+    ],
+    "Reversing camera fault",
+    "Reversing light not working",
+    "Number plate light not working",
+    "Cruise control not working",
+    "Broken gearstick",
+    "Fluid leak",
+    "Dashcam not working",
+    "Broken parcel shelf",
+    "No spare tyre",
+    [
+     "Perished tyres",
+     "cracked tyres"
+    ],
+    "Valve leak"
    ]
   },
   {
@@ -4960,7 +6157,8 @@
      "Driving without insurance",
      "Uninsured",
      "Uninsured driving",
-     "Driving uninsured"
+     "Driving uninsured",
+     "using a vehicle uninsured against third party risks"
     ],
     [
      "Careless driving",
@@ -5039,6 +6237,37 @@
      "Fail to stop",
      "Not stopping after an accident"
     ],
+    "Using your phone while driving",
+    [
+     "Driving under age",
+     "underage driving"
+    ],
+    "Failing to stop for the police",
+    [
+     "Driving over the alcohol limit",
+     "excess alcohol",
+     "driving with alcohol level above limit"
+    ],
+    "Driving unfit through drink",
+    "Driving unfit through drugs",
+    "Being in charge of a vehicle while unfit through drugs",
+    "Causing death by driving while disqualified",
+    "Causing serious injury by driving while disqualified",
+    [
+     "Causing death by driving uninsured",
+     "causing death by driving unlicensed"
+    ],
+    [
+     "Exceeding the speed limit on a motorway",
+     "speeding on a motorway"
+    ],
+    [
+     "Breaking a goods vehicle speed limit",
+     "goods vehicle speed limit",
+     "exceeding goods vehicle speed limits"
+    ],
+    "Going below a minimum speed limit",
+    "Play street offences",
     [
      "Failing to report an accident",
      "Not reporting an accident",
@@ -5065,7 +6294,8 @@
      "Parking fine",
      "Parking on yellow lines",
      "Unauthorised parking",
-     "Parking offence"
+     "Parking offence",
+     "double yellow lines"
     ],
     [
      "Parking in a disabled bay",
@@ -5200,7 +6430,8 @@
     [
      "Dangerous load",
      "Insecure load",
-     "Unsecured load"
+     "Unsecured load",
+     "unsafe load"
     ],
     [
      "Overloading",
@@ -5236,7 +6467,8 @@
      "Refusing to provide a specimen",
      "Refusing to blow",
      "Refusing a breathalyser",
-     "Failing to provide a breath specimen"
+     "Failing to provide a breath specimen",
+     "failure to provide a specimen"
     ],
     [
      "Being drunk in charge of a vehicle",
@@ -5250,13 +6482,15 @@
      "Driving with uncorrected eyesight",
      "Poor eyesight",
      "Not wearing glasses",
-     "Refusing an eyesight test"
+     "Refusing an eyesight test",
+     "refusing to submit to an eyesight test"
     ],
     [
      "Failing to give driver details",
      "Failing to identify the driver",
      "Failing to provide driver identity",
-     "Failing to name the driver"
+     "Failing to name the driver",
+     "failure to give information as to identity of driver"
     ],
     [
      "Racing on the road",
@@ -5396,6 +6630,158 @@
      "Parking facing the wrong way at night",
      "Parking on the wrong side of the road at night",
      "Parking against the traffic at night"
+    ],
+    "Failing to comply with traffic lights",
+    "Failing to comply with double white lines",
+    "Failing to comply with a stop sign",
+    "Failing to comply with traffic signs",
+    [
+     "False declaration to get a licence",
+     "making a false declaration"
+    ],
+    [
+     "Driving after a licence has been revoked",
+     "driving after a licence has been cancelled"
+    ],
+    "Taking a vehicle without consent",
+    [
+     "Theft of a vehicle",
+     "stealing a vehicle",
+     "car theft"
+    ],
+    [
+     "Not being in proper control of the vehicle",
+     "not in control"
+    ],
+    [
+     "Riding a motorcycle without a helmet",
+     "no helmet"
+    ],
+    "Overtaking on a pedestrian crossing",
+    "Parking on zigzag lines",
+    [
+     "Parking on red lines",
+     "parking on a red route"
+    ],
+    "Parking in a bus stop",
+    "Parking in a cycle lane",
+    "Parking on a verge",
+    "Causing an obstruction",
+    "Driving on the pavement",
+    "Driving the wrong way down a one-way street",
+    "Driving the wrong way on a motorway",
+    "Reversing on a motorway",
+    "U-turn on a motorway",
+    [
+     "Learner driving unsupervised",
+     "learner driving alone"
+    ],
+    "Learner driver on a motorway without an instructor",
+    "No L plates",
+    "Keeping an untaxed vehicle",
+    "Not telling the DVLA about a change of address",
+    "Not paying the congestion charge",
+    "Not paying a toll",
+    [
+     "Faulty lights",
+     "driving without lights",
+     "broken lights"
+    ],
+    [
+     "Noisy exhaust",
+     "illegal exhaust"
+    ],
+    "Tinted windows",
+    [
+     "No child car seat",
+     "child without a car seat"
+    ],
+    [
+     "Children without seatbelts",
+     "child without a seatbelt"
+    ],
+    [
+     "Watching TV while driving",
+     "watching a screen"
+    ],
+    "Sounding the horn when stationary",
+    [
+     "Throwing litter from a car",
+     "littering from a car"
+    ],
+    "Using fog lights when it's clear",
+    "Parking in a loading bay",
+    "Parking without a permit",
+    [
+     "Not paying for parking",
+     "overstaying in a car park"
+    ],
+    [
+     "Number plate cloning",
+     "fake number plates",
+     "cloned number plates"
+    ],
+    [
+     "Riding an e-scooter on the road",
+     "e-scooter"
+    ],
+    [
+     "Breaching drivers' hours rules",
+     "tachograph offences"
+    ],
+    "Driving a vehicle in a dangerous condition",
+    [
+     "Ignoring a level crossing",
+     "jumping a level crossing"
+    ],
+    "Driving off-road without permission",
+    [
+     "Drink cycling",
+     "cycling drunk"
+    ],
+    "Driving on a cycle track",
+    "Stopping on a clearway",
+    [
+     "Failing to give police your name and address",
+     "failing to give your details"
+    ],
+    [
+     "Failing to produce documents",
+     "not showing your licence"
+    ],
+    "Obstructing a vehicle inspection",
+    "Carrying a passenger on a bicycle",
+    "Drinking alcohol supervising a learner",
+    "Failing to stop at a school crossing",
+    "Broken wipers",
+    "Broken speedometer",
+    "Broken horn",
+    "Leaking fuel",
+    [
+     "Driving with an obscured number plate",
+     "missing number plate"
+    ],
+    "Failing to notify DVLA of a disability",
+    "Using a vehicle without a test certificate",
+    "Attempting to steal a car",
+    [
+     "Driving a goods vehicle without a licence",
+     "wrong licence category"
+    ],
+    "Failing to give way to pedestrians",
+    "Fraudulent blue badge use",
+    [
+     "Manslaughter",
+     "culpable homicide while driving a vehicle"
+    ],
+    "Causing danger to road users",
+    [
+     "Defective eyesight",
+     "uncorrected defective eyesight"
+    ],
+    [
+     "Blocking a driveway",
+     "obstruction"
     ]
    ]
   },
@@ -5546,7 +6932,8 @@
      "Video chat",
      "Facetiming",
      "Zoom call",
-     "Video calling"
+     "Video calling",
+     "zoom"
     ],
     [
      "WhatsApp",
@@ -5575,7 +6962,8 @@
      "Bank",
      "Banking app",
      "Transfer money",
-     "Pay someone"
+     "Pay someone",
+     "send money"
     ],
     [
      "Pay for things",
@@ -5589,6 +6977,53 @@
      "Pay contactless",
      "Payments"
     ],
+    "Call someone",
+    "Message friends",
+    "Play Candy Crush",
+    "Scroll",
+    "Type",
+    "Charge it",
+    "Drop it",
+    "Lose it",
+    "Lock it",
+    [
+     "Turn it off",
+     "switch it off"
+    ],
+    [
+     "Turn it on",
+     "switch it on"
+    ],
+    "Restart it",
+    [
+     "Update it",
+     "update software"
+    ],
+    "Change the brightness",
+    [
+     "Use dark mode",
+     "dark mode"
+    ],
+    "Change the settings",
+    [
+     "Flight mode",
+     "airplane mode"
+    ],
+    [
+     "Add contacts",
+     "save phone numbers",
+     "store contacts"
+    ],
+    [
+     "Block someone",
+     "block a number"
+    ],
+    [
+     "Reject a call",
+     "screen calls"
+    ],
+    "Answer a call",
+    "Hang up",
     [
      "Online shopping",
      "Shopping",
@@ -5608,7 +7043,8 @@
      "Time",
      "Clock",
      "Tell the time",
-     "World clock"
+     "World clock",
+     "check the time abroad"
     ],
     [
      "Use a timer",
@@ -5883,7 +7319,8 @@
      "Just Eat",
      "Deliveroo",
      "Uber Eats",
-     "Food delivery"
+     "Food delivery",
+     "order a pizza"
     ],
     [
      "Book a taxi",
@@ -6156,7 +7593,256 @@
     [
      "Projector",
      "Project"
-    ]
+    ],
+    "Record a call",
+    "Conference call",
+    "Call in sick",
+    "Prank call",
+    [
+     "Book a doctor's appointment",
+     "book a gp appointment"
+    ],
+    [
+     "Order prescriptions",
+     "nhs app"
+    ],
+    "Food shopping",
+    [
+     "Sell things",
+     "sell on vinted",
+     "sell on ebay"
+    ],
+    "Buy clothes",
+    "Split a bill",
+    "Budget",
+    [
+     "Gamble",
+     "betting",
+     "bet"
+    ],
+    [
+     "Trade shares",
+     "invest"
+    ],
+    "Buy crypto",
+    "Pay for parking",
+    [
+     "Store loyalty cards",
+     "use a loyalty card"
+    ],
+    "Show a boarding pass",
+    "Store tickets",
+    "Show ID",
+    [
+     "Check train times",
+     "check bus times"
+    ],
+    [
+     "Book a holiday",
+     "book a hotel",
+     "book a flight"
+    ],
+    [
+     "Book a restaurant",
+     "book a table"
+    ],
+    "Find a restaurant",
+    "Write reviews",
+    "Plan a route",
+    "Check the traffic",
+    "Find your parked car",
+    "Unlock a car",
+    "Hire a scooter",
+    "Track a parcel",
+    "Track a flight",
+    "Track friends",
+    "Track your period",
+    "Count your steps",
+    "Count calories",
+    "Follow a workout",
+    "Meditate",
+    "Monitor blood sugar",
+    "Set up parental controls",
+    "Use as a mirror",
+    [
+     "Magnifying glass",
+     "magnifier"
+    ],
+    "Take a panorama",
+    "Slow motion video",
+    "Time-lapse",
+    "Take portrait photos",
+    "Zoom in",
+    "Add filters",
+    "Delete photos",
+    "Back up photos",
+    "Make a photo album",
+    [
+     "Print photos",
+     "print"
+    ],
+    [
+     "Vlog",
+     "make a video"
+    ],
+    "Make memes",
+    "Send GIFs",
+    "Send emojis",
+    "Send a file",
+    "Share your screen",
+    "Make music",
+    "Tune a guitar",
+    [
+     "Identify a song",
+     "shazam"
+    ],
+    "Identify plants",
+    "Identify birds",
+    "Stargaze",
+    "Draw",
+    "Scan barcodes",
+    "Copy and paste",
+    "Autocorrect",
+    "Spell check",
+    "Use a dictionary",
+    [
+     "Look at Wikipedia",
+     "wikipedia"
+    ],
+    [
+     "Look up recipes",
+     "recipes"
+    ],
+    "Do homework",
+    "Do work",
+    "Write an essay",
+    "Read comics",
+    "Read a magazine",
+    "Read ebooks",
+    "Read PDFs",
+    [
+     "Apply for jobs",
+     "find a job"
+    ],
+    "Sign documents",
+    "Fill in forms",
+    "Vote in a TV show",
+    "Donate to charity",
+    "Post a story",
+    "Comment on posts",
+    "Like posts",
+    "Stalk your ex",
+    [
+     "Use LinkedIn",
+     "linkedin"
+    ],
+    [
+     "Use Reddit",
+     "reddit"
+    ],
+    [
+     "Use Pinterest",
+     "pinterest"
+    ],
+    "Pair a smartwatch",
+    [
+     "Connect to the car",
+     "carplay"
+    ],
+    [
+     "See who's at the door",
+     "video doorbell"
+    ],
+    "Open the garage",
+    "Check on pets",
+    "Check the date",
+    [
+     "Currency converter",
+     "convert currency"
+    ],
+    "Unit converter",
+    [
+     "Play sleep sounds",
+     "white noise"
+    ],
+    "Virtual reality",
+    "Augmented reality",
+    [
+     "Play Pokémon Go",
+     "pokemon go"
+    ],
+    "Play chess",
+    [
+     "Do a crossword",
+     "crossword"
+    ],
+    [
+     "Do sudoku",
+     "sudoku"
+    ],
+    [
+     "Do the Wordle",
+     "wordle"
+    ],
+    "Do a quiz",
+    "Wish someone happy birthday",
+    "Store passwords",
+    [
+     "Two-factor authentication",
+     "authenticate"
+    ],
+    "Satellite messaging",
+    [
+     "Change SIM",
+     "swap sim"
+    ],
+    "Use widgets",
+    "Delete apps",
+    "Free up storage",
+    "Generate images with AI",
+    "Use live captions",
+    "Watch a live stream",
+    "Theory test practice",
+    [
+     "Watch sport",
+     "watch football"
+    ],
+    [
+     "Check the football scores",
+     "check scores"
+    ],
+    "Watch a series",
+    "Wake up",
+    "Set a password",
+    "Set a PIN",
+    "Share contacts",
+    "Share Wi-Fi",
+    "Tether",
+    [
+     "Hold a lighter up at a concert",
+     "wave it at a concert"
+    ],
+    "Film a concert",
+    "Change the language",
+    "Check notifications",
+    "Check battery level",
+    "Save battery",
+    "Charge another phone",
+    "Customise the home screen",
+    "Use the keypad",
+    "Redial",
+    "Put someone on hold",
+    "Forward a call",
+    "Call waiting",
+    "Call abroad",
+    "Leave a review",
+    "Read reviews",
+    "Compare prices",
+    "Check exam results",
+    "Check bin days",
+    "Follow celebrities",
+    "Catch up with friends",
+    "Waste time"
    ]
   },
   {
@@ -6185,7 +7871,9 @@
      "Laughing with tears",
      "Tears of laughter",
      "Crying from laughing",
-     "Haha"
+     "Haha",
+     "laugh cry",
+     "laughing and crying"
     ],
     [
      "Red heart",
@@ -6200,7 +7888,9 @@
      "Heart-eyes",
      "Love heart eyes",
      "Heart eyes face",
-     "In love"
+     "In love",
+     "love eyes",
+     "in love face"
     ],
     [
      "Rolling on the floor laughing",
@@ -6318,7 +8008,8 @@
      "Hundred",
      "100 points",
      "Keep it 100",
-     "Score 100"
+     "Score 100",
+     "one hundred percent"
     ],
     [
      "Sparkles",
@@ -6340,7 +8031,9 @@
      "OK",
      "Okay hand",
      "OK sign",
-     "Perfect hand"
+     "Perfect hand",
+     "okay",
+     "perfect sign"
     ],
     [
      "Winking face",
@@ -6383,7 +8076,9 @@
     [
      "Upside-down face",
      "Upside down face",
-     "Upside down"
+     "Upside down",
+     "upside down smile",
+     "upside down smiley"
     ],
     [
      "Grinning face",
@@ -6423,7 +8118,8 @@
      "Angry face red",
      "Rage",
      "Furious",
-     "Red angry face"
+     "Red angry face",
+     "furious face"
     ],
     [
      "Angry face",
@@ -6517,7 +8213,8 @@
      "Peace sign",
      "Peace",
      "V sign",
-     "Victory"
+     "Victory",
+     "two fingers"
     ],
     [
      "Crossed fingers",
@@ -6566,7 +8263,8 @@
      "Sunny"
     ],
     [
-     "Snowflake"
+     "Snowflake",
+     "snow"
     ],
     [
      "Star"
@@ -6619,7 +8317,8 @@
     [
      "Clinking beer mugs",
      "Cheers",
-     "Beers"
+     "Beers",
+     "two pints"
     ],
     [
      "Clinking glasses",
@@ -6712,7 +8411,9 @@
      "Quiet face",
      "Shush face",
      "Shushing",
-     "Finger on lips"
+     "Finger on lips",
+     "quiet",
+     "be quiet"
     ],
     [
      "Nauseated face",
@@ -6720,7 +8421,8 @@
      "Nauseous",
      "Green face",
      "Feeling sick",
-     "Sick"
+     "Sick",
+     "green sick face"
     ],
     [
      "Face vomiting",
@@ -6881,14 +8583,16 @@
      "Face with steam from nose",
      "Steam from nose",
      "Huffing",
-     "Triumph"
+     "Triumph",
+     "huffing face"
     ],
     [
      "Face screaming in fear",
      "Scream",
      "Screaming",
      "Screaming face",
-     "Munch scream"
+     "Munch scream",
+     "home alone face"
     ],
     [
      "Fearful face",
@@ -6959,7 +8663,10 @@
      "Savouring food",
      "Delicious",
      "Licking lips",
-     "Tongue licking lips"
+     "Tongue licking lips",
+     "hungry face",
+     "yummy face",
+     "delicious face"
     ],
     [
      "Squinting face with tongue"
@@ -6997,7 +8704,9 @@
      "Not amused",
      "Annoyed face",
      "Unimpressed face",
-     "Annoyed"
+     "Annoyed",
+     "bored",
+     "bored face"
     ],
     [
      "Face exhaling"
@@ -7146,10 +8855,12 @@
      "Jolly Roger face"
     ],
     [
-     "Ogre"
+     "Ogre",
+     "red devil mask"
     ],
     [
-     "Goblin"
+     "Goblin",
+     "red monster"
     ],
     [
      "Alien monster",
@@ -7289,7 +9000,9 @@
     [
      "Dashing away",
      "Dash",
-     "Puff of smoke"
+     "Puff of smoke",
+     "fart",
+     "puff of wind"
     ],
     [
      "Hole"
@@ -7355,13 +9068,16 @@
      "Italian hand",
      "Chef's kiss",
      "Italian hand gesture",
-     "Pinched hand"
+     "Pinched hand",
+     "italian fingers"
     ],
     [
      "Pinching hand",
      "Small amount",
      "Tiny bit",
-     "Pinch"
+     "Pinch",
+     "tiny hand",
+     "small hand"
     ],
     [
      "Hand with index finger and thumb crossed",
@@ -7381,7 +9097,8 @@
      "Rock and roll hand",
      "Metal hand",
      "Devil horns hand",
-     "Horns hand"
+     "Horns hand",
+     "rock and roll"
     ],
     [
      "Call me hand",
@@ -7400,7 +9117,9 @@
      "Backhand index pointing right",
      "Pointing right",
      "Point right",
-     "Finger pointing right"
+     "Finger pointing right",
+     "pointing finger",
+     "pointing"
     ],
     [
      "Backhand index pointing up",
@@ -7472,7 +9191,8 @@
      "Nail painting",
      "Nail varnish",
      "Manicure",
-     "Nail paint"
+     "Nail paint",
+     "painted nails"
     ],
     [
      "Selfie"
@@ -7555,10 +9275,15 @@
      "Older person"
     ],
     [
-     "Old man"
+     "Old man",
+     "grandad",
+     "grandpa"
     ],
     [
-     "Old woman"
+     "Old woman",
+     "granny",
+     "nan",
+     "grandma"
     ],
     [
      "Person frowning"
@@ -7582,7 +9307,8 @@
      "Person gesturing NO",
      "Crossed arms",
      "Arms crossed",
-     "No gesture"
+     "No gesture",
+     "no"
     ],
     [
      "Man gesturing NO"
@@ -7606,7 +9332,10 @@
      "Information desk person",
      "Sassy",
      "Hair flip",
-     "Tipping hand"
+     "Tipping hand",
+     "sassy girl",
+     "hair flick",
+     "information desk lady"
     ],
     [
      "Man tipping hand"
@@ -7637,7 +9366,8 @@
     [
      "Person bowing",
      "Bowing",
-     "Bow"
+     "Bow",
+     "grovelling"
     ],
     [
      "Man bowing"
@@ -7659,7 +9389,9 @@
     [
      "Person shrugging",
      "Shrug",
-     "Shrugging"
+     "Shrugging",
+     "dont know",
+     "i dont know"
     ],
     [
      "Man shrugging"
@@ -7668,7 +9400,9 @@
      "Woman shrugging"
     ],
     [
-     "Health worker"
+     "Health worker",
+     "doctor",
+     "nurse"
     ],
     [
      "Man health worker"
@@ -7695,7 +9429,8 @@
      "Woman teacher"
     ],
     [
-     "Judge"
+     "Judge",
+     "lawyer"
     ],
     [
      "Man judge"
@@ -7713,7 +9448,8 @@
      "Woman farmer"
     ],
     [
-     "Cook"
+     "Cook",
+     "chef"
     ],
     [
      "Man cook"
@@ -7825,7 +9561,9 @@
      "Woman police officer"
     ],
     [
-     "Detective"
+     "Detective",
+     "spy",
+     "sherlock holmes"
     ],
     [
      "Man detective"
@@ -7850,7 +9588,109 @@
      "Ninja"
     ],
     [
-     "Construction worker"
+     "Construction worker",
+     "builder",
+     "workman"
+    ],
+    [
+     "Person with blonde hair",
+     "person: blond hair",
+     "blonde person",
+     "blonde"
+    ],
+    [
+     "Man with blonde hair",
+     "man: blond hair",
+     "blonde man"
+    ],
+    [
+     "Woman with blonde hair",
+     "woman: blond hair",
+     "blonde woman"
+    ],
+    [
+     "Person with a beard",
+     "person: beard",
+     "beard",
+     "bearded person"
+    ],
+    [
+     "Man with a beard",
+     "man: beard",
+     "bearded man"
+    ],
+    [
+     "Woman with a beard",
+     "woman: beard",
+     "bearded lady",
+     "bearded woman"
+    ],
+    [
+     "Person with red hair",
+     "person: red hair",
+     "ginger person",
+     "red hair",
+     "ginger hair",
+     "redhead"
+    ],
+    [
+     "Man with red hair",
+     "man: red hair",
+     "ginger man"
+    ],
+    [
+     "Woman with red hair",
+     "woman: red hair",
+     "ginger woman"
+    ],
+    [
+     "Person with curly hair",
+     "person: curly hair",
+     "curly hair",
+     "afro"
+    ],
+    [
+     "Man with curly hair",
+     "man: curly hair"
+    ],
+    [
+     "Woman with curly hair",
+     "woman: curly hair"
+    ],
+    [
+     "Person with white hair",
+     "person: white hair",
+     "white hair",
+     "grey hair"
+    ],
+    [
+     "Man with white hair",
+     "man: white hair"
+    ],
+    [
+     "Woman with white hair",
+     "woman: white hair"
+    ],
+    [
+     "Bald person",
+     "person: bald",
+     "bald"
+    ],
+    [
+     "Bald man",
+     "man: bald"
+    ],
+    [
+     "Bald woman",
+     "woman: bald"
+    ],
+    [
+     "People holding hands",
+     "holding hands"
+    ],
+    [
+     "Women holding hands",
+     "lesbian couple"
     ],
     [
      "Man construction worker"
@@ -7868,7 +9708,8 @@
      "Princess"
     ],
     [
-     "Person wearing turban"
+     "Person wearing turban",
+     "turban"
     ],
     [
      "Man wearing turban"
@@ -7880,7 +9721,9 @@
      "Person with skullcap"
     ],
     [
-     "Woman with headscarf"
+     "Woman with headscarf",
+     "hijab",
+     "headscarf"
     ],
     [
      "Person in tuxedo",
@@ -8031,10 +9874,14 @@
      "Troll"
     ],
     [
-     "Hairy creature"
+     "Hairy creature",
+     "bigfoot",
+     "yeti",
+     "sasquatch"
     ],
     [
-     "Person getting massage"
+     "Person getting massage",
+     "head massage"
     ],
     [
      "Man getting massage"
@@ -8043,7 +9890,8 @@
      "Woman getting massage"
     ],
     [
-     "Person getting haircut"
+     "Person getting haircut",
+     "haircut"
     ],
     [
      "Man getting haircut"
@@ -8157,7 +10005,8 @@
      "Person running",
      "Running",
      "Runner",
-     "Run"
+     "Run",
+     "jogger"
     ],
     [
      "Man running"
@@ -8186,12 +10035,14 @@
      "Dancing",
      "Dancer",
      "Dance",
-     "Flamenco"
+     "Flamenco",
+     "lady in red"
     ],
     [
      "Man dancing",
      "Dancing man",
-     "Disco man"
+     "Disco man",
+     "disco dancer"
     ],
     [
      "Person in suit levitating"
@@ -8232,13 +10083,16 @@
      "Horse racing"
     ],
     [
-     "Skier"
+     "Skier",
+     "skiing"
     ],
     [
-     "Snowboarder"
+     "Snowboarder",
+     "snowboarding"
     ],
     [
-     "Person golfing"
+     "Person golfing",
+     "golfer"
     ],
     [
      "Man golfing"
@@ -8247,7 +10101,9 @@
      "Woman golfing"
     ],
     [
-     "Person surfing"
+     "Person surfing",
+     "surfing",
+     "surfer"
     ],
     [
      "Man surfing"
@@ -8265,7 +10121,9 @@
      "Woman rowing boat"
     ],
     [
-     "Person swimming"
+     "Person swimming",
+     "swimming",
+     "swimmer"
     ],
     [
      "Man swimming"
@@ -8283,7 +10141,10 @@
      "Woman bouncing ball"
     ],
     [
-     "Person lifting weights"
+     "Person lifting weights",
+     "weightlifting",
+     "weightlifter",
+     "lifting weights"
     ],
     [
      "Man lifting weights"
@@ -8292,7 +10153,9 @@
      "Woman lifting weights"
     ],
     [
-     "Person biking"
+     "Person biking",
+     "cycling",
+     "cyclist"
     ],
     [
      "Man biking"
@@ -8301,7 +10164,8 @@
      "Woman biking"
     ],
     [
-     "Person mountain biking"
+     "Person mountain biking",
+     "mountain biker"
     ],
     [
      "Man mountain biking"
@@ -8355,7 +10219,10 @@
      "Woman juggling"
     ],
     [
-     "Person in lotus position"
+     "Person in lotus position",
+     "yoga",
+     "meditating",
+     "meditation"
     ],
     [
      "Man in lotus position"
@@ -8364,7 +10231,8 @@
      "Woman in lotus position"
     ],
     [
-     "Person taking bath"
+     "Person taking bath",
+     "having a bath"
     ],
     [
      "Person in bed"
@@ -8382,10 +10250,13 @@
      "People hugging"
     ],
     [
-     "Family"
+     "Family",
+     "mum dad and child"
     ],
     [
-     "Footprints"
+     "Footprints",
+     "feet",
+     "footsteps"
     ],
     [
      "Fingerprint"
@@ -8457,7 +10328,8 @@
      "Zebra"
     ],
     [
-     "Deer"
+     "Deer",
+     "stag"
     ],
     [
      "Bison"
@@ -8466,10 +10338,12 @@
      "Cow face"
     ],
     [
-     "Ox"
+     "Ox",
+     "bull"
     ],
     [
-     "Water buffalo"
+     "Water buffalo",
+     "buffalo"
     ],
     [
      "Cow"
@@ -8515,10 +10389,12 @@
      "Mammoth"
     ],
     [
-     "Rhinoceros"
+     "Rhinoceros",
+     "rhino"
     ],
     [
-     "Hippopotamus"
+     "Hippopotamus",
+     "hippo"
     ],
     [
      "Mouse face"
@@ -8541,7 +10417,8 @@
      "Rabbit"
     ],
     [
-     "Chipmunk"
+     "Chipmunk",
+     "squirrel"
     ],
     [
      "Beaver"
@@ -8583,7 +10460,9 @@
      "Badger"
     ],
     [
-     "Paw prints"
+     "Paw prints",
+     "pawprints",
+     "paw"
     ],
     [
      "Turkey"
@@ -8592,13 +10471,15 @@
      "Chicken"
     ],
     [
-     "Rooster"
+     "Rooster",
+     "cockerel"
     ],
     [
      "Hatching chick"
     ],
     [
-     "Baby chick"
+     "Baby chick",
+     "chick"
     ],
     [
      "Front-facing baby chick"
@@ -8730,7 +10611,8 @@
      "Lobster"
     ],
     [
-     "Shrimp"
+     "Shrimp",
+     "prawn"
     ],
     [
      "Squid"
@@ -8748,7 +10630,8 @@
      "Monarch butterfly"
     ],
     [
-     "Bug"
+     "Bug",
+     "caterpillar"
     ],
     [
      "Ant"
@@ -8768,7 +10651,8 @@
      "Ladybug"
     ],
     [
-     "Cricket"
+     "Cricket",
+     "grasshopper"
     ],
     [
      "Cockroach"
@@ -8792,7 +10676,11 @@
      "Worm"
     ],
     [
-     "Microbe"
+     "Microbe",
+     "virus",
+     "germ",
+     "bacteria",
+     "coronavirus"
     ],
     [
      "Bouquet",
@@ -8868,10 +10756,12 @@
      "Four leaf clover"
     ],
     [
-     "Maple leaf"
+     "Maple leaf",
+     "autumn leaf"
     ],
     [
-     "Fallen leaf"
+     "Fallen leaf",
+     "autumn leaves"
     ],
     [
      "Leaf fluttering in wind",
@@ -8880,10 +10770,12 @@
      "Leaves blowing"
     ],
     [
-     "Empty nest"
+     "Empty nest",
+     "nest"
     ],
     [
-     "Nest with eggs"
+     "Nest with eggs",
+     "eggs in nest"
     ],
     [
      "Mushroom"
@@ -8943,7 +10835,8 @@
      "Blueberries"
     ],
     [
-     "Kiwi fruit"
+     "Kiwi fruit",
+     "kiwi"
     ],
     [
      "Tomato"
@@ -9005,7 +10898,8 @@
      "Chestnut"
     ],
     [
-     "Ginger root"
+     "Ginger root",
+     "ginger"
     ],
     [
      "Pea pod"
@@ -9014,7 +10908,9 @@
      "Brown mushroom"
     ],
     [
-     "Root vegetable"
+     "Root vegetable",
+     "beetroot",
+     "turnip"
     ],
     [
      "Bread"
@@ -9023,7 +10919,9 @@
      "Croissant"
     ],
     [
-     "Baguette bread"
+     "Baguette bread",
+     "baguette",
+     "french stick"
     ],
     [
      "Flatbread"
@@ -9045,13 +10943,19 @@
      "Cheese"
     ],
     [
-     "Meat on bone"
+     "Meat on bone",
+     "meat",
+     "joint of meat"
     ],
     [
-     "Poultry leg"
+     "Poultry leg",
+     "chicken leg",
+     "drumstick",
+     "chicken drumstick"
     ],
     [
-     "Cut of meat"
+     "Cut of meat",
+     "steak"
     ],
     [
      "Bacon"
@@ -9075,7 +10979,9 @@
      "Tamale"
     ],
     [
-     "Stuffed flatbread"
+     "Stuffed flatbread",
+     "kebab",
+     "doner kebab"
     ],
     [
      "Falafel"
@@ -9084,10 +10990,13 @@
      "Egg"
     ],
     [
-     "Cooking"
+     "Cooking",
+     "fried egg",
+     "frying pan"
     ],
     [
-     "Shallow pan of food"
+     "Shallow pan of food",
+     "paella"
     ],
     [
      "Pot of food"
@@ -9099,7 +11008,8 @@
      "Bowl with spoon"
     ],
     [
-     "Green salad"
+     "Green salad",
+     "salad"
     ],
     [
      "Popcorn"
@@ -9111,10 +11021,15 @@
      "Salt"
     ],
     [
-     "Canned food"
+     "Canned food",
+     "tin",
+     "can",
+     "tin can",
+     "tin of food"
     ],
     [
-     "Bento box"
+     "Bento box",
+     "bento"
     ],
     [
      "Rice cracker"
@@ -9123,13 +11038,18 @@
      "Rice ball"
     ],
     [
-     "Cooked rice"
+     "Cooked rice",
+     "rice",
+     "bowl of rice"
     ],
     [
-     "Curry rice"
+     "Curry rice",
+     "curry"
     ],
     [
-     "Steaming bowl"
+     "Steaming bowl",
+     "noodles",
+     "ramen"
     ],
     [
      "Spaghetti"
@@ -9162,7 +11082,9 @@
      "Fortune cookie"
     ],
     [
-     "Takeout box"
+     "Takeout box",
+     "takeaway box",
+     "chinese takeaway"
     ],
     [
      "Soft ice cream",
@@ -9200,7 +11122,8 @@
      "Chocolate"
     ],
     [
-     "Candy"
+     "Candy",
+     "sweets"
     ],
     [
      "Lollipop"
@@ -9209,7 +11132,8 @@
      "Custard"
     ],
     [
-     "Honey pot"
+     "Honey pot",
+     "honey"
     ],
     [
      "Baby bottle"
@@ -9223,13 +11147,16 @@
      "Coffee",
      "Cup of tea",
      "Tea",
-     "Hot drink"
+     "Hot drink",
+     "cup of coffee"
     ],
     [
      "Teapot"
     ],
     [
-     "Teacup without handle"
+     "Teacup without handle",
+     "matcha",
+     "green tea"
     ],
     [
      "Sake"
@@ -9249,7 +11176,9 @@
      "Tropical drink"
     ],
     [
-     "Tumbler glass"
+     "Tumbler glass",
+     "whisky",
+     "glass of whisky"
     ],
     [
      "Pouring liquid"
@@ -9276,7 +11205,8 @@
      "Fork and knife with plate"
     ],
     [
-     "Fork and knife"
+     "Fork and knife",
+     "cutlery"
     ],
     [
      "Spoon"
@@ -9335,13 +11265,16 @@
      "Camping"
     ],
     [
-     "Beach with umbrella"
+     "Beach with umbrella",
+     "beach"
     ],
     [
      "Desert"
     ],
     [
-     "Desert island"
+     "Desert island",
+     "island",
+     "tropical island"
     ],
     [
      "National park"
@@ -9455,10 +11388,13 @@
      "Foggy"
     ],
     [
-     "Night with stars"
+     "Night with stars",
+     "night",
+     "night sky"
     ],
     [
-     "Cityscape"
+     "Cityscape",
+     "city"
     ],
     [
      "Sunrise over mountains"
@@ -9476,10 +11412,13 @@
      "Bridge at night"
     ],
     [
-     "Hot springs"
+     "Hot springs",
+     "steam"
     ],
     [
-     "Carousel horse"
+     "Carousel horse",
+     "carousel",
+     "merry go round"
     ],
     [
      "Playground slide"
@@ -9494,10 +11433,13 @@
      "Barber pole"
     ],
     [
-     "Circus tent"
+     "Circus tent",
+     "circus",
+     "big top"
     ],
     [
-     "Locomotive"
+     "Locomotive",
+     "steam train"
     ],
     [
      "Railway car"
@@ -9548,7 +11490,8 @@
      "Ambulance"
     ],
     [
-     "Fire engine"
+     "Fire engine",
+     "fire truck"
     ],
     [
      "Police car"
@@ -9577,10 +11520,14 @@
      "Pickup truck"
     ],
     [
-     "Delivery truck"
+     "Delivery truck",
+     "lorry",
+     "van"
     ],
     [
-     "Articulated lorry"
+     "Articulated lorry",
+     "truck",
+     "hgv"
     ],
     [
      "Tractor"
@@ -9589,13 +11536,16 @@
      "Racing car"
     ],
     [
-     "Motorcycle"
+     "Motorcycle",
+     "motorbike"
     ],
     [
-     "Motor scooter"
+     "Motor scooter",
+     "moped"
     ],
     [
-     "Manual wheelchair"
+     "Manual wheelchair",
+     "wheelchair"
     ],
     [
      "Motorized wheelchair"
@@ -9660,7 +11610,9 @@
      "Ring buoy"
     ],
     [
-     "Sailboat"
+     "Sailboat",
+     "sailing boat",
+     "yacht"
     ],
     [
      "Canoe"
@@ -9682,7 +11634,8 @@
     ],
     [
      "Airplane",
-     "Plane"
+     "Plane",
+     "aeroplane"
     ],
     [
      "Small airplane"
@@ -9715,7 +11668,9 @@
      "Satellite"
     ],
     [
-     "Flying saucer"
+     "Flying saucer",
+     "ufo",
+     "spaceship"
     ],
     [
      "Bellhop bell"
@@ -9739,7 +11694,8 @@
      "Clock"
     ],
     [
-     "Stopwatch"
+     "Stopwatch",
+     "timer"
     ],
     [
      "Timer clock"
@@ -9845,10 +11801,12 @@
     ],
     [
      "Crescent moon",
-     "Moon"
+     "Moon",
+     "half moon"
     ],
     [
-     "New moon face"
+     "New moon face",
+     "creepy moon"
     ],
     [
      "First quarter moon face"
@@ -9871,7 +11829,8 @@
     ],
     [
      "Glowing star",
-     "Shining star"
+     "Shining star",
+     "shiny star"
     ],
     [
      "Shooting star"
@@ -9900,10 +11859,15 @@
      "Sun behind rain cloud"
     ],
     [
-     "Cloud with rain"
+     "Cloud with rain",
+     "rain",
+     "rain cloud",
+     "raining"
     ],
     [
-     "Cloud with snow"
+     "Cloud with snow",
+     "snow cloud",
+     "snowing"
     ],
     [
      "Cloud with lightning"
@@ -9927,7 +11891,8 @@
      "Umbrella"
     ],
     [
-     "Umbrella with rain drops"
+     "Umbrella with rain drops",
+     "umbrella in the rain"
     ],
     [
      "Umbrella on ground"
@@ -9937,7 +11902,8 @@
      "Lightning",
      "Lightning bolt",
      "Zap",
-     "Thunderbolt"
+     "Thunderbolt",
+     "electricity"
     ],
     [
      "Snowman"
@@ -9958,7 +11924,10 @@
      "Raindrop"
     ],
     [
-     "Water wave"
+     "Water wave",
+     "big wave",
+     "sea wave",
+     "surf wave"
     ],
     [
      "Jack-o-lantern",
@@ -10005,7 +11974,8 @@
      "Red envelope"
     ],
     [
-     "Ribbon"
+     "Ribbon",
+     "hair bow"
     ],
     [
      "Reminder ribbon"
@@ -10024,12 +11994,14 @@
      "Winner"
     ],
     [
-     "Sports medal"
+     "Sports medal",
+     "medal"
     ],
     [
      "1st place medal",
      "Gold medal",
-     "First place"
+     "First place",
+     "first place medal"
     ],
     [
      "2nd place medal",
@@ -10061,13 +12033,16 @@
      "American football"
     ],
     [
-     "Rugby football"
+     "Rugby football",
+     "rugby ball",
+     "rugby"
     ],
     [
      "Tennis"
     ],
     [
-     "Flying disc"
+     "Flying disc",
+     "frisbee"
     ],
     [
      "Bowling"
@@ -10091,22 +12066,31 @@
      "Badminton"
     ],
     [
-     "Boxing glove"
+     "Boxing glove",
+     "boxing"
     ],
     [
-     "Martial arts uniform"
+     "Martial arts uniform",
+     "karate",
+     "judo"
     ],
     [
      "Goal net"
     ],
     [
-     "Flag in hole"
+     "Flag in hole",
+     "golf",
+     "golf flag",
+     "golf hole"
     ],
     [
-     "Ice skate"
+     "Ice skate",
+     "ice skating"
     ],
     [
-     "Fishing pole"
+     "Fishing pole",
+     "fishing",
+     "fishing rod"
     ],
     [
      "Diving mask"
@@ -10118,13 +12102,19 @@
      "Skis"
     ],
     [
-     "Sled"
+     "Sled",
+     "sledge",
+     "sleigh"
     ],
     [
-     "Curling stone"
+     "Curling stone",
+     "curling"
     ],
     [
-     "Bullseye"
+     "Bullseye",
+     "dart",
+     "dartboard",
+     "target"
     ],
     [
      "Yo-yo"
@@ -10136,10 +12126,14 @@
      "Water pistol",
      "Gun",
      "Pistol",
-     "Squirt gun"
+     "Squirt gun",
+     "water gun"
     ],
     [
-     "Pool 8 ball"
+     "Pool 8 ball",
+     "8 ball",
+     "pool ball",
+     "snooker ball"
     ],
     [
      "Crystal ball"
@@ -10148,7 +12142,9 @@
      "Magic wand"
     ],
     [
-     "Video game"
+     "Video game",
+     "game controller",
+     "playstation controller"
     ],
     [
      "Joystick"
@@ -10157,10 +12153,13 @@
      "Slot machine"
     ],
     [
-     "Game die"
+     "Game die",
+     "dice"
     ],
     [
-     "Puzzle piece"
+     "Puzzle piece",
+     "jigsaw",
+     "jigsaw piece"
     ],
     [
      "Teddy bear"
@@ -10305,10 +12304,12 @@
      "Thong sandal"
     ],
     [
-     "Man’s shoe"
+     "Man’s shoe",
+     "shoe"
     ],
     [
-     "Running shoe"
+     "Running shoe",
+     "trainers"
     ],
     [
      "Hiking boot"
@@ -10317,7 +12318,8 @@
      "Flat shoe"
     ],
     [
-     "High-heeled shoe"
+     "High-heeled shoe",
+     "high heels"
     ],
     [
      "Woman’s sandal"
@@ -10332,13 +12334,17 @@
      "Hair pick"
     ],
     [
-     "Woman’s hat"
+     "Woman’s hat",
+     "sun hat"
     ],
     [
-     "Top hat"
+     "Top hat",
+     "hat"
     ],
     [
-     "Graduation cap"
+     "Graduation cap",
+     "graduation hat",
+     "mortarboard"
     ],
     [
      "Billed cap"
@@ -10396,7 +12402,8 @@
     [
      "Musical notes",
      "Music",
-     "Notes"
+     "Notes",
+     "music note"
     ],
     [
      "Studio microphone"
@@ -10432,7 +12439,9 @@
      "Guitar"
     ],
     [
-     "Musical keyboard"
+     "Musical keyboard",
+     "piano",
+     "keyboard piano"
     ],
     [
      "Violin"
@@ -10565,7 +12574,8 @@
      "Idea"
     ],
     [
-     "Flashlight"
+     "Flashlight",
+     "torch"
     ],
     [
      "Red paper lantern"
@@ -10640,17 +12650,20 @@
      "Dollar"
     ],
     [
-     "Euro banknote"
+     "Euro banknote",
+     "euro"
     ],
     [
      "Pound banknote",
      "Pound note",
      "Fiver",
      "Pound",
-     "Tenner"
+     "Tenner",
+     "cash"
     ],
     [
-     "Credit card"
+     "Credit card",
+     "bank card"
     ],
     [
      "Receipt"
@@ -10677,7 +12690,9 @@
      "Inbox tray"
     ],
     [
-     "Package"
+     "Package",
+     "parcel",
+     "box"
     ],
     [
      "Closed mailbox with raised flag"
@@ -10749,7 +12764,10 @@
      "Card index"
     ],
     [
-     "Chart increasing"
+     "Chart increasing",
+     "chart",
+     "graph",
+     "line graph"
     ],
     [
      "Chart decreasing"
@@ -10761,10 +12779,12 @@
      "Clipboard"
     ],
     [
-     "Pushpin"
+     "Pushpin",
+     "drawing pin"
     ],
     [
-     "Round pushpin"
+     "Round pushpin",
+     "pin"
     ],
     [
      "Paperclip"
@@ -10832,7 +12852,8 @@
      "Dagger"
     ],
     [
-     "Crossed swords"
+     "Crossed swords",
+     "swords"
     ],
     [
      "Bomb"
@@ -10916,16 +12937,24 @@
      "Satellite antenna"
     ],
     [
-     "Syringe"
+     "Syringe",
+     "injection",
+     "vaccine",
+     "jab",
+     "needle"
     ],
     [
      "Drop of blood"
     ],
     [
-     "Pill"
+     "Pill",
+     "tablet",
+     "medicine"
     ],
     [
-     "Adhesive bandage"
+     "Adhesive bandage",
+     "plaster",
+     "bandage"
     ],
     [
      "Crutch"
@@ -10952,7 +12981,9 @@
      "Bed"
     ],
     [
-     "Couch and lamp"
+     "Couch and lamp",
+     "sofa",
+     "couch"
     ],
     [
      "Chair"
@@ -10989,7 +13020,10 @@
      "Basket"
     ],
     [
-     "Roll of paper"
+     "Roll of paper",
+     "toilet roll",
+     "loo roll",
+     "toilet paper"
     ],
     [
      "Bucket"
@@ -11030,7 +13064,8 @@
      "Funeral urn"
     ],
     [
-     "Nazar amulet"
+     "Nazar amulet",
+     "evil eye"
     ],
     [
      "Hamsa"
@@ -11073,7 +13108,8 @@
      "Baby symbol"
     ],
     [
-     "Water closet"
+     "Water closet",
+     "wc"
     ],
     [
      "Passport control"
@@ -11088,7 +13124,9 @@
      "Left luggage"
     ],
     [
-     "Warning"
+     "Warning",
+     "warning sign",
+     "exclamation triangle"
     ],
     [
      "Children crossing"
@@ -11097,7 +13135,9 @@
      "No entry"
     ],
     [
-     "Prohibited"
+     "Prohibited",
+     "banned sign",
+     "not allowed"
     ],
     [
      "No bicycles"
@@ -11118,7 +13158,9 @@
      "No mobile phones"
     ],
     [
-     "No one under eighteen"
+     "No one under eighteen",
+     "18 plus",
+     "over 18"
     ],
     [
      "Radioactive"
@@ -11349,7 +13391,8 @@
      "Male sign"
     ],
     [
-     "Transgender symbol"
+     "Transgender symbol",
+     "transgender"
     ],
     [
      "Multiply"
@@ -11579,7 +13622,9 @@
      "Black square button"
     ],
     [
-     "Chequered flag"
+     "Chequered flag",
+     "finish flag",
+     "f1 flag"
     ],
     [
      "Triangular flag",
@@ -11614,436 +13659,518 @@
     [
      "Ascension Island flag",
      "Flag of Ascension Island",
-     "flag: Ascension Island"
+     "flag: Ascension Island",
+     "Ascension Island"
     ],
     [
      "Andorra flag",
      "Flag of Andorra",
-     "flag: Andorra"
+     "flag: Andorra",
+     "Andorra"
     ],
     [
      "United Arab Emirates flag",
      "Flag of United Arab Emirates",
-     "flag: United Arab Emirates"
+     "flag: United Arab Emirates",
+     "United Arab Emirates"
     ],
     [
      "Afghanistan flag",
      "Flag of Afghanistan",
      "flag: Afghanistan",
-     "Afghan flag"
+     "Afghan flag",
+     "Afghanistan"
     ],
     [
      "Antigua & Barbuda flag",
      "Flag of Antigua & Barbuda",
-     "flag: Antigua & Barbuda"
+     "flag: Antigua & Barbuda",
+     "Antigua & Barbuda"
     ],
     [
      "Anguilla flag",
      "Flag of Anguilla",
-     "flag: Anguilla"
+     "flag: Anguilla",
+     "Anguilla"
     ],
     [
      "Albania flag",
      "Flag of Albania",
      "flag: Albania",
-     "Albanian flag"
+     "Albanian flag",
+     "Albania"
     ],
     [
      "Armenia flag",
      "Flag of Armenia",
-     "flag: Armenia"
+     "flag: Armenia",
+     "Armenia"
     ],
     [
      "Angola flag",
      "Flag of Angola",
-     "flag: Angola"
+     "flag: Angola",
+     "Angola"
     ],
     [
      "Antarctica flag",
      "Flag of Antarctica",
-     "flag: Antarctica"
+     "flag: Antarctica",
+     "Antarctica"
     ],
     [
      "Argentina flag",
      "Flag of Argentina",
      "flag: Argentina",
-     "Argentinian flag"
+     "Argentinian flag",
+     "Argentina"
     ],
     [
      "American Samoa flag",
      "Flag of American Samoa",
-     "flag: American Samoa"
+     "flag: American Samoa",
+     "American Samoa"
     ],
     [
      "Austria flag",
      "Flag of Austria",
      "flag: Austria",
-     "Austrian flag"
+     "Austrian flag",
+     "Austria"
     ],
     [
      "Australia flag",
      "Flag of Australia",
      "flag: Australia",
-     "Australian flag"
+     "Australian flag",
+     "Australia"
     ],
     [
      "Aruba flag",
      "Flag of Aruba",
-     "flag: Aruba"
+     "flag: Aruba",
+     "Aruba"
     ],
     [
      "Åland Islands flag",
      "Flag of Åland Islands",
-     "flag: Åland Islands"
+     "flag: Åland Islands",
+     "Åland Islands"
     ],
     [
      "Azerbaijan flag",
      "Flag of Azerbaijan",
-     "flag: Azerbaijan"
+     "flag: Azerbaijan",
+     "Azerbaijan"
     ],
     [
      "Bosnia & Herzegovina flag",
      "Flag of Bosnia & Herzegovina",
-     "flag: Bosnia & Herzegovina"
+     "flag: Bosnia & Herzegovina",
+     "Bosnia & Herzegovina"
     ],
     [
      "Barbados flag",
      "Flag of Barbados",
      "flag: Barbados",
-     "Barbadian flag"
+     "Barbadian flag",
+     "Barbados"
     ],
     [
      "Bangladesh flag",
      "Flag of Bangladesh",
      "flag: Bangladesh",
-     "Bangladeshi flag"
+     "Bangladeshi flag",
+     "Bangladesh"
     ],
     [
      "Belgium flag",
      "Flag of Belgium",
      "flag: Belgium",
-     "Belgian flag"
+     "Belgian flag",
+     "Belgium"
     ],
     [
      "Burkina Faso flag",
      "Flag of Burkina Faso",
-     "flag: Burkina Faso"
+     "flag: Burkina Faso",
+     "Burkina Faso"
     ],
     [
      "Bulgaria flag",
      "Flag of Bulgaria",
-     "flag: Bulgaria"
+     "flag: Bulgaria",
+     "Bulgaria"
     ],
     [
      "Bahrain flag",
      "Flag of Bahrain",
-     "flag: Bahrain"
+     "flag: Bahrain",
+     "Bahrain"
     ],
     [
      "Burundi flag",
      "Flag of Burundi",
-     "flag: Burundi"
+     "flag: Burundi",
+     "Burundi"
     ],
     [
      "Benin flag",
      "Flag of Benin",
-     "flag: Benin"
+     "flag: Benin",
+     "Benin"
     ],
     [
      "St. Barthélemy flag",
      "Flag of St. Barthélemy",
-     "flag: St. Barthélemy"
+     "flag: St. Barthélemy",
+     "St. Barthélemy"
     ],
     [
      "Bermuda flag",
      "Flag of Bermuda",
-     "flag: Bermuda"
+     "flag: Bermuda",
+     "Bermuda"
     ],
     [
      "Brunei flag",
      "Flag of Brunei",
-     "flag: Brunei"
+     "flag: Brunei",
+     "Brunei"
     ],
     [
      "Bolivia flag",
      "Flag of Bolivia",
-     "flag: Bolivia"
+     "flag: Bolivia",
+     "Bolivia"
     ],
     [
      "Caribbean Netherlands flag",
      "Flag of Caribbean Netherlands",
-     "flag: Caribbean Netherlands"
+     "flag: Caribbean Netherlands",
+     "Caribbean Netherlands"
     ],
     [
      "Brazil flag",
      "Flag of Brazil",
      "flag: Brazil",
-     "Brazilian flag"
+     "Brazilian flag",
+     "Brazil"
     ],
     [
      "Bahamas flag",
      "Flag of Bahamas",
-     "flag: Bahamas"
+     "flag: Bahamas",
+     "Bahamas"
     ],
     [
      "Bhutan flag",
      "Flag of Bhutan",
-     "flag: Bhutan"
+     "flag: Bhutan",
+     "Bhutan"
     ],
     [
      "Bouvet Island flag",
      "Flag of Bouvet Island",
-     "flag: Bouvet Island"
+     "flag: Bouvet Island",
+     "Bouvet Island"
     ],
     [
      "Botswana flag",
      "Flag of Botswana",
-     "flag: Botswana"
+     "flag: Botswana",
+     "Botswana"
     ],
     [
      "Belarus flag",
      "Flag of Belarus",
-     "flag: Belarus"
+     "flag: Belarus",
+     "Belarus"
     ],
     [
      "Belize flag",
      "Flag of Belize",
-     "flag: Belize"
+     "flag: Belize",
+     "Belize"
     ],
     [
      "Canada flag",
      "Flag of Canada",
      "flag: Canada",
-     "Canadian flag"
+     "Canadian flag",
+     "Canada"
     ],
     [
      "Cocos (Keeling) Islands flag",
      "Flag of Cocos (Keeling) Islands",
-     "flag: Cocos (Keeling) Islands"
+     "flag: Cocos (Keeling) Islands",
+     "Cocos (Keeling) Islands"
     ],
     [
      "Congo - Kinshasa flag",
      "Flag of Congo - Kinshasa",
-     "flag: Congo - Kinshasa"
+     "flag: Congo - Kinshasa",
+     "Congo - Kinshasa"
     ],
     [
      "Central African Republic flag",
      "Flag of Central African Republic",
-     "flag: Central African Republic"
+     "flag: Central African Republic",
+     "Central African Republic"
     ],
     [
      "Congo - Brazzaville flag",
      "Flag of Congo - Brazzaville",
-     "flag: Congo - Brazzaville"
+     "flag: Congo - Brazzaville",
+     "Congo - Brazzaville"
     ],
     [
      "Switzerland flag",
      "Flag of Switzerland",
      "flag: Switzerland",
-     "Swiss flag"
+     "Swiss flag",
+     "Switzerland"
     ],
     [
      "Côte d’Ivoire flag",
      "Flag of Côte d’Ivoire",
-     "flag: Côte d’Ivoire"
+     "flag: Côte d’Ivoire",
+     "Côte d’Ivoire"
     ],
     [
      "Cook Islands flag",
      "Flag of Cook Islands",
-     "flag: Cook Islands"
+     "flag: Cook Islands",
+     "Cook Islands"
     ],
     [
      "Chile flag",
      "Flag of Chile",
      "flag: Chile",
-     "Chilean flag"
+     "Chilean flag",
+     "Chile"
     ],
     [
      "Cameroon flag",
      "Flag of Cameroon",
-     "flag: Cameroon"
+     "flag: Cameroon",
+     "Cameroon"
     ],
     [
      "China flag",
      "Flag of China",
      "flag: China",
-     "Chinese flag"
+     "Chinese flag",
+     "China"
     ],
     [
      "Colombia flag",
      "Flag of Colombia",
      "flag: Colombia",
-     "Colombian flag"
+     "Colombian flag",
+     "Colombia"
     ],
     [
      "Clipperton Island flag",
      "Flag of Clipperton Island",
-     "flag: Clipperton Island"
+     "flag: Clipperton Island",
+     "Clipperton Island"
     ],
     [
      "Sark flag",
      "Flag of Sark",
-     "flag: Sark"
+     "flag: Sark",
+     "Sark"
     ],
     [
      "Costa Rica flag",
      "Flag of Costa Rica",
-     "flag: Costa Rica"
+     "flag: Costa Rica",
+     "Costa Rica"
     ],
     [
      "Cuba flag",
      "Flag of Cuba",
      "flag: Cuba",
-     "Cuban flag"
+     "Cuban flag",
+     "Cuba"
     ],
     [
      "Cape Verde flag",
      "Flag of Cape Verde",
-     "flag: Cape Verde"
+     "flag: Cape Verde",
+     "Cape Verde"
     ],
     [
      "Curaçao flag",
      "Flag of Curaçao",
-     "flag: Curaçao"
+     "flag: Curaçao",
+     "Curaçao"
     ],
     [
      "Christmas Island flag",
      "Flag of Christmas Island",
-     "flag: Christmas Island"
+     "flag: Christmas Island",
+     "Christmas Island"
     ],
     [
      "Cyprus flag",
      "Flag of Cyprus",
      "flag: Cyprus",
-     "Cypriot flag"
+     "Cypriot flag",
+     "Cyprus"
     ],
     [
      "Czechia flag",
      "Flag of Czechia",
      "flag: Czechia",
      "Czech flag",
-     "Czech Republic flag"
+     "Czech Republic flag",
+     "Czechia"
     ],
     [
      "Germany flag",
      "Flag of Germany",
      "flag: Germany",
-     "German flag"
+     "German flag",
+     "Germany"
     ],
     [
      "Diego Garcia flag",
      "Flag of Diego Garcia",
-     "flag: Diego Garcia"
+     "flag: Diego Garcia",
+     "Diego Garcia"
     ],
     [
      "Djibouti flag",
      "Flag of Djibouti",
-     "flag: Djibouti"
+     "flag: Djibouti",
+     "Djibouti"
     ],
     [
      "Denmark flag",
      "Flag of Denmark",
      "flag: Denmark",
-     "Danish flag"
+     "Danish flag",
+     "Denmark"
     ],
     [
      "Dominica flag",
      "Flag of Dominica",
-     "flag: Dominica"
+     "flag: Dominica",
+     "Dominica"
     ],
     [
      "Dominican Republic flag",
      "Flag of Dominican Republic",
-     "flag: Dominican Republic"
+     "flag: Dominican Republic",
+     "Dominican Republic"
     ],
     [
      "Algeria flag",
      "Flag of Algeria",
-     "flag: Algeria"
+     "flag: Algeria",
+     "Algeria"
     ],
     [
      "Ceuta & Melilla flag",
      "Flag of Ceuta & Melilla",
-     "flag: Ceuta & Melilla"
+     "flag: Ceuta & Melilla",
+     "Ceuta & Melilla"
     ],
     [
      "Ecuador flag",
      "Flag of Ecuador",
-     "flag: Ecuador"
+     "flag: Ecuador",
+     "Ecuador"
     ],
     [
      "Estonia flag",
      "Flag of Estonia",
-     "flag: Estonia"
+     "flag: Estonia",
+     "Estonia"
     ],
     [
      "Egypt flag",
      "Flag of Egypt",
      "flag: Egypt",
-     "Egyptian flag"
+     "Egyptian flag",
+     "Egypt"
     ],
     [
      "Western Sahara flag",
      "Flag of Western Sahara",
-     "flag: Western Sahara"
+     "flag: Western Sahara",
+     "Western Sahara"
     ],
     [
      "Eritrea flag",
      "Flag of Eritrea",
-     "flag: Eritrea"
+     "flag: Eritrea",
+     "Eritrea"
     ],
     [
      "Spain flag",
      "Flag of Spain",
      "flag: Spain",
-     "Spanish flag"
+     "Spanish flag",
+     "Spain"
     ],
     [
      "Ethiopia flag",
      "Flag of Ethiopia",
-     "flag: Ethiopia"
+     "flag: Ethiopia",
+     "Ethiopia"
     ],
     [
      "European Union flag",
      "Flag of European Union",
-     "flag: European Union"
+     "flag: European Union",
+     "European Union"
     ],
     [
      "Finland flag",
      "Flag of Finland",
      "flag: Finland",
-     "Finnish flag"
+     "Finnish flag",
+     "Finland"
     ],
     [
      "Fiji flag",
      "Flag of Fiji",
-     "flag: Fiji"
+     "flag: Fiji",
+     "Fiji"
     ],
     [
      "Falkland Islands flag",
      "Flag of Falkland Islands",
-     "flag: Falkland Islands"
+     "flag: Falkland Islands",
+     "Falkland Islands"
     ],
     [
      "Micronesia flag",
      "Flag of Micronesia",
-     "flag: Micronesia"
+     "flag: Micronesia",
+     "Micronesia"
     ],
     [
      "Faroe Islands flag",
      "Flag of Faroe Islands",
-     "flag: Faroe Islands"
+     "flag: Faroe Islands",
+     "Faroe Islands"
     ],
     [
      "France flag",
      "Flag of France",
      "flag: France",
-     "French flag"
+     "French flag",
+     "France"
     ],
     [
      "Gabon flag",
      "Flag of Gabon",
-     "flag: Gabon"
+     "flag: Gabon",
+     "Gabon"
     ],
     [
      "United Kingdom flag",
@@ -12053,792 +14180,942 @@
      "British flag",
      "UK flag",
      "Great Britain flag",
-     "GB flag"
+     "GB flag",
+     "United Kingdom"
     ],
     [
      "Grenada flag",
      "Flag of Grenada",
-     "flag: Grenada"
+     "flag: Grenada",
+     "Grenada"
     ],
     [
      "Georgia flag",
      "Flag of Georgia",
-     "flag: Georgia"
+     "flag: Georgia",
+     "Georgia"
     ],
     [
      "French Guiana flag",
      "Flag of French Guiana",
-     "flag: French Guiana"
+     "flag: French Guiana",
+     "French Guiana"
     ],
     [
      "Guernsey flag",
      "Flag of Guernsey",
-     "flag: Guernsey"
+     "flag: Guernsey",
+     "Guernsey"
     ],
     [
      "Ghana flag",
      "Flag of Ghana",
      "flag: Ghana",
-     "Ghanaian flag"
+     "Ghanaian flag",
+     "Ghana"
     ],
     [
      "Gibraltar flag",
      "Flag of Gibraltar",
-     "flag: Gibraltar"
+     "flag: Gibraltar",
+     "Gibraltar"
     ],
     [
      "Greenland flag",
      "Flag of Greenland",
-     "flag: Greenland"
+     "flag: Greenland",
+     "Greenland"
     ],
     [
      "Gambia flag",
      "Flag of Gambia",
-     "flag: Gambia"
+     "flag: Gambia",
+     "Gambia"
     ],
     [
      "Guinea flag",
      "Flag of Guinea",
-     "flag: Guinea"
+     "flag: Guinea",
+     "Guinea"
     ],
     [
      "Guadeloupe flag",
      "Flag of Guadeloupe",
-     "flag: Guadeloupe"
+     "flag: Guadeloupe",
+     "Guadeloupe"
     ],
     [
      "Equatorial Guinea flag",
      "Flag of Equatorial Guinea",
-     "flag: Equatorial Guinea"
+     "flag: Equatorial Guinea",
+     "Equatorial Guinea"
     ],
     [
      "Greece flag",
      "Flag of Greece",
      "flag: Greece",
-     "Greek flag"
+     "Greek flag",
+     "Greece"
     ],
     [
      "South Georgia & South Sandwich Islands flag",
      "Flag of South Georgia & South Sandwich Islands",
-     "flag: South Georgia & South Sandwich Islands"
+     "flag: South Georgia & South Sandwich Islands",
+     "South Georgia & South Sandwich Islands"
     ],
     [
      "Guatemala flag",
      "Flag of Guatemala",
-     "flag: Guatemala"
+     "flag: Guatemala",
+     "Guatemala"
     ],
     [
      "Guam flag",
      "Flag of Guam",
-     "flag: Guam"
+     "flag: Guam",
+     "Guam"
     ],
     [
      "Guinea-Bissau flag",
      "Flag of Guinea-Bissau",
-     "flag: Guinea-Bissau"
+     "flag: Guinea-Bissau",
+     "Guinea-Bissau"
     ],
     [
      "Guyana flag",
      "Flag of Guyana",
-     "flag: Guyana"
+     "flag: Guyana",
+     "Guyana"
     ],
     [
      "Hong Kong SAR China flag",
      "Flag of Hong Kong SAR China",
-     "flag: Hong Kong SAR China"
+     "flag: Hong Kong SAR China",
+     "Hong Kong SAR China"
     ],
     [
      "Heard Island & McDonald Islands flag",
      "Flag of Heard Island & McDonald Islands",
-     "flag: Heard Island & McDonald Islands"
+     "flag: Heard Island & McDonald Islands",
+     "Heard Island & McDonald Islands"
     ],
     [
      "Honduras flag",
      "Flag of Honduras",
-     "flag: Honduras"
+     "flag: Honduras",
+     "Honduras"
     ],
     [
      "Croatia flag",
      "Flag of Croatia",
      "flag: Croatia",
-     "Croatian flag"
+     "Croatian flag",
+     "Croatia"
     ],
     [
      "Haiti flag",
      "Flag of Haiti",
-     "flag: Haiti"
+     "flag: Haiti",
+     "Haiti"
     ],
     [
      "Hungary flag",
      "Flag of Hungary",
      "flag: Hungary",
-     "Hungarian flag"
+     "Hungarian flag",
+     "Hungary"
     ],
     [
      "Canary Islands flag",
      "Flag of Canary Islands",
-     "flag: Canary Islands"
+     "flag: Canary Islands",
+     "Canary Islands"
     ],
     [
      "Indonesia flag",
      "Flag of Indonesia",
-     "flag: Indonesia"
+     "flag: Indonesia",
+     "Indonesia"
     ],
     [
      "Ireland flag",
      "Flag of Ireland",
      "flag: Ireland",
-     "Irish flag"
+     "Irish flag",
+     "Ireland"
     ],
     [
      "Israel flag",
      "Flag of Israel",
      "flag: Israel",
-     "Israeli flag"
+     "Israeli flag",
+     "Israel"
     ],
     [
      "Isle of Man flag",
      "Flag of Isle of Man",
-     "flag: Isle of Man"
+     "flag: Isle of Man",
+     "Isle of Man"
     ],
     [
      "India flag",
      "Flag of India",
      "flag: India",
-     "Indian flag"
+     "Indian flag",
+     "India"
     ],
     [
      "British Indian Ocean Territory flag",
      "Flag of British Indian Ocean Territory",
-     "flag: British Indian Ocean Territory"
+     "flag: British Indian Ocean Territory",
+     "British Indian Ocean Territory"
     ],
     [
      "Iraq flag",
      "Flag of Iraq",
      "flag: Iraq",
-     "Iraqi flag"
+     "Iraqi flag",
+     "Iraq"
     ],
     [
      "Iran flag",
      "Flag of Iran",
      "flag: Iran",
-     "Iranian flag"
+     "Iranian flag",
+     "Iran"
     ],
     [
      "Iceland flag",
      "Flag of Iceland",
      "flag: Iceland",
-     "Icelandic flag"
+     "Icelandic flag",
+     "Iceland"
     ],
     [
      "Italy flag",
      "Flag of Italy",
      "flag: Italy",
-     "Italian flag"
+     "Italian flag",
+     "Italy"
     ],
     [
      "Jersey flag",
      "Flag of Jersey",
-     "flag: Jersey"
+     "flag: Jersey",
+     "Jersey"
     ],
     [
      "Jamaica flag",
      "Flag of Jamaica",
      "flag: Jamaica",
-     "Jamaican flag"
+     "Jamaican flag",
+     "Jamaica"
     ],
     [
      "Jordan flag",
      "Flag of Jordan",
-     "flag: Jordan"
+     "flag: Jordan",
+     "Jordan"
     ],
     [
      "Japan flag",
      "Flag of Japan",
      "flag: Japan",
-     "Japanese flag"
+     "Japanese flag",
+     "Japan"
     ],
     [
      "Kenya flag",
      "Flag of Kenya",
      "flag: Kenya",
-     "Kenyan flag"
+     "Kenyan flag",
+     "Kenya"
     ],
     [
      "Kyrgyzstan flag",
      "Flag of Kyrgyzstan",
-     "flag: Kyrgyzstan"
+     "flag: Kyrgyzstan",
+     "Kyrgyzstan"
     ],
     [
      "Cambodia flag",
      "Flag of Cambodia",
-     "flag: Cambodia"
+     "flag: Cambodia",
+     "Cambodia"
     ],
     [
      "Kiribati flag",
      "Flag of Kiribati",
-     "flag: Kiribati"
+     "flag: Kiribati",
+     "Kiribati"
     ],
     [
      "Comoros flag",
      "Flag of Comoros",
-     "flag: Comoros"
+     "flag: Comoros",
+     "Comoros"
     ],
     [
      "St. Kitts & Nevis flag",
      "Flag of St. Kitts & Nevis",
-     "flag: St. Kitts & Nevis"
+     "flag: St. Kitts & Nevis",
+     "St. Kitts & Nevis"
     ],
     [
      "North Korea flag",
      "Flag of North Korea",
-     "flag: North Korea"
+     "flag: North Korea",
+     "North Korea"
     ],
     [
      "South Korea flag",
      "Flag of South Korea",
      "flag: South Korea",
-     "Korean flag"
+     "Korean flag",
+     "South Korea"
     ],
     [
      "Kuwait flag",
      "Flag of Kuwait",
-     "flag: Kuwait"
+     "flag: Kuwait",
+     "Kuwait"
     ],
     [
      "Cayman Islands flag",
      "Flag of Cayman Islands",
-     "flag: Cayman Islands"
+     "flag: Cayman Islands",
+     "Cayman Islands"
     ],
     [
      "Kazakhstan flag",
      "Flag of Kazakhstan",
-     "flag: Kazakhstan"
+     "flag: Kazakhstan",
+     "Kazakhstan"
     ],
     [
      "Laos flag",
      "Flag of Laos",
-     "flag: Laos"
+     "flag: Laos",
+     "Laos"
     ],
     [
      "Lebanon flag",
      "Flag of Lebanon",
      "flag: Lebanon",
-     "Lebanese flag"
+     "Lebanese flag",
+     "Lebanon"
     ],
     [
      "St. Lucia flag",
      "Flag of St. Lucia",
-     "flag: St. Lucia"
+     "flag: St. Lucia",
+     "St. Lucia"
     ],
     [
      "Liechtenstein flag",
      "Flag of Liechtenstein",
-     "flag: Liechtenstein"
+     "flag: Liechtenstein",
+     "Liechtenstein"
     ],
     [
      "Sri Lanka flag",
      "Flag of Sri Lanka",
      "flag: Sri Lanka",
-     "Sri Lankan flag"
+     "Sri Lankan flag",
+     "Sri Lanka"
     ],
     [
      "Liberia flag",
      "Flag of Liberia",
-     "flag: Liberia"
+     "flag: Liberia",
+     "Liberia"
     ],
     [
      "Lesotho flag",
      "Flag of Lesotho",
-     "flag: Lesotho"
+     "flag: Lesotho",
+     "Lesotho"
     ],
     [
      "Lithuania flag",
      "Flag of Lithuania",
      "flag: Lithuania",
-     "Lithuanian flag"
+     "Lithuanian flag",
+     "Lithuania"
     ],
     [
      "Luxembourg flag",
      "Flag of Luxembourg",
-     "flag: Luxembourg"
+     "flag: Luxembourg",
+     "Luxembourg"
     ],
     [
      "Latvia flag",
      "Flag of Latvia",
      "flag: Latvia",
-     "Latvian flag"
+     "Latvian flag",
+     "Latvia"
     ],
     [
      "Libya flag",
      "Flag of Libya",
-     "flag: Libya"
+     "flag: Libya",
+     "Libya"
     ],
     [
      "Morocco flag",
      "Flag of Morocco",
      "flag: Morocco",
-     "Moroccan flag"
+     "Moroccan flag",
+     "Morocco"
     ],
     [
      "Monaco flag",
      "Flag of Monaco",
-     "flag: Monaco"
+     "flag: Monaco",
+     "Monaco"
     ],
     [
      "Moldova flag",
      "Flag of Moldova",
-     "flag: Moldova"
+     "flag: Moldova",
+     "Moldova"
     ],
     [
      "Montenegro flag",
      "Flag of Montenegro",
-     "flag: Montenegro"
+     "flag: Montenegro",
+     "Montenegro"
     ],
     [
      "St. Martin flag",
      "Flag of St. Martin",
-     "flag: St. Martin"
+     "flag: St. Martin",
+     "St. Martin"
     ],
     [
      "Madagascar flag",
      "Flag of Madagascar",
-     "flag: Madagascar"
+     "flag: Madagascar",
+     "Madagascar"
     ],
     [
      "Marshall Islands flag",
      "Flag of Marshall Islands",
-     "flag: Marshall Islands"
+     "flag: Marshall Islands",
+     "Marshall Islands"
     ],
     [
      "North Macedonia flag",
      "Flag of North Macedonia",
-     "flag: North Macedonia"
+     "flag: North Macedonia",
+     "North Macedonia"
     ],
     [
      "Mali flag",
      "Flag of Mali",
-     "flag: Mali"
+     "flag: Mali",
+     "Mali"
     ],
     [
      "Myanmar (Burma) flag",
      "Flag of Myanmar (Burma)",
-     "flag: Myanmar (Burma)"
+     "flag: Myanmar (Burma)",
+     "Myanmar (Burma)"
     ],
     [
      "Mongolia flag",
      "Flag of Mongolia",
-     "flag: Mongolia"
+     "flag: Mongolia",
+     "Mongolia"
     ],
     [
      "Macao SAR China flag",
      "Flag of Macao SAR China",
-     "flag: Macao SAR China"
+     "flag: Macao SAR China",
+     "Macao SAR China"
     ],
     [
      "Northern Mariana Islands flag",
      "Flag of Northern Mariana Islands",
-     "flag: Northern Mariana Islands"
+     "flag: Northern Mariana Islands",
+     "Northern Mariana Islands"
     ],
     [
      "Martinique flag",
      "Flag of Martinique",
-     "flag: Martinique"
+     "flag: Martinique",
+     "Martinique"
     ],
     [
      "Mauritania flag",
      "Flag of Mauritania",
-     "flag: Mauritania"
+     "flag: Mauritania",
+     "Mauritania"
     ],
     [
      "Montserrat flag",
      "Flag of Montserrat",
-     "flag: Montserrat"
+     "flag: Montserrat",
+     "Montserrat"
     ],
     [
      "Malta flag",
      "Flag of Malta",
      "flag: Malta",
-     "Maltese flag"
+     "Maltese flag",
+     "Malta"
     ],
     [
      "Mauritius flag",
      "Flag of Mauritius",
-     "flag: Mauritius"
+     "flag: Mauritius",
+     "Mauritius"
     ],
     [
      "Maldives flag",
      "Flag of Maldives",
-     "flag: Maldives"
+     "flag: Maldives",
+     "Maldives"
     ],
     [
      "Malawi flag",
      "Flag of Malawi",
-     "flag: Malawi"
+     "flag: Malawi",
+     "Malawi"
     ],
     [
      "Mexico flag",
      "Flag of Mexico",
      "flag: Mexico",
-     "Mexican flag"
+     "Mexican flag",
+     "Mexico"
     ],
     [
      "Malaysia flag",
      "Flag of Malaysia",
-     "flag: Malaysia"
+     "flag: Malaysia",
+     "Malaysia"
     ],
     [
      "Mozambique flag",
      "Flag of Mozambique",
-     "flag: Mozambique"
+     "flag: Mozambique",
+     "Mozambique"
     ],
     [
      "Namibia flag",
      "Flag of Namibia",
-     "flag: Namibia"
+     "flag: Namibia",
+     "Namibia"
     ],
     [
      "New Caledonia flag",
      "Flag of New Caledonia",
-     "flag: New Caledonia"
+     "flag: New Caledonia",
+     "New Caledonia"
     ],
     [
      "Niger flag",
      "Flag of Niger",
-     "flag: Niger"
+     "flag: Niger",
+     "Niger"
     ],
     [
      "Norfolk Island flag",
      "Flag of Norfolk Island",
-     "flag: Norfolk Island"
+     "flag: Norfolk Island",
+     "Norfolk Island"
     ],
     [
      "Nigeria flag",
      "Flag of Nigeria",
      "flag: Nigeria",
-     "Nigerian flag"
+     "Nigerian flag",
+     "Nigeria"
     ],
     [
      "Nicaragua flag",
      "Flag of Nicaragua",
-     "flag: Nicaragua"
+     "flag: Nicaragua",
+     "Nicaragua"
     ],
     [
      "Netherlands flag",
      "Flag of Netherlands",
      "flag: Netherlands",
-     "Dutch flag"
+     "Dutch flag",
+     "Netherlands"
     ],
     [
      "Norway flag",
      "Flag of Norway",
      "flag: Norway",
-     "Norwegian flag"
+     "Norwegian flag",
+     "Norway"
     ],
     [
      "Nepal flag",
      "Flag of Nepal",
-     "flag: Nepal"
+     "flag: Nepal",
+     "Nepal"
     ],
     [
      "Nauru flag",
      "Flag of Nauru",
-     "flag: Nauru"
+     "flag: Nauru",
+     "Nauru"
     ],
     [
      "Niue flag",
      "Flag of Niue",
-     "flag: Niue"
+     "flag: Niue",
+     "Niue"
     ],
     [
      "New Zealand flag",
      "Flag of New Zealand",
      "flag: New Zealand",
-     "Kiwi flag"
+     "Kiwi flag",
+     "New Zealand"
     ],
     [
      "Oman flag",
      "Flag of Oman",
-     "flag: Oman"
+     "flag: Oman",
+     "Oman"
     ],
     [
      "Panama flag",
      "Flag of Panama",
-     "flag: Panama"
+     "flag: Panama",
+     "Panama"
     ],
     [
      "Peru flag",
      "Flag of Peru",
      "flag: Peru",
-     "Peruvian flag"
+     "Peruvian flag",
+     "Peru"
     ],
     [
      "French Polynesia flag",
      "Flag of French Polynesia",
-     "flag: French Polynesia"
+     "flag: French Polynesia",
+     "French Polynesia"
     ],
     [
      "Papua New Guinea flag",
      "Flag of Papua New Guinea",
-     "flag: Papua New Guinea"
+     "flag: Papua New Guinea",
+     "Papua New Guinea"
     ],
     [
      "Philippines flag",
      "Flag of Philippines",
      "flag: Philippines",
-     "Filipino flag"
+     "Filipino flag",
+     "Philippines"
     ],
     [
      "Pakistan flag",
      "Flag of Pakistan",
      "flag: Pakistan",
-     "Pakistani flag"
+     "Pakistani flag",
+     "Pakistan"
     ],
     [
      "Poland flag",
      "Flag of Poland",
      "flag: Poland",
-     "Polish flag"
+     "Polish flag",
+     "Poland"
     ],
     [
      "St. Pierre & Miquelon flag",
      "Flag of St. Pierre & Miquelon",
-     "flag: St. Pierre & Miquelon"
+     "flag: St. Pierre & Miquelon",
+     "St. Pierre & Miquelon"
     ],
     [
      "Pitcairn Islands flag",
      "Flag of Pitcairn Islands",
-     "flag: Pitcairn Islands"
+     "flag: Pitcairn Islands",
+     "Pitcairn Islands"
     ],
     [
      "Puerto Rico flag",
      "Flag of Puerto Rico",
-     "flag: Puerto Rico"
+     "flag: Puerto Rico",
+     "Puerto Rico"
     ],
     [
      "Palestinian Territories flag",
      "Flag of Palestinian Territories",
      "flag: Palestinian Territories",
-     "Palestinian flag"
+     "Palestinian flag",
+     "Palestinian Territories"
     ],
     [
      "Portugal flag",
      "Flag of Portugal",
      "flag: Portugal",
-     "Portuguese flag"
+     "Portuguese flag",
+     "Portugal"
     ],
     [
      "Palau flag",
      "Flag of Palau",
-     "flag: Palau"
+     "flag: Palau",
+     "Palau"
     ],
     [
      "Paraguay flag",
      "Flag of Paraguay",
-     "flag: Paraguay"
+     "flag: Paraguay",
+     "Paraguay"
     ],
     [
      "Qatar flag",
      "Flag of Qatar",
-     "flag: Qatar"
+     "flag: Qatar",
+     "Qatar"
     ],
     [
      "Réunion flag",
      "Flag of Réunion",
-     "flag: Réunion"
+     "flag: Réunion",
+     "Réunion"
     ],
     [
      "Romania flag",
      "Flag of Romania",
      "flag: Romania",
-     "Romanian flag"
+     "Romanian flag",
+     "Romania"
     ],
     [
      "Serbia flag",
      "Flag of Serbia",
      "flag: Serbia",
-     "Serbian flag"
+     "Serbian flag",
+     "Serbia"
     ],
     [
      "Russia flag",
      "Flag of Russia",
      "flag: Russia",
-     "Russian flag"
+     "Russian flag",
+     "Russia"
     ],
     [
      "Rwanda flag",
      "Flag of Rwanda",
-     "flag: Rwanda"
+     "flag: Rwanda",
+     "Rwanda"
     ],
     [
      "Saudi Arabia flag",
      "Flag of Saudi Arabia",
      "flag: Saudi Arabia",
-     "Saudi flag"
+     "Saudi flag",
+     "Saudi Arabia"
     ],
     [
      "Solomon Islands flag",
      "Flag of Solomon Islands",
-     "flag: Solomon Islands"
+     "flag: Solomon Islands",
+     "Solomon Islands"
     ],
     [
      "Seychelles flag",
      "Flag of Seychelles",
-     "flag: Seychelles"
+     "flag: Seychelles",
+     "Seychelles"
     ],
     [
      "Sudan flag",
      "Flag of Sudan",
-     "flag: Sudan"
+     "flag: Sudan",
+     "Sudan"
     ],
     [
      "Sweden flag",
      "Flag of Sweden",
      "flag: Sweden",
-     "Swedish flag"
+     "Swedish flag",
+     "Sweden"
     ],
     [
      "Singapore flag",
      "Flag of Singapore",
-     "flag: Singapore"
+     "flag: Singapore",
+     "Singapore"
     ],
     [
      "St. Helena, Ascension & Tristan da Cunha flag",
      "Flag of St. Helena, Ascension & Tristan da Cunha",
-     "flag: St. Helena, Ascension & Tristan da Cunha"
+     "flag: St. Helena, Ascension & Tristan da Cunha",
+     "St. Helena, Ascension & Tristan da Cunha"
     ],
     [
      "Slovenia flag",
      "Flag of Slovenia",
-     "flag: Slovenia"
+     "flag: Slovenia",
+     "Slovenia"
     ],
     [
      "Svalbard & Jan Mayen flag",
      "Flag of Svalbard & Jan Mayen",
-     "flag: Svalbard & Jan Mayen"
+     "flag: Svalbard & Jan Mayen",
+     "Svalbard & Jan Mayen"
     ],
     [
      "Slovakia flag",
      "Flag of Slovakia",
-     "flag: Slovakia"
+     "flag: Slovakia",
+     "Slovakia"
     ],
     [
      "Sierra Leone flag",
      "Flag of Sierra Leone",
-     "flag: Sierra Leone"
+     "flag: Sierra Leone",
+     "Sierra Leone"
     ],
     [
      "San Marino flag",
      "Flag of San Marino",
-     "flag: San Marino"
+     "flag: San Marino",
+     "San Marino"
     ],
     [
      "Senegal flag",
      "Flag of Senegal",
-     "flag: Senegal"
+     "flag: Senegal",
+     "Senegal"
     ],
     [
      "Somalia flag",
      "Flag of Somalia",
      "flag: Somalia",
-     "Somali flag"
+     "Somali flag",
+     "Somalia"
     ],
     [
      "Suriname flag",
      "Flag of Suriname",
-     "flag: Suriname"
+     "flag: Suriname",
+     "Suriname"
     ],
     [
      "South Sudan flag",
      "Flag of South Sudan",
-     "flag: South Sudan"
+     "flag: South Sudan",
+     "South Sudan"
     ],
     [
      "São Tomé & Príncipe flag",
      "Flag of São Tomé & Príncipe",
-     "flag: São Tomé & Príncipe"
+     "flag: São Tomé & Príncipe",
+     "São Tomé & Príncipe"
     ],
     [
      "El Salvador flag",
      "Flag of El Salvador",
-     "flag: El Salvador"
+     "flag: El Salvador",
+     "El Salvador"
     ],
     [
      "Sint Maarten flag",
      "Flag of Sint Maarten",
-     "flag: Sint Maarten"
+     "flag: Sint Maarten",
+     "Sint Maarten"
     ],
     [
      "Syria flag",
      "Flag of Syria",
      "flag: Syria",
-     "Syrian flag"
+     "Syrian flag",
+     "Syria"
     ],
     [
      "Eswatini flag",
      "Flag of Eswatini",
-     "flag: Eswatini"
+     "flag: Eswatini",
+     "Eswatini"
     ],
     [
      "Tristan da Cunha flag",
      "Flag of Tristan da Cunha",
-     "flag: Tristan da Cunha"
+     "flag: Tristan da Cunha",
+     "Tristan da Cunha"
     ],
     [
      "Turks & Caicos Islands flag",
      "Flag of Turks & Caicos Islands",
-     "flag: Turks & Caicos Islands"
+     "flag: Turks & Caicos Islands",
+     "Turks & Caicos Islands"
     ],
     [
      "Chad flag",
      "Flag of Chad",
-     "flag: Chad"
+     "flag: Chad",
+     "Chad"
     ],
     [
      "French Southern and Antarctic Lands flag",
      "Flag of French Southern and Antarctic Lands",
-     "flag: French Southern and Antarctic Lands"
+     "flag: French Southern and Antarctic Lands",
+     "French Southern and Antarctic Lands"
     ],
     [
      "Togo flag",
      "Flag of Togo",
-     "flag: Togo"
+     "flag: Togo",
+     "Togo"
     ],
     [
      "Thailand flag",
      "Flag of Thailand",
      "flag: Thailand",
-     "Thai flag"
+     "Thai flag",
+     "Thailand"
     ],
     [
      "Tajikistan flag",
      "Flag of Tajikistan",
-     "flag: Tajikistan"
+     "flag: Tajikistan",
+     "Tajikistan"
     ],
     [
      "Tokelau flag",
      "Flag of Tokelau",
-     "flag: Tokelau"
+     "flag: Tokelau",
+     "Tokelau"
     ],
     [
      "Timor-Leste flag",
      "Flag of Timor-Leste",
-     "flag: Timor-Leste"
+     "flag: Timor-Leste",
+     "Timor-Leste"
     ],
     [
      "Turkmenistan flag",
      "Flag of Turkmenistan",
-     "flag: Turkmenistan"
+     "flag: Turkmenistan",
+     "Turkmenistan"
     ],
     [
      "Tunisia flag",
      "Flag of Tunisia",
-     "flag: Tunisia"
+     "flag: Tunisia",
+     "Tunisia"
     ],
     [
      "Tonga flag",
      "Flag of Tonga",
-     "flag: Tonga"
+     "flag: Tonga",
+     "Tonga"
     ],
     [
      "Türkiye flag",
@@ -12850,43 +15127,51 @@
     [
      "Trinidad & Tobago flag",
      "Flag of Trinidad & Tobago",
-     "flag: Trinidad & Tobago"
+     "flag: Trinidad & Tobago",
+     "Trinidad & Tobago"
     ],
     [
      "Tuvalu flag",
      "Flag of Tuvalu",
-     "flag: Tuvalu"
+     "flag: Tuvalu",
+     "Tuvalu"
     ],
     [
      "Taiwan flag",
      "Flag of Taiwan",
-     "flag: Taiwan"
+     "flag: Taiwan",
+     "Taiwan"
     ],
     [
      "Tanzania flag",
      "Flag of Tanzania",
-     "flag: Tanzania"
+     "flag: Tanzania",
+     "Tanzania"
     ],
     [
      "Ukraine flag",
      "Flag of Ukraine",
      "flag: Ukraine",
-     "Ukrainian flag"
+     "Ukrainian flag",
+     "Ukraine"
     ],
     [
      "Uganda flag",
      "Flag of Uganda",
-     "flag: Uganda"
+     "flag: Uganda",
+     "Uganda"
     ],
     [
      "U.S. Outlying Islands flag",
      "Flag of U.S. Outlying Islands",
-     "flag: U.S. Outlying Islands"
+     "flag: U.S. Outlying Islands",
+     "U.S. Outlying Islands"
     ],
     [
      "United Nations flag",
      "Flag of United Nations",
-     "flag: United Nations"
+     "flag: United Nations",
+     "United Nations"
     ],
     [
      "United States flag",
@@ -12895,94 +15180,112 @@
      "American flag",
      "USA flag",
      "US flag",
-     "Stars and stripes"
+     "Stars and stripes",
+     "usa"
     ],
     [
      "Uruguay flag",
      "Flag of Uruguay",
-     "flag: Uruguay"
+     "flag: Uruguay",
+     "Uruguay"
     ],
     [
      "Uzbekistan flag",
      "Flag of Uzbekistan",
-     "flag: Uzbekistan"
+     "flag: Uzbekistan",
+     "Uzbekistan"
     ],
     [
      "Vatican City flag",
      "Flag of Vatican City",
-     "flag: Vatican City"
+     "flag: Vatican City",
+     "Vatican City"
     ],
     [
      "St. Vincent & Grenadines flag",
      "Flag of St. Vincent & Grenadines",
-     "flag: St. Vincent & Grenadines"
+     "flag: St. Vincent & Grenadines",
+     "St. Vincent & Grenadines"
     ],
     [
      "Venezuela flag",
      "Flag of Venezuela",
-     "flag: Venezuela"
+     "flag: Venezuela",
+     "Venezuela"
     ],
     [
      "British Virgin Islands flag",
      "Flag of British Virgin Islands",
-     "flag: British Virgin Islands"
+     "flag: British Virgin Islands",
+     "British Virgin Islands"
     ],
     [
      "U.S. Virgin Islands flag",
      "Flag of U.S. Virgin Islands",
-     "flag: U.S. Virgin Islands"
+     "flag: U.S. Virgin Islands",
+     "U.S. Virgin Islands"
     ],
     [
      "Vietnam flag",
      "Flag of Vietnam",
      "flag: Vietnam",
-     "Vietnamese flag"
+     "Vietnamese flag",
+     "Vietnam"
     ],
     [
      "Vanuatu flag",
      "Flag of Vanuatu",
-     "flag: Vanuatu"
+     "flag: Vanuatu",
+     "Vanuatu"
     ],
     [
      "Wallis & Futuna flag",
      "Flag of Wallis & Futuna",
-     "flag: Wallis & Futuna"
+     "flag: Wallis & Futuna",
+     "Wallis & Futuna"
     ],
     [
      "Samoa flag",
      "Flag of Samoa",
-     "flag: Samoa"
+     "flag: Samoa",
+     "Samoa"
     ],
     [
      "Kosovo flag",
      "Flag of Kosovo",
-     "flag: Kosovo"
+     "flag: Kosovo",
+     "Kosovo"
     ],
     [
      "Yemen flag",
      "Flag of Yemen",
-     "flag: Yemen"
+     "flag: Yemen",
+     "Yemen"
     ],
     [
      "Mayotte flag",
      "Flag of Mayotte",
-     "flag: Mayotte"
+     "flag: Mayotte",
+     "Mayotte"
     ],
     [
      "South Africa flag",
      "Flag of South Africa",
      "flag: South Africa",
-     "South African flag"
+     "South African flag",
+     "South Africa"
     ],
     [
      "Zambia flag",
      "Flag of Zambia",
-     "flag: Zambia"
+     "flag: Zambia",
+     "Zambia"
     ],
     [
      "Zimbabwe flag",
      "Flag of Zimbabwe",
-     "flag: Zimbabwe"
+     "flag: Zimbabwe",
+     "Zimbabwe"
     ],
     [
      "England flag",
@@ -12990,21 +15293,333 @@
      "English flag",
      "St George's cross",
      "Cross of St George",
-     "flag: England"
+     "flag: England",
+     "England"
     ],
     [
      "Scotland flag",
      "Flag of Scotland",
      "Scottish flag",
      "Saltire",
-     "flag: Scotland"
+     "flag: Scotland",
+     "Scotland"
     ],
     [
      "Wales flag",
      "Flag of Wales",
      "Welsh flag",
      "Welsh dragon flag",
-     "flag: Wales"
+     "flag: Wales",
+     "Wales"
+    ],
+    [
+     "Woman and man holding hands",
+     "man and woman holding hands"
+    ],
+    [
+     "Men holding hands",
+     "gay couple"
+    ],
+    [
+     "Couple with heart",
+     "couple",
+     "couple in love",
+     "love couple"
+    ],
+    [
+     "Couple with heart: woman and man",
+     "couple with heart: woman, man"
+    ],
+    [
+     "Couple with heart: two men",
+     "couple with heart: man, man"
+    ],
+    [
+     "Couple with heart: two women",
+     "couple with heart: woman, woman"
+    ],
+    [
+     "Kiss: woman and man",
+     "kiss: woman, man"
+    ],
+    [
+     "Kiss: two men",
+     "kiss: man, man",
+     "men kissing"
+    ],
+    [
+     "Kiss: two women",
+     "kiss: woman, woman",
+     "women kissing"
+    ],
+    [
+     "Keycap 0",
+     "zero",
+     "0"
+    ],
+    [
+     "Keycap 1",
+     "one",
+     "1",
+     "number one"
+    ],
+    [
+     "Keycap 2",
+     "two",
+     "2",
+     "number two"
+    ],
+    [
+     "Keycap 3",
+     "three",
+     "3"
+    ],
+    [
+     "Keycap 4",
+     "four",
+     "4"
+    ],
+    [
+     "Keycap 5",
+     "five",
+     "5"
+    ],
+    [
+     "Keycap 6",
+     "six",
+     "6"
+    ],
+    [
+     "Keycap 7",
+     "seven",
+     "7"
+    ],
+    [
+     "Keycap 8",
+     "eight",
+     "8"
+    ],
+    [
+     "Keycap 9",
+     "nine",
+     "9"
+    ],
+    [
+     "Keycap 10",
+     "ten",
+     "10"
+    ],
+    [
+     "Numbers",
+     "input numbers",
+     "number",
+     "1234"
+    ],
+    [
+     "Capital letters",
+     "input latin uppercase",
+     "uppercase letters",
+     "abcd"
+    ],
+    [
+     "Lowercase letters",
+     "input latin lowercase"
+    ],
+    [
+     "Letters",
+     "input latin letters",
+     "alphabet",
+     "abc"
+    ],
+    [
+     "Symbols",
+     "input symbols"
+    ],
+    [
+     "Blood type A",
+     "A button (blood type)"
+    ],
+    [
+     "Blood type AB",
+     "AB button (blood type)"
+    ],
+    [
+     "Blood type B",
+     "B button (blood type)"
+    ],
+    [
+     "Blood type O",
+     "O button (blood type)"
+    ],
+    [
+     "CL button",
+     "clear button"
+    ],
+    "Cool button",
+    "Free button",
+    [
+     "Information",
+     "info",
+     "information symbol"
+    ],
+    "ID button",
+    [
+     "Circled M",
+     "m in a circle"
+    ],
+    [
+     "New button",
+     "new"
+    ],
+    "NG button",
+    "OK button",
+    [
+     "P button",
+     "parking",
+     "parking sign"
+    ],
+    [
+     "SOS button",
+     "sos"
+    ],
+    "Up button",
+    [
+     "VS button",
+     "versus",
+     "vs"
+    ],
+    "Japanese here button",
+    "Japanese service charge button",
+    "Japanese monthly amount button",
+    "Japanese not free of charge button",
+    "Japanese reserved button",
+    "Japanese bargain button",
+    "Japanese discount button",
+    "Japanese free of charge button",
+    "Japanese prohibited button",
+    "Japanese acceptable button",
+    "Japanese application button",
+    "Japanese passing grade button",
+    "Japanese vacancy button",
+    "Japanese congratulations button",
+    "Japanese secret button",
+    "Japanese open for business button",
+    "Japanese no vacancy button",
+    [
+     "Family: man, woman and boy",
+     "family: man, woman, boy"
+    ],
+    [
+     "Family: man, woman and girl",
+     "family: man, woman, girl"
+    ],
+    [
+     "Family: man, woman, girl and boy",
+     "family: man, woman, girl, boy"
+    ],
+    [
+     "Family: man, woman, boy and boy",
+     "family: man, woman, boy, boy"
+    ],
+    [
+     "Family: man, woman, girl and girl",
+     "family: man, woman, girl, girl"
+    ],
+    [
+     "Family: man, man and boy",
+     "family: man, man, boy"
+    ],
+    [
+     "Family: man, man and girl",
+     "family: man, man, girl"
+    ],
+    [
+     "Family: man, man, girl and boy",
+     "family: man, man, girl, boy"
+    ],
+    [
+     "Family: man, man, boy and boy",
+     "family: man, man, boy, boy"
+    ],
+    [
+     "Family: man, man, girl and girl",
+     "family: man, man, girl, girl"
+    ],
+    [
+     "Family: woman, woman and boy",
+     "family: woman, woman, boy"
+    ],
+    [
+     "Family: woman, woman and girl",
+     "family: woman, woman, girl"
+    ],
+    [
+     "Family: woman, woman, girl and boy",
+     "family: woman, woman, girl, boy"
+    ],
+    [
+     "Family: woman, woman, boy and boy",
+     "family: woman, woman, boy, boy"
+    ],
+    [
+     "Family: woman, woman, girl and girl",
+     "family: woman, woman, girl, girl"
+    ],
+    [
+     "Family: man and boy",
+     "family: man, boy"
+    ],
+    [
+     "Family: man, boy and boy",
+     "family: man, boy, boy"
+    ],
+    [
+     "Family: man and girl",
+     "family: man, girl"
+    ],
+    [
+     "Family: man, girl and boy",
+     "family: man, girl, boy"
+    ],
+    [
+     "Family: man, girl and girl",
+     "family: man, girl, girl"
+    ],
+    [
+     "Family: woman and boy",
+     "family: woman, boy"
+    ],
+    [
+     "Family: woman, boy and boy",
+     "family: woman, boy, boy"
+    ],
+    [
+     "Family: woman and girl",
+     "family: woman, girl"
+    ],
+    [
+     "Family: woman, girl and boy",
+     "family: woman, girl, boy"
+    ],
+    [
+     "Family: woman, girl and girl",
+     "family: woman, girl, girl"
+    ],
+    [
+     "Family: adult, adult and child",
+     "family: adult, adult, child"
+    ],
+    [
+     "Family: adult, adult, child and child",
+     "family: adult, adult, child, child"
+    ],
+    [
+     "Family: adult and child",
+     "family: adult, child"
+    ],
+    [
+     "Family: adult, child and child",
+     "family: adult, child, child"
     ]
    ]
   }

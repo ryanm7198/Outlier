@@ -230,6 +230,22 @@
      "Burns ward",
      "Burns and plastics"
     ],
+    "Waiting room",
+    [
+     "Reception",
+     "Front desk"
+    ],
+    "Nursery",
+    "Cardiac surgery",
+    [
+     "Sports medicine",
+     "Sports injury clinic"
+    ],
+    "Hospice",
+    [
+     "Social work",
+     "Social services"
+    ],
     [
      "Plastic surgery",
      "Plastics"
@@ -245,12 +261,14 @@
      "Eye clinic",
      "Eye department",
      "Eye unit",
-     "Eye hospital"
+     "Eye hospital",
+     "Eye ward"
     ],
     [
      "Dermatology",
      "Skin clinic",
-     "Derm"
+     "Derm",
+     "Skin department"
     ],
     [
      "Urology",
@@ -260,11 +278,13 @@
      "Gastroenterology",
      "Gastro",
      "GI unit",
-     "Gastro ward"
+     "Gastro ward",
+     "Gastroenterology ward"
     ],
     [
      "Endoscopy unit",
-     "Endoscopy"
+     "Endoscopy",
+     "Endoscopy suite"
     ],
     [
      "Respiratory",
@@ -277,14 +297,16 @@
     ],
     [
      "Stroke unit",
-     "Stroke ward"
+     "Stroke ward",
+     "Hyperacute stroke unit"
     ],
     [
      "Medical ward",
      "General medicine",
      "Internal medicine",
      "General ward",
-     "Medicine"
+     "Medicine",
+     "General medical ward"
     ],
     [
      "Acute medical unit",
@@ -294,14 +316,17 @@
      "MAU",
      "Medical assessment unit",
      "Admissions ward",
-     "Acute medicine"
+     "Acute medicine",
+     "Acute medical ward",
+     "Acute admissions"
     ],
     [
      "Day surgery",
      "Day surgery unit",
      "Day case unit",
      "Day unit",
-     "Day ward"
+     "Day ward",
+     "Day case"
     ],
     [
      "Recovery",
@@ -316,7 +341,8 @@
      "Anesthetics",
      "Anaesthesia",
      "Anesthesiology",
-     "Anaesthetic department"
+     "Anaesthetic department",
+     "Anaesthetic room"
     ],
     [
      "Mortuary",
@@ -356,7 +382,8 @@
      "Infectious diseases",
      "Infectious diseases unit",
      "Infectious diseases ward",
-     "Infectious disease unit"
+     "Infectious disease unit",
+     "Infectious disease ward"
     ],
     [
      "Palliative care",
@@ -387,12 +414,14 @@
     ],
     [
      "Audiology",
-     "Hearing clinic"
+     "Hearing clinic",
+     "Hearing department"
     ],
     [
      "Dental department",
      "Dentistry",
-     "Dental hospital"
+     "Dental hospital",
+     "Dental clinic"
     ],
     [
      "Orthodontics",
@@ -411,7 +440,8 @@
      "GUM clinic",
      "Genitourinary medicine",
      "Sexual health",
-     "GUM"
+     "GUM",
+     "STI clinic"
     ],
     [
      "Endocrinology",
@@ -420,14 +450,17 @@
     [
      "Diabetes clinic",
      "Diabetes unit",
-     "Diabetes centre"
+     "Diabetes centre",
+     "Diabetes"
     ],
     [
      "Rheumatology"
     ],
     [
      "Neurosurgery",
-     "Neurosurgical unit"
+     "Neurosurgical unit",
+     "Neurosurgical ward",
+     "Brain surgery"
     ],
     [
      "Cardiothoracic surgery",
@@ -437,25 +470,29 @@
     ],
     [
      "Vascular surgery",
-     "Vascular"
+     "Vascular",
+     "Vascular ward"
     ],
     [
      "Major trauma centre",
      "Trauma unit",
      "Trauma",
-     "Major trauma"
+     "Major trauma",
+     "Trauma centre"
     ],
     [
      "Resus",
      "Resuscitation",
      "Resuscitation room",
-     "Resus room"
+     "Resus room",
+     "Resuscitation bay"
     ],
     [
      "Paediatric intensive care",
      "PICU",
      "Children's intensive care",
-     "Paediatric ICU"
+     "Paediatric ICU",
+     "Paediatric intensive care unit"
     ],
     [
      "Nuclear medicine"
@@ -472,12 +509,15 @@
      "Chemo",
      "Chemo suite",
      "Chemotherapy day unit",
-     "Chemo ward"
+     "Chemo ward",
+     "Chemotherapy suite"
     ],
     [
      "MRI",
      "MRI department",
-     "MRI unit"
+     "MRI unit",
+     "MRI scanner",
+     "MRI suite"
     ],
     [
      "CT",
@@ -488,7 +528,8 @@
      "Breast unit",
      "Breast clinic",
      "Breast screening",
-     "Mammography"
+     "Mammography",
+     "Breast care"
     ],
     [
      "Fertility clinic",
@@ -507,20 +548,23 @@
     [
      "Blood bank",
      "Blood transfusion",
-     "Transfusion"
+     "Transfusion",
+     "Transfusion lab"
     ],
     [
      "Phlebotomy",
      "Blood test clinic",
      "Blood tests",
-     "Blood clinic"
+     "Blood clinic",
+     "Bloods"
     ],
     [
      "Pre-op assessment",
      "Pre-assessment",
      "Pre-operative assessment",
      "Pre-op clinic",
-     "Pre-op"
+     "Pre-op",
+     "Pre-assessment clinic"
     ],
     [
      "Discharge lounge",
@@ -529,7 +573,8 @@
     [
      "Medical records",
      "Health records",
-     "Records department"
+     "Records department",
+     "Patient records"
     ],
     [
      "Admissions",
@@ -570,7 +615,9 @@
      "Medical physics",
      "Clinical engineering",
      "EBME",
-     "Medical engineering"
+     "Medical engineering",
+     "Biomedical engineering",
+     "Medical equipment library"
     ],
     [
      "Infection control",
@@ -679,7 +726,8 @@
     [
      "Tissue viability",
      "Wound clinic",
-     "Dressings clinic"
+     "Dressings clinic",
+     "Leg ulcer clinic"
     ],
     [
      "Anticoagulation clinic",
@@ -845,7 +893,160 @@
     ],
     [
      "Day hospital"
-    ]
+    ],
+    [
+     "Surgical assessment unit",
+     "SAU"
+    ],
+    "Majors",
+    "Minors",
+    "Trauma ward",
+    [
+     "Male ward",
+     "Men's ward"
+    ],
+    [
+     "Female ward",
+     "Women's ward"
+    ],
+    [
+     "Tropical medicine",
+     "Tropical diseases"
+    ],
+    "Covid ward",
+    "HIV clinic",
+    [
+     "Family planning",
+     "Contraception clinic"
+    ],
+    [
+     "Fetal medicine",
+     "Foetal medicine"
+    ],
+    "Menopause clinic",
+    "Paediatric surgery",
+    "Paediatric cardiology",
+    "Paediatric neurology",
+    "Paediatric oncology",
+    [
+     "Paediatric outpatients",
+     "Children's outpatients"
+    ],
+    [
+     "Adolescent ward",
+     "Teenage ward"
+    ],
+    "Hospital school",
+    "Chest pain clinic",
+    "Pacemaker clinic",
+    "Asthma clinic",
+    [
+     "Brain injury unit",
+     "Neuro rehabilitation",
+     "Neurorehabilitation unit"
+    ],
+    "Epilepsy clinic",
+    "Intermediate care",
+    "Long stay ward",
+    "Fracture ward",
+    "Limb reconstruction",
+    "Plastics ward",
+    "Optometry",
+    "Stoma care",
+    "Andrology",
+    "Prostate clinic",
+    "Nephrology ward",
+    "Metabolic medicine",
+    "Weight management clinic",
+    "Haemato-oncology",
+    [
+     "CT scan",
+     "CT scanner",
+     "CT suite"
+    ],
+    [
+     "PET scan",
+     "PET-CT"
+    ],
+    [
+     "DEXA scan",
+     "Bone density"
+    ],
+    "Virology",
+    [
+     "Restaurant",
+     "Canteen",
+     "Cafe",
+     "Cafeteria"
+    ],
+    [
+     "Shop",
+     "Gift shop"
+    ],
+    "Safeguarding",
+    [
+     "Admin",
+     "Administration",
+     "Administration office"
+    ],
+    "Medical school",
+    [
+     "Training",
+     "Training department"
+    ],
+    "Research and development",
+    "Communications",
+    "Procurement",
+    "Complaints department",
+    [
+     "Medical illustration",
+     "Medical photography"
+    ],
+    [
+     "Minor surgery",
+     "Minor operations",
+     "Minor ops"
+    ],
+    "Elective surgery",
+    "Emergency theatre",
+    "Transplant surgery",
+    "Wheelchair services",
+    "Outreach",
+    [
+     "Hospital at home",
+     "Virtual ward"
+    ],
+    "Psychiatric intensive care unit",
+    "Psychotherapy",
+    [
+     "Liaison psychiatry",
+     "Psychiatric liaison"
+    ],
+    [
+     "Psychogeriatrics",
+     "Old age psychiatry"
+    ],
+    "Falls clinic",
+    [
+     "Travel clinic",
+     "Vaccination clinic"
+    ],
+    "Smoking cessation clinic",
+    "Lymphoedema clinic",
+    "Acupuncture clinic",
+    "Sleep studies",
+    [
+     "Neuro intensive care",
+     "Neurocritical care"
+    ],
+    "Electrophysiology",
+    "Haemophilia centre",
+    "Genomics",
+    "Toxicology",
+    "Hospital radio",
+    "Doctors' mess",
+    "Theatre recovery",
+    "Head and neck surgery"
    ]
   },
   {
@@ -1020,6 +1221,13 @@
     [
      "Nutritionist"
     ],
+    "District nurse",
+    "School nurse",
+    "Dental assistant",
+    "Osteopath",
+    "Chiropractor",
+    "Night nurse",
+    "Community nurse",
     [
      "Sonographer",
      "Ultrasound technician",
@@ -1151,13 +1359,15 @@
      "Director of nursing",
      "Chief nurse",
      "Head nurse",
-     "Nursing director"
+     "Nursing director",
+     "Nurse manager"
     ],
     [
      "Operating department practitioner",
      "ODP",
      "Theatre practitioner",
-     "Theatre technician"
+     "Theatre technician",
+     "Operating department assistant"
     ],
     [
      "Anaesthetic assistant",
@@ -1196,11 +1406,13 @@
      "Play specialist",
      "Hospital play specialist",
      "Play worker",
-     "Play therapist"
+     "Play therapist",
+     "Health play specialist"
     ],
     [
      "Hospital teacher",
-     "Teacher"
+     "Teacher",
+     "Hospital school teacher"
     ],
     [
      "Social worker",
@@ -1238,7 +1450,8 @@
      "Laboratory technician",
      "Lab tech",
      "Medical laboratory assistant",
-     "Lab assistant"
+     "Lab assistant",
+     "Medical laboratory technician"
     ],
     [
      "Clinical scientist",
@@ -1265,13 +1478,15 @@
      "APT",
      "Mortician",
      "Morgue attendant",
-     "Mortuary assistant"
+     "Mortuary assistant",
+     "Mortuary attendant"
     ],
     [
      "Pharmacy technician",
      "Pharmacy assistant",
      "Dispenser",
-     "Pharmacy tech"
+     "Pharmacy tech",
+     "Pharmacist assistant"
     ],
     [
      "Dental nurse"
@@ -1387,7 +1602,8 @@
      "Priest",
      "Vicar",
      "Imam",
-     "Rabbi"
+     "Rabbi",
+     "Hospital priest"
     ],
     [
      "Volunteer",
@@ -1423,7 +1639,8 @@
      "Estates worker",
      "Caretaker",
      "Maintenance",
-     "Maintenance technician"
+     "Maintenance technician",
+     "Janitor"
     ],
     [
      "Engineer",
@@ -1439,7 +1656,8 @@
     [
      "IT technician",
      "IT support",
-     "IT"
+     "IT",
+     "IT engineer"
     ],
     [
      "Gardener",
@@ -1467,17 +1685,20 @@
     ],
     [
      "Switchboard operator",
-     "Telephonist"
+     "Telephonist",
+     "Telephone operator"
     ],
     [
      "Shop assistant",
      "Shopkeeper",
-     "Cashier"
+     "Cashier",
+     "Gift shop worker"
     ],
     [
      "Barista",
      "Cafe worker",
-     "Coffee shop worker"
+     "Coffee shop worker",
+     "Cafe assistant"
     ],
     [
      "Bed manager",
@@ -1512,7 +1733,8 @@
      "Clinical trials coordinator",
      "Research assistant",
      "Researcher",
-     "Clinical research practitioner"
+     "Clinical research practitioner",
+     "Clinical researcher"
     ],
     [
      "Accountant",
@@ -1541,7 +1763,9 @@
     ],
     [
      "Communications officer",
-     "Press officer"
+     "Press officer",
+     "PR officer",
+     "Media officer"
     ],
     [
      "Fundraiser"
@@ -1549,7 +1773,8 @@
     [
      "Infant feeding specialist",
      "Lactation consultant",
-     "Breastfeeding specialist"
+     "Breastfeeding specialist",
+     "Breastfeeding counsellor"
     ],
     [
      "Psychiatric healthcare assistant",
@@ -1574,7 +1799,106 @@
     ],
     [
      "Healthcare science practitioner"
-    ]
+    ],
+    "Hospital director",
+    "Chief operating officer",
+    [
+     "Chairman",
+     "Chair",
+     "Trust chair"
+    ],
+    "Governor",
+    [
+     "Estates manager",
+     "Estates officer"
+    ],
+    "Facilities manager",
+    "Biochemist",
+    "Epidemiologist",
+    "Immunologist",
+    "Toxicologist",
+    [
+     "MRI technician",
+     "MRI radiographer"
+    ],
+    [
+     "Rehabilitation assistant",
+     "Rehab assistant",
+     "Therapy assistant"
+    ],
+    "Exercise physiologist",
+    [
+     "Masseuse",
+     "Massage therapist"
+    ],
+    "Care coordinator",
+    "Youth worker",
+    "Practice nurse",
+    "Triage nurse",
+    "Ward nurse",
+    "Senior nurse",
+    [
+     "Junior nurse",
+     "Newly qualified nurse"
+    ],
+    "Respiratory nurse",
+    "Transplant coordinator",
+    "Geriatric nurse",
+    [
+     "Student midwife",
+     "Trainee midwife"
+    ],
+    "Audiology assistant",
+    [
+     "Surgical technician",
+     "Scrub tech",
+     "Surgical technologist"
+    ],
+    "Theatre manager",
+    [
+     "999 call handler",
+     "Call handler"
+    ],
+    "Dental therapist",
+    "Prosthetic technician",
+    [
+     "Librarian",
+     "Hospital librarian"
+    ],
+    "Statistician",
+    "Trainer",
+    [
+     "Admissions clerk",
+     "Admissions officer"
+    ],
+    "Finance manager",
+    "Risk manager",
+    "Project manager",
+    "Operations manager",
+    "Catering manager",
+    "Head chef",
+    [
+     "Canteen worker",
+     "Canteen assistant"
+    ],
+    [
+     "Parking warden",
+     "Traffic warden"
+    ],
+    "Landscaper",
+    "Night porter",
+    "Head porter",
+    [
+     "Sign language interpreter",
+     "BSL interpreter"
+    ],
+    "Ward administrator",
+    "Team leader",
+    "Supervisor",
+    "Apprentice",
+    "Assistant psychologist",
+    "Infection control officer",
+    "Clinical technologist"
    ]
   },
   {
@@ -1947,7 +2271,8 @@
      "Anaesthetic",
      "Anesthetic",
      "General anaesthetic",
-     "Local anaesthetic"
+     "Local anaesthetic",
+     "Dental injection"
     ],
     [
      "Contrast dye",
@@ -2516,7 +2841,497 @@
     [
      "Quorn",
      "Mycoprotein"
-    ]
+    ],
+    "Nut butter",
+    "Marzipan",
+    "Pesto",
+    "Satay sauce",
+    "Tahini",
+    "Hummus",
+    "Butter",
+    "Cream",
+    [
+     "Yoghurt",
+     "Yogurt"
+    ],
+    "Ice cream",
+    "Casein",
+    "Whey",
+    "Goat's milk",
+    "Egg white",
+    "Egg yolk",
+    "Mayonnaise",
+    "Cake",
+    "Bread",
+    "Pasta",
+    "Flour",
+    "Biscuits",
+    "Cereal",
+    "Spelt",
+    "Semolina",
+    "Couscous",
+    "Malt",
+    [
+     "Chestnuts",
+     "Chestnut"
+    ],
+    "Tiger nuts",
+    "Nutmeg",
+    "Saffron",
+    "Coriander",
+    "Cumin",
+    "Turmeric",
+    "Fennel",
+    [
+     "Aniseed",
+     "Anise"
+    ],
+    "Vanilla",
+    [
+     "Mint",
+     "Peppermint"
+    ],
+    "Parsley",
+    "Basil",
+    "Oregano",
+    "Curry powder",
+    "Cardamom",
+    "Cloves",
+    "Fenugreek",
+    "Ginger",
+    "Soy sauce",
+    "Tofu",
+    "Miso",
+    "Broad beans",
+    "Kidney beans",
+    "Green beans",
+    "Runner beans",
+    "Mung beans",
+    "Cucumber",
+    "Lettuce",
+    "Spinach",
+    "Cabbage",
+    "Broccoli",
+    "Cauliflower",
+    "Courgette",
+    "Asparagus",
+    "Beetroot",
+    "Leeks",
+    "Spring onion",
+    "Shallots",
+    "Parsnips",
+    "Celeriac",
+    "Radish",
+    "Sweet potato",
+    "Pumpkin",
+    "Squash",
+    "Olives",
+    "Cassava",
+    "Okra",
+    [
+     "Fig",
+     "Figs"
+    ],
+    "Dates",
+    [
+     "Apricots",
+     "Apricot"
+    ],
+    [
+     "Nectarines",
+     "Nectarine"
+    ],
+    "Pomegranate",
+    "Persimmon",
+    "Dragon fruit",
+    "Passion fruit",
+    "Guava",
+    "Grapefruit",
+    [
+     "Limes",
+     "Lime"
+    ],
+    "Cranberries",
+    "Blackberries",
+    "Dried fruit",
+    "Raisins",
+    "Sultanas",
+    "Prunes",
+    "Jackfruit",
+    "Durian",
+    "Stone fruit",
+    "Salmon",
+    "Tuna",
+    "Cod",
+    "Haddock",
+    "Mackerel",
+    "Trout",
+    "Sardines",
+    "Anchovies",
+    "Halibut",
+    [
+     "Caviar",
+     "Fish roe"
+    ],
+    "Fish oil",
+    "Crayfish",
+    "Langoustines",
+    "Cockles",
+    "Whelks",
+    "Winkles",
+    "Octopus",
+    "Cuttlefish",
+    "Abalone",
+    "Snails",
+    "Frogs' legs",
+    "Turkey",
+    "Duck",
+    "Goose",
+    "Lamb",
+    "Venison",
+    "Ham",
+    "Bacon",
+    "Sausages",
+    [
+     "Insects",
+     "Edible insects"
+    ],
+    "Mealworms",
+    [
+     "Pollen food syndrome",
+     "Oral allergy syndrome"
+    ],
+    "Raw fruit",
+    "Raw egg",
+    "Raw potato",
+    "Jalapeños",
+    "Vinegar",
+    "White wine",
+    "Cider",
+    "Champagne",
+    "Whisky",
+    "Gin",
+    "Vodka",
+    "Lager",
+    "Energy drinks",
+    "Fizzy drinks",
+    "Orange juice",
+    "Sweets",
+    "E numbers",
+    "Guar gum",
+    "Pectin",
+    "Crisps",
+    "Pizza",
+    "Chinese food",
+    "Mustard seeds",
+    "Sesame oil",
+    "Chia seeds",
+    "Flax",
+    "Hemp seeds",
+    "Timothy grass",
+    "Rye grass",
+    "Bermuda grass",
+    [
+     "Cut grass",
+     "Freshly cut grass"
+    ],
+    "Cedar",
+    "Juniper",
+    "Pine",
+    "Ash pollen",
+    "Elm",
+    "Willow",
+    "Beech",
+    "Poplar",
+    "Cypress",
+    "Mugwort",
+    "Dock",
+    "Plantain",
+    "Goosefoot",
+    "Dandelions",
+    [
+     "Daisies",
+     "Daisy"
+    ],
+    "Chrysanthemums",
+    "Sunflowers",
+    [
+     "Lilies",
+     "Lily"
+    ],
+    [
+     "Roses",
+     "Rose"
+    ],
+    "Tulips",
+    "Daffodils",
+    [
+     "Primula",
+     "Primrose"
+    ],
+    "Lavender",
+    "Chamomile",
+    "Marigold",
+    "Geraniums",
+    "Ivy",
+    "Poison oak",
+    "Poison sumac",
+    "Giant hogweed",
+    "Moss",
+    "Leaves",
+    "Trees",
+    "Plants",
+    "House plants",
+    "Spores",
+    "Aspergillus",
+    "Alternaria",
+    "Black mould",
+    "Mushroom spores",
+    "Compost",
+    "Soil",
+    "Flour dust",
+    [
+     "Wood",
+     "Hardwood"
+    ],
+    "Cedar wood",
+    "Grain",
+    "Chicken feathers",
+    "Goose down",
+    "Pillows",
+    "Duvets",
+    [
+     "Carpets",
+     "Carpet"
+    ],
+    "Soft toys",
+    "Pigeons",
+    "Parrots",
+    [
+     "Budgies",
+     "Budgerigars"
+    ],
+    "Pigs",
+    "Sheep",
+    "Goats",
+    "Donkeys",
+    "Foxes",
+    "Monkeys",
+    "Reindeer",
+    "Chinchillas",
+    "Squirrels",
+    "Snakes",
+    "Lizards",
+    "Cat saliva",
+    "Dog saliva",
+    "Urine",
+    "Sweat",
+    "Silk",
+    "Sheepskin",
+    "Cashmere",
+    "Mohair",
+    "Cotton",
+    "Polyester",
+    "Nylon",
+    [
+     "Lycra",
+     "Spandex"
+    ],
+    "Denim dye",
+    "Clothing dye",
+    "Shoes",
+    "Rubber bands",
+    "Balloons",
+    "Dummies",
+    [
+     "Wetsuits",
+     "Neoprene"
+    ],
+    "Swimming goggles",
+    "Bandages",
+    "Surgical tape",
+    "Dressings",
+    "Catheters",
+    "Zips",
+    "Belt buckles",
+    [
+     "Watch straps",
+     "Watch"
+    ],
+    "Bra hooks",
+    [
+     "Piercings",
+     "Body piercings"
+    ],
+    "Silver",
+    "Brass",
+    "Mercury",
+    "Aluminium",
+    "Titanium",
+    "Platinum",
+    "Stainless steel",
+    [
+     "Fillings",
+     "Dental fillings",
+     "Amalgam"
+    ],
+    "Dentures",
+    "Braces",
+    "Acrylic",
+    "Epoxy resin",
+    "Superglue",
+    "Eyelash glue",
+    [
+     "False eyelashes",
+     "Fake eyelashes"
+    ],
+    "Fake tan",
+    "Hair bleach",
+    "Hair gel",
+    "Hair extensions glue",
+    "Hair removal cream",
+    [
+     "Wax",
+     "Waxing"
+    ],
+    "Shaving foam",
+    "Razor",
+    "Lipstick",
+    "Foundation",
+    "Eye shadow",
+    "Face cream",
+    "Face masks",
+    "Nail glue",
+    "Micellar water",
+    "Make-up remover",
+    [
+     "Baby wipes",
+     "Wet wipes"
+    ],
+    "Bubble bath",
+    "Bath bombs",
+    "Shower gel",
+    "Body wash",
+    "Hand cream",
+    "Hand sanitiser",
+    "Hand soap",
+    "Washing-up liquid",
+    "Dishwasher tablets",
+    "Disinfectant",
+    "Ammonia",
+    [
+     "Ant powder",
+     "Insecticide"
+    ],
+    "Pesticides",
+    "Fly spray",
+    "Weedkiller",
+    "Solvents",
+    [
+     "Paint",
+     "Wet paint"
+    ],
+    "Varnish",
+    "Turpentine",
+    [
+     "Cement",
+     "Wet cement"
+    ],
+    "Plaster dust",
+    "Plastics",
+    "Tyres",
+    "Printer ink",
+    "Newsprint",
+    "Diesel fumes",
+    "Wood smoke",
+    "Nicotine patches",
+    "Vaping",
+    "Aerosols",
+    "Balsam of Peru",
+    "Formalin",
+    "Parabens",
+    [
+     "Polyethylene glycol",
+     "PEG"
+    ],
+    "Tree sap",
+    "Citronella",
+    "Eucalyptus",
+    "Insect repellent",
+    "Deet",
+    "Propolis",
+    "Royal jelly",
+    "Bee pollen",
+    "Beeswax",
+    "Tea leaves",
+    "Cephalosporins",
+    "Tetracycline",
+    [
+     "Opioids",
+     "Opiates"
+    ],
+    "Lidocaine",
+    "Novocaine",
+    "Muscle relaxants",
+    "Steroids",
+    "Chemotherapy",
+    "Blood transfusion",
+    "Antivenom",
+    "Monoclonal antibodies",
+    "Flu jab",
+    "Tetanus jab",
+    "Covid vaccine",
+    "MMR",
+    "Herbal remedies",
+    "Echinacea",
+    "St John's wort",
+    "Supplements",
+    "Anti-malaria tablets",
+    "Stings",
+    "Insect bites",
+    "Insect stings",
+    "Bites",
+    "Bumblebees",
+    "Sandflies",
+    "Blackflies",
+    "Scorpions",
+    "Sea urchins",
+    "Sea anemones",
+    "Coral",
+    "Stingrays",
+    "Sponges",
+    "Processionary caterpillars",
+    "Woodlice",
+    "Silverfish",
+    "Earwigs",
+    "Weevils",
+    "House flies",
+    "Vibration",
+    "Sea water",
+    "Hormones",
+    "Progesterone",
+    "Leather shoes",
+    "Sanitary towels",
+    "Tampons",
+    "Nappies",
+    "Toilet paper",
+    "Contact lens solution",
+    "Contact lenses",
+    "Eye drops",
+    [
+     "Henna tattoos",
+     "Temporary tattoos"
+    ],
+    "Stickers",
+    "Almond butter",
+    "Goat's cheese",
+    "Crickets",
+    "Lip balm",
+    "Eyelash extensions",
+    "Gel polish",
+    "Fabric dye",
+    "Quinine",
+    "Exhaust fumes"
    ]
   },
   {
@@ -3138,7 +3953,8 @@
     [
      "Jumping lunge",
      "Jump lunge",
-     "Split jump"
+     "Split jump",
+     "Split lunge jump"
     ],
     [
      "Squat thrust"
@@ -3184,7 +4000,9 @@
     [
      "Walking",
      "Brisk walk",
-     "Power walking"
+     "Power walking",
+     "Brisk walking",
+     "Speed walking"
     ],
     [
      "Hiking"
@@ -3192,7 +4010,8 @@
     [
      "Stair running",
      "Stairs",
-     "Running up stairs"
+     "Running up stairs",
+     "Stair sprints"
     ],
     [
      "Hill sprints",
@@ -3201,7 +4020,8 @@
     [
      "Interval training",
      "Intervals",
-     "HIIT"
+     "HIIT",
+     "High intensity interval training"
     ],
     [
      "Circuit training",
@@ -3237,7 +4057,8 @@
     ],
     [
      "Toe raises",
-     "Tibialis raise"
+     "Tibialis raise",
+     "Tib raise"
     ],
     [
      "Nordic curl",
@@ -3460,7 +4281,898 @@
     [
      "Cable pull-through",
      "Pull-through"
-    ]
+    ],
+    [
+     "Squat pulse",
+     "Squat pulses",
+     "Pulse squat"
+    ],
+    "Box squat",
+    "Belt squat",
+    "Sissy squat",
+    "Smith machine squat",
+    [
+     "Squat hold",
+     "Isometric squat",
+     "Iso squat"
+    ],
+    "Banded squat",
+    "Dumbbell squat",
+    "Kettlebell squat",
+    [
+     "Squat to press",
+     "Squat press"
+    ],
+    "Squat and reach",
+    "Squat kick",
+    "Landmine squat",
+    [
+     "Wall squat with ball",
+     "Swiss ball squat"
+    ],
+    "Assisted squat",
+    "Anderson squat",
+    [
+     "Pause squat",
+     "Paused squat"
+    ],
+    "Plie squat",
+    "Prisoner squat",
+    [
+     "Narrow squat",
+     "Close stance squat"
+    ],
+    "Frog squat",
+    "Shrimp squat",
+    "Step-down",
+    [
+     "Lunge twist",
+     "Lunge with twist",
+     "Twisting lunge"
+    ],
+    [
+     "Lunge pulses",
+     "Pulse lunge"
+    ],
+    [
+     "Dumbbell lunge",
+     "Weighted lunge"
+    ],
+    "Barbell lunge",
+    "Overhead lunge",
+    "Clock lunge",
+    "Deficit lunge",
+    "Chest-supported row",
+    "Pendlay row",
+    "Meadows row",
+    "Landmine row",
+    "Kettlebell row",
+    [
+     "Band row",
+     "Resistance band row"
+    ],
+    "Ring row",
+    "Machine row",
+    "High row",
+    "Low row",
+    "Gorilla row",
+    "Seal row",
+    "Straight-arm pulldown",
+    "Close-grip pulldown",
+    "Wide-grip pull-up",
+    "Assisted pull-up",
+    "Negative pull-up",
+    "Commando pull-up",
+    "Weighted pull-up",
+    "L-sit pull-up",
+    "Archer pull-up",
+    [
+     "Scapular pull-up",
+     "Scap pull-up"
+    ],
+    [
+     "Dead hang",
+     "Bar hang",
+     "Hanging"
+    ],
+    "Flexed arm hang",
+    "Monkey bars",
+    "Ring dip",
+    "Chest dip",
+    "Assisted dip",
+    "Weighted dip",
+    "Korean dip",
+    [
+     "Wide press-up",
+     "Wide push-up"
+    ],
+    [
+     "Narrow press-up",
+     "Narrow push-up",
+     "Close-grip push-up"
+    ],
+    [
+     "Tricep press-up",
+     "Tricep push-up"
+    ],
+    [
+     "One-arm press-up",
+     "One-arm push-up"
+    ],
+    "Plyo press-up",
+    [
+     "Hindu press-up",
+     "Hindu push-up"
+    ],
+    [
+     "Deficit press-up",
+     "Deficit push-up"
+    ],
+    [
+     "Staggered press-up",
+     "Staggered push-up"
+    ],
+    [
+     "Dive bomber press-up",
+     "Dive bomber"
+    ],
+    [
+     "T press-up",
+     "T push-up"
+    ],
+    "Handstand press-up",
+    [
+     "Weighted press-up",
+     "Weighted push-up"
+    ],
+    [
+     "Ring press-up",
+     "Ring push-up"
+    ],
+    "Press-up hold",
+    [
+     "Hand-release press-up",
+     "Hand release push-up"
+    ],
+    [
+     "Scapular press-up",
+     "Scapular push-up"
+    ],
+    [
+     "Knuckle press-up",
+     "Knuckle push-up"
+    ],
+    "Pseudo planche push-up",
+    [
+     "Handstand walk",
+     "Walking on hands"
+    ],
+    [
+     "Wall walk",
+     "Wall climb"
+    ],
+    "Handstand hold",
+    "Crow pose",
+    "Headstand",
+    "Cartwheel",
+    "Forward roll",
+    "Backward roll",
+    "Deadlift to press",
+    "Dumbbell deadlift",
+    "Kettlebell deadlift",
+    "Deficit deadlift",
+    "Block pull",
+    "Suitcase deadlift",
+    "Snatch-grip deadlift",
+    "B-stance deadlift",
+    "Banded deadlift",
+    "Clean and press",
+    "Power snatch",
+    "Hang snatch",
+    "Muscle snatch",
+    "Dumbbell snatch",
+    "Kettlebell snatch",
+    "Kettlebell clean",
+    [
+     "Kettlebell halo",
+     "Halo"
+    ],
+    [
+     "Kettlebell figure of eight",
+     "Figure of eight"
+    ],
+    [
+     "Kettlebell windmill",
+     "Windmill"
+    ],
+    [
+     "Kettlebell high pull",
+     "High pull"
+    ],
+    [
+     "Split jerk",
+     "Jerk"
+    ],
+    "Push jerk",
+    "Snatch balance",
+    "Squat clean",
+    "Bent press",
+    "Bradford press",
+    "Z press",
+    "Seated shoulder press",
+    "Cuban press",
+    "Viking press",
+    "Single-arm press",
+    "Behind the neck press",
+    "Machine shoulder press",
+    "Floor press",
+    "Spoto press",
+    "Svend press",
+    "Guillotine press",
+    "Squeeze press",
+    "Smith machine bench press",
+    "Incline dumbbell press",
+    "Cable press",
+    [
+     "Incline fly",
+     "Incline chest fly"
+    ],
+    "Cable lateral raise",
+    "Rear delt raise",
+    "Y raise",
+    "W raise",
+    "T raise",
+    [
+     "Band pull-apart",
+     "Band pull aparts"
+    ],
+    "External rotation",
+    "Internal rotation",
+    "Scaption",
+    [
+     "Around the world",
+     "Around the worlds"
+    ],
+    "Plate raise",
+    [
+     "Steering wheels",
+     "Bus drivers"
+    ],
+    "Scapular retraction",
+    "Zottman curl",
+    "Spider curl",
+    "Drag curl",
+    "Incline curl",
+    "Cable curl",
+    "Reverse curl",
+    "EZ bar curl",
+    [
+     "21s",
+     "Twenty-ones"
+    ],
+    [
+     "Band curl",
+     "Resistance band curl"
+    ],
+    "Bayesian curl",
+    "Waiter curl",
+    "Cross-body curl",
+    "Machine curl",
+    "Reverse wrist curl",
+    "Finger curl",
+    "Plate pinch",
+    "Wrist roller",
+    "Dumbbell hold",
+    "JM press",
+    "Tate press",
+    "Tricep press",
+    "Rope pulldown",
+    "Bodyweight tricep extension",
+    "Seated calf raise",
+    "Standing calf raise",
+    "Single-leg calf raise",
+    "Donkey calf raise",
+    "Heel walk",
+    [
+     "Tiptoe walk",
+     "Walking on tiptoes"
+    ],
+    "Seated leg curl",
+    "Lying leg curl",
+    [
+     "Swiss ball hamstring curl",
+     "Stability ball leg curl"
+    ],
+    "Hamstring walkout",
+    "Single-leg glute bridge",
+    "Frog pump",
+    "Glute bridge march",
+    "Single-leg hip thrust",
+    "B-stance hip thrust",
+    "Standing glute kickback",
+    "Donkey kick pulse",
+    [
+     "Side leg raise",
+     "Lateral leg raise"
+    ],
+    "Standing leg raise",
+    "Inner thigh lift",
+    "Leg swings",
+    [
+     "Monster walk",
+     "Banded walk",
+     "Crab walk with band"
+    ],
+    [
+     "Lateral band walk",
+     "Banded side step"
+    ],
+    "Hip airplane",
+    "Hip circles",
+    "Hip flexor stretch",
+    "Hip hinge",
+    "Step-up with knee drive",
+    [
+     "Marching on the spot",
+     "Marching",
+     "March in place"
+    ],
+    [
+     "Side step",
+     "Step touch"
+    ],
+    "Grapevine",
+    "Box step",
+    [
+     "Step jack",
+     "Half jack"
+    ],
+    "Squat jack",
+    "Press jack",
+    [
+     "Cross jack",
+     "Criss-cross jack"
+    ],
+    "Power jack",
+    "Half burpee",
+    "Burpee with press-up",
+    "Burpee broad jump",
+    [
+     "Burpee over bar",
+     "Bar-facing burpee"
+    ],
+    "Dumbbell burpee",
+    [
+     "Frogger",
+     "Froggers"
+    ],
+    [
+     "Mountain climber twist",
+     "Cross-body mountain climber"
+    ],
+    [
+     "Plank walk",
+     "Walking plank"
+    ],
+    [
+     "Plank hip dip",
+     "Hip dips"
+    ],
+    [
+     "Plank up-down",
+     "Up-down plank",
+     "Plank up-downs"
+    ],
+    "Plank reach",
+    "Plank leg lift",
+    "Plank row",
+    "Plank pull through",
+    [
+     "Forearm plank",
+     "Low plank",
+     "Elbow plank"
+    ],
+    [
+     "High plank",
+     "Straight-arm plank"
+    ],
+    [
+     "Side plank dip",
+     "Side plank hip lift"
+    ],
+    [
+     "Side plank rotation",
+     "Thread the needle"
+    ],
+    "Body saw",
+    "RKC plank",
+    "Stir the pot",
+    "Swiss ball plank",
+    "Weighted plank",
+    "Spiderman plank",
+    [
+     "Bear plank",
+     "Bear hold"
+    ],
+    "Copenhagen adductor",
+    "Ring plank",
+    "Cable crunch",
+    [
+     "Cross crunch",
+     "Cross-body crunch"
+    ],
+    "Long-arm crunch",
+    "Vertical leg crunch",
+    "Double crunch",
+    [
+     "Swiss ball crunch",
+     "Exercise ball crunch",
+     "Stability ball crunch"
+    ],
+    "Frog crunch",
+    "Standing crunch",
+    [
+     "Butterfly sit-up",
+     "Frog sit-up"
+    ],
+    "Weighted sit-up",
+    "Decline sit-up",
+    "GHD sit-up",
+    "Half sit-up",
+    "Tuck-up",
+    "Tuck crunch",
+    [
+     "Knee tuck",
+     "Seated knee tuck"
+    ],
+    "Swiss ball pike",
+    "Swiss ball rollout",
+    "Hollow rock",
+    "Arch hold",
+    [
+     "Heel taps",
+     "Heel touches",
+     "Penguin crunch"
+    ],
+    [
+     "Side bend",
+     "Side bends",
+     "Dumbbell side bend"
+    ],
+    [
+     "Standing twist",
+     "Torso twist"
+    ],
+    [
+     "Landmine twist",
+     "Landmine rotation"
+    ],
+    "Medicine ball twist",
+    "Rotational throw",
+    "Leg pull",
+    "Single-leg stretch",
+    "Double-leg stretch",
+    [
+     "The hundred",
+     "Hundreds",
+     "Pilates hundred"
+    ],
+    "Roll-up",
+    "Rollover",
+    "Swan dive",
+    "Teaser",
+    [
+     "Swimmers",
+     "Swimming on your front"
+    ],
+    "Leg circles",
+    "Corkscrew",
+    "Shoulder bridge",
+    [
+     "Cat-cow",
+     "Cat cow stretch",
+     "Cat stretch"
+    ],
+    "Child's pose",
+    [
+     "Downward dog",
+     "Downward facing dog"
+    ],
+    "Upward dog",
+    [
+     "Cobra stretch",
+     "Cobra pose"
+    ],
+    [
+     "Warrior pose",
+     "Warrior one"
+    ],
+    "Tree pose",
+    "Sun salutation",
+    "Pigeon pose",
+    "Triangle pose",
+    "Bridge pose",
+    "Chair pose",
+    [
+     "Boat pose",
+     "Boat hold"
+    ],
+    "Plough pose",
+    "Shoulder stand",
+    "Bow pose",
+    "Camel pose",
+    "Lotus position",
+    [
+     "Butterfly stretch",
+     "Groin stretch"
+    ],
+    "Calf stretch",
+    [
+     "Glute stretch",
+     "Figure four stretch"
+    ],
+    "Chest stretch",
+    "Shoulder stretch",
+    "Tricep stretch",
+    "Neck stretch",
+    "Side stretch",
+    "Back stretch",
+    "Lunge stretch",
+    "Frog stretch",
+    "World's greatest stretch",
+    [
+     "Splits",
+     "Doing the splits"
+    ],
+    "Sit and reach",
+    "Spinal twist",
+    "Scorpion stretch",
+    "90/90 stretch",
+    "Couch stretch",
+    [
+     "Ankle circles",
+     "Ankle rolls"
+    ],
+    "Shoulder rolls",
+    "Wrist circles",
+    "Dynamic stretching",
+    "Static stretching",
+    [
+     "Balance exercises",
+     "Balancing on one leg",
+     "Standing on one leg",
+     "Single-leg balance"
+    ],
+    "Bosu ball squat",
+    [
+     "Balance board",
+     "Wobble board"
+    ],
+    "Shuttle sprints",
+    "Fartlek",
+    "Tempo run",
+    "Long run",
+    "Easy run",
+    [
+     "Incline walk",
+     "Incline treadmill walk",
+     "12-3-30"
+    ],
+    [
+     "Backwards walking",
+     "Retro walking"
+    ],
+    "Nordic walking",
+    "Walking the dog",
+    "Race walking",
+    "Parkrun",
+    "Trail run",
+    "Beach run",
+    "Hill walk",
+    "Interval run",
+    "Couch to 5K",
+    "Strides",
+    "A-skip",
+    "B-skip",
+    [
+     "High skips",
+     "Power skips"
+    ],
+    [
+     "Carioca",
+     "Karaoke drill"
+    ],
+    "Butt kick run",
+    "Suicide sprints",
+    [
+     "T-test",
+     "T drill"
+    ],
+    "Box drill",
+    "Star drill",
+    "Agility poles",
+    [
+     "Hurdle hops",
+     "Hurdle jumps"
+    ],
+    [
+     "Lateral hop",
+     "Side hops",
+     "Side to side hops"
+    ],
+    "Single-leg hop",
+    "Line hops",
+    [
+     "Pogo jumps",
+     "Pogos"
+    ],
+    "Ankle hops",
+    [
+     "180 jump",
+     "180 jump squat"
+    ],
+    "Kneeling jump",
+    "Seated box jump",
+    "Standing triple jump",
+    [
+     "Ski jumps",
+     "Skier jumps"
+    ],
+    "Jump lunges with twist",
+    "Punches",
+    [
+     "Uppercut",
+     "Uppercuts"
+    ],
+    "Hook punch",
+    "Speed bag",
+    "Kickboxing",
+    "Front kick",
+    "Roundhouse kick",
+    "Side kick",
+    "Knee strikes",
+    [
+     "Bob and weave",
+     "Duck and weave"
+    ],
+    [
+     "Skipping with boxer step",
+     "Boxer step"
+    ],
+    [
+     "Arm bike",
+     "Hand bike",
+     "Arm ergometer"
+    ],
+    "Spin sprint",
+    "Recumbent bike",
+    "Curved treadmill",
+    "Jacob's ladder",
+    [
+     "Water aerobics",
+     "Aqua aerobics"
+    ],
+    [
+     "Front crawl",
+     "Swimming lengths"
+    ],
+    "Treading water",
+    "Aqua jogging",
+    "Breaststroke",
+    "Backstroke",
+    "Butterfly stroke",
+    "Kickboard drill",
+    [
+     "Sled pull",
+     "Sled drag"
+    ],
+    [
+     "Sledgehammer tyre hits",
+     "Sledgehammer",
+     "Hammer hits"
+    ],
+    [
+     "Tyre drag",
+     "Tyre pull"
+    ],
+    "Rope pull",
+    "Rope slams",
+    [
+     "Rope waves",
+     "Alternating waves"
+    ],
+    "Sandbag clean",
+    "Sandbag over shoulder",
+    "Sandbag squat",
+    "Sandbag lunge",
+    "Husafell carry",
+    "Suitcase carry",
+    "Overhead carry",
+    "Front rack carry",
+    "Waiter carry",
+    "Bear hug carry",
+    "Zercher carry",
+    "Fireman's carry",
+    "Piggyback run",
+    [
+     "Wheelbarrow walk",
+     "Wheelbarrow race"
+    ],
+    "Partner sit-up",
+    "Partner press-up",
+    "Tug of war",
+    [
+     "Car pull",
+     "Truck pull"
+    ],
+    "Axle press",
+    "Dumbbell press",
+    "Dumbbell swing",
+    "Dumbbell clean",
+    "Dumbbell thruster",
+    "Dumbbell pull-through",
+    "Plate push",
+    [
+     "Chest pass",
+     "Medicine ball chest pass"
+    ],
+    [
+     "Overhead throw",
+     "Overhead medicine ball throw"
+    ],
+    "Medicine ball squat",
+    "Medicine ball clean",
+    [
+     "Suspension trainer",
+     "TRX"
+    ],
+    "TRX row",
+    "TRX press-up",
+    "TRX squat",
+    "TRX pike",
+    "TRX fallout",
+    "Skin the cat",
+    "Front lever raise",
+    "Pole dancing",
+    "Barre pulses",
+    "Plie",
+    "Relevé",
+    "Arabesque",
+    "Aerobics",
+    "Step aerobics",
+    "Zumba",
+    "EMOM",
+    "AMRAP",
+    [
+     "Supersets",
+     "Superset"
+    ],
+    "Drop sets",
+    [
+     "Crab kicks",
+     "Crab toe touch"
+    ],
+    "Crab reach",
+    "Duck walk",
+    "Frog walk",
+    "Lizard crawl",
+    "Alligator crawl",
+    [
+     "Army crawl",
+     "Commando crawl"
+    ],
+    "Leopard crawl",
+    "Seal walk",
+    [
+     "Gorilla walk",
+     "Ape walk"
+    ],
+    "Inchworm with press-up",
+    [
+     "Kick-through",
+     "Sit-through"
+    ],
+    "Get-up",
+    "Superman pull",
+    "Superman punch",
+    "Prone Y",
+    "Prone cobra",
+    "Swimmer's press",
+    [
+     "Reverse snow angel",
+     "Snow angel"
+    ],
+    "Hip extension",
+    "Quadruped hip extension",
+    "Hip raises",
+    [
+     "Pelvic tilt",
+     "Pelvic tilts"
+    ],
+    "Chin tuck",
+    [
+     "Seated march",
+     "Seated marching"
+    ],
+    [
+     "Sit to stand",
+     "Chair squat",
+     "Chair stand"
+    ],
+    "Chair leg extension",
+    "Heel slides",
+    "Straight leg raise",
+    "Short arc quad",
+    "Terminal knee extension",
+    "Ankle pumps",
+    "Towel scrunch",
+    "Toe curls",
+    [
+     "Ball squeeze",
+     "Squeezing a tennis ball"
+    ],
+    "Thigh squeeze",
+    "Glute squeeze",
+    "Stomach vacuum",
+    [
+     "Rope skipping criss-cross",
+     "Criss-cross skipping"
+    ],
+    [
+     "Toe taps",
+     "Toe tap"
+    ],
+    [
+     "Fast feet",
+     "Quick feet"
+    ],
+    [
+     "Jumping on the spot",
+     "Jump on the spot"
+    ],
+    "Touching your toes",
+    "Gardening",
+    "Football",
+    "Tennis",
+    "Squash",
+    "Badminton",
+    [
+     "Climbing",
+     "Rock climbing"
+    ],
+    "Bouldering",
+    "Cross-country skiing",
+    "Skating",
+    "Dumbbell woodchop",
+    "Cable rotation",
+    "Hip abductor machine",
+    "Hip adductor machine",
+    "Chest press with bands",
+    "Gluteus medius raise",
+    "Reverse nordic",
+    "Poliquin step-up",
+    "ATG split squat",
+    [
+     "Reverse sled drag",
+     "Backwards sled drag"
+    ],
+    [
+     "Bench jump",
+     "Bench hop"
+    ],
+    "Incline sprint",
+    "Weighted vest walk",
+    "Static lunge",
+    "Scorpion kick",
+    "Knee drive",
+    "Kicks",
+    "Jab",
+    "Jab cross",
+    "Grapevine run",
+    "Standing side crunch",
+    "Pike crunch",
+    "Slips",
+    "Crocodile walk"
    ]
   },
   {
@@ -3480,7 +5192,10 @@
      "Indoor cycling",
      "Cycle class",
      "RPM",
-     "Les Mills RPM"
+     "Les Mills RPM",
+     "Cycling class",
+     "Group cycle",
+     "Studio cycling"
     ],
     [
      "Yoga"
@@ -3503,7 +5218,8 @@
      "Aquafit",
      "Aqua fit",
      "Water aerobics",
-     "Aqua"
+     "Aqua",
+     "Aquarobics"
     ],
     [
      "Boxercise"
@@ -3529,7 +5245,8 @@
      "Bootcamp",
      "Military fitness",
      "British Military Fitness",
-     "BMF"
+     "BMF",
+     "Fitness boot camp"
     ],
     [
      "Kettlebells",
@@ -3598,7 +5315,8 @@
      "Abs class",
      "Ab blast",
      "Abs",
-     "Core conditioning"
+     "Core conditioning",
+     "Core workout"
     ],
     [
      "Tai chi",
@@ -3617,7 +5335,8 @@
      "Martial arts"
     ],
     [
-     "Karate"
+     "Karate",
+     "Karate class"
     ],
     [
      "Taekwondo"
@@ -3645,12 +5364,16 @@
     [
      "Self-defence",
      "Self defence",
-     "Self-defense"
+     "Self-defense",
+     "Self-defence class"
     ],
     [
      "Dance fitness",
      "Dance class",
-     "Dance"
+     "Dance",
+     "Dancercise",
+     "Dance aerobics",
+     "Dance cardio"
     ],
     [
      "Clubbercise"
@@ -3664,7 +5387,8 @@
     ],
     [
      "Ballet",
-     "Adult ballet"
+     "Adult ballet",
+     "Ballet fit"
     ],
     [
      "Street dance",
@@ -3683,26 +5407,34 @@
      "Aerial yoga",
      "Aerial hoop",
      "Aerial silks",
-     "Aerial"
+     "Aerial",
+     "Anti-gravity yoga"
     ],
     [
      "Trampoline fitness",
      "Rebounding",
      "Trampolining",
-     "Bounce"
+     "Bounce",
+     "Trampoline class"
     ],
     [
      "Hula hoop fitness",
-     "Hula hooping"
+     "Hula hooping",
+     "Hula hoop",
+     "Hula fit",
+     "Powerhoop"
     ],
     [
      "Swimming lessons",
-     "Swimming"
+     "Swimming",
+     "Swimming class"
     ],
     [
      "Running club",
      "Running",
-     "Jogging"
+     "Jogging",
+     "Run club",
+     "Running group"
     ],
     [
      "Couch to 5K",
@@ -3714,7 +5446,9 @@
     ],
     [
      "Walking group",
-     "Walking"
+     "Walking",
+     "Walking club",
+     "Group walk"
     ],
     [
      "Nordic walking"
@@ -3725,7 +5459,9 @@
     ],
     [
      "Treadmill class",
-     "Treadmill"
+     "Treadmill",
+     "Treadmill workout",
+     "Tread"
     ],
     [
      "Strength and conditioning",
@@ -3735,14 +5471,16 @@
      "Weightlifting",
      "Olympic lifting",
      "Weights class",
-     "Lifting"
+     "Lifting",
+     "Olympic weightlifting"
     ],
     [
      "Powerlifting"
     ],
     [
      "Functional training",
-     "Functional fitness"
+     "Functional fitness",
+     "Functional movement"
     ],
     [
      "TRX",
@@ -3751,7 +5489,9 @@
     [
      "Resistance training",
      "Strength training",
-     "Resistance band class"
+     "Resistance band class",
+     "Strength class",
+     "Strength"
     ],
     [
      "Body conditioning",
@@ -3762,7 +5502,9 @@
     [
      "Total body workout",
      "Full body workout",
-     "Total body"
+     "Total body",
+     "Full body",
+     "Full body blast"
     ],
     [
      "Tabata"
@@ -3777,7 +5519,8 @@
     ],
     [
      "Cardio class",
-     "Cardio"
+     "Cardio",
+     "Cardio workout"
     ],
     [
      "Insanity"
@@ -3799,7 +5542,8 @@
     [
      "Stretching",
      "Stretch class",
-     "Stretch and tone"
+     "Stretch and tone",
+     "Stretch and relax"
     ],
     [
      "Mobility",
@@ -3904,7 +5648,8 @@
      "Bodysculpt",
      "Tone",
      "Toning",
-     "Body tone"
+     "Body tone",
+     "Sculpt class"
     ],
     [
      "Pump and tone"
@@ -3952,7 +5697,8 @@
      "Climbing",
      "Bouldering",
      "Indoor climbing",
-     "Rock climbing"
+     "Rock climbing",
+     "Climbing class"
     ],
     [
      "Skipping",
@@ -4027,7 +5773,8 @@
      "Fitness pilates",
      "Fitball",
      "Swiss ball class",
-     "Ball class"
+     "Ball class",
+     "Gym ball class"
     ],
     [
      "Kettlercise"
@@ -4094,7 +5841,363 @@
     [
      "PE with Joe",
      "Joe Wicks"
-    ]
+    ],
+    "Clinical pilates",
+    "Hot pilates",
+    [
+     "Pregnancy pilates",
+     "Prenatal pilates"
+    ],
+    "Wall pilates",
+    "Chair pilates",
+    "Aerial pilates",
+    "Barre pilates",
+    "Barre core",
+    "Cardio barre",
+    "Barre fit",
+    "Bachata",
+    "Samba",
+    "Swing dance",
+    "Ceilidh",
+    [
+     "Highland dancing",
+     "Scottish country dancing"
+    ],
+    "Irish dancing",
+    "Morris dancing",
+    "Contemporary dance",
+    "Jazz dance",
+    "Modern dance",
+    [
+     "African dance",
+     "Afro dance"
+    ],
+    "Afrobeats dance",
+    "Reggaeton dance",
+    "Dancehall class",
+    [
+     "Bhangra",
+     "Bhangra fitness"
+    ],
+    "Flamenco",
+    "Square dancing",
+    [
+     "Disco dancing",
+     "Disco fit"
+    ],
+    [
+     "Silent disco fitness",
+     "Silent disco"
+    ],
+    "Heels class",
+    "Trapeze",
+    [
+     "Circus skills",
+     "Circus class"
+    ],
+    "Jumping fitness",
+    "Skipping class",
+    "Double dutch",
+    [
+     "Drum fitness",
+     "Drumming workout"
+    ],
+    "Power walking",
+    [
+     "Mum and baby fitness",
+     "Mum and baby class"
+    ],
+    [
+     "Kids' yoga",
+     "Children's yoga"
+    ],
+    "Family fitness",
+    [
+     "Seniors fitness",
+     "Over 60s fitness",
+     "Over 50s fitness",
+     "Senior fitness"
+    ],
+    "Armchair aerobics",
+    "Tai chi for arthritis",
+    [
+     "Meditation",
+     "Meditation class"
+    ],
+    "Mindfulness class",
+    [
+     "Breathwork",
+     "Breathing class"
+    ],
+    "Sound bath",
+    "Relaxation class",
+    "Yin yang yoga",
+    "Rocket yoga",
+    "Hatha flow",
+    "Slow flow yoga",
+    [
+     "Sunrise yoga",
+     "Morning yoga"
+    ],
+    "Candlelit yoga",
+    "Yoga nidra",
+    "Yoga sculpt",
+    "Yoga flow",
+    "Beginners' yoga",
+    [
+     "Couples' yoga",
+     "Partner yoga"
+    ],
+    [
+     "Acro yoga",
+     "Acroyoga"
+    ],
+    "Puppy yoga",
+    "Cat yoga",
+    "Naked yoga",
+    "Face yoga",
+    "Yoga therapy",
+    [
+     "Men's yoga",
+     "Broga"
+    ],
+    "Outdoor yoga",
+    "Wheel yoga",
+    "Wall yoga",
+    "Aqua yoga",
+    [
+     "Postnatal yoga",
+     "Mum and baby yoga"
+    ],
+    [
+     "Barbell class",
+     "Barbell club"
+    ],
+    "Dumbbell class",
+    [
+     "Strongman",
+     "Strongman class"
+    ],
+    "Strongwoman",
+    "Cross training",
+    "Crosstrain",
+    [
+     "Personal training",
+     "PT session"
+    ],
+    [
+     "Group PT",
+     "Group personal training",
+     "Semi-private training"
+    ],
+    "Bodybuilding class",
+    [
+     "Women's weights",
+     "Women only weights",
+     "Ladies that lift"
+    ],
+    "Foam rolling class",
+    "Pelvic floor class",
+    [
+     "Back care class",
+     "Healthy back class"
+    ],
+    [
+     "GP referral class",
+     "Exercise referral"
+    ],
+    "Balance class",
+    [
+     "Rowing",
+     "Row class"
+    ],
+    "Virtual spin",
+    [
+     "Rhythm cycling",
+     "Ride class"
+    ],
+    "Bike and burn",
+    "Watt bike class",
+    "Run and lift",
+    "Track session",
+    "Sprint training",
+    [
+     "Swim fit",
+     "Swim squad"
+    ],
+    "Aqua circuits",
+    "Aqua Pilates",
+    "Aqua HIIT",
+    "Synchronised swimming",
+    "Surf fit",
+    "Rowing club",
+    "Cycling club",
+    "Kung fu",
+    "Aikido",
+    "Kendo",
+    "Wing Chun",
+    "Wrestling",
+    "Fencing",
+    [
+     "Boxing fitness",
+     "Fitness boxing"
+    ],
+    "White collar boxing",
+    "Bag work",
+    "Pad class",
+    "HIIT and run",
+    "HIIT spin",
+    "LISS",
+    [
+     "Low impact class",
+     "Low impact aerobics"
+    ],
+    [
+     "High-low aerobics",
+     "Hi-lo aerobics"
+    ],
+    "Zumba Step",
+    "Zumba Kids",
+    "Zumba Sentao",
+    [
+     "Keep fit",
+     "Keep fit class"
+    ],
+    "Exercise to music",
+    "80s aerobics",
+    [
+     "Online workout",
+     "Online class",
+     "Zoom class",
+     "Virtual class"
+    ],
+    [
+     "Outdoor fitness",
+     "Park fitness",
+     "Outdoor gym"
+    ],
+    [
+     "Beach workout",
+     "Beach bootcamp"
+    ],
+    [
+     "Obstacle course",
+     "Ninja class",
+     "Ninja warrior class"
+    ],
+    "Assault course",
+    "Sandbag class",
+    "Medicine ball class",
+    [
+     "Resistance bands class",
+     "Bands class",
+     "Booty bands"
+    ],
+    [
+     "Bosu",
+     "Bosu class"
+    ],
+    [
+     "Glute class",
+     "Glutes",
+     "Glute camp",
+     "Booty camp"
+    ],
+    [
+     "Butt blast",
+     "Glute blast"
+    ],
+    "Conditioning",
+    [
+     "Body toning",
+     "Toning class",
+     "Tone up",
+     "Tone class"
+    ],
+    "Total tone",
+    "Cardio blast",
+    "Cardio tennis",
+    "Walking football",
+    "Walking netball",
+    "Back to netball",
+    [
+     "Five-a-side",
+     "5-a-side"
+    ],
+    [
+     "Tennis class",
+     "Tennis lesson"
+    ],
+    "Rush Hour tennis",
+    "Padel class",
+    "Pickleball",
+    "Badminton club",
+    "Couch to fitness",
+    [
+     "Roller skating",
+     "Skate fit"
+    ],
+    "Ice skating class",
+    "Gymnastics class",
+    "Tumbling",
+    [
+     "Handstand class",
+     "Handstands"
+    ],
+    "Acrobatics",
+    "Primal movement",
+    [
+     "Hyrox class",
+     "Hyrox training"
+    ],
+    "Marathon training",
+    "Golf fitness",
+    "Surf class",
+    [
+     "Vibration plate class",
+     "Power Plate"
+    ],
+    "EMS training",
+    "Hot HIIT",
+    "Infrared sauna workout",
+    [
+     "Glow in the dark fitness",
+     "Glow class"
+    ],
+    "Weighted hoop class",
+    "Plyometrics",
+    "AMRAP",
+    "EMOM",
+    "Rucking club",
+    "Laughter class",
+    "Wheelchair dance",
+    "Wheelchair basketball",
+    [
+     "Disability fitness",
+     "Inclusive fitness"
+    ],
+    "Cancer rehab class",
+    [
+     "Menopause fitness",
+     "Menopause class"
+    ],
+    "Bone health class",
+    "Weight loss class",
+    [
+     "Lunchtime express",
+     "Express class"
+    ],
+    "Women-only class",
+    "Lyra",
+    "Silks",
+    "Jive",
+    "Puppy pilates",
+    "Beach yoga",
+    "Booty barre",
+    "Rebounder",
+    "Roller disco",
+    "Pram fit",
+    "Fat attack"
    ]
   },
   {
@@ -5040,14 +7143,16 @@
     ],
     [
      "Beans on toast",
-     "Baked beans"
+     "Baked beans",
+     "Beans"
     ],
     [
      "Cheese on toast"
     ],
     [
      "Porridge",
-     "Oats"
+     "Oats",
+     "Oatmeal"
     ],
     [
      "Pancakes"
@@ -5101,7 +7206,8 @@
     ],
     [
      "Pickle juice",
-     "Pickles"
+     "Pickles",
+     "Gherkins"
     ],
     [
      "Honey"
@@ -5192,7 +7298,8 @@
     [
      "Lemon water",
      "Hot water and lemon",
-     "Lemon"
+     "Lemon",
+     "Hot water with lemon"
     ],
     [
      "Apple cider vinegar"
@@ -5299,7 +7406,9 @@
      "Watching TV",
      "TV",
      "Telly",
-     "Films"
+     "Films",
+     "Watching a film",
+     "Movie"
     ],
     [
      "Netflix"
@@ -5398,7 +7507,655 @@
     [
      "Dihydromyricetin",
      "DHM"
-    ]
+    ],
+    [
+     "Greasy food",
+     "Grease",
+     "Fatty food"
+    ],
+    [
+     "Carbs",
+     "Carbohydrates",
+     "Stodge"
+    ],
+    [
+     "Food",
+     "Eating",
+     "A good meal",
+     "Big meal",
+     "Comfort food"
+    ],
+    "Breakfast",
+    "Brunch",
+    [
+     "Veggie breakfast",
+     "Vegetarian breakfast"
+    ],
+    "Breakfast roll",
+    "Breakfast bap",
+    "Square sausage roll",
+    [
+     "Roll and sausage",
+     "Roll and square sausage"
+    ],
+    "Roll and bacon",
+    "Tattie scone roll",
+    "BLT",
+    "Club sandwich",
+    "Sandwich",
+    "Ham sandwich",
+    "Tuna sandwich",
+    "Cheese sandwich",
+    "Crisp sandwich",
+    "Fish finger sandwich",
+    "Chicken sandwich",
+    "Steak sandwich",
+    "Steak",
+    "Steak bake",
+    "Steak and eggs",
+    [
+     "Pasty",
+     "Cornish pasty"
+    ],
+    [
+     "Pie",
+     "Meat pie"
+    ],
+    "Scotch pie",
+    "Pork pie",
+    "Scotch egg",
+    "Macaroni pie",
+    [
+     "Loaded fries",
+     "Dirty fries"
+    ],
+    [
+     "Fries",
+     "French fries"
+    ],
+    "Curly fries",
+    [
+     "Wedges",
+     "Potato wedges"
+    ],
+    "Poutine",
+    "Cheese",
+    "Grilled cheese",
+    "Nachos",
+    "Tacos",
+    "Quesadilla",
+    "Enchiladas",
+    [
+     "Chilli con carne",
+     "Chilli"
+    ],
+    "Hot dog",
+    "Wrap",
+    "Garlic bread",
+    [
+     "Leftover pizza",
+     "Leftovers"
+    ],
+    "Leftover curry",
+    "Leftover kebab",
+    "Chicken wings",
+    "Roast chicken",
+    "Tomato soup",
+    "Lentil soup",
+    "Scotch broth",
+    "Cullen skink",
+    "Miso soup",
+    "French onion soup",
+    "Hot and sour soup",
+    "Tom yum",
+    "Tripe soup",
+    "Laksa",
+    "Instant noodles",
+    "Fried noodles",
+    "Pad Thai",
+    [
+     "Fried rice",
+     "Egg fried rice"
+    ],
+    "Rice",
+    [
+     "Congee",
+     "Rice porridge"
+    ],
+    "Dim sum",
+    "Bibimbap",
+    "Kimchi",
+    "Kimchi stew",
+    "Nasi goreng",
+    "Dal",
+    "Indian takeaway",
+    [
+     "Vindaloo",
+     "Hot curry"
+    ],
+    "Chicken tikka masala",
+    "Korma",
+    "Samosa",
+    "Onion bhaji",
+    [
+     "Spicy food",
+     "Something spicy"
+    ],
+    "Chilli sauce",
+    "Tabasco",
+    "Brown sauce",
+    "Ketchup",
+    [
+     "Baked potato",
+     "Jacket potato"
+    ],
+    [
+     "Mashed potato",
+     "Mash"
+    ],
+    "Roast potatoes",
+    "Potatoes",
+    "Potato waffles",
+    "Bubble and squeak",
+    [
+     "Corned beef hash",
+     "Hash"
+    ],
+    "Fried bread",
+    [
+     "French toast",
+     "Eggy bread"
+    ],
+    "Egg muffin",
+    "English muffin",
+    "Omelette",
+    "Eggs Florentine",
+    "Eggs royale",
+    [
+     "Egg and soldiers",
+     "Dippy egg"
+    ],
+    "Egg and chips",
+    "Pickled egg",
+    "Huevos rancheros",
+    [
+     "Smoked salmon",
+     "Smoked salmon bagel"
+    ],
+    "Salmon",
+    [
+     "Kipper",
+     "Kippers"
+    ],
+    [
+     "Pickled herring",
+     "Rollmops",
+     "Rollmop"
+    ],
+    "Sardines",
+    "Oysters",
+    "Anchovies",
+    "Seafood",
+    "Cereal",
+    "Granola",
+    "Muesli",
+    [
+     "Waffles",
+     "Waffle"
+    ],
+    "Pain au chocolat",
+    [
+     "Pastry",
+     "Pastries"
+    ],
+    "Cinnamon roll",
+    [
+     "Doughnut",
+     "Donuts"
+    ],
+    "Muffin",
+    "Cake",
+    "Scone",
+    [
+     "Yoghurt",
+     "Yogurt"
+    ],
+    "Fruit salad",
+    [
+     "Oranges",
+     "Orange"
+    ],
+    [
+     "Apple",
+     "Apples"
+    ],
+    "Grapes",
+    "Berries",
+    "Blueberries",
+    "Strawberries",
+    "Mango",
+    "Pineapple",
+    "Grapefruit",
+    "Lime",
+    "Dates",
+    "Raisins",
+    "Pear",
+    "Pear juice",
+    "Papaya",
+    "Tomatoes",
+    "Carrots",
+    "Beetroot",
+    "Broccoli",
+    "Kale",
+    "Salad",
+    "Vegetables",
+    "Nuts",
+    "Almonds",
+    "Peanuts",
+    [
+     "Peanut butter",
+     "Peanut butter on toast"
+    ],
+    "Nutella on toast",
+    "Jam on toast",
+    "Honey on toast",
+    "Bread",
+    "White bread",
+    "Crackers and cheese",
+    "Oatcakes",
+    "Rice cakes",
+    "Pretzels",
+    "Popcorn",
+    "Digestives",
+    [
+     "Ginger biscuits",
+     "Ginger nuts",
+     "Ginger nut biscuits"
+    ],
+    "Salt and vinegar crisps",
+    "Cheese and onion crisps",
+    "Sauerkraut",
+    "Olives",
+    "Miso",
+    "Beef tea",
+    "Jelly",
+    "Jelly babies",
+    "Mints",
+    "Chewing gum",
+    "Ginger sweets",
+    "Crystallised ginger",
+    "Liquorice",
+    "Dark chocolate",
+    [
+     "Sugar",
+     "Sugary snacks"
+    ],
+    [
+     "Slush puppy",
+     "Slushy"
+    ],
+    [
+     "Ice",
+     "Ice cubes",
+     "Crushed ice"
+    ],
+    "Ice lollies",
+    "Sorbet",
+    [
+     "Cold drink",
+     "Cold drinks"
+    ],
+    "Iced water",
+    "Iced coffee",
+    "Cold water",
+    "Warm water",
+    "Tap water",
+    "Mineral water",
+    "Tonic water",
+    [
+     "Fizzy drink",
+     "Fizzy drinks",
+     "Fizzy pop",
+     "Pop"
+    ],
+    [
+     "Fizzy orange",
+     "Fanta"
+    ],
+    "Ginger beer",
+    "Ginger shot",
+    "Root beer",
+    "Cream soda",
+    "Iced tea",
+    "Rooibos tea",
+    "Earl Grey",
+    "Herbal tea",
+    "Lemon tea",
+    [
+     "Honey and lemon",
+     "Hot lemon and honey",
+     "Lemon and honey"
+    ],
+    "Fennel tea",
+    "Nettle tea",
+    "Dandelion tea",
+    "Turmeric tea",
+    "Black tea",
+    [
+     "Sweet tea",
+     "Tea with sugar"
+    ],
+    "Matcha",
+    "Latte",
+    "Frappuccino",
+    "Protein shake",
+    "Green juice",
+    "Banana smoothie",
+    "Berry smoothie",
+    "Tomato juice",
+    "Carrot juice",
+    "Beetroot juice",
+    "Apple juice",
+    "Cranberry juice",
+    "Pineapple juice",
+    "Grapefruit juice",
+    "Pomegranate juice",
+    "Cherry juice",
+    "Lemon juice",
+    "Lime juice",
+    "Vegetable juice",
+    "Cabbage juice",
+    "Sauerkraut juice",
+    "Aloe vera juice",
+    [
+     "Wheatgrass",
+     "Wheatgrass shot"
+    ],
+    "Barley water",
+    "Rice water",
+    "Sugar cane juice",
+    "Salt water",
+    "Salty snacks",
+    "Sugar water",
+    "Cactus juice",
+    "Chia seeds",
+    "Almond milk",
+    "Oat milk",
+    "Chocolate milk",
+    "Strawberry milk",
+    "Warm milk",
+    "Buttermilk",
+    "Lassi",
+    "Ayran",
+    "Kefir",
+    [
+     "Vodka",
+     "Shot of vodka"
+    ],
+    "Whisky",
+    "Brandy",
+    "Gin and tonic",
+    [
+     "Wine",
+     "Glass of wine"
+    ],
+    "Cider",
+    "Lager",
+    [
+     "Red Eye",
+     "Tomato beer"
+    ],
+    "Espresso martini",
+    "Irish coffee",
+    "Champagne",
+    "Shandy",
+    "Absinthe",
+    "Virgin Mary",
+    "Egg nog",
+    "Soluble aspirin",
+    "Migraine tablets",
+    "Bicarbonate of soda",
+    "Milk of magnesia",
+    [
+     "Indigestion tablets",
+     "Antacid tablets"
+    ],
+    "Travel sickness tablets",
+    "Travel sickness bands",
+    "Antihistamine",
+    [
+     "Multivitamin",
+     "Multivitamins"
+    ],
+    "Vitamin D",
+    "Turmeric",
+    "Red ginseng",
+    "Aloe vera",
+    "Cloves",
+    "Thyme tea",
+    "Garlic",
+    [
+     "Raw onion",
+     "Onion"
+    ],
+    "Chilli peppers",
+    "Olive oil",
+    "Coconut oil",
+    "Electrolyte ice lolly",
+    [
+     "Effervescent tablets",
+     "Effervescent vitamins"
+    ],
+    [
+     "CBD oil",
+     "CBD"
+    ],
+    [
+     "Cigarette",
+     "A fag",
+     "Smoking"
+    ],
+    [
+     "Vape",
+     "Vaping"
+    ],
+    "Nicotine",
+    "Caffeine",
+    "Caffeine tablets",
+    "Electrolyte powder",
+    "Hangover patch",
+    "Hangover kit",
+    "Aromatherapy",
+    [
+     "Lavender oil",
+     "Lavender"
+    ],
+    "Smelling salts",
+    [
+     "Cooling gel patch",
+     "Cool patch"
+    ],
+    "Hot water bottle",
+    "Ice bath",
+    [
+     "Cold water on the face",
+     "Washing your face",
+     "Splashing your face"
+    ],
+    "Cold plunge",
+    [
+     "Hot tub",
+     "Jacuzzi"
+    ],
+    "Steam",
+    [
+     "Spa day",
+     "Spa"
+    ],
+    "Facial",
+    [
+     "Face mask",
+     "Sheet mask"
+    ],
+    "Foot massage",
+    [
+     "Pressure points",
+     "Acupressure"
+    ],
+    "Reflexology",
+    "Stretching",
+    "Pilates",
+    "Bike ride",
+    "Football",
+    "Dancing",
+    [
+     "Sweating it out",
+     "Sweating"
+    ],
+    [
+     "Walking the dog",
+     "Dog walk"
+    ],
+    "Walk on the beach",
+    [
+     "Hill walk",
+     "Hike"
+    ],
+    [
+     "Dook in the sea",
+     "Sea dip"
+    ],
+    "Gardening",
+    "Sunshine",
+    "Sunbathing",
+    [
+     "Opening a window",
+     "Open window"
+    ],
+    [
+     "Brushing your teeth",
+     "Cleaning your teeth"
+    ],
+    [
+     "Clean pyjamas",
+     "Pyjamas",
+     "Staying in pyjamas"
+    ],
+    [
+     "Clean sheets",
+     "Clean bedding"
+    ],
+    "Blanket",
+    "Earplugs",
+    [
+     "Peace and quiet",
+     "Silence",
+     "Quiet",
+     "Quiet room"
+    ],
+    [
+     "Closing the curtains",
+     "Curtains closed"
+    ],
+    [
+     "Rest",
+     "Resting",
+     "Relaxing",
+     "Chilling"
+    ],
+    [
+     "Lying down",
+     "Lying on the floor"
+    ],
+    [
+     "Day in bed",
+     "Bed rest",
+     "Bed"
+    ],
+    [
+     "Day off",
+     "Sick day",
+     "Pulling a sickie",
+     "Day off work"
+    ],
+    [
+     "Comedy",
+     "Watching comedy"
+    ],
+    [
+     "Music",
+     "Listening to music"
+    ],
+    [
+     "Laughing",
+     "Laughter"
+    ],
+    "Sympathy",
+    [
+     "Company",
+     "Friends"
+    ],
+    "Going to the pub",
+    "Prayer",
+    [
+     "Drinking water before bed",
+     "Water before bed"
+    ],
+    "Alternating drinks with water",
+    [
+     "Toilet trip",
+     "A big poo",
+     "Going to the toilet"
+    ],
+    "Hot toddy",
+    "Mustard bath",
+    "Fasting",
+    "Detox",
+    "Egg and cress sandwich",
+    "Sausage and mash",
+    "Toad in the hole",
+    "Shepherd's pie",
+    "Lasagne",
+    "Spaghetti Bolognese",
+    "Turkey sandwich",
+    "Pork scratchings",
+    "Tortilla chips",
+    [
+     "Halloumi",
+     "Halloumi fries"
+    ],
+    "Falafel",
+    "Hummus",
+    "Sushi",
+    "Chicken burger",
+    "Doner meat and chips",
+    "Munchy box",
+    "Pizza crunch",
+    "Battered sausage",
+    "Deep-fried pizza",
+    "Pickled onion",
+    "Mushy peas",
+    [
+     "Curry sauce",
+     "Chips and curry sauce"
+    ],
+    "Chips and gravy",
+    "Chips and cheese",
+    "Gravy",
+    "Vegan breakfast",
+    "Cappuccino",
+    "Flat white",
+    "Turmeric latte",
+    "Hot sauce",
+    "Chow mein",
+    "Steak pie",
+    "Damp flannel",
+    "Cold towel",
+    "Cottage pie",
+    "Green smoothie",
+    "Fast food",
+    "Junk food",
+    "Breakfast wrap"
    ]
   },
   {
@@ -5765,12 +8522,16 @@
      "Sugar free",
      "No sugar",
      "Quitting sugar",
-     "I Quit Sugar"
+     "I Quit Sugar",
+     "No added sugar",
+     "Cutting out sugar"
     ],
     [
      "Low salt",
      "Low sodium",
-     "Low-salt diet"
+     "Low-salt diet",
+     "Low-sodium diet",
+     "Salt-free"
     ],
     [
      "Low FODMAP",
@@ -6014,7 +8775,8 @@
      "Healthy eating",
      "Balanced diet",
      "Eatwell Guide",
-     "Eatwell plate"
+     "Eatwell plate",
+     "Balanced"
     ],
     [
      "Portion control"
@@ -6081,7 +8843,545 @@
     ],
     [
      "Shred diet"
-    ]
+    ],
+    [
+     "Omnivore",
+     "Omnivorous",
+     "Eat everything"
+    ],
+    "Meat eater",
+    [
+     "Meat-free",
+     "Meatless"
+    ],
+    "Fish-free",
+    "Egg-free",
+    "Wheat-free",
+    [
+     "Soya-free",
+     "Soy-free"
+    ],
+    "Nightshade-free",
+    "Grain-free",
+    "Yeast-free",
+    "Caffeine-free",
+    [
+     "Alcohol-free",
+     "Teetotal"
+    ],
+    "Additive-free",
+    "Shellfish-free",
+    [
+     "Allergen-free",
+     "Allergy diet"
+    ],
+    [
+     "Low sugar",
+     "Low-sugar diet"
+    ],
+    [
+     "No carbs",
+     "No carb",
+     "Zero carb",
+     "Carb-free"
+    ],
+    "No dairy",
+    [
+     "No bread",
+     "Giving up bread"
+    ],
+    "High carb",
+    [
+     "High fat",
+     "High-fat diet"
+    ],
+    [
+     "High calorie",
+     "High-calorie diet"
+    ],
+    [
+     "Low protein",
+     "Low-protein diet"
+    ],
+    [
+     "Low fibre",
+     "Low-fibre diet"
+    ],
+    [
+     "Low cholesterol",
+     "Cholesterol-lowering diet",
+     "Low-cholesterol diet"
+    ],
+    [
+     "Low purine",
+     "Gout diet"
+    ],
+    "Low oxalate diet",
+    "Low potassium diet",
+    "Low iodine diet",
+    "Low phosphate diet",
+    "Fat-free",
+    [
+     "Moderation",
+     "Everything in moderation"
+    ],
+    [
+     "Eating less",
+     "Eat less move more"
+    ],
+    [
+     "Smaller portions",
+     "Small plates"
+    ],
+    [
+     "Grazing",
+     "Little and often"
+    ],
+    [
+     "Skipping breakfast",
+     "No breakfast"
+    ],
+    "No snacking",
+    "Three meals a day",
+    [
+     "Two meals a day",
+     "2MAD",
+     "2 meals a day"
+    ],
+    "Six small meals",
+    [
+     "Five a day",
+     "5 a day"
+    ],
+    [
+     "Thirty plants a week",
+     "30 plants a week"
+    ],
+    "Ten a day",
+    [
+     "No eating after six",
+     "No eating after 6pm",
+     "No food after 7"
+    ],
+    "Circadian diet",
+    [
+     "Night fasting",
+     "Overnight fast"
+    ],
+    "Sunrise to sunset fasting",
+    [
+     "4:3 diet",
+     "4:3 fasting"
+    ],
+    "6:1 diet",
+    [
+     "14:10 fasting",
+     "14:10"
+    ],
+    [
+     "18:6 fasting",
+     "18:6"
+    ],
+    [
+     "20:4 fasting",
+     "20:4"
+    ],
+    "12:12 fasting",
+    [
+     "80/20 diet",
+     "80:20"
+    ],
+    "Dry fasting",
+    [
+     "Lent",
+     "Lenten fast",
+     "Giving something up for Lent"
+    ],
+    "Orthodox fasting",
+    [
+     "Buddhist vegetarian",
+     "Buddhist diet"
+    ],
+    "Hindu diet",
+    "Hindu vegetarian",
+    "Muslim diet",
+    "Jewish diet",
+    [
+     "Seventh-day Adventist diet",
+     "Adventist diet"
+    ],
+    "Pesco-vegetarian",
+    "Beegan",
+    "Part-time vegan",
+    "Junk food vegan",
+    "High-carb low-fat vegan",
+    "Plant-forward",
+    [
+     "Climatarian",
+     "Climate diet"
+    ],
+    "Planetary health diet",
+    [
+     "Sustainable eating",
+     "Eco diet"
+    ],
+    "Zero waste eating",
+    [
+     "Foraging",
+     "Foraged food"
+    ],
+    "Farm to table",
+    "Local food",
+    "100-mile diet",
+    [
+     "Insect eating",
+     "Entomophagy"
+    ],
+    [
+     "Processed-food-free",
+     "No processed food",
+     "No UPF",
+     "UPF-free"
+    ],
+    "Unprocessed diet",
+    "Home cooking",
+    "Scratch cooking",
+    [
+     "Meal prep",
+     "Meal prepping"
+    ],
+    [
+     "Meal plan",
+     "Meal planning"
+    ],
+    "Food diary",
+    [
+     "Slow eating",
+     "Eating slowly"
+    ],
+    "Eating clean",
+    "Superfoods diet",
+    [
+     "Rainbow diet",
+     "Eat the rainbow"
+    ],
+    "Juice and smoothie diet",
+    "Green smoothie diet",
+    [
+     "Celery juice diet",
+     "Celery juice"
+    ],
+    "Apple diet",
+    "Apple cider vinegar diet",
+    "Pineapple diet",
+    "Lemon water diet",
+    "Water diet",
+    "Green tea diet",
+    "Chocolate diet",
+    [
+     "Cereal diet",
+     "Special K diet"
+    ],
+    "Pasta diet",
+    "Popcorn diet",
+    "Peanut butter diet",
+    "Yoghurt diet",
+    "Milk diet",
+    "Cottage cheese diet",
+    "Tuna diet",
+    [
+     "Steak and eggs diet",
+     "Steak and egg diet"
+    ],
+    "Watermelon diet",
+    "Grape diet",
+    "Oatmeal diet",
+    "Cucumber diet",
+    [
+     "Fruit diet",
+     "Fruit only"
+    ],
+    "Salad diet",
+    "Vegetable diet",
+    [
+     "Chicken and rice",
+     "Chicken, rice and broccoli"
+    ],
+    "Beige diet",
+    "Bread and water",
+    [
+     "Convenience diet",
+     "Ready meals"
+    ],
+    [
+     "Western diet",
+     "Western pattern diet",
+     "Standard American diet"
+    ],
+    "Japanese diet",
+    "Chinese diet",
+    "Indian diet",
+    "Korean diet",
+    "Asian diet",
+    "African heritage diet",
+    "French diet",
+    "Greek diet",
+    "Italian diet",
+    "Scandinavian diet",
+    "Cretan diet",
+    "British diet",
+    "Inuit diet",
+    "Maasai diet",
+    "Traditional diet",
+    [
+     "Wartime diet",
+     "Ration diet",
+     "Rationing"
+    ],
+    "Peasant diet",
+    "Medieval diet",
+    "Viking diet",
+    "Stone Age diet",
+    "Pegan diet",
+    "Carnivore keto",
+    [
+     "Cyclical keto",
+     "Cyclical ketogenic diet"
+    ],
+    "Targeted keto",
+    "Clean keto",
+    [
+     "Low-carb high-fat",
+     "LCHF"
+    ],
+    [
+     "Slow carb diet",
+     "Slow carb"
+    ],
+    "Protein shakes",
+    "Protein-sparing modified fast",
+    "Reverse dieting",
+    [
+     "Recomp",
+     "Body recomposition"
+    ],
+    "Lean bulk",
+    "Mini cut",
+    [
+     "Macros",
+     "Macro counting",
+     "Tracking macros"
+    ],
+    [
+     "Fat loss diet",
+     "Weight loss diet"
+    ],
+    [
+     "Muscle gain diet",
+     "Muscle building diet"
+    ],
+    [
+     "Athlete's diet",
+     "Sports diet",
+     "Sports nutrition"
+    ],
+    "Runner's diet",
+    "Marathon diet",
+    [
+     "Boxer's diet",
+     "Making weight"
+    ],
+    "Celebrity diet",
+    "Wedding diet",
+    [
+     "Bikini diet",
+     "Beach body diet"
+    ],
+    "Summer body diet",
+    [
+     "New Year diet",
+     "January diet"
+    ],
+    "Pregnancy diet",
+    "Breastfeeding diet",
+    "Fertility diet",
+    "Menopause diet",
+    "PCOS diet",
+    "Cycle syncing",
+    [
+     "Hormone diet",
+     "Hormone balancing diet"
+    ],
+    [
+     "Baby-led weaning",
+     "Weaning"
+    ],
+    "Toddler diet",
+    "Elderly diet",
+    "Hospital diet",
+    [
+     "Tube feeding",
+     "Enteral feeding"
+    ],
+    [
+     "Cardiac diet",
+     "Heart-healthy diet"
+    ],
+    "Type 2 diabetes diet",
+    "Coeliac-friendly",
+    "Crohn's diet",
+    "Colitis diet",
+    "IBS diet",
+    [
+     "Reflux diet",
+     "Acid reflux diet",
+     "GERD diet"
+    ],
+    "Liver diet",
+    "Gallbladder diet",
+    "Cancer diet",
+    "Migraine diet",
+    "Arthritis diet",
+    "Epilepsy diet",
+    "Psoriasis diet",
+    "Acne diet",
+    "Eczema diet",
+    "MCT diet",
+    [
+     "Gut health diet",
+     "Gut-friendly diet"
+    ],
+    "Probiotic diet",
+    "Fermented food diet",
+    "Microbiome diet",
+    "Sensitive stomach diet",
+    "Post-op diet",
+    "Gastric band diet",
+    "Bariatric diet",
+    "Colonoscopy diet",
+    [
+     "Liver-shrinking diet",
+     "Liver reduction diet"
+    ],
+    [
+     "DNA diet",
+     "Genetic diet"
+    ],
+    "Body type diet",
+    "Ayurvedic",
+    "Dosha diet",
+    [
+     "Yogic diet",
+     "Yoga diet"
+    ],
+    [
+     "Rastafarian",
+     "Rasta"
+    ],
+    "Vegan bodybuilding",
+    "Sober curious",
+    [
+     "Brain diet",
+     "Brain food"
+    ],
+    "Longevity diet",
+    "Anti-ageing diet",
+    "Colon cleanse",
+    "Liver cleanse",
+    "Parasite cleanse",
+    "Sugar detox",
+    [
+     "Three-day diet",
+     "3-day diet"
+    ],
+    [
+     "Seven-day diet",
+     "7-day diet"
+    ],
+    [
+     "1200 calorie diet",
+     "1200 calories"
+    ],
+    "500 calorie diet",
+    "1500 calorie diet",
+    "Two-week diet",
+    [
+     "Points diet",
+     "Counting points"
+    ],
+    [
+     "Syns diet",
+     "Counting syns"
+    ],
+    "Traffic light diet",
+    [
+     "Plate method",
+     "Healthy plate"
+    ],
+    "Food pyramid",
+    [
+     "Calorie restriction",
+     "CR"
+    ],
+    [
+     "Picky eating",
+     "Fussy eating",
+     "Fussy eater"
+    ],
+    [
+     "Cheat day",
+     "Cheat meal"
+    ],
+    "Refeed day",
+    [
+     "Diet drinks",
+     "Diet Coke diet"
+    ],
+    "Drinking man's diet",
+    [
+     "Low lectin diet",
+     "Lectin-free diet"
+    ],
+    "Low glutamate diet",
+    "Low tyramine diet",
+    "Salicylate-free diet",
+    [
+     "Monotrophic diet",
+     "Mono diet",
+     "Mono eating"
+    ],
+    "4-4-12 diet",
+    "Negative calorie diet",
+    "Elemental diet",
+    "Exclusive enteral nutrition",
+    [
+     "Montignac diet",
+     "Montignac"
+    ],
+    "Stillman diet",
+    "Sugar Busters",
+    "Protein Power",
+    "South Asian diet",
+    "Vegetarian keto",
+    "Sproutarian",
+    "Boiled rice diet",
+    "Air Force diet",
+    "8-hour diet",
+    [
+     "2-day diet",
+     "Two-day diet"
+    ],
+    "Bone broth diet",
+    "Meat and two veg",
+    "Pre-op diet",
+    "Fatty liver diet",
+    "Kidney stone diet",
+    "Slow food",
+    "Chicken and broccoli",
+    "Snacking",
+    "Ectomorph diet",
+    "Vegan before 6",
+    "Part-time vegetarian"
    ]
   },
   {
@@ -6432,7 +9732,8 @@
     ],
     [
      "Side pain",
-     "Flank pain"
+     "Flank pain",
+     "Pain in the side"
     ],
     [
      "Rib pain",
@@ -6453,7 +9754,9 @@
     ],
     [
      "Mouth ulcer",
-     "Ulcer"
+     "Ulcer",
+     "Sore mouth",
+     "Mouth pain"
     ],
     [
      "Cold sore",
@@ -6461,14 +9764,17 @@
     ],
     [
      "Gum pain",
-     "Sore gums"
+     "Sore gums",
+     "Gum ache"
     ],
     [
      "Abscess",
-     "Tooth abscess"
+     "Tooth abscess",
+     "Dental abscess"
     ],
     [
-     "Sunburn"
+     "Sunburn",
+     "Sunburn pain"
     ],
     [
      "Burn",
@@ -6484,7 +9790,10 @@
     ],
     [
      "Strain",
-     "Pulled muscle"
+     "Pulled muscle",
+     "Torn muscle",
+     "Muscle strain",
+     "Muscle tear"
     ],
     [
      "Blister",
@@ -6525,7 +9834,8 @@
     ],
     [
      "Bite",
-     "Insect bite"
+     "Insect bite",
+     "Mosquito bite"
     ],
     [
      "Nettle sting",
@@ -6555,7 +9865,8 @@
      "Aches",
      "Aching",
      "Achy",
-     "Aches and pains"
+     "Aches and pains",
+     "General aches and pains"
     ],
     [
      "Chronic pain"
@@ -6622,7 +9933,8 @@
      "Leg ache",
      "Leg pain",
      "Aching legs",
-     "Sore legs"
+     "Sore legs",
+     "Tired legs"
     ],
     [
      "Arm ache",
@@ -6654,7 +9966,8 @@
     ],
     [
      "Tailbone pain",
-     "Coccyx pain"
+     "Coccyx pain",
+     "Coccydynia"
     ],
     [
      "Scalp pain",
@@ -6676,7 +9989,8 @@
     ],
     [
      "Tongue pain",
-     "Bitten tongue"
+     "Bitten tongue",
+     "Biting your tongue"
     ],
     [
      "Swallowing pain",
@@ -6685,7 +9999,8 @@
     [
      "Breast pain",
      "Sore breasts",
-     "Sore boobs"
+     "Sore boobs",
+     "Tender breasts"
     ],
     [
      "Nipple pain",
@@ -6703,7 +10018,504 @@
     [
      "Injection pain",
      "Sore arm after a jab"
-    ]
+    ],
+    [
+     "Trapped finger",
+     "Finger in a door"
+    ],
+    [
+     "Pulled hamstring",
+     "Hamstring strain"
+    ],
+    [
+     "Torn ligament",
+     "Ligament pain",
+     "Ligament damage"
+    ],
+    [
+     "Torn cartilage",
+     "Cartilage pain"
+    ],
+    [
+     "ACL injury",
+     "ACL tear"
+    ],
+    "Torn calf",
+    [
+     "Twisted ankle",
+     "Rolled ankle"
+    ],
+    "Sprained wrist",
+    "Sprained finger",
+    "Jammed finger",
+    "Broken arm",
+    "Broken leg",
+    "Broken toe",
+    [
+     "Broken rib",
+     "Cracked rib"
+    ],
+    "Broken nose",
+    "Broken wrist",
+    "Broken finger",
+    "Broken collarbone",
+    "Broken ankle",
+    "Stress fracture",
+    "Dislocated shoulder",
+    "Dislocated knee",
+    [
+     "Pulled back",
+     "Put your back out",
+     "Back gone"
+    ],
+    "Upper back pain",
+    "Middle back pain",
+    "Shoulder blade pain",
+    [
+     "Knots",
+     "Muscle knot",
+     "Knot in your back"
+    ],
+    "Trigger point",
+    "Tight shoulders",
+    [
+     "Tight muscles",
+     "Muscle tightness"
+    ],
+    [
+     "Muscle stiffness",
+     "Stiff muscles"
+    ],
+    "Morning stiffness",
+    "Stiff back",
+    "Stiff shoulder",
+    "Stiff knees",
+    "Stiff legs",
+    "Stiff joints",
+    "Creaky knees",
+    [
+     "Leg cramp",
+     "Calf cramp"
+    ],
+    "Foot cramp",
+    "Toe cramp",
+    "Hand cramp",
+    "Writer's cramp",
+    "Stomach bug pain",
+    "Food poisoning",
+    "Bloating",
+    "Diarrhoea cramps",
+    [
+     "IBS",
+     "Irritable bowel syndrome"
+    ],
+    "Gastritis",
+    [
+     "Stomach ulcer",
+     "Ulcer pain"
+    ],
+    [
+     "Upset stomach",
+     "Upset tummy",
+     "Funny tummy",
+     "Dodgy tummy"
+    ],
+    [
+     "Gut ache",
+     "Guts ache",
+     "Gutache"
+    ],
+    "Abdominal pain",
+    "Lower abdominal pain",
+    "Upper abdominal pain",
+    "Liver pain",
+    "Spleen pain",
+    [
+     "Water infection",
+     "UTI",
+     "Urinary tract infection"
+    ],
+    [
+     "Burning pee",
+     "Painful wee"
+    ],
+    [
+     "Endometriosis",
+     "Endo pain"
+    ],
+    [
+     "Pregnancy pains",
+     "Round ligament pain"
+    ],
+    "Pelvic girdle pain",
+    [
+     "Giving birth",
+     "Childbirth"
+    ],
+    [
+     "Pain during sex",
+     "Painful sex"
+    ],
+    "Vaginal pain",
+    "Vulval pain",
+    [
+     "Bum pain",
+     "Sore bottom",
+     "Bottom pain"
+    ],
+    "Anal fissure",
+    "Penis pain",
+    "Epididymitis",
+    [
+     "Twisted testicle",
+     "Testicular torsion"
+    ],
+    "Blue balls",
+    "Prostate pain",
+    "Jogger's nipple",
+    "Mastitis",
+    "Heart attack",
+    "Costochondritis",
+    [
+     "Lung pain",
+     "Painful breathing",
+     "Pain when breathing"
+    ],
+    [
+     "Coughing pain",
+     "Sore from coughing"
+    ],
+    "Tonsillitis",
+    "Strep throat",
+    "Laryngitis",
+    "Lump in the throat",
+    [
+     "Swollen glands",
+     "Sore glands"
+    ],
+    "Burnt tongue",
+    [
+     "Bitten cheek",
+     "Biting your cheek"
+    ],
+    [
+     "Chapped lips",
+     "Sore lips"
+    ],
+    "Sore tongue",
+    [
+     "Cracked tooth",
+     "Broken tooth"
+    ],
+    "Dry socket",
+    [
+     "Braces pain",
+     "Sore from braces"
+    ],
+    "Root canal pain",
+    "Lockjaw",
+    [
+     "Teeth grinding",
+     "Bruxism"
+    ],
+    "TMJ",
+    "Occipital neuralgia",
+    "Sore nose",
+    "Sinus pressure",
+    "Cheek pain",
+    "Forehead pain",
+    "Temple pain",
+    "Temple headache",
+    "Migraine with aura",
+    [
+     "Caffeine headache",
+     "Caffeine withdrawal headache"
+    ],
+    "Stress headache",
+    "Screen headache",
+    "Dehydration headache",
+    "Exertion headache",
+    "Thunderclap headache",
+    "Splitting headache",
+    [
+     "Pounding headache",
+     "Throbbing headache",
+     "Banging headache"
+    ],
+    "Dull headache",
+    "Rebound headache",
+    "Sex headache",
+    "Hangover",
+    [
+     "Bump on the head",
+     "Banged head",
+     "Bumped head",
+     "Head bump"
+    ],
+    "Concussion",
+    [
+     "Ponytail headache",
+     "Tight ponytail"
+    ],
+    [
+     "Hair pull",
+     "Hair pulling"
+    ],
+    "Conjunctivitis",
+    "Stye",
+    [
+     "Something in your eye",
+     "Eyelash in your eye",
+     "Grit in your eye"
+    ],
+    "Scratched eye",
+    "Black eye",
+    "Swimmer's ear",
+    "Ear infection",
+    "Ear popping",
+    [
+     "Burst eardrum",
+     "Perforated eardrum"
+    ],
+    [
+     "Sore earlobe",
+     "Sore piercing",
+     "Piercing pain"
+    ],
+    "Forearm pain",
+    "Upper arm pain",
+    "Bicep pain",
+    "Tricep pain",
+    "Wrist ache",
+    "Thumb ache",
+    "Text neck",
+    "Trigger finger",
+    "Knuckle pain",
+    "Fingertip pain",
+    [
+     "Broken nail",
+     "Torn nail",
+     "Ripped nail"
+    ],
+    "Hangnail",
+    "Finger ache",
+    "Palm pain",
+    "Elbow ache",
+    "Student's elbow",
+    "Swimmer's shoulder",
+    [
+     "Rotator cuff pain",
+     "Rotator cuff"
+    ],
+    "Collarbone pain",
+    "Armpit pain",
+    "Thigh pain",
+    "Quad pain",
+    [
+     "Buttock pain",
+     "Glute pain"
+    ],
+    "Piriformis syndrome",
+    [
+     "Sacroiliac pain",
+     "SI joint pain"
+    ],
+    "Jumper's knee",
+    "Osgood-Schlatter",
+    "Arthritic knee",
+    "Water on the knee",
+    [
+     "Shin pain",
+     "Sore shins"
+    ],
+    [
+     "Kick in the shin",
+     "Kicked shin"
+    ],
+    "Ankle ache",
+    "Arch pain",
+    "Ball of foot pain",
+    [
+     "Corns",
+     "Corn"
+    ],
+    "Calluses",
+    "Verruca",
+    "Cracked heels",
+    "Hammer toe",
+    "Morton's neuroma",
+    "Metatarsalgia",
+    "Heel spur",
+    "Blood blister",
+    "Black toenail",
+    "Trench foot",
+    [
+     "Standing on Lego",
+     "Standing on a Lego brick",
+     "Lego"
+    ],
+    "Standing on a plug",
+    "Standing on a nail",
+    "Friction burn",
+    "Chafing",
+    "Chub rub",
+    "Razor burn",
+    "Razor rash",
+    [
+     "Spot",
+     "Pimple",
+     "Painful spot"
+    ],
+    "Boil",
+    "Infected cut",
+    [
+     "Bedsore",
+     "Pressure sore"
+    ],
+    "Dog bite",
+    [
+     "Cat scratch",
+     "Scratch"
+    ],
+    "Snake bite",
+    "Jellyfish sting",
+    "Scald",
+    "Electric shock",
+    "Static shock",
+    "Frostbite",
+    "Chinese burn",
+    "Wedgie",
+    [
+     "Being winded",
+     "Winded"
+    ],
+    "Cramping pain",
+    "Gnawing pain",
+    [
+     "Niggle",
+     "Twinge"
+    ],
+    [
+     "Soreness",
+     "Tenderness"
+    ],
+    "Radiating pain",
+    [
+     "Body aches",
+     "Full body ache",
+     "Whole body ache"
+    ],
+    "Fever aches",
+    "Covid aches",
+    "Cold aches",
+    "Aching all over",
+    [
+     "Sore after gym",
+     "Gym soreness"
+    ],
+    "Over-training",
+    "Overuse injury",
+    "Sports injury",
+    "Bad posture pain",
+    "Sleeping funny",
+    "Bra strap pain",
+    [
+     "High heel pain",
+     "Sore feet from heels"
+    ],
+    [
+     "New shoe pain",
+     "Rubbing shoes",
+     "Shoe rub"
+    ],
+    "Cyclist's bum",
+    "Horse riding soreness",
+    [
+     "Guitar fingers",
+     "Sore fingertips from guitar"
+    ],
+    "Osteoarthritis",
+    "Rheumatoid arthritis",
+    "Ankylosing spondylitis",
+    [
+     "Sickle cell pain",
+     "Sickle cell crisis"
+    ],
+    "Diabetic nerve pain",
+    "Post-herpetic neuralgia",
+    [
+     "Complex regional pain syndrome",
+     "CRPS"
+    ],
+    "Myositis",
+    "Polymyalgia",
+    "Diverticulitis",
+    "Pancreatitis",
+    "Crohn's disease",
+    "Colitis",
+    "Peritonitis",
+    "Meningitis headache",
+    "Spinal stenosis",
+    "Bulging disc",
+    "Scoliosis pain",
+    "Cancer pain",
+    "Chemo pain",
+    "Scar pain",
+    "Stitches pain",
+    "Ice skating bruises",
+    [
+     "Vaccine arm",
+     "Sore arm from jab",
+     "Jab arm"
+    ],
+    "Tattoo pain",
+    [
+     "Plaster removal",
+     "Ripping off a plaster"
+    ],
+    "Plucking eyebrows",
+    "Pain in the neck",
+    [
+     "Pain in the arse",
+     "Pain in the bum",
+     "Pain in the backside"
+    ],
+    "Sore sitting bones",
+    "Compartment syndrome",
+    "Varicose veins",
+    "Torn rotator cuff",
+    "Torn meniscus",
+    "Ruptured Achilles",
+    "Broken back",
+    "Broken neck",
+    "Broken jaw",
+    "Reflux",
+    "Oesophagus pain",
+    "Trapped sciatic nerve",
+    "Femoral nerve pain",
+    "Thoracic outlet syndrome",
+    "Burning feet",
+    "Cold sore pain",
+    "Burning eyes",
+    [
+     "Stinging eyes",
+     "Shampoo in eyes",
+     "Soap in eyes"
+    ],
+    "Chilli burn",
+    "Nosebleed",
+    "Bruised rib",
+    "Rope burn",
+    "Shaving cut",
+    "Texter's thumb",
+    "Hairline fracture",
+    "Chipped tooth",
+    "Prostatitis",
+    "Burning mouth",
+    "Carpet burn",
+    "Gingivitis",
+    "Burnt hand",
+    "Oven burn"
    ]
   },
   {
@@ -7436,6 +11248,33 @@
      "Pacemaker",
      "Pacemaker insertion"
     ],
+    "Knee surgery",
+    "Endoscopy",
+    [
+     "Leg amputation",
+     "Below knee amputation",
+     "Above knee amputation"
+    ],
+    "Womb removal",
+    [
+     "Dental surgery",
+     "Oral surgery"
+    ],
+    "Vascular surgery",
+    [
+     "Foot surgery",
+     "Foot operation"
+    ],
+    [
+     "Throat surgery",
+     "Throat operation"
+    ],
+    "Reconstructive surgery",
+    [
+     "Stitches",
+     "Suturing"
+    ],
+    "Gastric balloon",
     [
      "Gallbladder removal",
      "Cholecystectomy",
@@ -7478,7 +11317,8 @@
     [
      "Discectomy",
      "Microdiscectomy",
-     "Slipped disc operation"
+     "Slipped disc operation",
+     "Slipped disc surgery"
     ],
     [
      "Laminectomy"
@@ -7492,7 +11332,8 @@
      "Bunion surgery",
      "Bunionectomy",
      "Bunion removal",
-     "Bunion operation"
+     "Bunion operation",
+     "Bunion op"
     ],
     [
      "Hammer toe surgery",
@@ -7515,10 +11356,12 @@
      "Shoulder replacement"
     ],
     [
-     "Shoulder surgery"
+     "Shoulder surgery",
+     "Shoulder operation"
     ],
     [
-     "Rotator cuff repair"
+     "Rotator cuff repair",
+     "Rotator cuff surgery"
     ],
     [
      "Shoulder decompression",
@@ -7532,7 +11375,8 @@
      "Bone graft"
     ],
     [
-     "Skin graft"
+     "Skin graft",
+     "Skin grafting"
     ],
     [
      "Fracture fixation",
@@ -7547,7 +11391,8 @@
     ],
     [
      "Colostomy",
-     "Stoma"
+     "Stoma",
+     "Colostomy bag"
     ],
     [
      "Ileostomy"
@@ -7556,7 +11401,8 @@
      "Bowel resection",
      "Colectomy",
      "Bowel surgery",
-     "Hemicolectomy"
+     "Hemicolectomy",
+     "Bowel removal"
     ],
     [
      "Gastrectomy",
@@ -7601,7 +11447,8 @@
     [
      "Thyroidectomy",
      "Thyroid removal",
-     "Thyroid operation"
+     "Thyroid operation",
+     "Thyroid surgery"
     ],
     [
      "Adenoidectomy",
@@ -7611,7 +11458,8 @@
     [
      "Grommets",
      "Grommet insertion",
-     "Grommet surgery"
+     "Grommet surgery",
+     "Ear tube insertion"
     ],
     [
      "Cochlear implant",
@@ -7625,17 +11473,20 @@
     [
      "Sinus surgery",
      "FESS",
-     "Endoscopic sinus surgery"
+     "Endoscopic sinus surgery",
+     "Functional endoscopic sinus surgery"
     ],
     [
      "Ear pinning",
      "Otoplasty",
-     "Pinnaplasty"
+     "Pinnaplasty",
+     "Ears pinned back"
     ],
     [
      "Cleft lip repair",
      "Cleft palate repair",
-     "Cleft lip and palate surgery"
+     "Cleft lip and palate surgery",
+     "Cleft lip and palate repair"
     ],
     [
      "Wisdom tooth removal",
@@ -7647,7 +11498,8 @@
     [
      "Tooth extraction",
      "Extraction",
-     "Tooth removal"
+     "Tooth removal",
+     "Teeth out"
     ],
     [
      "Root canal",
@@ -7731,7 +11583,8 @@
      "Gender reassignment surgery",
      "Gender-affirming surgery",
      "Sex change",
-     "Sex change operation"
+     "Sex change operation",
+     "Gender confirmation surgery"
     ],
     [
      "Tubal ligation",
@@ -7785,7 +11638,8 @@
      "Haemorrhoid surgery",
      "Haemorrhoidectomy",
      "Hemorrhoidectomy",
-     "Piles operation"
+     "Piles operation",
+     "Piles removal"
     ],
     [
      "Fistula surgery",
@@ -7904,7 +11758,8 @@
     ],
     [
      "Ankle fusion",
-     "Arthrodesis"
+     "Arthrodesis",
+     "Joint fusion"
     ],
     [
      "Osteotomy"
@@ -7950,7 +11805,8 @@
     [
      "Reattachment",
      "Finger reattachment",
-     "Replantation"
+     "Replantation",
+     "Limb reattachment"
     ],
     [
      "Plastic surgery for burns",
@@ -8067,7 +11923,8 @@
     [
      "Orchidectomy",
      "Orchiectomy",
-     "Testicle removal"
+     "Testicle removal",
+     "Castration"
     ],
     [
      "Adrenalectomy"
@@ -8103,7 +11960,247 @@
     ],
     [
      "Mandibulectomy"
-    ]
+    ],
+    [
+     "Gum surgery",
+     "Gum graft"
+    ],
+    [
+     "Ear surgery",
+     "Ear operation"
+    ],
+    "Myringotomy",
+    [
+     "Nasal polyp removal",
+     "Polypectomy",
+     "Polyp removal"
+    ],
+    "Parotidectomy",
+    "Neck dissection",
+    [
+     "Iridectomy",
+     "Iridotomy"
+    ],
+    [
+     "Enucleation",
+     "Eye removal"
+    ],
+    [
+     "Photorefractive keratectomy",
+     "PRK"
+    ],
+    [
+     "Tear duct surgery",
+     "Dacryocystorhinostomy"
+    ],
+    "Ptosis surgery",
+    "Disc replacement",
+    "Spinal decompression",
+    [
+     "Cartilage surgery",
+     "Cartilage repair"
+    ],
+    [
+     "Wrist surgery",
+     "Wrist fusion"
+    ],
+    "Finger amputation",
+    "Toe amputation",
+    [
+     "Fracture repair",
+     "Bone setting",
+     "Broken bone repair",
+     "Open reduction internal fixation"
+    ],
+    "Hip pinning",
+    [
+     "Skin flap",
+     "Flap surgery"
+    ],
+    "Scar revision",
+    "Tattoo removal",
+    [
+     "Wart removal",
+     "Verruca removal"
+    ],
+    [
+     "Boil lancing",
+     "Incision and drainage",
+     "Abscess drainage"
+    ],
+    [
+     "Cryosurgery",
+     "Cryotherapy"
+    ],
+    "Electrosurgery",
+    "Heart ablation",
+    [
+     "Cardiac catheterisation",
+     "Angiogram",
+     "Coronary catheterisation"
+    ],
+    "Congenital heart surgery",
+    "Pericardiectomy",
+    "Atherectomy",
+    "Bypass graft",
+    "Lung surgery",
+    "Pleurodesis",
+    "Decortication",
+    "Hemispherectomy",
+    [
+     "Brain tumour removal",
+     "Brain tumour surgery"
+    ],
+    "Burr hole",
+    [
+     "Decompressive craniectomy",
+     "Craniectomy"
+    ],
+    "Ventriculostomy",
+    [
+     "Nerve graft",
+     "Nerve repair"
+    ],
+    "Sympathectomy",
+    "Rhizotomy",
+    "Vagotomy",
+    "Stoma reversal",
+    "Proctocolectomy",
+    "Sphincterotomy",
+    [
+     "Gastrostomy",
+     "Feeding tube"
+    ],
+    "Duodenal switch",
+    "Biliary surgery",
+    "Umbilical hernia repair",
+    "Hiatus hernia repair",
+    "Femoral hernia repair",
+    "Colonoscopy",
+    "Gastroscopy",
+    "Cystoscopy",
+    "Hysteroscopy",
+    "LLETZ",
+    "Bronchoscopy",
+    "Lithotripsy",
+    "Urostomy",
+    "Urethroplasty",
+    [
+     "Bladder surgery",
+     "Bladder sling"
+    ],
+    "Phalloplasty",
+    "Penis enlargement",
+    "Penectomy",
+    "Frenuloplasty",
+    "Foreskin removal",
+    "Vaginoplasty",
+    "Top surgery",
+    "Vulvectomy",
+    "Salpingectomy",
+    "Salpingo-oophorectomy",
+    [
+     "Endometriosis surgery",
+     "Endometriosis removal"
+    ],
+    "Ectopic pregnancy surgery",
+    "Colporrhaphy",
+    "Breast implant removal",
+    "Breast biopsy",
+    "Thymectomy",
+    "Pancreas removal",
+    [
+     "Arm transplant",
+     "Limb transplant"
+    ],
+    "Multi-organ transplant",
+    "Double lung transplant",
+    "Skin transplant",
+    [
+     "Double chin removal",
+     "Chin liposuction"
+    ],
+    "Body lift",
+    "Dermabrasion",
+    "Laser resurfacing",
+    "Arthrotomy",
+    "Synovectomy",
+    "Ligament reconstruction",
+    "Tendon transfer",
+    "Clubfoot surgery",
+    "Hip surgery",
+    "Pelvic surgery",
+    [
+     "Pectus surgery",
+     "Nuss procedure"
+    ],
+    "Rib removal",
+    "Hemipelvectomy",
+    "Disarticulation",
+    "Foreign body removal",
+    "Bullet removal",
+    [
+     "Pediatric surgery",
+     "Children's surgery"
+    ],
+    "Trauma surgery",
+    "Cancer surgery",
+    "Gynaecological surgery",
+    "Urological surgery",
+    "Laser hair removal",
+    [
+     "Gamma knife surgery",
+     "Radiosurgery"
+    ],
+    "Hand surgery",
+    "Vocal cord surgery",
+    "Pacemaker removal",
+    "Cordotomy",
+    "Amputation of the arm",
+    "Ostectomy",
+    "Acetabuloplasty",
+    "Anterior vertebral body tethering",
+    "Arytenoid adduction",
+    "Atrial septostomy",
+    "Axillary dissection",
+    "Bypass surgery",
+    "Cheilectomy",
+    "Chest reconstruction",
+    "Cricopharyngeal myotomy",
+    "Crown lengthening",
+    "Cryoablation",
+    "Curettage",
+    "Decompression",
+    "Endoscopic carpal tunnel release",
+    "Endoscopic endonasal surgery",
+    "Facial feminization surgery",
+    "Facial masculinization surgery",
+    "Facial nerve decompression",
+    "First rib resection",
+    "Fistulectomy",
+    "Genitoplasty",
+    "Hair transplantation",
+    "Laparoscopic hiatal hernia repair",
+    "Lymphovenous anastomosis",
+    "Marsupialization",
+    "Minimally invasive hip resurfacing",
+    "Minimally invasive spine surgery",
+    "Mucosectomy",
+    "Myotomy",
+    "Nerve decompression",
+    "Osteo-odonto-keratoprosthesis",
+    "Osteoplasty",
+    "Perineoplasty",
+    "SILS gastric banding",
+    "Scalp reconstruction",
+    "Scrotoplasty",
+    "Segmental resection",
+    "Tenotomy",
+    "Transoral robotic surgery",
+    "Trendelenburg operation",
+    "Ureterosigmoidostomy",
+    "Urethral sling",
+    "Vulvoplasty"
    ]
   },
   {
