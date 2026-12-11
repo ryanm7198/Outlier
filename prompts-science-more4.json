@@ -23326,7 +23326,10 @@
      "Modulus"
     ],
     "Floor",
-    "Ceiling",
+    [
+     "Ceiling",
+     "Ceiling function"
+    ],
     [
      "Secant",
      "Sec"
@@ -23338,7 +23341,8 @@
     ],
     [
      "Cotangent",
-     "Cot"
+     "Cot",
+     "Cotan"
     ],
     "Exp",
     "Square",
@@ -23346,7 +23350,8 @@
     "Inverse function",
     [
      "Trigonometric function",
-     "trig function"
+     "trig function",
+     "Goniometric function"
     ],
     [
      "Hyperbolic sine",
@@ -23363,23 +23368,29 @@
     [
      "Arcsine",
      "Arcsin",
-     "Inverse sine"
+     "Inverse sine",
+     "Antisine"
     ],
     [
      "Arccosine",
      "Arccos",
-     "Inverse cosine"
+     "Inverse cosine",
+     "Anticosine"
     ],
     [
      "Arctangent",
      "Arctan",
-     "Inverse tangent"
+     "Inverse tangent",
+     "Antitangent"
     ],
     [
      "Step function",
      "Heaviside function"
     ],
-    "Sigmoid",
+    [
+     "Sigmoid",
+     "Sigmoid function"
+    ],
     [
      "Gamma function",
      "Gamma"
@@ -23388,13 +23399,25 @@
      "Zeta function",
      "Riemann zeta function"
     ],
-    "Quadratic",
+    [
+     "Quadratic",
+     "Quadratic function"
+    ],
     "Linear",
-    "Cubic",
-    "Polynomial",
+    [
+     "Cubic",
+     "Cubic function"
+    ],
+    [
+     "Polynomial",
+     "Polynomial function"
+    ],
     [
      "Natural logarithm",
-     "ln"
+     "ln",
+     "Base-e logarithm",
+     "Napierian logarithm",
+     "Hyperbolic logarithm"
     ],
     "Identity function",
     "Constant function",
@@ -23416,30 +23439,52 @@
      "Totient"
     ],
     "Logistic function",
-    "Reciprocal",
+    [
+     "Reciprocal",
+     "Multiplicative inverse"
+    ],
     "Cube root",
     "Power function",
     "Rational function",
     "Sawtooth wave",
     "Square wave",
-    "Arcsec",
-    "Arccosec",
-    "Arccot",
+    [
+     "Arcsec",
+     "Antisecant",
+     "Arcsecant",
+     "Inverse secant"
+    ],
+    [
+     "Arccosec",
+     "Anticosecant",
+     "Arccosecant",
+     "Inverse cosecant"
+    ],
+    [
+     "Arccot",
+     "Anticotangent",
+     "Inverse cotangent"
+    ],
     [
      "Inverse hyperbolic sine",
-     "arsinh"
+     "arsinh",
+     "Area hyperbolic sine"
     ],
     "Sech",
     "Cosech",
     "Coth",
     "Heaviside step function",
-    "Rectangular function",
-    "Triangle function",
+    [
+     "Rectangular function",
+     "Boxcar function"
+    ],
+    [
+     "Triangle function",
+     "Triangular function"
+    ],
     "Sinc function",
     "Beta function",
     "Linear function",
-    "Quadratic function",
-    "Cubic function",
     "Floor function",
     "Digamma function",
     "Lambert W function",
@@ -23473,7 +23518,10 @@
     "Even function",
     "Odd function",
     "Injective function",
-    "Surjective function",
+    [
+     "Surjective function",
+     "Onto function"
+    ],
     "Bijective function",
     "Composite function",
     "Piecewise function",
@@ -23494,19 +23542,34 @@
     "Hermite polynomials",
     "Chebyshev polynomials",
     "Spherical harmonics",
-    "Fresnel integrals",
+    [
+     "Fresnel integrals",
+     "Fresnel integral"
+    ],
     "Exponential integral",
-    "Logarithmic integral",
+    [
+     "Logarithmic integral",
+     "Logarithmic integral function"
+    ],
     "Sine integral",
     "Gudermannian function",
-    "Versine",
+    [
+     "Versine",
+     "Versed sine"
+    ],
     "Haversine",
     [
      "Gaussian function",
      "bell curve"
     ],
-    "Inverse hyperbolic cosine",
-    "Inverse hyperbolic tangent",
+    [
+     "Inverse hyperbolic cosine",
+     "Area hyperbolic cosine"
+    ],
+    [
+     "Inverse hyperbolic tangent",
+     "Area hyperbolic tangent"
+    ],
     "Polygamma function",
     "Dirichlet eta function",
     "Dedekind eta function",
@@ -23543,7 +23606,11 @@
     "Logistic map",
     "Exponential function",
     "Hyperbolic function",
-    "Inverse trigonometric function",
+    [
+     "Inverse trigonometric function",
+     "Antitrigonometric function",
+     "Cyclometric function"
+    ],
     "Multiplicative function",
     "Additive function",
     "Arithmetic function",
@@ -23570,7 +23637,10 @@
     "Hamiltonian",
     "Lagrangian",
     "Quartic",
-    "Quintic",
+    [
+     "Quintic",
+     "Quintic function"
+    ],
     "Inverse square function",
     "Algebraic function",
     "Transcendental function",
@@ -23609,18 +23679,27 @@
     "Pi function",
     "Exsecant",
     "Excosecant",
-    "Coversine",
+    [
+     "Coversine",
+     "Coversed sine"
+    ],
     "Haversed sine",
     "Chord function",
     "Atan2",
     "Hypot",
     [
      "Log base 2",
-     "Binary logarithm"
+     "Binary logarithm",
+     "Base-2 logarithm",
+     "Dyadic logarithm"
     ],
     [
      "Common logarithm",
-     "Log base 10"
+     "Log base 10",
+     "Base-10 logarithm",
+     "Decimal logarithm",
+     "Decadic logarithm",
+     "Briggsian logarithm"
     ],
     "Iterated logarithm",
     "Super-logarithm",
@@ -23642,7 +23721,10 @@
     "Dirichlet L-function",
     "Hurwitz zeta function",
     "Lerch zeta function",
-    "Polylogarithm",
+    [
+     "Polylogarithm",
+     "Polylogarithmic function"
+    ],
     "Dilogarithm",
     "Clausen function",
     "Barnes G-function",
@@ -23668,7 +23750,10 @@
     "Painlevé transcendents",
     "Lamé function",
     "Spheroidal wave function",
-    "Scorer function",
+    [
+     "Scorer function",
+     "Scorer's function"
+    ],
     "Bessel function of the first kind",
     "Bessel function of the second kind",
     "Modified Bessel function",
@@ -23683,7 +23768,10 @@
     "Hahn polynomials",
     "Wilson polynomials",
     "Askey-Wilson polynomials",
-    "Bernstein polynomials",
+    [
+     "Bernstein polynomials",
+     "Bernstein polynomial"
+    ],
     "Lagrange polynomial",
     "Newton polynomial",
     "Taylor polynomial",
@@ -23700,22 +23788,33 @@
     "Blackman window",
     "Kaiser window",
     "Quartic function",
-    "Quintic function",
     "Nth root",
-    "Vercosine",
-    "Covercosine",
-    "Hacoversine",
-    "Havercosine",
-    "Hacovercosine",
-    "Ceiling function",
+    [
+     "Vercosine",
+     "Versed cosine"
+    ],
+    [
+     "Covercosine",
+     "Coversed cosine"
+    ],
+    [
+     "Hacoversine",
+     "Hacoversed sine"
+    ],
+    [
+     "Havercosine",
+     "Haversed cosine"
+    ],
+    [
+     "Hacovercosine",
+     "Hacoversed cosine"
+    ],
     "Prime omega function",
-    "Logarithmic integral function",
     "Trigonometric integral",
     "Inverse tangent integral",
     "Multivariate gamma function",
     "Modular lambda function",
     "Bessel–Clifford function",
-    "Scorer's function",
     "Synchrotron function",
     "Dirichlet beta function",
     "Legendre chi function",
@@ -23728,7 +23827,6 @@
     "Hyperoperation",
     "Tetration",
     "Minkowski's question mark function",
-    "Onto function",
     "Empty function",
     "Set function",
     "Set-valued function",
@@ -23747,7 +23845,6 @@
     "Singular function",
     "Square-integrable function",
     "Locally integrable function",
-    "Polynomial function",
     "Möbius transformation",
     "Hypertranscendental function",
     "Semicomputable function",
@@ -23761,15 +23858,11 @@
     "Multivariate function",
     "Abel polynomials",
     "Abelian function",
-    "Al Salam–Carlitz polynomial",
-    "Al Salam–Chihara polynomial",
     "Aomoto–Gel'fand hypergeometric function",
     "Appell polynomial",
     "Generalized Appell polynomials",
     "Askey–Wilson function",
     "Bell polynomials",
-    "Bender–Dunne polynomial",
-    "Boas–Buck polynomial",
     "Böhmer integral",
     "Buchstab function",
     "Burchnall–Chaundy polynomial",
@@ -23778,65 +23871,53 @@
     "Dickman–de Bruijn function",
     "Euler polynomial",
     "Gaussian polynomial",
-    "Gottlieb polynomial",
-    "Gould polynomial",
     "Hall polynomial",
-    "Hall–Littlewood polynomial",
     "Jack polynomial",
     "Jackson integral",
     "Kazhdan–Lusztig polynomial",
-    "Koornwinder polynomial",
     "Kostka polynomial",
     "Kostka–Foulkes polynomial",
-    "Kravchuk polynomial",
     "Lamé polynomial",
     "Lommel polynomial",
     "Lommel–Weber function",
-    "Macdonald polynomial",
     "Macdonald–Kostka polynomial",
     "Mahler polynomial",
     "Mehler function",
     "Mittag-Leffler polynomials",
-    "Mott polynomial",
     "Poisson–Charlier polynomial",
     "Pollaczek polynomial",
-    "Racah polynomial",
     "Rogers–Askey–Ismail polynomial",
     "Rogers–Szegő polynomials",
     "Schubert polynomial",
     "Schur polynomial",
-    "Stieltjes polynomial",
     "Stieltjes–Wigert polynomials",
-    "Tricomi–Carlitz polynomial",
     "Wall polynomial",
     "Exponentiation",
     "Additive map",
     "Al-Salam–Ismail polynomials",
     "Euler integral",
     "Aliquot sum",
-    "Antilogarithm",
+    [
+     "Antilogarithm",
+     "General antilogarithm"
+    ],
     "Arithmetic derivative",
     "Automorphism",
     "Bijection",
     "Cohavercosine",
     "Cohaversine",
     "Cologarithm",
-    "Cotan",
-    "Coversed cosine",
-    "Coversed sine",
     "Diffeomorphism",
     "Dirac comb",
     "Endomorphism",
     "Exclusive or",
     "Exponential linear unit",
     "Functional",
-    "Haversed cosine",
     "Involution",
     "Linear map",
     "Logit",
     "Maxout",
     "Mish",
-    "Multiplicative inverse",
     "Nested radical",
     "Pentation",
     "Permutation",
@@ -23846,16 +23927,16 @@
     "Spin-weighted spherical harmonics",
     "Trigamma function",
     "Vector spherical harmonics",
-    "Versed cosine",
-    "Versed sine",
     "Voigt profile",
     "XNOR",
     "Zonal spherical harmonics",
-    "Al-Salam–Carlitz polynomials",
+    [
+     "Al-Salam–Carlitz polynomials",
+     "Al Salam–Carlitz polynomial"
+    ],
     "Baer function",
     "Bateman function",
     "Bessel–Maitland function",
-    "Boxcar function",
     "Carotid–Kundalini function",
     "Chandrasekhar's H-function",
     "Chandrasekhar's X- and Y-function",
@@ -23868,7 +23949,6 @@
     "Einstein function",
     "Fabius function",
     "Ferrers function",
-    "Fresnel integral",
     "Goodwin–Staton integral",
     "Griewank function",
     "Hadamard's gamma function",
@@ -23894,17 +23974,15 @@
     "Strömgren integral",
     "Sudan function",
     "Tau function",
-    "Triangular function",
     "Walsh function",
     "Wright omega function",
     "Binary antilogarithm",
-    "Common antilogarithm",
-    "Cyclometric function",
-    "Decadic antilogarithm",
-    "Decimal antilogarithm",
+    [
+     "Common antilogarithm",
+     "Decadic antilogarithm",
+     "Decimal antilogarithm"
+    ],
     "Double exponential function",
-    "General antilogarithm",
-    "Goniometric function",
     "Natural antilogarithm",
     "Almost periodic function",
     "Antiholomorphic function",
@@ -23969,8 +24047,6 @@
     "Weight function",
     "Zonal spherical function",
     "Coexsecant",
-    "Hacoversed cosine",
-    "Hacoversed sine",
     "Divisor summatory function",
     "Hooley's delta function",
     "Landau's function",
@@ -24053,14 +24129,19 @@
     "Softmax function",
     "Superfunction",
     "Swish function",
-    "Generalized hypergeometric function",
+    [
+     "Generalized hypergeometric function",
+     "General hypergeometric function"
+    ],
     "Fox–Wright function",
-    "General hypergeometric function",
     "Horn function",
     "Kampé de Fériet function",
     "MacRobert E function",
     "Affine q-Krawtchouk polynomials",
-    "Al-Salam–Chihara polynomials",
+    [
+     "Al-Salam–Chihara polynomials",
+     "Al Salam–Chihara polynomial"
+    ],
     "Bessel polynomials",
     "Big q-Jacobi polynomials",
     "Big q-Laguerre polynomials",
@@ -24091,34 +24172,61 @@
     "Romanovski polynomials",
     "Toronto function",
     "Bateman polynomials",
-    "Bender–Dunne polynomials",
+    [
+     "Bender–Dunne polynomials",
+     "Bender–Dunne polynomial"
+    ],
     "Big q-Legendre polynomials",
     "Biorthogonal polynomial",
     "Brenke–Chihara polynomials",
     "Chihara–Ismail polynomials",
     "Discrete Chebyshev polynomials",
     "Geronimus polynomials",
-    "Gottlieb polynomials",
-    "Hall–Littlewood polynomials",
+    [
+     "Gottlieb polynomials",
+     "Gottlieb polynomial"
+    ],
+    [
+     "Hall–Littlewood polynomials",
+     "Hall–Littlewood polynomial"
+    ],
     "Heckman–Opdam polynomials",
     "Konhauser polynomials",
-    "Koornwinder polynomials",
-    "Kravchuk polynomials",
-    "Macdonald polynomials",
+    [
+     "Koornwinder polynomials",
+     "Koornwinder polynomial"
+    ],
+    [
+     "Kravchuk polynomials",
+     "Kravchuk polynomial"
+    ],
+    [
+     "Macdonald polynomials",
+     "Macdonald polynomial"
+    ],
     "Meixner–Pollaczek polynomials",
     "Pseudo Jacobi polynomials",
     "Pseudo-Zernike polynomials",
     "Q-Konhauser polynomials",
-    "Racah polynomials",
+    [
+     "Racah polynomials",
+     "Racah polynomial"
+    ],
     "Rook polynomial",
     "Sieved Jacobi polynomials",
     "Sieved orthogonal polynomials",
     "Sieved Pollaczek polynomials",
     "Sieved ultraspherical polynomials",
     "Sobolev orthogonal polynomials",
-    "Stieltjes polynomials",
+    [
+     "Stieltjes polynomials",
+     "Stieltjes polynomial"
+    ],
     "Szegő polynomial",
-    "Tricomi–Carlitz polynomials",
+    [
+     "Tricomi–Carlitz polynomials",
+     "Tricomi–Carlitz polynomial"
+    ],
     "Actuarial polynomials",
     "Additive polynomial",
     "Alexander polynomial",
@@ -24126,9 +24234,11 @@
     "Alternating polynomial",
     "Angelescu polynomials",
     "Annihilating polynomial",
-    "Bernstein polynomial",
     "Bernstein–Sato polynomial",
-    "Boas–Buck polynomials",
+    [
+     "Boas–Buck polynomials",
+     "Boas–Buck polynomial"
+    ],
     "Bollobás–Riordan polynomial",
     "Boole polynomials",
     "Bracket polynomial",
@@ -24147,7 +24257,10 @@
     "Exponential polynomial",
     "Faber polynomials",
     "Fibonacci polynomials",
-    "Gould polynomials",
+    [
+     "Gould polynomials",
+     "Gould polynomial"
+    ],
     "Graph polynomial",
     "Harmonic polynomial",
     "Height function",
@@ -24170,7 +24283,10 @@
     "Matrix polynomial",
     "Minimal polynomial",
     "Monic polynomial",
-    "Mott polynomials",
+    [
+     "Mott polynomials",
+     "Mott polynomial"
+    ],
     "Multilinear polynomial",
     "Narayana polynomials",
     "Narumi polynomials",
@@ -24180,7 +24296,6 @@
     "Peters polynomials",
     "Pidduck polynomials",
     "Pincherle polynomials",
-    "Polylogarithmic function",
     "Primitive polynomial",
     "Q-difference polynomial",
     "Quasi-polynomial",
@@ -24204,36 +24319,27 @@
     "Vandermonde polynomial",
     "Wilkinson's polynomial",
     "Zolotarev polynomials",
-    "Sigmoid function",
     "Easing function",
     "Generalised logistic function",
     "Gompertz function",
     "Smooth transition function",
     "Von Bertalanffy function",
     "Antihyperbolic function",
-    "Area hyperbolic cosecant",
-    "Area hyperbolic cosine",
-    "Area hyperbolic cotangent",
-    "Area hyperbolic secant",
-    "Area hyperbolic sine",
-    "Area hyperbolic tangent",
-    "Inverse hyperbolic cosecant",
-    "Inverse hyperbolic cotangent",
-    "Inverse hyperbolic secant",
-    "Anticosecant",
-    "Anticosine",
-    "Anticotangent",
-    "Antisecant",
-    "Antisine",
-    "Antitangent",
-    "Antitrigonometric function",
-    "Arccosecant",
-    "Arcsecant",
+    [
+     "Inverse hyperbolic cosecant",
+     "Area hyperbolic cosecant"
+    ],
+    [
+     "Inverse hyperbolic cotangent",
+     "Area hyperbolic cotangent"
+    ],
+    [
+     "Inverse hyperbolic secant",
+     "Area hyperbolic secant"
+    ],
     "Inverse coexsecant",
     "Inverse cohavercosine",
     "Inverse cohaversine",
-    "Inverse cosecant",
-    "Inverse cotangent",
     "Inverse covercosine",
     "Inverse coversine",
     "Inverse excosecant",
@@ -24242,22 +24348,12 @@
     "Inverse hacoversine",
     "Inverse havercosine",
     "Inverse haversine",
-    "Inverse secant",
     "Inverse vercosine",
     "Inverse versine",
-    "Base-2 logarithm",
-    "Base-10 logarithm",
-    "Base-e logarithm",
-    "Briggsian logarithm",
     "Complex logarithm",
-    "Decadic logarithm",
-    "Decimal logarithm",
     "Discrete logarithm",
-    "Dyadic logarithm",
     "Gaussian logarithm",
     "Generic logarithm",
-    "Hyperbolic logarithm",
-    "Napierian logarithm",
     "P-adic logarithm",
     "Half-exponential function",
     "P-adic exponential function",
@@ -44103,7 +44199,10 @@
     "Gibbs–Helmholtz equation",
     "Green's law",
     "Grimm's law",
-    "Heaps' law",
+    [
+     "Heaps' law",
+     "Heaps's law"
+    ],
     "Helmholtz equation",
     "Hopkinson's law",
     "Huygens–Fresnel principle",
@@ -44176,7 +44275,6 @@
     "Hasse principle",
     "Hauser's law",
     "Hayflick limit",
-    "Heaps's law",
     "Hilt's law",
     "Hitchens's razor",
     "Hume's law",
@@ -48821,7 +48919,10 @@
    "text": "Name a layer or feature of the Sun",
    "answers": [
     "Corona",
-    "Core",
+    [
+     "Core",
+     "Solar core"
+    ],
     [
      "Sunspot",
      "Sunspots"
@@ -48842,16 +48943,28 @@
     ],
     [
      "Granule",
-     "Granulation"
+     "Granulation",
+     "Solar granule"
     ],
     "Tachocline",
     "Faculae",
     "Surface",
-    "Atmosphere",
+    [
+     "Atmosphere",
+     "Solar atmosphere",
+     "The Sun's atmosphere"
+    ],
     "Solar prominence",
     "Coronal loop",
-    "Transition region",
-    "Plasma",
+    [
+     "Transition region",
+     "Solar transition region",
+     "Interface region"
+    ],
+    [
+     "Plasma",
+     "Solar plasma"
+    ],
     "Nuclear fusion",
     "Penumbra",
     "Umbra",
@@ -48866,14 +48979,17 @@
     "Plage",
     "Helmet streamer",
     "Solar storm",
-    [
-     "Solar atmosphere",
-     "The Sun's atmosphere"
-    ],
     "Solar activity",
-    "Magnetic field",
+    [
+     "Magnetic field",
+     "Sun's magnetic field",
+     "Solar magnetic field"
+    ],
     "Heliosphere",
-    "Limb",
+    [
+     "Limb",
+     "Solar limb"
+    ],
     "Supergranule",
     "Solar maximum",
     "Solar minimum",
@@ -48931,7 +49047,10 @@
     "X-class flare",
     "M-class flare",
     "C-class flare",
-    "Solar energetic particles",
+    [
+     "Solar energetic particles",
+     "Solar particle event"
+    ],
     "Proton event",
     "Radio burst",
     "Type II radio burst",
@@ -49010,7 +49129,6 @@
      "Sun's disc",
      "Solar disc"
     ],
-    "Solar core",
     "Solar interior",
     [
      "Campfires",
@@ -49037,12 +49155,7 @@
      "Temperature minimum",
      "Temperature minimum region"
     ],
-    "Solar particle event",
-    "Solar plasma",
-    "Solar limb",
-    "Solar granule",
     "Magnetic field lines",
-    "Interface region",
     "Superflare",
     "A-class flare",
     "Two-ribbon flare",
@@ -49055,10 +49168,7 @@
      "Halo CME"
     ],
     "Surge",
-    "Coronal transient",
-    "Solar transition region",
-    "Sun's magnetic field",
-    "Solar magnetic field"
+    "Coronal transient"
    ]
   },
   {
@@ -49141,7 +49251,9 @@
      "Roundworm",
      "Nematode",
      "Worm",
-     "Roundworms"
+     "Roundworms",
+     "Caenorhabditis elegans",
+     "C. elegans"
     ],
     [
      "Tardigrade",
@@ -49152,7 +49264,10 @@
      "Ant",
      "Ants"
     ],
-    "Quail",
+    [
+     "Quail",
+     "Quail eggs"
+    ],
     [
      "Cricket",
      "Crickets"
@@ -49168,7 +49283,10 @@
      "Toadfish",
      "Oyster toadfish"
     ],
-    "Zebrafish",
+    [
+     "Zebrafish",
+     "Zebra danio"
+    ],
     [
      "Gecko",
      "Geckos"
@@ -49265,13 +49383,8 @@
     "Harvester ant",
     "Carpenter bee",
     "Bumblebee",
-    [
-     "Caenorhabditis elegans",
-     "C. elegans"
-    ],
     "Bullfrog",
     "Japanese tree frog",
-    "Quail eggs",
     "Pocket mouse",
     "Hawaiian bobtail squid",
     [
@@ -49322,8 +49435,7 @@
      "Pishgam",
      "Pishgam the monkey"
     ],
-    "Aftab",
-    "Zebra danio"
+    "Aftab"
    ]
   },
   {

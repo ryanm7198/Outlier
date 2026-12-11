@@ -148,7 +148,10 @@
      "Pyloric gland"
     ],
     "Cardiac glands",
-    "Islets of Langerhans",
+    [
+     "Islets of Langerhans",
+     "Pancreatic islets"
+    ],
     "Skene's glands",
     "Cowper's glands",
     "Seminal vesicles",
@@ -221,7 +224,6 @@
     "Ciliary glands",
     "Corpus luteum",
     "Vestibular glands",
-    "Pancreatic islets",
     "Alveolar gland",
     [
      "Seromucous glands",
@@ -770,7 +772,10 @@
      "basal layer",
      "stratum germinativum"
     ],
-    "Stratum spinosum",
+    [
+     "Stratum spinosum",
+     "Spinous layer"
+    ],
     "Stratum granulosum",
     "Stratum lucidum",
     [
@@ -823,12 +828,16 @@
     ],
     [
      "Pacinian corpuscle",
-     "pacinian corpuscles"
+     "pacinian corpuscles",
+     "Lamellar corpuscle",
+     "Lamellar corpuscles"
     ],
     [
      "Meissner's corpuscle",
      "meissners corpuscle",
-     "meissner corpuscle"
+     "meissner corpuscle",
+     "Tactile corpuscle",
+     "Tactile corpuscles"
     ],
     "Hair",
     "Hairs",
@@ -839,7 +848,11 @@
     "Capillaries",
     "Fat",
     "Subcutaneous fat",
-    "Collagen",
+    [
+     "Collagen",
+     "Collagen fibres",
+     "Collagen fibers"
+    ],
     "Elastin",
     "Keratin",
     "Melanin",
@@ -860,7 +873,10 @@
     "Hair bulb",
     "Apocrine gland",
     "Eccrine gland",
-    "Ruffini endings",
+    [
+     "Ruffini endings",
+     "Bulbous corpuscle"
+    ],
     "Krause end bulbs",
     "Free nerve endings",
     "Merkel discs",
@@ -909,10 +925,6 @@
      "Elastic fibres",
      "Elastic fibers"
     ],
-    [
-     "Collagen fibres",
-     "Collagen fibers"
-    ],
     "Inner root sheath",
     "Outer root sheath",
     "Eponychium",
@@ -953,15 +965,6 @@
     ],
     "Thermoreceptors",
     "Mechanoreceptors",
-    "Bulbous corpuscle",
-    [
-     "Lamellar corpuscle",
-     "Lamellar corpuscles"
-    ],
-    [
-     "Tactile corpuscle",
-     "Tactile corpuscles"
-    ],
     [
      "Corneum disjunctum",
      "Stratum disjunctum"
@@ -979,7 +982,6 @@
     "Vernix caseosa",
     "Cornified envelope",
     "Pigment",
-    "Spinous layer",
     "Areola",
     "Wrinkles",
     "Scar tissue"
@@ -1445,7 +1447,10 @@
     "Tonsillitis",
     "Ear infection",
     "Conjunctivitis",
-    "Acne",
+    [
+     "Acne",
+     "Acne vulgaris"
+    ],
     "Boils",
     [
      "Stomach ulcer",
@@ -1487,7 +1492,8 @@
     ],
     [
      "Strep throat",
-     "streptococcal sore throat"
+     "streptococcal sore throat",
+     "Streptococcal pharyngitis"
     ],
     [
      "Bacterial meningitis",
@@ -1690,9 +1696,13 @@
     "Rickettsialpox",
     [
      "Trench mouth",
-     "acute necrotising gingivitis"
+     "acute necrotising gingivitis",
+     "Vincent's angina"
     ],
-    "Ophthalmia neonatorum",
+    [
+     "Ophthalmia neonatorum",
+     "Neonatal conjunctivitis"
+    ],
     "Pseudomonas infection",
     "Klebsiella pneumonia",
     "Rhinoscleroma",
@@ -1744,8 +1754,10 @@
     "Green nail syndrome",
     "Bullous impetigo",
     "Haverhill fever",
-    "Carrion's disease",
-    "Oroya fever",
+    [
+     "Carrion's disease",
+     "Oroya fever"
+    ],
     "Bacillary angiomatosis",
     "Brazilian purpuric fever",
     "Barcoo fever",
@@ -1774,7 +1786,6 @@
     ],
     "Duodenal ulcer",
     "Streptococcal toxic shock syndrome",
-    "Streptococcal pharyngitis",
     "Endometritis",
     "Epididymitis",
     "Omphalitis",
@@ -1819,7 +1830,6 @@
      "Malacoplakia"
     ],
     "Neonatal meningitis",
-    "Neonatal conjunctivitis",
     "Pneumococcal pneumonia",
     "Necrotizing pneumonia",
     "Hospital-acquired pneumonia",
@@ -1886,7 +1896,6 @@
      "Spirochaetosis",
      "Spirochetosis"
     ],
-    "Vincent's angina",
     "Foot rot",
     "Kennel cough",
     "Fowl cholera",
@@ -1905,8 +1914,10 @@
     "Latent tuberculosis",
     "Extrapulmonary tuberculosis",
     "Verruga peruana",
-    "Gonococcemia",
-    "Disseminated gonococcal infection",
+    [
+     "Gonococcemia",
+     "Disseminated gonococcal infection"
+    ],
     "Perianal cellulitis",
     "Blistering distal dactylitis",
     "Bacterial blight",
@@ -1915,7 +1926,6 @@
     "Vertebral osteomyelitis",
     "Tick-borne relapsing fever",
     "Louse-borne relapsing fever",
-    "Acne vulgaris",
     [
      "Small intestinal bacterial overgrowth",
      "SIBO"
@@ -4066,7 +4076,10 @@
     "Catenary",
     "Spiral",
     "Archimedean spiral",
-    "Logarithmic spiral",
+    [
+     "Logarithmic spiral",
+     "Equiangular spiral"
+    ],
     "Golden spiral",
     "Helix",
     [
@@ -4143,7 +4156,8 @@
     "Evolute",
     [
      "Deltoid",
-     "tricuspoid"
+     "tricuspoid",
+     "Deltoid curve"
     ],
     "Nephroid",
     "Conchoid",
@@ -4151,7 +4165,10 @@
     "Cissoid of Diocles",
     "Strophoid",
     "Kampyle of Eudoxus",
-    "Quadratrix",
+    [
+     "Quadratrix",
+     "Quadratrix of Hippias"
+    ],
     "Trisectrix",
     "Lemniscate of Bernoulli",
     "Cassini oval",
@@ -4274,13 +4291,12 @@
      "Dürer's conchoid"
     ],
     "Cruciform curve",
-    "Deltoid curve",
     "Lemniscate of Booth",
     "Limaçon trisectrix",
-    "Three-leaved clover",
     [
      "Trifolium",
-     "Trifolium curve"
+     "Trifolium curve",
+     "Three-leaved clover"
     ],
     "Quadrifolium",
     "Bifolium",
@@ -4430,10 +4446,8 @@
     "Steinmetz curve",
     "Spherical spiral",
     "Figure-eight knot",
-    "Quadratrix of Hippias",
     "Hermite curve",
     "Hyperbolic growth",
-    "Equiangular spiral",
     [
      "Log-normal distribution",
      "Lognormal curve"
@@ -4702,7 +4716,8 @@
     [
      "Chiron",
      "Comet Chiron",
-     "95P/Chiron"
+     "95P/Chiron",
+     "2060 Chiron"
     ],
     [
      "Kreutz sungrazers",
@@ -4930,7 +4945,8 @@
     [
      "Elst-Pizarro",
      "Comet Elst-Pizarro",
-     "133P/Elst-Pizarro"
+     "133P/Elst-Pizarro",
+     "7968 Elst–Pizarro"
     ],
     [
      "Hartley",
@@ -5020,7 +5036,8 @@
     [
      "Wilson-Harrington",
      "Comet Wilson-Harrington",
-     "107P/Wilson-Harrington"
+     "107P/Wilson-Harrington",
+     "4015 Wilson–Harrington"
     ],
     [
      "Humason",
@@ -8119,10 +8136,6 @@
      "Comet Harrington-Wilson",
      "D/1952 B1"
     ],
-    [
-     "Great Southern Comet",
-     "C/1865 B1"
-    ],
     "Great Comet of 390",
     "Comet of 841–842",
     "Great Comet of 1402",
@@ -8132,16 +8145,17 @@
     "Great Comet of 1807",
     "Great Comet of 1819",
     "Great Comet of 1823",
-    "Great Southern Comet of 1865",
+    [
+     "Great Southern Comet of 1865",
+     "Great Southern Comet",
+     "C/1865 B1"
+    ],
     "Great Southern Comet of 1880",
     "Great Southern Comet of 1887",
     "Great Comet of 1901",
     "Southern Comet of 1947",
     "Great Comet of 371 BC",
     "X/1106 C1",
-    "2060 Chiron",
-    "4015 Wilson–Harrington",
-    "7968 Elst–Pizarro",
     "60558 Echeclus",
     "118401 LINEAR",
     "(248370) 2005 QN173",
