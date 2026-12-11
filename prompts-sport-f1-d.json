@@ -1139,7 +1139,10 @@
     "Cosworth",
     "BMW",
     "Toyota",
-    "Porsche",
+    [
+     "Porsche",
+     "Porsche AG"
+    ],
     [
      "TAG",
      "TAG-Porsche",
@@ -1153,7 +1156,10 @@
      "Red Bull Ford Powertrains",
      "Red Bull Powertrains Ford"
     ],
-    "Peugeot",
+    [
+     "Peugeot",
+     "Peugeot Sport"
+    ],
     [
      "Coventry Climax",
      "Climax"
@@ -1170,7 +1176,10 @@
     "Maserati",
     "Lamborghini",
     "Yamaha",
-    "Judd",
+    [
+     "Judd",
+     "Engine Developments"
+    ],
     [
      "Hart",
      "Brian Hart"
@@ -1262,7 +1271,10 @@
      "Ferrari",
      "Scuderia Ferrari"
     ],
-    "McLaren",
+    [
+     "McLaren",
+     "McLaren Racing"
+    ],
     [
      "Mercedes",
      "Mercedes-Benz",
@@ -1272,31 +1284,52 @@
     [
      "Red Bull Racing",
      "Red Bull",
-     "RBR"
+     "RBR",
+     "Oracle Red Bull Racing"
     ],
-    "Williams",
+    [
+     "Williams",
+     "Williams Racing",
+     "Atlassian Williams"
+    ],
     [
      "Lotus",
      "Team Lotus",
      "Lotus F1",
      "Lotus Racing"
     ],
-    "Aston Martin",
-    "Alpine",
+    [
+     "Aston Martin",
+     "Aston Martin Aramco"
+    ],
+    [
+     "Alpine",
+     "BWT Alpine"
+    ],
     [
      "Renault",
      "Renault F1"
     ],
-    "Brabham",
-    "Benetton",
-    "Tyrrell",
+    [
+     "Brabham",
+     "Motor Racing Developments"
+    ],
+    [
+     "Benetton",
+     "Benetton Formula"
+    ],
+    [
+     "Tyrrell",
+     "Tyrrell Racing"
+    ],
     [
      "Jordan",
      "Jordan Grand Prix"
     ],
     [
      "Haas",
-     "Haas F1"
+     "Haas F1",
+     "MoneyGram Haas"
     ],
     [
      "Sauber",
@@ -1304,7 +1337,10 @@
      "Stake F1",
      "Stake Sauber"
     ],
-    "BMW Sauber",
+    [
+     "BMW Sauber",
+     "BMW"
+    ],
     [
      "Toro Rosso",
      "Scuderia Toro Rosso",
@@ -1325,7 +1361,10 @@
      "Brawn"
     ],
     "Minardi",
-    "Force India",
+    [
+     "Force India",
+     "Sahara Force India"
+    ],
     "Racing Point",
     "Racing Point Force India",
     [
@@ -1337,7 +1376,10 @@
      "Honda",
      "Honda Racing F1"
     ],
-    "Toyota",
+    [
+     "Toyota",
+     "Panasonic Toyota"
+    ],
     [
      "Jaguar",
      "Jaguar Racing"
@@ -1385,14 +1427,23 @@
      "Prost",
      "Prost Grand Prix"
     ],
-    "Super Aguri",
-    "Spyker",
+    [
+     "Super Aguri",
+     "Super Aguri F1"
+    ],
+    [
+     "Spyker",
+     "Spyker F1"
+    ],
     [
      "Midland",
      "MF1",
      "Midland F1"
     ],
-    "Caterham",
+    [
+     "Caterham",
+     "Caterham F1"
+    ],
     [
      "Marussia",
      "Manor Marussia"
@@ -1403,7 +1454,8 @@
     ],
     [
      "Virgin",
-     "Virgin Racing"
+     "Virgin Racing",
+     "Marussia Virgin"
     ],
     [
      "HRT",
@@ -1413,7 +1465,8 @@
     ],
     [
      "Lola",
-     "MasterCard Lola"
+     "MasterCard Lola",
+     "Lola Cars"
     ],
     "Hesketh",
     "Shadow",
@@ -1787,7 +1840,8 @@
    "answers": [
     [
      "DRS",
-     "Drag Reduction System"
+     "Drag Reduction System",
+     "DRS zone"
     ],
     [
      "Pit stop",
@@ -1797,18 +1851,21 @@
     [
      "Pole position",
      "Pole",
-     "On pole"
+     "On pole",
+     "P1 on the grid"
     ],
     [
      "Safety car",
-     "SC"
+     "SC",
+     "Pace car"
     ],
     "Undercut",
     "Overcut",
     [
      "Box box",
      "Box",
-     "Box this lap"
+     "Box this lap",
+     "Box box box"
     ],
     [
      "Chequered flag",
@@ -1826,7 +1883,10 @@
      "Virtual safety car",
      "VSC"
     ],
-    "Red flag",
+    [
+     "Red flag",
+     "Red flagged"
+    ],
     [
      "Yellow flag",
      "Yellow flags"
@@ -1837,15 +1897,27 @@
     ],
     "Black flag",
     "Green flag",
-    "Parc fermé",
+    [
+     "Parc fermé",
+     "Parc ferme conditions"
+    ],
     "Chicane",
     "Hairpin",
-    "Apex",
+    [
+     "Apex",
+     "Clipping point"
+    ],
     [
      "Slipstream",
-     "Tow"
+     "Tow",
+     "Slipstreaming",
+     "Drafting"
     ],
-    "Dirty air",
+    [
+     "Dirty air",
+     "Turbulence",
+     "Turbulent air"
+    ],
     "Clean air",
     "Downforce",
     [
@@ -1863,7 +1935,8 @@
     ],
     [
      "Grid penalty",
-     "Grid penalties"
+     "Grid penalties",
+     "Grid drop"
     ],
     [
      "Grand Chelem",
@@ -1881,7 +1954,8 @@
     "Halo",
     [
      "Sprint",
-     "Sprint race"
+     "Sprint race",
+     "Sprint weekend"
     ],
     [
      "Sprint shootout",
@@ -1904,7 +1978,8 @@
     [
      "Formation lap",
      "Warm-up lap",
-     "Parade lap"
+     "Parade lap",
+     "Parade laps"
     ],
     [
      "Out lap",
@@ -1919,20 +1994,88 @@
      "Flying lap",
      "Push lap"
     ],
-    "Fastest lap",
+    [
+     "Fastest lap",
+     "Fastest lap point"
+    ],
     "Lap record",
+    [
+     "Hypersoft",
+     "Hypersofts"
+    ],
+    [
+     "Ultrasoft",
+     "Ultrasofts"
+    ],
+    [
+     "Supersoft",
+     "Supersofts"
+    ],
+    [
+     "Marshal",
+     "Marshals",
+     "Track marshal"
+    ],
+    "Medical car",
+    [
+     "Grip",
+     "Mechanical grip"
+    ],
+    [
+     "Brakes",
+     "Carbon brakes",
+     "Brake discs"
+    ],
+    [
+     "Crash helmet",
+     "Helmet"
+    ],
+    "Pirelli",
+    [
+     "Collision",
+     "Crash"
+    ],
+    "Points",
+    [
+     "Teammate",
+     "Team-mate"
+    ],
+    "Midfield",
+    [
+     "Lap",
+     "Laps"
+    ],
+    "Tifosi",
+    [
+     "Corner",
+     "Corners",
+     "Turn"
+    ],
+    [
+     "Circuit",
+     "Track",
+     "Racetrack"
+    ],
     "Podium",
     [
      "Constructors' Championship",
-     "WCC"
+     "WCC",
+     "World Constructors' Championship",
+     "Constructors"
     ],
     [
      "Drivers' Championship",
-     "WDC"
+     "WDC",
+     "World Drivers' Championship",
+     "World Championship"
     ],
     "Paddock",
     "Pit wall",
-    "Pit crew",
+    [
+     "Pit crew",
+     "Mechanics",
+     "Mechanic"
+    ],
     [
      "Lollipop man",
      "Lollipop"
@@ -1969,7 +2112,9 @@
     [
      "Kerb",
      "Kerbs",
-     "Curb"
+     "Curb",
+     "Sausage kerb",
+     "Sausage kerbs"
     ],
     [
      "Run-off area",
@@ -1977,7 +2122,8 @@
     ],
     [
      "Lock-up",
-     "Locking up"
+     "Locking up",
+     "Locked up"
     ],
     "Flat spot",
     "Understeer",
@@ -1990,28 +2136,33 @@
     [
      "Intermediates",
      "Inters",
-     "Intermediate tyres"
+     "Intermediate tyres",
+     "Green tyres"
     ],
     [
      "Full wets",
      "Wets",
      "Wet tyres",
-     "Extreme wets"
+     "Extreme wets",
+     "Blue tyres"
     ],
     [
      "Softs",
      "Soft tyre",
-     "Soft tyres"
+     "Soft tyres",
+     "Red tyres"
     ],
     [
      "Mediums",
      "Medium tyre",
-     "Medium tyres"
+     "Medium tyres",
+     "Yellow tyres"
     ],
     [
      "Hards",
      "Hard tyre",
-     "Hard tyres"
+     "Hard tyres",
+     "White tyres"
     ],
     [
      "Compound",
@@ -2099,7 +2250,10 @@
      "Turbocharger"
     ],
     "Hybrid",
-    "Gearbox",
+    [
+     "Gearbox",
+     "Transmission"
+    ],
     [
      "Paddle shift",
      "Paddles",
@@ -2108,7 +2262,8 @@
     "Steering wheel",
     [
      "HANS device",
-     "HANS"
+     "HANS",
+     "Head and neck support"
     ],
     "Telemetry",
     [
@@ -2140,7 +2295,8 @@
     ],
     [
      "Cost cap",
-     "Budget cap"
+     "Budget cap",
+     "Financial regulations"
     ],
     "Concorde Agreement",
     [
@@ -2150,7 +2306,8 @@
     ],
     [
      "Stewards",
-     "Steward"
+     "Steward",
+     "Race stewards"
     ],
     "Race director",
     "Race control",
@@ -2162,7 +2319,10 @@
      "Factory team"
     ],
     "Customer team",
-    "Team orders",
+    [
+     "Team orders",
+     "Team order"
+    ],
     "Multi 21",
     "Reserve driver",
     "Test driver",
@@ -2171,7 +2331,10 @@
      "Team principal",
      "Team boss"
     ],
-    "Race engineer",
+    [
+     "Race engineer",
+     "Engineer"
+    ],
     "Strategist",
     "Pit board",
     [
@@ -2219,11 +2382,21 @@
      "Brake test",
      "Brake testing"
     ],
-    "Spin",
+    [
+     "Spin",
+     "Spinning",
+     "Spin out"
+    ],
     "Shunt",
-    "Puncture",
+    [
+     "Puncture",
+     "Flat tyre"
+    ],
     "Slow puncture",
-    "Debris",
+    [
+     "Debris",
+     "Debris on track"
+    ],
     "Rolling start",
     "Standing start",
     [
@@ -2243,7 +2416,10 @@
      "Engine mode",
      "Party mode"
     ],
-    "Lift and coast",
+    [
+     "Lift and coast",
+     "Lifting and coasting"
+    ],
     "Fuel saving",
     [
      "Tyre management",
@@ -2258,7 +2434,8 @@
     "Dry line",
     [
      "Aquaplaning",
-     "Hydroplaning"
+     "Hydroplaning",
+     "Aquaplane"
     ],
     "Street circuit",
     "Esses",
@@ -2273,17 +2450,23 @@
     ],
     [
      "Overtake",
-     "Overtaking"
+     "Overtaking",
+     "Overtaking manoeuvre",
+     "Passing"
     ],
     [
      "Points finish",
      "In the points"
     ],
     "Driver of the Day",
-    "Silly season",
+    [
+     "Silly season",
+     "Driver market"
+    ],
     [
      "Pre-season testing",
-     "Testing"
+     "Testing",
+     "Pre-season"
     ],
     "Shakedown",
     "Livery",
@@ -2320,7 +2503,8 @@
     [
      "Upgrade",
      "Upgrades",
-     "Upgrade package"
+     "Upgrade package",
+     "Package"
     ],
     [
      "Low downforce",
@@ -2342,7 +2526,8 @@
     [
      "Formula 1",
      "F1",
-     "Formula One"
+     "Formula One",
+     "F one"
     ],
     "Engine penalty",
     "Gearbox penalty",
@@ -2366,8 +2551,14 @@
     ],
     "Ballast",
     "Minimum weight",
-    "Scrutineering",
-    "Sandbagging",
+    [
+     "Scrutineering",
+     "Scrutineer"
+    ],
+    [
+     "Sandbagging",
+     "Sandbag"
+    ],
     [
      "Tyre war",
      "Tire war"
@@ -2419,7 +2610,535 @@
     [
      "Cool-down room",
      "Cooldown room"
-    ]
+    ],
+    [
+     "Superhard",
+     "Superhards"
+    ],
+    [
+     "DRS train",
+     "Train"
+    ],
+    "Drag",
+    "Camber",
+    [
+     "Toe",
+     "Toe-in",
+     "Toe-out"
+    ],
+    "Wheelbase",
+    [
+     "Suspension",
+     "Wishbone",
+     "Wishbones"
+    ],
+    [
+     "Damper",
+     "Dampers",
+     "Shock absorber"
+    ],
+    [
+     "Anti-roll bar",
+     "Roll bar"
+    ],
+    [
+     "Brake duct",
+     "Brake ducts"
+    ],
+    "Brake-by-wire",
+    "Brake balance",
+    "Engine braking",
+    "Clutch",
+    "Throttle",
+    [
+     "Gear",
+     "Gears"
+    ],
+    "Rev limiter",
+    [
+     "Horsepower",
+     "BHP"
+    ],
+    "Torque",
+    [
+     "Internal combustion engine",
+     "ICE"
+    ],
+    [
+     "V6",
+     "V6 engine",
+     "V6 hybrid"
+    ],
+    [
+     "V8",
+     "V8 engine"
+    ],
+    [
+     "V10",
+     "V10 engine"
+    ],
+    [
+     "Harvesting",
+     "Energy harvesting"
+    ],
+    [
+     "Deployment",
+     "Battery deployment"
+    ],
+    [
+     "Derating",
+     "Clipping",
+     "Super clipping",
+     "De-rate"
+    ],
+    [
+     "Battery",
+     "Energy store"
+    ],
+    [
+     "Straight mode",
+     "Straight-line mode",
+     "X-mode"
+    ],
+    [
+     "Corner mode",
+     "Z-mode"
+    ],
+    [
+     "Boost",
+     "Boost mode",
+     "Boost button"
+    ],
+    "Exhaust",
+    "Radiator",
+    "Fuel flow",
+    "Wastegate",
+    [
+     "Roll hoop",
+     "Roll structure"
+    ],
+    [
+     "Survival cell",
+     "Safety cell"
+    ],
+    [
+     "Crash test",
+     "Crash testing"
+    ],
+    "Cockpit",
+    "Headrest",
+    "Visor",
+    [
+     "Fireproofs",
+     "Race suit",
+     "Overalls"
+    ],
+    [
+     "Wing mirrors",
+     "Mirrors"
+    ],
+    "Transponder",
+    [
+     "Onboard",
+     "Onboard camera",
+     "On board"
+    ],
+    "Tub",
+    "Carbon fibre",
+    [
+     "Flap",
+     "DRS flap",
+     "Front wing flap"
+    ],
+    [
+     "Canards",
+     "Dive planes"
+    ],
+    [
+     "Winglet",
+     "Winglets"
+    ],
+    [
+     "Venturi tunnels",
+     "Venturi effect"
+    ],
+    [
+     "Wheel covers",
+     "Wheel cover"
+    ],
+    [
+     "Setup",
+     "Set-up"
+    ],
+    "Balance",
+    "Bottoming out",
+    "Opposite lock",
+    "Heel and toe",
+    "Wheelspin",
+    [
+     "Slide",
+     "Sliding"
+    ],
+    "Traction",
+    "Tyre wear",
+    [
+     "Tyre pressure",
+     "Tyre pressures"
+    ],
+    [
+     "Tyre temperature",
+     "Warm-up"
+    ],
+    [
+     "Scrubbed tyres",
+     "Used tyres",
+     "Scrubbed"
+    ],
+    [
+     "New tyres",
+     "Fresh tyres",
+     "Fresh rubber"
+    ],
+    "Cold tyres",
+    "Tread",
+    "Sidewall",
+    [
+     "Crossover",
+     "Crossover point"
+    ],
+    "Track position",
+    "Clear air",
+    "Traffic",
+    "Gap",
+    "Unsafe release",
+    [
+     "Pit lane speed limit",
+     "Pit lane speeding",
+     "Speeding in the pit lane"
+    ],
+    "Impeding",
+    "Blocking",
+    "Weaving",
+    [
+     "Defending",
+     "Defensive driving",
+     "Defensive line"
+    ],
+    "Causing a collision",
+    "Racing incident",
+    [
+     "Barrier",
+     "Barriers"
+    ],
+    [
+     "Tyre barrier",
+     "Tyre wall"
+    ],
+    [
+     "Tecpro",
+     "TecPro barrier"
+    ],
+    "Armco",
+    "Off track",
+    [
+     "Cutting the corner",
+     "Corner cutting",
+     "Gaining an advantage"
+    ],
+    [
+     "Double yellow flags",
+     "Double waved yellows",
+     "Double yellows"
+    ],
+    [
+     "Red and yellow striped flag",
+     "Slippery surface flag"
+    ],
+    "Full course yellow",
+    [
+     "Light panel",
+     "Light panels"
+    ],
+    [
+     "Five red lights",
+     "Start lights",
+     "Red lights"
+    ],
+    [
+     "Aborted start",
+     "Extra formation lap"
+    ],
+    "Reaction time",
+    [
+     "Launch",
+     "Start",
+     "Getaway"
+    ],
+    "Bite point",
+    [
+     "Grid slot",
+     "Grid box",
+     "Grid position"
+    ],
+    [
+     "Reconnaissance lap",
+     "Laps to the grid"
+    ],
+    [
+     "Installation lap",
+     "Install lap"
+    ],
+    [
+     "Drivers' briefing",
+     "Drivers' meeting"
+    ],
+    "National anthem",
+    [
+     "Race win",
+     "Win",
+     "Winner"
+    ],
+    "Triple header",
+    "Back-to-back",
+    "Summer break",
+    "Season finale",
+    [
+     "Rookie session",
+     "FP1 rookie session"
+    ],
+    "Pay driver",
+    "Number one driver",
+    "Front runner",
+    [
+     "Customer engine",
+     "Customer car"
+    ],
+    [
+     "B team",
+     "Sister team",
+     "Junior team"
+    ],
+    [
+     "Garagiste",
+     "Garagista"
+    ],
+    "Technical director",
+    "Aerodynamicist",
+    "Spotter",
+    "Race distance",
+    [
+     "Two-hour limit",
+     "Time limit"
+    ],
+    "Half points",
+    "Countback",
+    [
+     "107% rule",
+     "107 percent rule"
+    ],
+    "Pre-qualifying",
+    "Curfew",
+    [
+     "Factory shutdown",
+     "Summer shutdown"
+    ],
+    [
+     "Technical directive",
+     "TD"
+    ],
+    "Homologation",
+    "Loophole",
+    [
+     "Protest",
+     "Right of review"
+    ],
+    "Black flagged",
+    "Race ban",
+    [
+     "Classification",
+     "Classified"
+    ],
+    [
+     "Mechanical failure",
+     "DNF mechanical",
+     "Reliability"
+    ],
+    [
+     "Blown engine",
+     "Engine failure",
+     "Engine blow-up"
+    ],
+    "Out of the points",
+    "Lap down",
+    "Lead lap",
+    "Lap time",
+    [
+     "Personal best",
+     "PB"
+    ],
+    [
+     "Race pace",
+     "Long run pace"
+    ],
+    [
+     "Flow-vis",
+     "Flow vis paint",
+     "Flow-viz"
+    ],
+    "ECU",
+    [
+     "Motorhome",
+     "Hospitality"
+    ],
+    "Grandstand",
+    "Straight",
+    [
+     "Fast corner",
+     "High-speed corner"
+    ],
+    [
+     "Slow corner",
+     "Low-speed corner"
+    ],
+    "Late apex",
+    "Bumps",
+    [
+     "Flat out",
+     "Full throttle"
+    ],
+    "Night race",
+    "Permanent circuit",
+    [
+     "Grade 1",
+     "FIA Grade 1"
+    ],
+    "Track temperature",
+    [
+     "Rain",
+     "Wet race"
+    ],
+    [
+     "Formula 3",
+     "F3"
+    ],
+    "Feeder series",
+    [
+     "Open-wheel",
+     "Open wheel car",
+     "Open-wheeler"
+    ],
+    "Single-seater",
+    [
+     "FOM",
+     "Formula One Management"
+    ],
+    [
+     "Sporting regulations",
+     "Sporting code"
+    ],
+    [
+     "Technical regulations",
+     "Regulations",
+     "Regs"
+    ],
+    [
+     "Safety car restart",
+     "Restart",
+     "Standing restart"
+    ],
+    [
+     "Grand Prix weekend",
+     "Race weekend"
+    ],
+    "Race day",
+    "Championship leader",
+    "Championship points",
+    "Points system",
+    "Sprint pole",
+    "Slow lap",
+    "Victory lap",
+    "Podium ceremony",
+    [
+     "Formula 2",
+     "F2"
+    ],
+    "Fuel cell",
+    [
+     "G-force",
+     "G-forces"
+    ],
+    [
+     "Gloves",
+     "Race gloves"
+    ],
+    [
+     "Green track",
+     "Green circuit"
+    ],
+    "Handling",
+    "Heat cycle",
+    "Interval",
+    [
+     "Jack man",
+     "Jackman"
+    ],
+    "Air intake",
+    "Asphalt",
+    "Bodywork",
+    [
+     "Braking point",
+     "Brake point"
+    ],
+    "Coanda effect",
+    "Control electronics",
+    "Debrief",
+    "Development driver",
+    "Drift",
+    [
+     "Prime tyre",
+     "Prime tyres"
+    ],
+    [
+     "Option tyre",
+     "Option tyres"
+    ],
+    [
+     "R&D",
+     "Research and development"
+    ],
+    "Recharge",
+    "Scuderia",
+    "Session",
+    [
+     "Tear-off strip",
+     "Tear-off strips"
+    ],
+    [
+     "Tyre blanket",
+     "Tyre warmer"
+    ],
+    "Left-foot braking",
+    "Autoclave",
+    "Engine mapping",
+    "Kevlar",
+    "Nomex",
+    "Paddle",
+    [
+     "Sector times",
+     "Sector time"
+    ],
+    "Starter",
+    "T-car",
+    "Timing screen",
+    [
+     "Advanced sustainable fuel",
+     "Sustainable fuel"
+    ],
+    [
+     "Intermediate",
+     "Inter"
+    ],
+    "Full wet"
    ]
   },
   {
@@ -2431,7 +3150,8 @@
    "answers": [
     [
      "Murray Walker",
-     "Murray"
+     "Murray",
+     "Muzza"
     ],
     [
      "Martin Brundle",
@@ -2468,6 +3188,9 @@
      "Karun Chandhok",
      "Chandhok"
     ],
+    "Jacques Villeneuve",
+    "Alice Powell",
+    "Claire Williams",
     [
      "Jenson Button",
      "Button"
@@ -2512,7 +3235,10 @@
      "Paul di Resta",
      "Di Resta"
     ],
-    "Jonathan Palmer",
+    [
+     "Jonathan Palmer",
+     "Dr Jonathan Palmer"
+    ],
     "Jolyon Palmer",
     "James Allen",
     [
@@ -2577,7 +3303,30 @@
     "Maurice Hamilton",
     "Raymond Baxter",
     "Simon Taylor",
-    "Danica Patrick"
+    "Danica Patrick",
+    "Alex Brundle",
+    "Rosanna Tennant",
+    "Ariana Bravo",
+    [
+     "Lawrence Barretto",
+     "Barretto"
+    ],
+    "Laura Winter",
+    [
+     "Marc Priestley",
+     "Elvis Priestley",
+     "Marc Elvis Priestley"
+    ],
+    "Holly Samos",
+    "Derek Warwick",
+    "Sam Bird",
+    "Chris McCarthy",
+    "Davide Valsecchi",
+    "Jaime Alguersuari",
+    "John Watson",
+    "Andrew Marriott",
+    "Angus Scott",
+    "Will Buxton"
    ]
   },
   {
