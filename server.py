@@ -5,6 +5,7 @@ Run:      python server.py            (then open http://localhost:8321)
 Review:   python server.py suggestions
 Approve:  python server.py approve <prompt-id> <answer text>
 """
+import collections
 import datetime
 import functools
 import glob
@@ -161,10 +162,44 @@ def lev(a, b, cap):
     return prev[-1]
 
 
+def pieces(s, cap):
+    """s cut into cap + 1 parts. cap typos can touch at most cap of them, so any key within cap typos of s contains at
+    least one part untouched: a quick way to rule out nearly every key on a list of thousands before comparing."""
+    k = cap + 1
+    return [s[len(s) * i // k:len(s) * (i + 1) // k] for i in range(k)]
+
+
 CATS = []      # [{id, label, filters: [{label, tags: [{id, label}]}]}]
 PROMPTS = {}   # id -> {id, text, cat, tags, names: [canonical...]}
-LOOKUP = {}    # id -> {normalised key: canonical name}
-BAGS = {}      # id -> {key's words in sorted order: canonical name}, so "multigrain rice krispies" finds "Rice Krispies Multigrain"
+ALIASES = {}   # id -> [(canonical, other spelling)...], for LOOKUP to build from
+
+TABLE_KEYS = 400_000   # spellings kept ready at once; the prompts used longest ago make room (about 60 MB)
+
+
+class Tables:
+    """LOOKUP: id -> {normalised key: canonical name}. BAGS: id -> {key's words in sorted order: canonical name}, so
+    "multigrain rice krispies" finds "Rice Krispies Multigrain". With hundreds of thousands of answers, holding every
+    prompt's tables at once would fill a small server's memory, so each is built when its prompt is first used."""
+    ready, size, lock = collections.OrderedDict(), 0, threading.Lock()   # id -> (lookup, bags), newest last
+
+    def __init__(self, which):
+        self.which = which
+
+    def __getitem__(self, pid):
+        with Tables.lock:
+            pair = Tables.ready.get(pid)
+            if pair:
+                Tables.ready.move_to_end(pid)
+                return pair[self.which]
+            pair = Tables.ready[pid] = build_tables(pid)
+            Tables.size += len(pair[0]) + len(pair[1])
+            while Tables.size > TABLE_KEYS and len(Tables.ready) > 1:
+                old = Tables.ready.popitem(last=False)[1]
+                Tables.size -= len(old[0]) + len(old[1])
+            return pair[self.which]
+
+
+LOOKUP, BAGS = Tables(0), Tables(1)
 CODES = {}     # 4-character code -> prompt id; a game's seed is its prompts' codes joined together
 
 B62 = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
@@ -179,12 +214,31 @@ def code_for(pid):
     return out
 
 
-def add_key(pid, key, name):
-    if key:
-        LOOKUP[pid].setdefault(key, name)
-        LOOKUP[pid].setdefault(key.replace(" ", ""), name)
-        if 2 <= key.count(" ") + 1 <= 6:
-            BAGS[pid].setdefault(bag(key), name)
+def build_tables(pid):
+    lookup, bags = {}, {}
+
+    def add_key(key, name):
+        if key:
+            lookup.setdefault(key, name)
+            lookup.setdefault(key.replace(" ", ""), name)
+            if 2 <= key.count(" ") + 1 <= 6:
+                bags.setdefault(bag(key), name)
+
+    # Canonical names claim their keys first, so an alias never shadows one.
+    for name in PROMPTS[pid]["names"]:
+        add_key(norm(name), name)
+    for name, alias in ALIASES[pid]:
+        add_key(norm(alias), name)
+    return lookup, bags
+
+
+def add_alias(pid, alias, name):
+    """Accept one more spelling after loading."""
+    with Tables.lock:
+        ALIASES[pid].append((name, alias))
+        old = Tables.ready.pop(pid, None)
+        if old:
+            Tables.size -= len(old[0]) + len(old[1])
 
 
 def bag(key):
@@ -217,7 +271,9 @@ def load_prompts():
             data = {"cat": "general", "label": "General", "prompts": data}
         files.append(data)
     # Files that define a category (label and filters) load before files that only add prompts to it.
-    for data in sorted(files, key=lambda d: "filters" not in d):
+    files.sort(key=lambda d: "filters" not in d)
+    while files:
+        data = files.pop(0)   # let go of each file as it's done, to keep start-up memory down
         if not any(c["id"] == data["cat"] for c in CATS):
             CATS.append({
                 "id": data["cat"], "label": data["label"], "order": data.get("order", 99),
@@ -252,19 +308,13 @@ def add_prompt(pid, text, cat, tags, deep, answers, era_only=None, kind=None, ta
     if len(answers) < MIN_ANSWERS:
         return
     PROMPTS[pid] = {"id": pid, "text": text, "cat": cat, "tags": tags, "deep": deep, "era_only": era_only,
-                    "names": [a[0] for a in answers], "input": kind, "target": target,
+                    "names": [sys.intern(a[0]) for a in answers], "input": kind, "target": target,
                     "one_word": bool(ONE_WORD.search(text)),
                     "wrong": {norm(w) for w in wrong or ()}}   # wrong answers one typo from a right one
-    LOOKUP[pid], BAGS[pid] = {}, {}
+    ALIASES[pid] = [(sys.intern(a[0]), sys.intern(alias)) for a in answers for alias in a[1:]]
     if code_for(pid) in CODES:
         print(f"WARNING: {pid} shares a seed code with {CODES[code_for(pid)]}; rename one", flush=True)
     CODES.setdefault(code_for(pid), pid)
-    # Canonical names claim their keys first, so an alias never shadows one.
-    for a in answers:
-        add_key(pid, norm(a[0]), a[0])
-    for a in answers:
-        for alias in a[1:]:
-            add_key(pid, norm(alias), a[0])
 
 
 # "Name a word that rhymes with dog" takes single words only: "hotdog" or "yo-yo", never "guard dog".
@@ -331,8 +381,11 @@ def match_detail(pid, raw):
     if " " in n:   # a typo in reordered words: "multigrain rise krispies"
         pairs += [(key, name) for key, name in BAGS[pid].items()]
         n_bag = bag(n)
+    parts, bag_parts = pieces(n, cap), pieces(n_bag, cap) if " " in n else ()
     for i, (key, name) in enumerate(pairs):
-        typed = n if i < len(table) else n_bag
+        typed, split = (n, parts) if i < len(table) else (n_bag, bag_parts)
+        if not any(x in key for x in split):
+            continue
         d = lev(typed, key, cap)
         if d <= cap and word_swap(typed, key):
             continue
@@ -439,8 +492,11 @@ def near_miss(pid, raw):
     if " " in n:   # reordered words count too: "multigrain rise krispies"
         pairs += list(BAGS[pid].items())
         n_bag = bag(n)
+    parts, bag_parts = pieces(n, cap), pieces(n_bag, cap) if " " in n else ()
     for i, (key, name) in enumerate(pairs):
-        typed = n if i < len(table) else n_bag
+        typed, split = (n, parts) if i < len(table) else (n_bag, bag_parts)
+        if not any(x in key for x in split):
+            continue
         if " " not in key and len(key) < len(n) - 1 and " " in n:
             continue   # a multi-word guess is never a typo of a squashed single key
         d = lev(typed, key, cap)
@@ -536,9 +592,9 @@ def open_db():
     sync_answers()
     load_familiarity()
     # Answers approved later live only in the database; make them matchable too.
-    for pid, name in DB.execute("SELECT prompt_id, name FROM answers"):
-        if pid in LOOKUP:
-            add_key(pid, norm(name), name)
+    for pid, name in DB.execute("SELECT prompt_id, name FROM answers WHERE extra = 1").fetchall():
+        if pid in PROMPTS:
+            add_alias(pid, name, name)
 
 
 def seeds_for(names):
@@ -613,10 +669,18 @@ def load_familiarity():
             FAM[k] = FAM.get(k, 0) + plays
 
 
-def familiarity(pid, name, own_plays):
-    """Extra starting plays from this answer's real plays on other prompts in the category."""
-    k = fam_key(pid, name)
-    return min(FAM_CAP, FAM_WEIGHT * max(0, FAM.get(k, 0) - own_plays)) if k else 0
+def familiarity(pid):
+    """{answer: plays it has had on every prompt in the category, this one included}, for the answers here with any.
+    Looks the played answers up in this prompt, not the other way round: a list can hold thousands, mostly unplayed."""
+    p = PROMPTS.get(pid)
+    if not p or p["input"] or not FAM:
+        return {}
+    cat, table, out = parent_of(p["cat"]) or p["cat"], LOOKUP[pid], {}
+    for (c, key), plays in list(FAM.items()):
+        name = c == cat and table.get(key)
+        if name and norm(name) == key:
+            out[name] = plays
+    return out
 
 
 def counts_for(pid):
@@ -626,8 +690,9 @@ def counts_for(pid):
     Answers named often on other prompts in the category get a small head start (familiarity, above)."""
     rows = DB.execute("SELECT name, count - plays, plays FROM answers WHERE prompt_id = ?", (pid,)).fetchall()
     prior_total = sum(max(0, p) for _, p, _ in rows) or 1
-    out = {n: PRIOR_PLAYS * max(0, p) / prior_total + PLAY_WEIGHT * plays + familiarity(pid, n, plays) + PLAY_FLOOR
-           for n, p, plays in rows}
+    known = familiarity(pid)
+    out = {n: PRIOR_PLAYS * max(0, p) / prior_total + PLAY_WEIGHT * plays + PLAY_FLOOR
+           + min(FAM_CAP, FAM_WEIGHT * max(0, known.get(n, 0) - plays)) for n, p, plays in rows}
     return anchor(pid, out)
 
 
