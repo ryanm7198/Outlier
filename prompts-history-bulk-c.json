@@ -1241,7 +1241,10 @@
      "roast pig",
      "suckling pig"
     ],
-    "Chicken",
+    [
+     "Chicken",
+     "Hen"
+    ],
     [
      "Eggs",
      "egg"
@@ -1353,7 +1356,10 @@
      "lampreys"
     ],
     "Pike",
-    "Tuna",
+    [
+     "Tuna",
+     "Tunny"
+    ],
     "Sea bass",
     [
      "Prawns",
@@ -1387,6 +1393,11 @@
      "goat's milk"
     ],
     "Butter",
+    "Dove",
+    "Swordfish",
+    "Horse",
+    "Liver",
+    "Broth",
     "Cream",
     "Lard",
     "Salt",
@@ -1732,7 +1743,10 @@
      "Roast"
     ],
     "Offal",
-    "Kidneys",
+    [
+     "Kidneys",
+     "kidney"
+    ],
     "Tripe",
     [
      "Brains",
@@ -1819,8 +1833,14 @@
      "Whelks",
      "Whelk"
     ],
-    "Limpets",
-    "Jellyfish",
+    [
+     "Limpets",
+     "limpet"
+    ],
+    [
+     "Jellyfish",
+     "sea nettles"
+    ],
     "Sea anemones",
     [
      "Salted fish",
@@ -1902,9 +1922,13 @@
     [
      "Service berries",
      "Sorb apple",
-     "Sorbs"
+     "Sorbs",
+     "Sorb apples"
     ],
-    "Jujube",
+    [
+     "Jujube",
+     "Jujubes"
+    ],
     "Crab apples",
     "Bilberries",
     "Rosehips",
@@ -1913,15 +1937,22 @@
      "Myrtle",
      "Myrtle berries"
     ],
-    "Acorns",
+    [
+     "Acorns",
+     "acorn"
+    ],
     [
      "Linseed",
      "Flax seed",
-     "Flaxseed"
+     "Flaxseed",
+     "Flax seeds"
     ],
     "Hemp seeds",
     "Fennel seeds",
-    "Cloves",
+    [
+     "Cloves",
+     "clove"
+    ],
     "Cardamom",
     "Long pepper",
     "White pepper",
@@ -1956,7 +1987,8 @@
      "Omelette",
      "Frittata",
      "Ova spongia",
-     "Ova mellita"
+     "Ova mellita",
+     "Omelettes"
     ],
     [
      "Custard",
@@ -1971,7 +2003,8 @@
     [
      "Mustacei",
      "Must cakes",
-     "Wedding cake"
+     "Wedding cake",
+     "Sweet wine cakes"
     ],
     [
      "Fruit cake",
@@ -2010,7 +2043,8 @@
     ],
     [
      "Mead",
-     "Hydromeli"
+     "Hydromeli",
+     "hydromel"
     ],
     "Cider",
     "Perry",
@@ -2048,7 +2082,10 @@
      "Sourdough bread"
     ],
     "White bread",
-    "Brown bread",
+    [
+     "Brown bread",
+     "wholemeal bread"
+    ],
     "Spelt bread",
     [
      "Focaccia",
@@ -2065,7 +2102,137 @@
      "Pies"
     ],
     "Smoked meat",
-    "Smoked sausage"
+    "Smoked sausage",
+    "Barley bread",
+    [
+     "Turtle dove",
+     "turtledove"
+    ],
+    [
+     "Figpecker",
+     "beccafico"
+    ],
+    "Starling",
+    "Woodcock",
+    [
+     "Turtle",
+     "tortoise"
+    ],
+    "Sole",
+    "Skate",
+    "Ray",
+    [
+     "Grubs",
+     "grub",
+     "cossus"
+    ],
+    "Roe deer",
+    "Gazelle",
+    "Wild goat",
+    "Wild sheep",
+    "Ibex",
+    "Camel",
+    "Sweetbreads",
+    "Testicles",
+    [
+     "Pig's head",
+     "boar's head"
+    ],
+    [
+     "Lungs",
+     "lung"
+    ],
+    [
+     "Heart",
+     "hearts"
+    ],
+    [
+     "Mince",
+     "minced meat"
+    ],
+    "Forcemeat",
+    "Stuffing",
+    "Gravy",
+    "Ragout",
+    "Fricassee",
+    "Samphire",
+    "Purslane",
+    [
+     "Colocasia",
+     "taro"
+    ],
+    "Skirret",
+    "Vetch",
+    "Sprouts",
+    [
+     "Spring greens",
+     "greens"
+    ],
+    [
+     "Rose petals",
+     "roses"
+    ],
+    [
+     "Violets",
+     "violet"
+    ],
+    [
+     "Arbutus",
+     "strawberry tree fruit"
+    ],
+    [
+     "Prunes",
+     "dried plums"
+    ],
+    "Catmint",
+    "Chervil",
+    "Lavender",
+    "Wormwood",
+    [
+     "Absinthe",
+     "wormwood wine"
+    ],
+    "Mastic",
+    "Costus",
+    "Elecampane",
+    "Fenugreek",
+    "Goose eggs",
+    "Honeycomb",
+    "Spira",
+    [
+     "Sweet buns",
+     "buns"
+    ],
+    "Sponge cake",
+    "Dough",
+    "Leavened bread",
+    "Alica",
+    "Groats",
+    "Rye",
+    "Barley porridge",
+    "Pease pudding",
+    "Hydrogarum",
+    "Garum sociorum",
+    "Pickled fish",
+    "Cabbage soup",
+    "Vegetable soup",
+    [
+     "Massic wine",
+     "massic"
+    ],
+    "Chian wine",
+    "Greek wine",
+    "Sour wine",
+    "Caroenum",
+    "Game birds",
+    [
+     "Salted meat",
+     "salt pork"
+    ],
+    "Cured meat",
+    "Pâté",
+    "Lamb stew",
+    "Peppercorns"
    ]
   },
   {

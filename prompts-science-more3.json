@@ -4860,7 +4860,8 @@
      "Family doctor",
      "Family physician",
      "local doctor",
-     "family GP"
+     "family GP",
+     "Primary care physician"
     ],
     "Surgeon",
     "Radiologist",
@@ -4983,8 +4984,17 @@
      "chiro"
     ],
     "Osteopath",
+    "Homeopath",
+    "Nutritionist",
+    [
+     "Speech therapist",
+     "speech and language therapist"
+    ],
     "A&E doctor",
-    "Emergency medicine doctor",
+    [
+     "Emergency medicine doctor",
+     "Emergency medicine specialist"
+    ],
     "Intensivist",
     "Hepatologist",
     [
@@ -5224,7 +5234,18 @@
     "Anatomist",
     "Physiologist",
     "Radiotherapist",
-    "Surgeon general"
+    "Surgeon general",
+    "Health visitor",
+    "District nurse",
+    "Nurse practitioner",
+    "Emergency medical technician",
+    "Art therapist",
+    "Music therapist",
+    "Anaesthesia associate",
+    "Acupuncturist",
+    "Naturopath",
+    "Dental nurse",
+    "Pharmacologist"
    ]
   },
   {
@@ -5945,7 +5966,9 @@
      "Fracture",
      "Broken bone",
      "Broken leg",
-     "Broken arm"
+     "Broken arm",
+     "Fractured leg",
+     "Fractured arm"
     ],
     [
      "Dislocation",
@@ -5964,7 +5987,8 @@
      "Bruise",
      "Contusion",
      "bruises",
-     "bruising"
+     "bruising",
+     "Muscle contusion"
     ],
     [
      "Blister",
@@ -6056,16 +6080,25 @@
      "Hamstring strain"
     ],
     "Broken wrist",
-    "Broken finger",
-    "Broken toe",
+    [
+     "Broken finger",
+     "Finger fracture",
+     "Fractured finger"
+    ],
+    [
+     "Broken toe",
+     "Fractured toe"
+    ],
     [
      "Broken rib",
-     "Rib fracture"
+     "Rib fracture",
+     "Fractured rib"
     ],
     [
      "Twisted ankle",
      "Ankle sprain",
-     "inversion sprain"
+     "inversion sprain",
+     "Rolled ankle"
     ],
     [
      "Torn muscle",
@@ -6088,6 +6121,8 @@
      "Knee dislocation"
     ],
     "Dislocated kneecap",
+    "Stubbed toe",
+    "Broken teeth",
     "Knee injury",
     "Back injury",
     "Slipped disc",
@@ -6105,7 +6140,10 @@
     "Swimmer's shoulder",
     "Thrower's elbow",
     "Little League elbow",
-    "Wrist sprain",
+    [
+     "Wrist sprain",
+     "Sprained wrist"
+    ],
     "Scaphoid fracture",
     "Boxer's fracture",
     [
@@ -6125,7 +6163,10 @@
      "ITBS"
     ],
     "IT band syndrome",
-    "Patellar tendonitis",
+    [
+     "Patellar tendonitis",
+     "Patellar tendinopathy"
+    ],
     "Osgood-Schlatter disease",
     "Sever's disease",
     "Hip pointer",
@@ -6156,8 +6197,14 @@
      "Fractured skull",
      "Skull fracture"
     ],
-    "Broken jaw",
-    "Broken cheekbone",
+    [
+     "Broken jaw",
+     "Fractured jaw"
+    ],
+    [
+     "Broken cheekbone",
+     "Fractured cheekbone"
+    ],
     [
      "Fractured eye socket",
      "Orbital fracture"
@@ -6170,7 +6217,10 @@
     ],
     "Chipped tooth",
     "Split lip",
-    "Nosebleed",
+    [
+     "Nosebleed",
+     "Bloody nose"
+    ],
     [
      "Burst eardrum",
      "Perforated eardrum"
@@ -6217,17 +6267,26 @@
     "Commotio cordis",
     "Friction burn",
     "Meniscus tear",
-    "Broken hand",
+    [
+     "Broken hand",
+     "Hand fracture"
+    ],
     "Broken foot",
     "Broken thumb",
-    "Broken elbow",
+    [
+     "Broken elbow",
+     "Fractured elbow"
+    ],
     "Broken hip",
     "Broken back",
     "Broken neck",
     "Fractured tibia",
     "Fractured fibula",
     "Dislocated elbow",
-    "Dislocated hip",
+    [
+     "Dislocated hip",
+     "Hip dislocation"
+    ],
     "Dislocated jaw",
     "Dislocated toe",
     "Dislocated thumb",
@@ -6262,7 +6321,10 @@
      "Prepatellar bursitis"
     ],
     "Trochanteric bursitis",
-    "Olecranon bursitis",
+    [
+     "Olecranon bursitis",
+     "Elbow bursitis"
+    ],
     "Morton's neuroma",
     "Sesamoiditis",
     "Metatarsalgia",
@@ -6313,10 +6375,22 @@
     "Saddle sores",
     "Snowboarder's ankle",
     "Dancer's fracture",
-    "Ruptured tendon",
-    "Knee sprain",
-    "Thumb sprain",
-    "Finger sprain",
+    [
+     "Ruptured tendon",
+     "Torn tendon"
+    ],
+    [
+     "Knee sprain",
+     "Sprained knee"
+    ],
+    [
+     "Thumb sprain",
+     "Sprained thumb"
+    ],
+    [
+     "Finger sprain",
+     "Sprained finger"
+    ],
     "Bruised ribs",
     "Cracked rib",
     "Fractured vertebra",
@@ -6345,8 +6419,14 @@
      "femur fracture",
      "broken femur"
     ],
-    "Wrist fracture",
-    "Ankle fracture",
+    [
+     "Wrist fracture",
+     "Fractured wrist"
+    ],
+    [
+     "Ankle fracture",
+     "Fractured ankle"
+    ],
     "Hip fracture",
     "Tibial fracture",
     "Humerus fracture",
@@ -6389,7 +6469,106 @@
      "aches and pains",
      "stiffness",
      "muscle stiffness"
-    ]
+    ],
+    "Hyperextension",
+    "Knee bursitis",
+    [
+     "Heel bruise",
+     "bruised heel"
+    ],
+    "Chronic exertional compartment syndrome",
+    [
+     "Verruca",
+     "plantar wart"
+    ],
+    "Leg pain",
+    "Bone spur",
+    "Tooth fracture",
+    "Ankle pain",
+    "Hip pain",
+    "Elbow pain",
+    "Wrist pain",
+    "Cartilage damage",
+    "Scratch",
+    "Callus",
+    [
+     "Knocked out",
+     "knockout"
+    ],
+    [
+     "Broken pelvis",
+     "pelvic fracture"
+    ],
+    "Tibial plateau fracture",
+    "Comminuted fracture",
+    "Spiral fracture",
+    "Displaced fracture",
+    [
+     "LCL injury",
+     "lateral collateral ligament injury"
+    ],
+    "Plica syndrome",
+    [
+     "Fat pad impingement",
+     "Hoffa's syndrome",
+     "infrapatellar fat pad syndrome"
+    ],
+    "Hamstring tendinopathy",
+    [
+     "Posterior tibial tendonitis",
+     "posterior tibial tendon dysfunction"
+    ],
+    "Biceps rupture",
+    "Shoulder instability",
+    "Hill-Sachs lesion",
+    "Ganglion cyst",
+    "Muscle fatigue",
+    "Myositis ossificans",
+    [
+     "Decompression sickness",
+     "the bends"
+    ],
+    "Blowout fracture",
+    "Internal bleeding",
+    "Overuse injury",
+    "Sprained toe",
+    "Sprained foot",
+    "Sprained shoulder",
+    "Sprained elbow",
+    "Sprained back",
+    "Jammed finger",
+    "Bruised shin",
+    "Bruised knee",
+    "Arm injury",
+    "Leg injury",
+    "Foot injury",
+    "Wrist injury",
+    "Hip injury",
+    "Rib injury",
+    "Finger injury",
+    "Facial injury",
+    "Skinned knee",
+    "Scrape",
+    "Swollen ankle",
+    "Swollen knee",
+    "Bad knee",
+    "Bad back",
+    "Pulled back",
+    "Fat lip",
+    "Cut lip",
+    "Cut head",
+    "Cut eye",
+    "Broken shoulder",
+    "Broken shin",
+    [
+     "Broken heel",
+     "Calcaneal fracture"
+    ],
+    "Dislocated ankle",
+    "Dislocated wrist",
+    "Trapped nerve",
+    "Tight calf",
+    "Stiff neck"
    ]
   },
   {
@@ -9014,7 +9193,10 @@
      "test tubes",
      "tubes"
     ],
-    "Beaker",
+    [
+     "Beaker",
+     "Glass beaker"
+    ],
     [
      "Conical flask",
      "Erlenmeyer flask",
@@ -9028,7 +9210,10 @@
      "Burette",
      "buret"
     ],
-    "Tripod",
+    [
+     "Tripod",
+     "Tripod stand"
+    ],
     [
      "Gauze",
      "Wire gauze",
@@ -9071,7 +9256,8 @@
     ],
     [
      "Filter funnel",
-     "Funnel"
+     "Funnel",
+     "Glass funnel"
     ],
     "Thermometer",
     "Spatula",
@@ -9081,7 +9267,8 @@
      "Safety glasses",
      "Safety specs",
      "safety googles",
-     "eye protection"
+     "eye protection",
+     "Safety spectacles"
     ],
     [
      "Glass rod",
@@ -9112,7 +9299,10 @@
      "Dropper",
      "Dropping pipette"
     ],
-    "Test tube rack",
+    [
+     "Test tube rack",
+     "Test tube stand"
+    ],
     "Stopwatch",
     "Delivery tube",
     [
@@ -9147,7 +9337,8 @@
     "Universal indicator",
     [
      "Magnifying glass",
-     "Hand lens"
+     "Hand lens",
+     "Magnifier"
     ],
     "Gloves",
     [
@@ -9183,7 +9374,11 @@
     "Teat pipette",
     "Graduated pipette",
     "Measuring jug",
-    "Electronic balance",
+    [
+     "Electronic balance",
+     "Digital scales",
+     "Digital balance"
+    ],
     "Top-pan balance",
     [
      "Thistle funnel",
@@ -9197,6 +9392,7 @@
     ],
     "Dropping funnel",
     "Fractionating column",
+    "Cotton wool",
     "Reflux condenser",
     "Distillation apparatus",
     "Still head",
@@ -9217,7 +9413,10 @@
     "Lighter",
     "Matches",
     "Spill",
-    "Inoculating loop",
+    [
+     "Inoculating loop",
+     "Wire loop"
+    ],
     "Agar plate",
     "Incubator",
     "Autoclave",
@@ -9270,7 +9469,10 @@
     "Tuning fork",
     "Slinky",
     "Ripple tank",
-    "Van de Graaff generator",
+    [
+     "Van de Graaff generator",
+     "Van de Graaff"
+    ],
     "Bell jar",
     "Vacuum pump",
     "Geiger counter",
@@ -9298,7 +9500,10 @@
     "Tullgren funnel",
     "Potometer",
     "Respirometer",
-    "Dissection kit",
+    [
+     "Dissection kit",
+     "Dissecting kit"
+    ],
     "Dissecting board",
     "Dissection tray",
     "Mounted needle",
@@ -9354,7 +9559,10 @@
     "Haemocytometer",
     "Colony counter",
     "Measuring tape",
-    "Metre rule",
+    [
+     "Metre rule",
+     "Metre stick"
+    ],
     "Ruler",
     "Callipers",
     "Micrometer",
@@ -9366,7 +9574,10 @@
     "Coil",
     "Loudspeaker",
     "Microphone",
-    "Bulb",
+    [
+     "Bulb",
+     "Light bulb"
+    ],
     "Lamp",
     "Cell",
     "Switch",
@@ -9425,7 +9636,10 @@
     "White tile",
     "Sieve",
     "Ring stand",
-    "Iron ring",
+    [
+     "Iron ring",
+     "Retort ring"
+    ],
     [
      "Face shield",
      "visor"
@@ -9547,7 +9761,42 @@
     "Thermocouple",
     "Infrared thermometer",
     "Liquid crystal thermometer",
-    "Alcohol thermometer"
+    "Alcohol thermometer",
+    "Magnesium ribbon",
+    "Potentiometer",
+    "Centrifuge tube",
+    "Radiometer",
+    "Transistor",
+    "Filament lamp",
+    "Face mask",
+    "Scoop",
+    [
+     "Light meter",
+     "lux meter"
+    ],
+    "Stroboscope",
+    "Pear-shaped flask",
+    "Drying tube",
+    "Compound microscope",
+    "Light microscope",
+    [
+     "Stereo microscope",
+     "dissecting microscope"
+    ],
+    "Digital microscope",
+    "Eyepiece",
+    "Parafilm",
+    "Spirometer",
+    "Copper wire",
+    "Magnetic field sensor",
+    "Measuring spoon",
+    "Clinical thermometer",
+    "Rubber gloves",
+    "Disposable gloves",
+    "Convex mirror",
+    "Concave lens",
+    "Paper towels",
+    "Plastic pipette"
    ]
   },
   {
