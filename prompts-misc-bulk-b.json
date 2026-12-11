@@ -61,7 +61,8 @@
      "Fuel warning",
      "Petrol",
      "Diesel light",
-     "Reserve light"
+     "Reserve light",
+     "Petrol pump symbol"
     ],
     [
      "Tyre pressure warning light",
@@ -149,6 +150,16 @@
      "Hazard light",
      "Hazard warning"
     ],
+    "Rear seatbelt light",
+    "Passenger seatbelt light",
+    "Brake light failure",
+    [
+     "Information light",
+     "Information symbol",
+     "i symbol"
+    ],
+    "Steering lock",
+    "Sport mode",
     [
      "Dipped beam",
      "Dipped headlights",
@@ -218,7 +229,8 @@
      "DPF",
      "Diesel particulate filter",
      "Particulate filter",
-     "DPF warning"
+     "DPF warning",
+     "Exhaust filter light"
     ],
     [
      "Door open warning",
@@ -327,7 +339,9 @@
      "Ad Blue",
      "AdBlue light",
      "Low AdBlue",
-     "DEF"
+     "DEF",
+     "Exhaust fluid",
+     "AdBlue low"
     ],
     [
      "Frost warning",
@@ -391,7 +405,8 @@
      "Water in fuel",
      "Water in diesel",
      "Fuel filter warning",
-     "Water in fuel light"
+     "Water in fuel light",
+     "Fuel filter"
     ],
     [
      "Immobiliser light",
@@ -402,7 +417,9 @@
      "Key light",
      "Car with key",
      "Immobilizer",
-     "Anti-theft"
+     "Anti-theft",
+     "Red car with a lock",
+     "Padlock light"
     ],
     [
      "Key not detected",
@@ -510,7 +527,8 @@
      "Parking sensor",
      "Parking sensor light",
      "Park assist",
-     "Parking sensors on"
+     "Parking sensors on",
+     "Parking assist"
     ],
     [
      "Airbag off",
@@ -571,7 +589,8 @@
     [
      "Auto hold",
      "Automatic handbrake",
-     "Auto hold light"
+     "Auto hold light",
+     "Brake hold"
     ],
     [
      "Hill start assist",
@@ -584,7 +603,75 @@
      "Auto lights",
      "Auto headlights",
      "Auto headlamps"
-    ]
+    ],
+    [
+     "Snow mode",
+     "Winter mode"
+    ],
+    "Overdrive light",
+    [
+     "Trailer light",
+     "Tow hitch light",
+     "Trailer indicator"
+    ],
+    [
+     "Blind spot monitor",
+     "Blind spot warning"
+    ],
+    [
+     "Forward collision warning",
+     "Collision warning"
+    ],
+    "Distance warning",
+    "Adaptive cruise control",
+    [
+     "Automatic high beam",
+     "High beam assist"
+    ],
+    [
+     "Headlight range control",
+     "Headlight levelling"
+    ],
+    "Adaptive lights",
+    "Rain sensor",
+    "Air filter",
+    [
+     "Petrol cap light",
+     "Fuel cap open",
+     "Petrol cap warning"
+    ],
+    "Heated windscreen",
+    "Heated seats",
+    "Air conditioning",
+    [
+     "Roof open",
+     "Convertible roof",
+     "Hood light"
+    ],
+    [
+     "Clutch pedal",
+     "Press clutch pedal"
+    ],
+    [
+     "Oil change",
+     "Change engine oil"
+    ],
+    "Daytime running lights",
+    [
+     "Hybrid system warning",
+     "Hybrid warning"
+    ],
+    "Regenerative braking",
+    "Hill descent control",
+    [
+     "Low gear",
+     "Low range"
+    ],
+    "Centre differential",
+    "Speed limit warning",
+    "Battery temperature",
+    "Electrical fault",
+    "Parking brake fault"
    ]
   },
   {
@@ -4343,20 +4430,28 @@
      "Air Pods",
      "AirPods Pro",
      "AirPods Max",
-     "Apple AirPods"
+     "Apple AirPods",
+     "EarPods",
+     "Apple EarPods"
     ],
     [
      "Beats",
      "Beats by Dre",
      "Beats by Dr. Dre",
      "Beats Audio",
-     "Beats Electronics"
+     "Beats Electronics",
+     "Powerbeats",
+     "Beats Studio Buds"
     ],
     [
-     "Sony"
+     "Sony",
+     "WH-1000XM5",
+     "Sony LinkBuds"
     ],
     [
-     "Bose"
+     "Bose",
+     "QuietComfort",
+     "Bose QuietComfort"
     ],
     [
      "Sennheiser"
@@ -4371,7 +4466,8 @@
     [
      "Samsung",
      "Galaxy Buds",
-     "Samsung Galaxy Buds"
+     "Samsung Galaxy Buds",
+     "Samsung Buds"
     ],
     [
      "Jabra"
@@ -4432,6 +4528,22 @@
      "Audio-Technica",
      "Audio Technica"
     ],
+    "Toshiba",
+    "Sharp",
+    "Lenovo",
+    "Dell",
+    "HP",
+    "Asus",
+    [
+     "SoundMagic",
+     "Sound Magic"
+    ],
+    [
+     "RHA",
+     "RHA Audio"
+    ],
+    "Trust",
+    "Realme",
     [
      "AKG"
     ],
@@ -4476,7 +4588,8 @@
     ],
     [
      "HyperX",
-     "Hyper X"
+     "Hyper X",
+     "HyperX Cloud"
     ],
     [
      "Logitech",
@@ -4539,7 +4652,8 @@
     ],
     [
      "Ultimate Ears",
-     "UE"
+     "UE",
+     "Ultimate Ears Fits"
     ],
     [
      "Monster",
@@ -4733,7 +4847,56 @@
      "Final",
      "final audio",
      "final audio design"
-    ]
+    ],
+    "Grundig",
+    "Hitachi",
+    "TCL",
+    "Acer",
+    "64 Audio",
+    "JH Audio",
+    "RCA",
+    "Telefunken",
+    "Rode",
+    "Alienware",
+    "MSI",
+    "Noise",
+    "QCY",
+    "Tribit",
+    "Baseus",
+    "Neumann",
+    [
+     "KZ",
+     "Knowledge Zenith"
+    ],
+    "Truthear",
+    "Simgot",
+    "Kiwi Ears",
+    "Thieaudio",
+    "7Hz",
+    "Blon",
+    "CCA",
+    [
+     "Dunu",
+     "Dunu Topsound"
+    ],
+    "iBasso",
+    "Tangzu",
+    "Noble Audio",
+    "Empire Ears",
+    "Vision Ears",
+    "Dan Clark Audio",
+    "Warwick Acoustics",
+    "Raal",
+    "ZMF",
+    "Sivga",
+    "Hidizs",
+    "Shanling",
+    "Softears",
+    "Symphonium",
+    "Oriveti",
+    "Tripowin",
+    "Mark Levinson",
+    "Kennerton"
    ]
   },
   {
@@ -5825,6 +5988,12 @@
      "Windscreen washers",
      "Washer jets"
     ],
+    "Wheel bearings",
+    "Catalytic converter",
+    [
+     "Exhaust smoke",
+     "Smoke"
+    ],
     [
      "Horn",
      "Hooter"
@@ -6108,6 +6277,46 @@
      "Oil leaks",
      "Fluid leaks",
      "Leaks"
+    ],
+    "Ball joints",
+    [
+     "CV boots",
+     "CV joint gaiters"
+    ],
+    "Door handles",
+    "Brake pedal",
+    "Brake servo",
+    "Master cylinder",
+    "Brake calipers",
+    "Brake drums",
+    "Sills",
+    "Floor",
+    "Subframe",
+    "Bumpers",
+    "Child seat",
+    "Windscreen stickers",
+    [
+     "Odometer",
+     "Mileage"
+    ],
+    "Anti-roll bar",
+    [
+     "Trailer socket",
+     "Towing electrics"
+    ],
+    "High-voltage cables",
+    "Suspension bushes",
+    "Body condition",
+    "Number plate spacing",
+    "Tyre pressure",
+    [
+     "Tyre bulges",
+     "Tyre sidewalls"
+    ],
+    "Headlight colour",
+    [
+     "Wheel rims",
+     "Alloy wheels"
     ]
    ]
   },
