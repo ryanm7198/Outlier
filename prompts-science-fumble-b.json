@@ -8,7 +8,11 @@
    ],
    "text": "Name a part of the body (inside or out)",
    "answers": [
-    "Head",
+    [
+     "Head",
+     "Noggin",
+     "Bonce"
+    ],
     "Arm",
     "Leg",
     "Hand",
@@ -17,9 +21,19 @@
      "Feet"
     ],
     "Eye",
-    "Nose",
-    "Mouth",
-    "Ear",
+    [
+     "Nose",
+     "Conk",
+     "Hooter"
+    ],
+    [
+     "Mouth",
+     "Gob"
+    ],
+    [
+     "Ear",
+     "Lug"
+    ],
     "Heart",
     "Brain",
     "Finger",
@@ -40,7 +54,8 @@
     "Kidney",
     [
      "Teeth",
-     "Tooth"
+     "Tooth",
+     "Gnashers"
     ],
     "Tongue",
     "Lips",
@@ -66,7 +81,13 @@
      "Bum",
      "Bottom",
      "Backside",
-     "Buttocks"
+     "Buttocks",
+     "Arse",
+     "Butt",
+     "Booty",
+     "Rear end",
+     "Derriere",
+     "Posterior"
     ],
     "Thigh",
     "Calf",
@@ -85,19 +106,31 @@
     "Waist",
     [
      "Belly button",
-     "Navel"
+     "Navel",
+     "Tummy button"
     ],
     "Throat",
     "Jaw",
     "Gums",
-    "Shin",
-    "Armpit",
+    [
+     "Shin",
+     "Shin bone",
+     "Shinbone"
+    ],
+    [
+     "Armpit",
+     "Oxter"
+    ],
     "Big toe",
     [
      "Little finger",
      "Pinky"
     ],
-    "Index finger",
+    [
+     "Index finger",
+     "Pointer finger",
+     "First finger"
+    ],
     "Ring finger",
     "Middle finger",
     "Earlobe",
@@ -201,16 +234,28 @@
     ],
     [
      "Breast",
-     "Boob"
+     "Boob",
+     "Boobs",
+     "Bosom"
     ],
     "Nipple",
-    "Penis",
+    [
+     "Penis",
+     "Willy"
+    ],
     [
      "Testicles",
-     "Balls"
+     "Balls",
+     "Ballsack"
     ],
-    "Vagina",
-    "Groin",
+    [
+     "Vagina",
+     "Fanny"
+    ],
+    [
+     "Groin",
+     "Groin muscle"
+    ],
     "Prostate",
     "Sole",
     "Arch",
@@ -229,7 +274,10 @@
     "Sideburns",
     "Diaphragm",
     "Rectum",
-    "Anus",
+    [
+     "Anus",
+     "Bumhole"
+    ],
     "Duodenum",
     "Bone marrow",
     "Skeleton",
@@ -284,7 +332,10 @@
     "Nape",
     "Crown",
     "Philtrum",
-    "Bridge of the nose",
+    [
+     "Bridge of the nose",
+     "Bridge of nose"
+    ],
     "Septum",
     "Eye socket",
     "Brow",
@@ -546,7 +597,11 @@
     ],
     "Cerebrum",
     "Brainstem",
-    "Palate",
+    [
+     "Palate",
+     "Roof of the mouth",
+     "Roof of mouth"
+    ],
     "Epiglottis",
     "Pleura",
     "Pericardium",
@@ -590,6 +645,19 @@
     [
      "Latissimus dorsi",
      "Lats"
+    ],
+    "Face",
+    "Blood",
+    [
+     "Limb",
+     "Limbs"
+    ],
+    "Digit",
+    "Crotch",
+    [
+     "Genitals",
+     "Private parts",
+     "Privates"
     ],
     [
      "Heart muscle",
@@ -974,7 +1042,10 @@
     "Amphiarthrosis",
     "Diarthrosis",
     "Stapediovestibular joint",
-    "Eyeballs",
+    [
+     "Eyeballs",
+     "Eyeball"
+    ],
     "Temples",
     "Cheekbones",
     "Dimples",
@@ -1007,8 +1078,14 @@
      "Freckles",
      "Freckle"
     ],
-    "Upper lip",
-    "Lower lip",
+    [
+     "Upper lip",
+     "Top lip"
+    ],
+    [
+     "Lower lip",
+     "Bottom lip"
+    ],
     "Cupid's bow",
     "Tear ducts",
     [
@@ -1219,12 +1296,16 @@
      "Pinky toe",
      "Baby toe"
     ],
-    "Ball of the foot",
+    [
+     "Ball of the foot",
+     "Ball of foot"
+    ],
     [
      "Back of the knee",
      "Popliteal fossa",
      "Knee pit",
-     "Hollow of the knee"
+     "Hollow of the knee",
+     "Back of knee"
     ],
     [
      "Iliotibial band",
@@ -2183,9 +2264,161 @@
     "Phrenic nerves",
     "Lenses",
     "Mastoid processes",
-    "Love handles",
+    [
+     "Love handles",
+     "Muffin top"
+    ],
     "Funny bones",
-    "Spermatic cords"
+    "Spermatic cords",
+    "Areola",
+    "Foreskin",
+    "Perineum",
+    "Sphincter",
+    "Umbilical cord",
+    "Solar plexus",
+    "Dermis",
+    "Epidermis",
+    [
+     "Subcutis",
+     "Hypodermis",
+     "Subcutaneous layer"
+    ],
+    [
+     "Red blood cells",
+     "Red blood cell"
+    ],
+    [
+     "White blood cells",
+     "White blood cell"
+    ],
+    [
+     "Platelets",
+     "Platelet"
+    ],
+    [
+     "Plasma",
+     "Blood plasma"
+    ],
+    [
+     "Earwax",
+     "Ear wax"
+    ],
+    [
+     "Mucus",
+     "Snot"
+    ],
+    [
+     "Saliva",
+     "Spit"
+    ],
+    "Bile",
+    "Phlegm",
+    "Pelvic floor",
+    "Pubic hair",
+    "Chest hair",
+    "Ear hair",
+    "Back hair",
+    "Bust",
+    "Cleavage",
+    "Midriff",
+    "Rump",
+    [
+     "Loin",
+     "Loins"
+    ],
+    "Side",
+    "Stretch marks",
+    "Knee joint",
+    "Elbow joint",
+    "Hip joint",
+    [
+     "Neck muscle",
+     "Neck muscles"
+    ],
+    [
+     "Back muscle",
+     "Back muscles"
+    ],
+    "Nervous system",
+    "Digestive system",
+    "Circulatory system",
+    "Respiratory system",
+    "Immune system",
+    "Lymphatic system",
+    "Skeletal system",
+    "Muscular system",
+    "Endocrine system",
+    "Urinary system",
+    "Reproductive system",
+    "Central nervous system",
+    "Peripheral nervous system",
+    [
+     "Digestive tract",
+     "Alimentary canal",
+     "Gut tract"
+    ],
+    [
+     "Airway",
+     "Airways"
+    ],
+    "Birth canal",
+    "Amniotic sac",
+    [
+     "Fontanelle",
+     "Soft spot"
+    ],
+    "Upper body",
+    "Lower body",
+    "Upper back",
+    [
+     "Middle back",
+     "Mid back"
+    ],
+    "Lower jaw",
+    [
+     "Haemoglobin",
+     "Hemoglobin"
+    ],
+    [
+     "Stomach acid",
+     "Gastric acid"
+    ],
+    [
+     "Urine",
+     "Wee"
+    ],
+    "Lymph",
+    "Stem cells",
+    "Skin cells",
+    [
+     "Nerve cell",
+     "Nerve cells"
+    ],
+    [
+     "Muscle fibre",
+     "Muscle fibres"
+    ],
+    "Connective tissue",
+    "Soft tissue",
+    "Scar tissue",
+    "Monobrow",
+    "Toe knuckle",
+    "Nostril hair",
+    [
+     "Under the arm",
+     "Underarm"
+    ],
+    [
+     "Pot belly",
+     "Beer belly"
+    ],
+    "Back fat",
+    [
+     "Spinal fluid",
+     "Cerebrospinal fluid"
+    ],
+    "Synovial fluid",
+    "Small of the back"
    ]
   }
  ]

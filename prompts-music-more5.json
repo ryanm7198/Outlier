@@ -2804,7 +2804,10 @@
      "Boy treble",
      "Boy soprano"
     ],
-    "Bass-baritone",
+    [
+     "Bass-baritone",
+     "Baritone-bass"
+    ],
     [
      "Castrato",
      "Castrati"
@@ -2815,7 +2818,8 @@
     ],
     [
      "Lyric soprano",
-     "Lyrical soprano"
+     "Lyrical soprano",
+     "Lirico soprano"
     ],
     "Dramatic soprano",
     "Soubrette",
@@ -2828,10 +2832,15 @@
     [
      "Basso profundo",
      "Profundo",
-     "bass profundo"
+     "bass profundo",
+     "Basso profondo",
+     "Bass profondo"
     ],
     "Lyric baritone",
-    "Falsetto",
+    [
+     "Falsetto",
+     "Falsetto register"
+    ],
     "Dramatic tenor",
     "Dramatic baritone",
     "Basso buffo",
@@ -2855,16 +2864,31 @@
     "Haute-contre",
     "Baritenor",
     "Verdi baritone",
-    "Dramatic coloratura",
+    [
+     "Dramatic coloratura",
+     "Dramatic coloratura soprano"
+    ],
     "Lirico-spinto",
     "Light soprano",
     "Leggiero tenor",
     "Second soprano",
     "First soprano",
-    "First alto",
-    "Second alto",
+    [
+     "First alto",
+     "Alto 1",
+     "Alto I"
+    ],
+    [
+     "Second alto",
+     "Alto 2",
+     "Alto II"
+    ],
     "First tenor",
-    "Second tenor",
+    [
+     "Second tenor",
+     "Tenor 2",
+     "Tenor II"
+    ],
     [
      "Bass II",
      "Second bass"
@@ -2875,8 +2899,14 @@
     ],
     "Vocal fry",
     "Whistle register",
-    "Head voice",
-    "Chest voice",
+    [
+     "Head voice",
+     "Head register"
+    ],
+    [
+     "Chest voice",
+     "Chest register"
+    ],
     "First bass",
     [
      "Spinto tenor",
@@ -2898,7 +2928,11 @@
      "Kavalierbariton",
      "Cavalier baritone"
     ],
-    "Heldenbariton",
+    [
+     "Heldenbariton",
+     "Heldenbaritone",
+     "Helden baritone"
+    ],
     [
      "Baryton-Martin",
      "Baritone Martin"
@@ -2957,7 +2991,25 @@
     [
      "Bass I",
      "Bass 1"
-    ]
+    ],
+    "Lyric bass-baritone",
+    "Dramatic bass-baritone",
+    [
+     "Jugendlicher Heldentenor",
+     "Young heldentenor"
+    ],
+    [
+     "Baryton-noble",
+     "Noble baritone"
+    ],
+    "Sopranino",
+    "Quintus",
+    [
+     "Meane",
+     "Mean"
+    ],
+    "Lead",
+    "Sub-bass"
    ]
   },
   {
@@ -3571,7 +3623,8 @@
     [
      "Snare drum",
      "Side drum",
-     "Snare"
+     "Snare",
+     "Orchestral snare"
     ],
     [
      "Bass drum",
@@ -3608,7 +3661,8 @@
     ],
     [
      "Gong",
-     "Tam-tam"
+     "Tam-tam",
+     "Orchestral gong"
     ],
     [
      "Castanets",
@@ -3639,6 +3693,10 @@
     "Anvil",
     "Maracas",
     "Claves",
+    [
+     "Drum",
+     "Drums"
+    ],
     [
      "Temple blocks",
      "Temple block"
@@ -3684,7 +3742,10 @@
     "Flexatone",
     "Vibraslap",
     "Cabasa",
-    "Shaker",
+    [
+     "Shaker",
+     "Egg shaker"
+    ],
     "Timbales",
     "Djembe",
     "Tabla",
@@ -3723,7 +3784,10 @@
     "Drum kit",
     "Washboard",
     "Spoons",
-    "Agogô",
+    [
+     "Agogô",
+     "Agogo bells"
+    ],
     "Bass marimba",
     "Lithophone",
     "Gamelan",
@@ -3747,7 +3811,11 @@
      "Chinese cymbal",
      "China cymbal"
     ],
-    "Finger cymbals",
+    [
+     "Finger cymbals",
+     "Zill",
+     "Zills"
+    ],
     "Water gong",
     "Tuned gongs",
     "Ocean drum",
@@ -3802,7 +3870,11 @@
     "Marching machine",
     "Baby rattle",
     "Jam block",
-    "Tom drum"
+    "Tom drum",
+    "Splash cymbal",
+    "Swish cymbal",
+    "Jew's harp",
+    "Samba whistle"
    ]
   },
   {

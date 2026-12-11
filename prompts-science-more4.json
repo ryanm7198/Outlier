@@ -32859,7 +32859,11 @@
    ],
    "text": "Name a layer of the Earth or of its atmosphere",
    "answers": [
-    "Core",
+    [
+     "Core",
+     "Barysphere",
+     "Centrosphere"
+    ],
     [
      "Crust",
      "Earth's crust"
@@ -32902,8 +32906,14 @@
      "Clouds",
      "cloud layer"
     ],
-    "Solid inner core",
-    "Liquid outer core",
+    [
+     "Solid inner core",
+     "Solid core"
+    ],
+    [
+     "Liquid outer core",
+     "Liquid core"
+    ],
     "Biosphere",
     "Kármán line",
     [
@@ -32925,7 +32935,10 @@
      "D double prime",
      "D region"
     ],
-    "Oceanic crust",
+    [
+     "Oceanic crust",
+     "Ocean crust"
+    ],
     "Continental crust",
     "Bedrock",
     "Topsoil",
@@ -33023,7 +33036,9 @@
     ],
     [
      "O horizon",
-     "Leaf litter"
+     "Leaf litter",
+     "Organic horizon",
+     "Organic layer"
     ],
     "A horizon",
     "B horizon",
@@ -33032,7 +33047,10 @@
     "E horizon",
     "Humus",
     "Parent material",
-    "Lithospheric mantle",
+    [
+     "Lithospheric mantle",
+     "Mantle lid"
+    ],
     "Sublithospheric mantle",
     "Airglow layer",
     "Sodium layer",
@@ -33052,11 +33070,9 @@
     ],
     "Continental lithosphere",
     "Oceanic lithosphere",
-    "Ocean crust",
     "Solum",
     "Saprolite",
-    "Organic layer",
-    "Organic horizon"
+    "Capping inversion"
    ]
   },
   {
