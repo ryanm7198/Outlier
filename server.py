@@ -387,7 +387,7 @@ def match_detail(pid, raw):
         if not any(x in key for x in split):
             continue
         d = lev(typed, key, cap)
-        if d <= cap and word_swap(typed, key):
+        if d <= cap and (word_swap(typed, key) or short_swap(typed, key)):
             continue
         if d < best:
             best, names = d, {name}
@@ -415,6 +415,18 @@ def word_swap(typed, key):
         if not same and min(len(x), len(y)) >= 3 and x in WORDS and y in WORDS:
             return True
     return False
+
+
+def short_swap(typed, key):
+    """True when the only word that differs is a short one with two letters changed: "boris johnson" isn't a typo of
+    "chris johnson". Two letters the wrong way round ("jhon" for "john") still count as a slip."""
+    diff = [(x, y) for x, y in zip(typed.split(), key.split()) if x != y]
+    if len(diff) != 1 or typed.count(" ") != key.count(" ") or " " not in typed:
+        return False
+    x, y = diff[0]
+    if max(len(x), len(y)) > 6 or lev(x, y, 1) <= 1:
+        return False
+    return not (len(x) == len(y) and any(x[:i] + x[i + 1] + x[i] + x[i + 2:] == y for i in range(len(x) - 1)))
 
 
 def match(pid, raw):
