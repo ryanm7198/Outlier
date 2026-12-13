@@ -2569,7 +2569,11 @@
    "answers": [
     "Nigeria",
     "Senegal",
-    "Ivory Coast",
+    [
+     "Ivory Coast",
+     "Côte d'Ivoire",
+     "Cote d'Ivoire"
+    ],
     [
      "Mali",
      "French Sudan",
@@ -2818,23 +2822,40 @@
     "Tunisia",
     "Mauritania",
     "Senegal",
-    "Mali",
+    [
+     "Mali",
+     "French Sudan"
+    ],
     "Guinea",
-    "Ivory Coast",
-    "Burkina Faso",
+    [
+     "Ivory Coast",
+     "Côte d'Ivoire",
+     "Cote d'Ivoire"
+    ],
+    [
+     "Burkina Faso",
+     "Upper Volta"
+    ],
     "Niger",
-    "Benin",
+    [
+     "Benin",
+     "Dahomey"
+    ],
     "Togo",
     "Cameroon",
     "Chad",
     "Central African Republic",
     [
      "Republic of the Congo",
-     "French Congo"
+     "French Congo",
+     "Congo-Brazzaville"
     ],
     "Gabon",
     "Madagascar",
-    "Comoros",
+    [
+     "Comoros",
+     "Comoro Islands"
+    ],
     "Djibouti",
     "Mauritius",
     "Seychelles"
@@ -2848,7 +2869,10 @@
    ],
    "text": "Name a port city in Africa",
    "answers": [
-    "Durban",
+    [
+     "Durban",
+     "Port of Durban"
+    ],
     "Mombasa",
     "Lagos",
     [
@@ -2909,7 +2933,10 @@
     "Berbera",
     "Mogadishu",
     "Port Sudan",
-    "Oran",
+    [
+     "Oran",
+     "Wahran"
+    ],
     "Bizerte",
     "Sfax",
     "Benghazi",
@@ -2924,7 +2951,10 @@
     "Banjul",
     "Richards Bay",
     "East London",
-    "Saldanha Bay",
+    [
+     "Saldanha Bay",
+     "Saldanha"
+    ],
     "Lobito",
     "Nacala",
     [
@@ -2996,7 +3026,10 @@
      "Bosaso",
      "Bossaso"
     ],
-    "Assab",
+    [
+     "Assab",
+     "Asseb"
+    ],
     "Suakin",
     "Safaga",
     "Ain Sokhna",
@@ -3005,7 +3038,10 @@
      "rashid"
     ],
     "Hurghada",
-    "Tangier Med",
+    [
+     "Tangier Med",
+     "Tanger Med"
+    ],
     "Jorf Lasfar",
     "Tan-Tan",
     [
@@ -3071,7 +3107,8 @@
     [
      "Fort Dauphin",
      "Tolanaro",
-     "Taolagnaro"
+     "Taolagnaro",
+     "Tolagnaro"
     ],
     [
      "Nosy Be",
@@ -3204,7 +3241,15 @@
     "Nkhata Bay",
     "Monkey Bay",
     "Chipoka",
-    "Likoma"
+    "Likoma",
+    "Rabat",
+    "Accra",
+    "Porto-Novo",
+    "Jamestown",
+    "Bardia",
+    "Las Khorey",
+    "Qandala",
+    "Ras Kamboni"
    ]
   },
   {
@@ -5568,7 +5613,8 @@
      "Yuan",
      "Renminbi",
      "RMB",
-     "Chinese yuan"
+     "Chinese yuan",
+     "Chinese renminbi"
     ],
     [
      "Rupee",
@@ -5725,13 +5771,17 @@
     [
      "Som",
      "Uzbek som",
-     "Kyrgyz som"
+     "Kyrgyz som",
+     "Sum"
     ],
     [
      "Somoni",
      "Tajik somoni"
     ],
-    "Toman"
+    [
+     "Toman",
+     "Iranian toman"
+    ]
    ]
   },
   {
@@ -7102,7 +7152,9 @@
     [
      "Taklamakan",
      "Taklamakan Desert",
-     "Takla Makan"
+     "Takla Makan",
+     "Taklimakan",
+     "Taklimakan Desert"
     ],
     [
      "Thar",
@@ -7131,7 +7183,8 @@
     [
      "Nafud",
      "An Nafud",
-     "Nefud"
+     "Nefud",
+     "Great Nafud"
     ],
     [
      "Syrian Desert",
@@ -7149,12 +7202,15 @@
     [
      "Dasht-e Kavir",
      "Dasht e Kavir",
-     "Great Salt Desert"
+     "Great Salt Desert",
+     "Kavir",
+     "Great Kavir"
     ],
     [
      "Dasht-e Lut",
      "Dasht e Lut",
-     "Lut Desert"
+     "Lut Desert",
+     "Lut"
     ],
     [
      "Kharan",
@@ -7225,7 +7281,10 @@
      "Kubuqi",
      "Hobq"
     ],
-    "Dasht-e Margo",
+    [
+     "Dasht-e Margo",
+     "Margo Desert"
+    ],
     "Maranjab",
     "Moyynkum",
     "Ryn Desert",
@@ -12344,7 +12403,10 @@
      "Rezaiyeh"
     ],
     "Zahedan",
-    "Bandar Abbas",
+    [
+     "Bandar Abbas",
+     "Bandar-e Abbas"
+    ],
     "Hamadan",
     "Arak",
     "Ardabil",
@@ -12379,7 +12441,8 @@
     [
      "Bandar Anzali",
      "Bandar-e Pahlavi",
-     "Anzali"
+     "Anzali",
+     "Bandar-e Anzali"
     ],
     "Maragheh",
     "Khoy",
@@ -12461,16 +12524,23 @@
     "Anar",
     "Shahr-e Babak",
     "Minab",
-    "Hajiabad",
+    [
+     "Hajiabad",
+     "Hajjiabad"
+    ],
     "Borazjan",
     "Genaveh",
     "Bandar Deylam",
     "Kangan",
     [
      "Bandar Mahshahr",
-     "Mahshahr"
+     "Mahshahr",
+     "Bandar-e Mahshahr"
     ],
-    "Bandar Imam Khomeini",
+    [
+     "Bandar Imam Khomeini",
+     "Bandar-e Emam Khomeyni"
+    ],
     "Behbahan",
     "Ramhormoz",
     "Izeh",
@@ -12580,7 +12650,10 @@
     "Ardestan",
     "Abyaneh",
     "Zarrin Shahr",
-    "Khomein",
+    [
+     "Khomein",
+     "Khomeyn"
+    ],
     "Mahallat",
     "Delijan",
     "Tafresh",
@@ -12603,7 +12676,73 @@
      "Dogonbadan",
      "Gachsaran"
     ],
-    "Dehdasht"
+    "Dehdasht",
+    "Qarchak",
+    "Andisheh",
+    "Mahdasht",
+    "Meshkin Dasht",
+    "Chaharbagh",
+    "Shahr-e Jadid-e Hashtgerd",
+    "Eshtehard",
+    "Germi",
+    "Jam",
+    "Sahand",
+    "Hadishahr",
+    "Sardrud",
+    "Fuladshahr",
+    "Aran va Bidgol",
+    "Dorcheh Piaz",
+    "Qahderijan",
+    "Khvorzuq",
+    "Semirom",
+    "Kelishad va Sudarjan",
+    "Goldasht",
+    "Sadra",
+    "Nurabad",
+    "Zarqan",
+    "Kavar",
+    "Safashahr",
+    "Qaemiyeh",
+    "Hashtpar",
+    "Bahar",
+    "Salehabad",
+    "Rudan",
+    "Bardsir",
+    "Hendijan",
+    "Ramshir",
+    "Bagh-e Malek",
+    "Chamran",
+    "Dehgolan",
+    "Aleshtar",
+    "Pol-e Dokhtar",
+    "Amirkola",
+    "Nur",
+    "Ashkhaneh",
+    "Alvand",
+    "Eqbaliyeh",
+    "Sarakhs",
+    "Bardaskan",
+    "Soltanabad",
+    "Qasemabad",
+    "Parand",
+    "Salehieh",
+    "Baqershahr",
+    "Baghestan",
+    "Bumahen",
+    "Chahardangeh",
+    "Pishva",
+    "Sabashahr",
+    "Kahrizak",
+    "Vahidieh",
+    "Nasirshahr",
+    "Ferdowsieh",
+    "Safadasht",
+    "Rudehen",
+    "Shahedshahr",
+    "Shahin Dezh",
+    "Showt",
+    "Hamidiya",
+    "Qeydar"
    ]
   },
   {
@@ -12679,7 +12818,10 @@
     "Avissawella",
     "Hatton",
     "Bandarawela",
-    "Monaragala",
+    [
+     "Monaragala",
+     "Moneragala"
+    ],
     "Ampara",
     "Kalmunai",
     "Embilipitiya",
@@ -12786,7 +12928,9 @@
     "Deniyaya",
     "Akuressa",
     "Elpitiya",
-    "Baddegama"
+    "Baddegama",
+    "Peliyagoda",
+    "Wattegama"
    ]
   },
   {
@@ -13011,7 +13155,95 @@
     "Twante",
     "Dala",
     "Kyauktan",
-    "Sambor"
+    "Sambor",
+    "Chbar Mon",
+    "Taikkyi",
+    "Nyaunglebin",
+    "Hpakant",
+    "Shwegu",
+    "Aunglan",
+    "Yenangyaung",
+    "Taungdwingyi",
+    "Chauk",
+    "Kawkareik",
+    "Kyaukpadaung",
+    "Tatkon",
+    "Hlegu",
+    "Daik-U",
+    "Tharrawaddy",
+    "Tangyan",
+    "Mohnyin",
+    "Kayan",
+    "Mawlamyinegyun",
+    "Wundwin",
+    "Pyawbwe",
+    "Tanai",
+    "Kyauktaga",
+    "Aungpan",
+    "Lewe",
+    "Lawksawk",
+    "Paung",
+    "Thongwa",
+    "Payathonzu",
+    "Panglong",
+    "Hmawbi",
+    "Paungde",
+    "Kanbalu",
+    "Mogaung",
+    "Kutkai",
+    "Letpadan",
+    "Shwegyin",
+    "Kyaiklat",
+    "Nyaungdon",
+    "Yedashe",
+    "Madaya",
+    "Kyonpyaw",
+    "Nansang",
+    "Hopin",
+    "Yesagyo",
+    "Waw",
+    "Gyobingauk",
+    "Minbya",
+    "Hopong",
+    "Myanaung",
+    "Wakema",
+    "Waingmaw",
+    "Chaung-U",
+    "Danubyu",
+    "Kawlin",
+    "Zalun",
+    "Homalin",
+    "Kyaukpyu",
+    "Thazi",
+    "Ye-U",
+    "Pantanaw",
+    "Kyangin",
+    "Kyauktaw",
+    "Myittha",
+    "Palaw",
+    "Nattalin",
+    "Ngathaingchaung",
+    "Bilin",
+    "Taungtha",
+    "Kyaunggon",
+    "Thegon",
+    "Taze",
+    "Oktwin",
+    "Gangaw",
+    "Ingapu",
+    "Pinlaung",
+    "Salin",
+    "Kyunhla",
+    "Maungdaw",
+    "Myebon",
+    "Thayetchaung",
+    "Kyaikmaraw",
+    "Mongyai",
+    "Ramree",
+    "Ayadaw",
+    "Seikphyu",
+    "Ann",
+    "Tanintharyi"
    ]
   },
   {
@@ -13424,7 +13656,12 @@
    ],
    "text": "Name a European country that is not in the European Union (as of 2026)",
    "answers": [
-    "UK",
+    [
+     "UK",
+     "United Kingdom",
+     "Great Britain",
+     "Britain"
+    ],
     "England",
     "Scotland",
     "Wales",
@@ -13439,7 +13676,10 @@
     "Russia",
     "Ukraine",
     "Iceland",
-    "Turkey",
+    [
+     "Turkey",
+     "Türkiye"
+    ],
     "Serbia",
     "Albania",
     "Belarus",
@@ -13452,11 +13692,17 @@
     ],
     "San Marino",
     "Andorra",
-    "Bosnia and Herzegovina",
+    [
+     "Bosnia and Herzegovina",
+     "Bosnia"
+    ],
     "Kosovo",
     "Moldova",
     "Montenegro",
-    "North Macedonia",
+    [
+     "North Macedonia",
+     "Macedonia"
+    ],
     "Georgia",
     "Armenia",
     "Azerbaijan",

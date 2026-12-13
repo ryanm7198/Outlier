@@ -718,6 +718,12 @@
     ],
     "Ordovices",
     "Durotriges",
+    [
+     "Britons",
+     "Ancient Britons",
+     "Celtic Britons"
+    ],
+    "Celts",
     "Dumnonii",
     "Atrebates",
     "Belgae",
@@ -792,7 +798,9 @@
      "Maetae",
      "Miathi"
     ],
-    "Smertae"
+    "Smertae",
+    "Lopocares",
+    "Textoverdi"
    ]
   },
   {
@@ -1448,7 +1456,24 @@
     ],
     [
      "Victumulae"
-    ]
+    ],
+    "Battle of Ager Falernus",
+    "Battle of Geronium",
+    "Battle of Silva Litana",
+    "First Battle of Nola",
+    "Battle of Dertosa",
+    "Second Battle of Nola",
+    "Battle of Decimomannu",
+    "Third Battle of Nola",
+    "Siege of Syracuse",
+    "First Battle of Capua",
+    "Battle of the Upper Baetis",
+    "Second Battle of Herdonia",
+    "Battle of Numistro",
+    "Battle of Petelia",
+    "Battle of Carteia",
+    "Battle of Crotona",
+    "Battle of Insubria"
    ],
    "deep": true
   },
@@ -1910,7 +1935,16 @@
     ],
     [
      "Traiectus"
-    ]
+    ],
+    "Argistillum",
+    "Cunetione",
+    "Derventio Coritanorum",
+    "Luentinum",
+    "Magis",
+    "Maromago",
+    "Verlucione",
+    "Vertis",
+    "Virosidum"
    ]
   },
   {
@@ -4241,6 +4275,8 @@
     ],
     "Dionysius of Halicarnassus",
     "Ctesias",
+    "Hecataeus of Abdera",
+    "Polyaenus",
     "Ephorus",
     "Theopompus",
     [
@@ -4409,7 +4445,20 @@
     ],
     [
      "Patrocles"
-    ]
+    ],
+    "Philo of Byblos",
+    "Eudoxus of Cnidus",
+    "Anaximander",
+    "Sextus Julius Africanus",
+    "Acusilaus",
+    "Antiochus of Syracuse",
+    "Marsyas of Pella",
+    "Craterus",
+    "Castor of Rhodes",
+    "Philinus of Agrigentum",
+    "Cincius Alimentus",
+    "Diyllus",
+    "Philostephanus"
    ],
    "deep": true
   },
@@ -13601,7 +13650,8 @@
      "Battle of Ludford Bridge",
      "Ludford Bridge",
      "Ludford",
-     "Rout of Ludford"
+     "Rout of Ludford",
+     "Rout of Ludford Bridge"
     ],
     [
      "Battle of Heworth Moor",
@@ -13642,6 +13692,14 @@
     [
      "Battle of Dintingdale",
      "dintingdale"
+    ],
+    [
+     "Battle of Piltown",
+     "Piltown"
+    ],
+    [
+     "Siege of London",
+     "Siege of London (1471)"
     ]
    ]
   },
@@ -14738,6 +14796,14 @@
     [
      "Canter of Coltbrig",
      "coltbridge"
+    ],
+    [
+     "Battle of Coille Bhan",
+     "Coille Bhan"
+    ],
+    [
+     "Battle of Glen Affric",
+     "Glen Affric"
     ]
    ]
   },
@@ -15297,7 +15363,8 @@
      "Bombardment of Odessa",
      "Odessa",
      "Siege of Odessa",
-     "Battle of Odessa"
+     "Battle of Odessa",
+     "1854 bombardment of Odessa"
     ],
     [
      "Bombardment of Solovetsky Monastery",
@@ -16214,57 +16281,849 @@
      "sinking of css alabama",
      "kearsarge and alabama"
     ],
-    [
-     "Siege of Knoxville"
-    ],
-    [
-     "Siege of Corinth"
-    ],
-    [
-     "Red River campaign"
-    ],
-    [
-     "Atlanta campaign"
-    ],
-    [
-     "Overland Campaign"
-    ],
-    [
-     "Peninsula Campaign"
-    ],
+    "Siege of Knoxville",
+    "Siege of Corinth",
+    "Red River campaign",
+    "Atlanta campaign",
+    "Overland Campaign",
+    "Peninsula Campaign",
     [
      "Valley Campaign",
      "jackson's valley campaign"
     ],
+    "Vicksburg campaign",
+    "Gettysburg campaign",
+    "Carolinas campaign",
+    "Franklin–Nashville campaign",
+    "Appomattox campaign",
+    "Tullahoma campaign",
+    "Maryland campaign",
+    "Northern Virginia campaign",
+    "Knoxville campaign",
+    "Bristoe campaign",
     [
-     "Vicksburg campaign"
+     "Siege of Yorktown",
+     "Yorktown"
+    ],
+    "First Battle of Kernstown",
+    [
+     "Battle of Sewell's Point",
+     "Sewell's Point"
     ],
     [
-     "Gettysburg campaign"
+     "Battle of Aquia Creek",
+     "Aquia Creek"
     ],
     [
-     "Carolinas campaign"
+     "Battle of Hoke's Run",
+     "Hoke's Run"
     ],
     [
-     "Franklin–Nashville campaign"
+     "Battle of Blackburn's Ford",
+     "Blackburn's Ford"
     ],
     [
-     "Appomattox campaign"
+     "Battle of Kessler's Cross Lanes",
+     "Kessler's Cross Lanes"
     ],
     [
-     "Tullahoma campaign"
+     "Battle of Hatteras Inlet Batteries",
+     "Hatteras Inlet Batteries"
+    ],
+    "Action at Blue Mills Landing",
+    [
+     "Battle of Barbourville",
+     "Barbourville"
     ],
     [
-     "Maryland campaign"
+     "Battle of Greenbrier River",
+     "Greenbrier River"
     ],
     [
-     "Northern Virginia campaign"
+     "Battle of Santa Rosa Island",
+     "Santa Rosa Island"
     ],
     [
-     "Knoxville campaign"
+     "Battle of Camp Wildcat",
+     "Camp Wildcat"
+    ],
+    "Engagement at Fredericktown",
+    [
+     "Battle of Ivy Mountain",
+     "Ivy Mountain"
     ],
     [
-     "Bristoe campaign"
+     "Battle of Chusto-Talasah",
+     "Chusto-Talasah"
+    ],
+    [
+     "Battle of Camp Allegheny",
+     "Camp Allegheny"
+    ],
+    [
+     "Battle of Rowlett's Station",
+     "Rowlett's Station"
+    ],
+    [
+     "Battle of Mount Zion Church",
+     "Mount Zion Church"
+    ],
+    [
+     "Battle of Cockpit Point",
+     "Cockpit Point"
+    ],
+    "Battle of Hancock",
+    [
+     "Battle of Roan's Tan Yard",
+     "Roan's Tan Yard"
+    ],
+    [
+     "Battle of Middle Creek",
+     "Middle Creek"
+    ],
+    [
+     "Battle of Fort Macon",
+     "Fort Macon"
+    ],
+    [
+     "Battle of South Mills",
+     "South Mills"
+    ],
+    [
+     "Battle of Eltham's Landing",
+     "Eltham's Landing"
+    ],
+    [
+     "Battle of Princeton Court House",
+     "Princeton Court House"
+    ],
+    [
+     "Battle of Hanover Court House",
+     "Hanover Court House"
+    ],
+    [
+     "Battle of Tranter's Creek",
+     "Tranter's Creek"
+    ],
+    [
+     "Battle of St. Charles",
+     "St. Charles"
+    ],
+    [
+     "Battle of Simmon's Bluff",
+     "Simmon's Bluff"
+    ],
+    [
+     "Battle of Garnett's & Golding's Farm",
+     "Garnett's & Golding's Farm"
+    ],
+    "Battle of Tampa",
+    [
+     "Battle of White Oak Swamp",
+     "White Oak Swamp"
+    ],
+    [
+     "Battle of Cotton Plant",
+     "Cotton Plant"
+    ],
+    [
+     "Battle of Kirksville",
+     "Kirksville"
+    ],
+    "First Battle of Donaldsonville",
+    "First Battle of Independence",
+    [
+     "Battle of Lone Jack",
+     "Lone Jack"
+    ],
+    [
+     "Battle of Fort Ridgely",
+     "Fort Ridgely"
+    ],
+    [
+     "Battle of Wood Lake",
+     "Wood Lake"
+    ],
+    [
+     "Battle of Saint John's Bluff",
+     "Saint John's Bluff"
+    ],
+    [
+     "Battle of Galveston Harbor",
+     "Galveston Harbor"
+    ],
+    [
+     "Battle of Hatchie Bridge",
+     "Hatchie Bridge"
+    ],
+    [
+     "Battle of Old Fort Wayne",
+     "Old Fort Wayne"
+    ],
+    [
+     "Battle of Georgia Landing",
+     "Georgia Landing"
+    ],
+    [
+     "Battle of Clark's Mill",
+     "Clark's Mill"
+    ],
+    "Battle of Kinston",
+    [
+     "Battle of White Hall",
+     "White Hall"
+    ],
+    [
+     "Battle of Goldsborough Bridge",
+     "Goldsborough Bridge"
+    ],
+    "Battle of Jackson, Tennessee",
+    [
+     "Battle of Parker's Cross Roads",
+     "Parker's Cross Roads"
+    ],
+    "Battle of Dover",
+    [
+     "Battle of Vaught's Hill",
+     "Vaught's Hill"
+    ],
+    [
+     "Battle of Brentwood",
+     "Brentwood"
+    ],
+    "Battle of Washington",
+    [
+     "Siege of Suffolk",
+     "Battle of Suffolk"
+    ],
+    [
+     "Battle of Vermilion Bayou",
+     "Vermilion Bayou"
+    ],
+    [
+     "Battle of Grand Gulf",
+     "Grand Gulf"
+    ],
+    [
+     "Battle of Day's Gap",
+     "Day's Gap"
+    ],
+    [
+     "Battle of Chalk Bluff",
+     "Chalk Bluff"
+    ],
+    "Battle of Jackson, Mississippi",
+    [
+     "Battle of Plains Store",
+     "Plains Store"
+    ],
+    [
+     "Battle of Lake Providence",
+     "Lake Providence"
+    ],
+    [
+     "Battle of LaFourche Crossing",
+     "LaFourche Crossing"
+    ],
+    "Second Battle of Donaldsonville",
+    [
+     "First Battle of Cabin Creek",
+     "Cabin Creek"
+    ],
+    [
+     "Battle of Williamsport",
+     "Williamsport"
+    ],
+    [
+     "Battle of Corydon",
+     "Corydon"
+    ],
+    [
+     "Battle of Kock's Plantation",
+     "Kock's Plantation"
+    ],
+    [
+     "Battle of Grimball's Landing",
+     "Grimball's Landing"
+    ],
+    [
+     "Battle of Buffington Island",
+     "Buffington Island"
+    ],
+    [
+     "Battle of Manassas Gap",
+     "Manassas Gap"
+    ],
+    [
+     "Battle of Big Mound",
+     "Big Mound"
+    ],
+    [
+     "Battle of Dead Buffalo Lake",
+     "Dead Buffalo Lake"
+    ],
+    [
+     "Battle of Salineville",
+     "Salineville"
+    ],
+    [
+     "Battle of Stony Lake",
+     "Stony Lake"
+    ],
+    [
+     "Battle of Whitestone Hill",
+     "Whitestone Hill"
+    ],
+    [
+     "Battle of Bayou Fourche",
+     "Bayou Fourche"
+    ],
+    [
+     "Battle of Davis's Cross Roads",
+     "Davis's Cross Roads"
+    ],
+    [
+     "Battle of Blountville",
+     "Blountville"
+    ],
+    [
+     "Battle of Stirling's Plantation",
+     "Stirling's Plantation"
+    ],
+    [
+     "Battle of Baxter Springs",
+     "Baxter Springs"
+    ],
+    [
+     "Battle of Blue Springs",
+     "Blue Springs"
+    ],
+    "First Battle of Auburn",
+    "Second Battle of Auburn",
+    [
+     "Battle of Fort Brooke",
+     "Fort Brooke"
+    ],
+    [
+     "Battle of Buckland Mills",
+     "Buckland Mills"
+    ],
+    [
+     "Battle of Pine Bluff",
+     "Pine Bluff"
+    ],
+    [
+     "Battle of Collierville",
+     "Collierville"
+    ],
+    [
+     "Battle of Droop Mountain",
+     "Droop Mountain"
+    ],
+    [
+     "Battle of Campbell's Station",
+     "Campbell's Station"
+    ],
+    [
+     "Battle of Bean's Station",
+     "Bean's Station"
+    ],
+    [
+     "Battle of Mossy Creek",
+     "Mossy Creek"
+    ],
+    [
+     "Battle of Dandridge",
+     "Dandridge"
+    ],
+    "Battle of Athens",
+    [
+     "Battle of Fair Garden",
+     "Fair Garden"
+    ],
+    [
+     "Battle of Morton's Ford",
+     "Morton's Ford"
+    ],
+    [
+     "Battle of Middle Boggy Depot",
+     "Middle Boggy Depot"
+    ],
+    [
+     "Battle of Walkerton",
+     "Walkerton"
+    ],
+    [
+     "Battle of Fort DeRussy",
+     "Fort DeRussy"
+    ],
+    [
+     "Battle of Paducah",
+     "Paducah"
+    ],
+    [
+     "Battle of Elkin's Ferry",
+     "Elkin's Ferry"
+    ],
+    [
+     "Battle of Prairie D'Ane",
+     "Prairie D'Ane"
+    ],
+    [
+     "Battle of Blair's Landing",
+     "Blair's Landing"
+    ],
+    [
+     "Battle of Monett's Ferry",
+     "Monett's Ferry"
+    ],
+    [
+     "Battle of Marks' Mills",
+     "Marks' Mills"
+    ],
+    [
+     "Battle of Albemarle Sound",
+     "Albemarle Sound"
+    ],
+    [
+     "Battle of Cove Mountain",
+     "Cove Mountain"
+    ],
+    [
+     "Battle of Mansura",
+     "Mansura"
+    ],
+    [
+     "Battle of Adairsville",
+     "Adairsville"
+    ],
+    [
+     "Battle of Yellow Bayou",
+     "Yellow Bayou"
+    ],
+    [
+     "Battle of Old River Lake",
+     "Old River Lake"
+    ],
+    [
+     "Battle of Marietta",
+     "Marietta"
+    ],
+    [
+     "Battle of Cynthiana",
+     "Cynthiana"
+    ],
+    [
+     "Battle of Jerusalem Plank Road",
+     "Jerusalem Plank Road"
+    ],
+    [
+     "Battle of Saint Mary's Church",
+     "Saint Mary's Church"
+    ],
+    [
+     "Battle of Staunton River Bridge",
+     "Staunton River Bridge"
+    ],
+    [
+     "Battle of Sappony Church",
+     "Sappony Church"
+    ],
+    [
+     "Battle of Tupelo",
+     "Tupelo"
+    ],
+    [
+     "Battle of Cool Spring",
+     "Cool Spring"
+    ],
+    [
+     "Battle of Rutherford's Farm",
+     "Rutherford's Farm"
+    ],
+    "Second Battle of Kernstown",
+    [
+     "Battle of Killdeer Mountain",
+     "Killdeer Mountain"
+    ],
+    [
+     "Battle of Folck's Mill",
+     "Folck's Mill"
+    ],
+    [
+     "Battle of Moorefield",
+     "Moorefield"
+    ],
+    [
+     "Battle of Guard Hill",
+     "Guard Hill"
+    ],
+    [
+     "Battle of Summit Point",
+     "Summit Point"
+    ],
+    [
+     "Battle of Smithfield Crossing",
+     "Smithfield Crossing"
+    ],
+    [
+     "Battle of Jonesborough",
+     "Jonesborough"
+    ],
+    [
+     "Battle of Berryville",
+     "Berryville"
+    ],
+    [
+     "Battle of Peebles' Farm",
+     "Peebles' Farm"
+    ],
+    "Battle of Saltville I",
+    [
+     "Battle of Darbytown and New Market",
+     "Darbytown and New Market"
+    ],
+    [
+     "Battle of Glasgow",
+     "Glasgow"
+    ],
+    "Second Battle of Independence",
+    [
+     "Battle of Marais des Cygnes",
+     "Marais des Cygnes"
+    ],
+    [
+     "Battle of Marmiton River",
+     "Marmiton River"
+    ],
+    [
+     "Battle of Fair Oaks & Darbytown Road",
+     "Fair Oaks & Darbytown Road"
+    ],
+    [
+     "Battle of Bull's Gap",
+     "Bull's Gap"
+    ],
+    [
+     "Battle of Columbia",
+     "Columbia"
+    ],
+    "Battle of Waynesboro, Georgia",
+    [
+     "Battle of Marion",
+     "Marion"
+    ],
+    "Battle of Saltville II",
+    [
+     "Battle of Wilmington",
+     "Wilmington"
+    ],
+    "Battle of Waynesboro, Virginia",
+    [
+     "Battle of Namozine Church",
+     "Namozine Church"
+    ],
+    [
+     "Battle of Amelia Springs",
+     "Amelia Springs"
+    ],
+    [
+     "Battle of Rice's Station",
+     "Rice's Station"
+    ],
+    [
+     "Battle of Sayler's Creek",
+     "Sayler's Creek"
+    ],
+    [
+     "Battle of Gloucester Point",
+     "Gloucester Point"
+    ],
+    [
+     "Battle of Fairfax Court House",
+     "Fairfax Court House"
+    ],
+    [
+     "Battle of Arlington Mills",
+     "Arlington Mills"
+    ],
+    [
+     "Battle of Pig Point",
+     "Pig Point"
+    ],
+    [
+     "Battle of Cole Camp",
+     "Cole Camp"
+    ],
+    [
+     "Battle of Mathias Point",
+     "Mathias Point"
+    ],
+    [
+     "Battle of Corrick's Ford",
+     "Corrick's Ford"
+    ],
+    [
+     "Battle of Scary Creek",
+     "Scary Creek"
+    ],
+    [
+     "First Battle of Mesilla",
+     "Mesilla"
+    ],
+    "Battle of Charleston",
+    [
+     "Battle of Lewinsville",
+     "Lewinsville"
+    ],
+    [
+     "Battle of Canada Alamosa",
+     "Canada Alamosa"
+    ],
+    [
+     "Battle of Cockle Creek",
+     "Cockle Creek"
+    ],
+    [
+     "Battle of the Head of Passes",
+     "Head of Passes"
+    ],
+    [
+     "Battle of Port Royal",
+     "Port Royal"
+    ],
+    "Skirmish at Blackwater Creek",
+    [
+     "Battle of Sacramento",
+     "Sacramento"
+    ],
+    [
+     "Battle of Stanwix Station",
+     "Stanwix Station"
+    ],
+    [
+     "Battle of Peralta",
+     "Peralta"
+    ],
+    [
+     "Battle of Whitney's Lane",
+     "Whitney's Lane"
+    ],
+    [
+     "Capture of Tucson",
+     "Tucson"
+    ],
+    [
+     "Battle of Lewisburg",
+     "Lewisburg"
+    ],
+    "First Battle of Pocotaligo",
+    [
+     "Battle of Good's Farm",
+     "Good's Farm"
+    ],
+    [
+     "Battle of the Nueces",
+     "Nueces"
+    ],
+    [
+     "Battle of Compton's Ferry",
+     "Compton's Ferry"
+    ],
+    [
+     "Battle of Britton's Lane",
+     "Britton's Lane"
+    ],
+    [
+     "Battle of Crampton's Gap",
+     "Crampton's Gap"
+    ],
+    "Battle of Pocotaligo",
+    "Skirmish at Island Mound",
+    [
+     "Battle of Unison",
+     "Unison"
+    ],
+    [
+     "Battle of Van Buren",
+     "Van Buren"
+    ],
+    "Skirmish at Cedar Creek",
+    [
+     "Battle of Portland Harbor",
+     "Portland Harbor"
+    ],
+    [
+     "Battle of Sporting Hill",
+     "Sporting Hill"
+    ],
+    [
+     "Battle of Carlisle",
+     "Carlisle"
+    ],
+    [
+     "Battle of Hunterstown",
+     "Hunterstown"
+    ],
+    [
+     "Battle of Fairfield",
+     "Fairfield"
+    ],
+    [
+     "Battle of Tebbs Bend",
+     "Tebbs Bend"
+    ],
+    [
+     "Battle of Funkstown",
+     "Funkstown"
+    ],
+    "Skirmish near Brooklyn, Kansas",
+    [
+     "Battle of White Sulphur Springs",
+     "White Sulphur Springs"
+    ],
+    [
+     "Battle of Bayou Meto",
+     "Bayou Meto"
+    ],
+    [
+     "Battle of Cherokee Station",
+     "Cherokee Station"
+    ],
+    [
+     "Battle of James City",
+     "James City"
+    ],
+    [
+     "Battle of Brown's Ferry",
+     "Brown's Ferry"
+    ],
+    [
+     "Battle of Bayou Bourbeux",
+     "Bayou Bourbeux"
+    ],
+    [
+     "Battle of Rogersville",
+     "Rogersville"
+    ],
+    [
+     "Battle of Laredo",
+     "Laredo"
+    ],
+    [
+     "Battle of Salyersville",
+     "Salyersville"
+    ],
+    [
+     "Battle of Calcasieu Pass",
+     "Calcasieu Pass"
+    ],
+    [
+     "Battle of Meadow Bridge",
+     "Meadow Bridge"
+    ],
+    [
+     "Battle of Camden Point",
+     "Camden Point"
+    ],
+    [
+     "Battle of Brown's Mill",
+     "Brown's Mill"
+    ],
+    [
+     "Battle of Fort Smith",
+     "Fort Smith"
+    ],
+    [
+     "Battle of Gainesville",
+     "Gainesville"
+    ],
+    [
+     "Battle of Sulphur Creek Trestle",
+     "Sulphur Creek Trestle"
+    ],
+    [
+     "Battle of Marianna",
+     "Marianna"
+    ],
+    [
+     "Capture of Sedalia",
+     "Sedalia"
+    ],
+    [
+     "Battle of Ladiga",
+     "Ladiga"
+    ],
+    [
+     "Battle of Morristown",
+     "Morristown"
+    ],
+    [
+     "Battle of Anthony's Hill",
+     "Anthony's Hill"
+    ],
+    [
+     "Battle of Trent's Reach",
+     "Trent's Reach"
+    ],
+    [
+     "Battle of Broxton Bridge",
+     "Broxton Bridge"
+    ],
+    [
+     "Battle of Fort Myers",
+     "Fort Myers"
+    ],
+    [
+     "Battle of Morrisville",
+     "Morrisville"
+    ],
+    [
+     "Battle of West Point",
+     "West Point"
+    ],
+    [
+     "Battle of Munford",
+     "Munford"
+    ],
+    [
+     "Battle of Anderson",
+     "Anderson"
+    ],
+    [
+     "Siege of Tubac",
+     "Tubac"
+    ],
+    "First Battle of Dragoon Springs",
+    "Second Battle of Dragoon Springs",
+    [
+     "Battle of Apache Pass",
+     "Apache Pass"
+    ],
+    "Battles of New Ulm",
+    [
+     "Battle of Birch Coulee",
+     "Birch Coulee"
+    ],
+    [
+     "Battle of Acton",
+     "Acton"
+    ],
+    [
+     "Battle of Canyon de Chelly",
+     "Canyon de Chelly"
+    ],
+    [
+     "First Battle of Adobe Walls",
+     "Adobe Walls"
+    ],
+    [
+     "Battle of Dove Creek",
+     "Dove Creek"
+    ],
+    [
+     "Battle of Fort Buchanan",
+     "Fort Buchanan"
     ]
    ]
   },
@@ -16634,7 +17493,9 @@
     ],
     [
      "Battle of Weitzel's Mill",
-     "Weitzel's Mill"
+     "Weitzel's Mill",
+     "Battle of Wetzell's Mill",
+     "Wetzell's Mill"
     ],
     [
      "Battle of Haw River",
@@ -16694,7 +17555,9 @@
     ],
     [
      "Battle of St. Kitts",
-     "St. Kitts"
+     "St. Kitts",
+     "Battle of Saint Kitts",
+     "Saint Kitts"
     ],
     [
      "Battle of Cape Henry",
@@ -16702,7 +17565,8 @@
     ],
     [
      "Battle of Dogger Bank (1781)",
-     "Dogger Bank (1781)"
+     "Dogger Bank (1781)",
+     "Battle of Dogger Bank"
     ],
     [
      "Battle of Sadras",
@@ -16730,7 +17594,8 @@
     ],
     [
      "Battle of Baton Rouge (1779)",
-     "Baton Rouge (1779)"
+     "Baton Rouge (1779)",
+     "Battle of Baton Rouge"
     ],
     [
      "Battle of Fort Bute",
@@ -16766,14 +17631,12 @@
      "fort st jean"
     ],
     [
-     "Siege of Fort Motte"
+     "Siege of Fort Motte",
+     "Battle of Fort Motte",
+     "Fort Motte"
     ],
-    [
-     "Siege of Augusta"
-    ],
-    [
-     "Siege of Fort Henry (1777)"
-    ],
+    "Siege of Augusta",
+    "Siege of Fort Henry (1777)",
     [
      "Siege of Fort Vincennes",
      "vincennes"
@@ -16790,25 +17653,396 @@
      "Invasion of Minorca (1781)",
      "siege of fort st philip"
     ],
+    "Siege of Mobile (1780)",
     [
-     "Siege of Mobile (1780)"
+     "Capture of St. Vincent",
+     "Capture of Saint Vincent",
+     "Saint Vincent"
     ],
     [
-     "Capture of St. Vincent"
-    ],
-    [
-     "Capture of Dominica"
+     "Capture of Dominica",
+     "Invasion of Dominica"
     ],
     [
      "Raid on Whitehaven",
      "whitehaven"
     ],
-    [
-     "Siege of Cuddalore"
-    ],
+    "Siege of Cuddalore",
     [
      "Battle of Kaskaskia",
      "capture of kaskaskia"
+    ],
+    [
+     "Siege of Boonesborough",
+     "Boonesborough"
+    ],
+    [
+     "Capture of Sint Eustatius",
+     "Sint Eustatius"
+    ],
+    [
+     "Capture of Fort William and Mary",
+     "Fort William and Mary"
+    ],
+    [
+     "Capture of Turtle Bay Depot",
+     "Turtle Bay Depot"
+    ],
+    "Battle of Gloucester",
+    [
+     "Siege of Savage's Old Fields",
+     "Savage's Old Fields"
+    ],
+    [
+     "Battle of Great Cane Brake",
+     "Great Cane Brake"
+    ],
+    [
+     "Battle of the Rice Boats",
+     "Rice Boats"
+    ],
+    [
+     "Battle of Round Mountain",
+     "Round Mountain"
+    ],
+    [
+     "Battle of Turtle Gut Inlet",
+     "Turtle Gut Inlet"
+    ],
+    [
+     "Battle of McDowell's Station",
+     "McDowell's Station"
+    ],
+    [
+     "Battle of Lindley's Fort",
+     "Lindley's Fort"
+    ],
+    [
+     "Battle of Coweecho River",
+     "Coweecho River"
+    ],
+    [
+     "Battle of Mamaroneck",
+     "Mamaroneck"
+    ],
+    [
+     "Battle of Fort Cumberland",
+     "Fort Cumberland"
+    ],
+    "Battle of Fort Lee",
+    [
+     "Battle of Millstone",
+     "Millstone"
+    ],
+    [
+     "Battle of Punk Hill",
+     "Punk Hill"
+    ],
+    [
+     "Battle of Thomas Creek",
+     "Thomas Creek"
+    ],
+    [
+     "Battle of the Flockey",
+     "Flockey"
+    ],
+    "Battle of Staten Island",
+    [
+     "Siege of Fort Henry",
+     "Fort Henry"
+    ],
+    [
+     "Battle of Matson's Ford",
+     "Matson's Ford"
+    ],
+    "Battle of Barbados",
+    [
+     "Battle of Cobleskill",
+     "Cobleskill"
+    ],
+    [
+     "Battle of Alligator Bridge",
+     "Alligator Bridge"
+    ],
+    [
+     "Battle of Edgar's Lane",
+     "Edgar's Lane"
+    ],
+    [
+     "Battle of Chestnut Neck",
+     "Chestnut Neck"
+    ],
+    "Affair at Little Egg Harbor",
+    [
+     "Action of 12 December 1779",
+     "12 December 1779"
+    ],
+    "Battle of Beaufort",
+    [
+     "Battle of Chillicothe",
+     "Chillicothe"
+    ],
+    [
+     "Capture of Grenada",
+     "Grenada"
+    ],
+    [
+     "Battle of Lake Pontchartrain",
+     "Lake Pontchartrain"
+    ],
+    [
+     "Action of 14 September 1779",
+     "14 September 1779"
+    ],
+    [
+     "Action of 6 October 1779",
+     "6 October 1779"
+    ],
+    [
+     "Battle of San Fernando de Omoa",
+     "San Fernando de Omoa"
+    ],
+    [
+     "Action of 11 November 1779",
+     "11 November 1779"
+    ],
+    [
+     "Action of 20 November 1779",
+     "20 November 1779"
+    ],
+    [
+     "Action of 8 January 1780",
+     "8 January 1780"
+    ],
+    [
+     "Battle of Young's House",
+     "Young's House"
+    ],
+    [
+     "Battle of Van Creek",
+     "Van Creek"
+    ],
+    [
+     "Battle of Fort Charlotte",
+     "Fort Charlotte"
+    ],
+    "Battle of St. Louis",
+    [
+     "Battle of Connecticut Farms",
+     "Connecticut Farms"
+    ],
+    [
+     "Battle of Mobley's Meeting House",
+     "Mobley's Meeting House"
+    ],
+    [
+     "Battle of Bull's Ferry",
+     "Bull's Ferry"
+    ],
+    [
+     "Battle of Colson's Mill",
+     "Colson's Mill"
+    ],
+    [
+     "Battle of Pekowee",
+     "Pekowee"
+    ],
+    [
+     "Action of 9 August 1780",
+     "9 August 1780"
+    ],
+    [
+     "Action of 10 August 1780",
+     "10 August 1780"
+    ],
+    [
+     "Action of 13 August 1780",
+     "13 August 1780"
+    ],
+    [
+     "Battle of Black Mingo",
+     "Black Mingo"
+    ],
+    [
+     "Battle of Graham's Fort",
+     "Graham's Fort"
+    ],
+    [
+     "Battle of Wahab's Plantation",
+     "Wahab's Plantation"
+    ],
+    [
+     "Action of 30 September 1780",
+     "30 September 1780"
+    ],
+    [
+     "Battle of McIntyre Farm",
+     "McIntyre Farm"
+    ],
+    [
+     "Battle of Shallow Ford",
+     "Shallow Ford"
+    ],
+    [
+     "Battle of Tearcoat Swamp",
+     "Tearcoat Swamp"
+    ],
+    [
+     "Battle of Fort St. George",
+     "Fort St. George"
+    ],
+    "Battle of Mobile",
+    [
+     "Battle of Summerfield",
+     "Summerfield"
+    ],
+    [
+     "Battle of Harts Mill",
+     "Harts Mill"
+    ],
+    [
+     "Battle of Beattie's Mill",
+     "Beattie's Mill"
+    ],
+    [
+     "Siege of Fort Watson",
+     "Fort Watson"
+    ],
+    [
+     "Action of 1 May 1781",
+     "1 May 1781"
+    ],
+    [
+     "Battle of Pine's Bridge",
+     "Pine's Bridge"
+    ],
+    [
+     "Battle of Portevent's Mill",
+     "Portevent's Mill"
+    ],
+    "Invasion of Tobago",
+    [
+     "Action of 30 May 1781",
+     "30 May 1781"
+    ],
+    [
+     "Battle of Cox's Mill",
+     "Cox's Mill"
+    ],
+    "Naval battle of Louisbourg",
+    [
+     "Battle of Piqua",
+     "Piqua"
+    ],
+    "Battle of Elizabethtown",
+    [
+     "Battle of Fort Slongo",
+     "Fort Slongo"
+    ],
+    [
+     "Battle of Raft Swamp",
+     "Raft Swamp"
+    ],
+    [
+     "Battle of Videau's Bridge",
+     "Videau's Bridge"
+    ],
+    [
+     "Action of 15 January 1782",
+     "15 January 1782"
+    ],
+    [
+     "Capture of Demerara and Essequibo",
+     "Demerara and Essequibo"
+    ],
+    [
+     "Capture of Montserrat",
+     "Montserrat"
+    ],
+    [
+     "Battle of Wambaw",
+     "Wambaw"
+    ],
+    [
+     "Battle of Roatán",
+     "Roatán"
+    ],
+    [
+     "Action of 16 March 1782",
+     "16 March 1782"
+    ],
+    [
+     "Battle of Little Mountain",
+     "Little Mountain"
+    ],
+    [
+     "Battle of Delaware Bay",
+     "Delaware Bay"
+    ],
+    [
+     "Battle of the Black River",
+     "Black River"
+    ],
+    [
+     "Action of 20–21 April 1782",
+     "20–21 April 1782"
+    ],
+    [
+     "Capture of the Bahamas",
+     "Bahamas"
+    ],
+    "Naval battle off Halifax",
+    [
+     "Siege of Bryan Station",
+     "Bryan Station"
+    ],
+    [
+     "Action of 4 September 1782",
+     "4 September 1782"
+    ],
+    [
+     "Action of 5 September 1782",
+     "5 September 1782"
+    ],
+    [
+     "Action of 15 September 1782",
+     "15 September 1782"
+    ],
+    [
+     "Action of 18 October 1782",
+     "18 October 1782"
+    ],
+    [
+     "Battle of James Island",
+     "James Island"
+    ],
+    [
+     "Action of 6 December 1782",
+     "6 December 1782"
+    ],
+    [
+     "Battle of the Delaware Capes",
+     "Delaware Capes"
+    ],
+    [
+     "Battle of Cedar Bridge",
+     "Cedar Bridge"
+    ],
+    [
+     "Action of 2 January 1783",
+     "2 January 1783"
+    ],
+    [
+     "Action of 22 January 1783",
+     "22 January 1783"
+    ],
+    [
+     "Action of 15 February 1783",
+     "15 February 1783"
+    ],
+    [
+     "Action of 17 February 1783",
+     "17 February 1783"
     ]
    ],
    "deep": true
@@ -20311,7 +21545,26 @@
     ],
     [
      "Menoetius"
-    ]
+    ],
+    "Phrontis",
+    "Laocoön",
+    "Eurymedon",
+    "Phlogius",
+    "Deileon",
+    "Cytissorus",
+    "Ialmenus",
+    "Leitus",
+    "Phanus",
+    "Staphylus",
+    "Phocus",
+    "Thersanon",
+    "Tydeus",
+    "Armenus",
+    "Melas",
+    "Iphis",
+    "Hippalcimus",
+    "Priasus",
+    "Glaucus"
    ],
    "deep": true
   },
