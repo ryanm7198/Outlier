@@ -2091,7 +2091,8 @@
     [
      "Marburg",
      "marburg virus",
-     "Marburg haemorrhagic fever"
+     "Marburg haemorrhagic fever",
+     "Marburg hemorrhagic fever"
     ],
     [
      "Hand, foot and mouth disease",
@@ -2142,11 +2143,13 @@
     "Lujo",
     [
      "Machupo",
-     "Bolivian haemorrhagic fever"
+     "Bolivian haemorrhagic fever",
+     "Bolivian hemorrhagic fever"
     ],
     [
      "Junin",
-     "Argentine haemorrhagic fever"
+     "Argentine haemorrhagic fever",
+     "Argentine hemorrhagic fever"
     ],
     "Kyasanur Forest disease",
     "Omsk haemorrhagic fever",
@@ -2158,7 +2161,10 @@
     "Barmah Forest virus",
     "Murray Valley encephalitis",
     "St Louis encephalitis",
-    "Eastern equine encephalitis",
+    [
+     "Eastern equine encephalitis",
+     "EEE"
+    ],
     "Western equine encephalitis",
     "Venezuelan equine encephalitis",
     "La Crosse encephalitis",
@@ -2179,12 +2185,23 @@
     "Acute flaccid myelitis",
     "Rhinovirus",
     "Adenovirus infection",
-    "Parainfluenza",
-    "Human metapneumovirus",
+    [
+     "Parainfluenza",
+     "human parainfluenza virus infection",
+     "parainfluenza virus"
+    ],
+    [
+     "Human metapneumovirus",
+     "HMPV",
+     "metapneumovirus"
+    ],
     "Bocavirus",
     "Congenital rubella",
     "Congenital CMV",
-    "Viral haemorrhagic fever",
+    [
+     "Viral haemorrhagic fever",
+     "viral hemorrhagic fever"
+    ],
     "Dengue haemorrhagic fever",
     "Long COVID",
     "Post-polio syndrome",
@@ -2340,11 +2357,13 @@
     "Bourbon virus",
     [
      "Guanarito",
-     "Venezuelan haemorrhagic fever"
+     "Venezuelan haemorrhagic fever",
+     "Venezuelan hemorrhagic fever"
     ],
     [
      "Sabia",
-     "Brazilian haemorrhagic fever"
+     "Brazilian haemorrhagic fever",
+     "Brazilian hemorrhagic fever"
     ],
     "Bwamba fever",
     [
@@ -2376,7 +2395,29 @@
     "Congenital varicella syndrome",
     "JC virus",
     "Primary effusion lymphoma",
-    "Malignant catarrhal fever"
+    "Malignant catarrhal fever",
+    [
+     "Kaposi's sarcoma",
+     "Kaposi sarcoma"
+    ],
+    "Oropouche fever",
+    "Rhinovirus infection",
+    "Enterovirus infection",
+    [
+     "Haemorrhagic fever with renal syndrome",
+     "hemorrhagic fever with renal syndrome",
+     "HFRS"
+    ],
+    "Astrovirus infection",
+    [
+     "BK virus infection",
+     "BK virus"
+    ],
+    "Human bocavirus infection",
+    [
+     "HTLV-1 infection",
+     "Human T-lymphotropic virus 1 infection"
+    ]
    ]
   },
   {
@@ -8197,7 +8238,8 @@
     "C/2014 OG392",
     "P/2006 HR30",
     "C/2020 X3",
-    "C/2002 O4"
+    "C/2002 O4",
+    "29P/Schwassmann–Wachmann"
    ]
   },
   {
