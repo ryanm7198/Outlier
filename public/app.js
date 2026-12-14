@@ -1288,6 +1288,7 @@ function home() {
         <button class="mini" id="board"><span class="mini-ic">${ic('trophy')}</span><b>Leaderboard</b><small>Today, week, all time</small></button>
         <button class="mini" id="you"><span class="mini-ic">${avatar(store.get('outlier.name', '') || 'You', store.get('outlier.color', 0), store.get('outlier.look'))}</span><b>You</b><small>Stats, badges &amp; look</small></button>
       </div>
+      ${mode('invite', 'share', 'Invite a friend', plan.paywall ? `They get a free ${refLength()} of Outlier Plus` : 'Send them a link to play')}
     </div>
     ${accountLine()}
     <details class="card how">
@@ -1304,6 +1305,7 @@ function home() {
   $('#party').onclick = () => partyMenu();
   $('#you').onclick = youPage;
   $('#board').onclick = () => boardMenu();
+  $('#invite').onclick = inviteFriend;
   $('#settings').onclick = () => settingsScreen();
   $('#dailyHome').onclick = () => startDaily('all');
   remindWire();
@@ -1424,10 +1426,10 @@ function dailyCardHTML() {
 
 // ------------------------------------------------------------ account
 
-let me = null, signinOn = false, plan = { plus: true, paywall: false, claim: null, payments: false, price: '', subscribed: false };   // me = { email } when signed in; signinOn = the server can email sign-in links
+let me = null, signinOn = false, plan = { plus: true, paywall: false, claim: null, payments: false, price: '', subscribed: false, trialUntil: 0, refDays: 30 };   // me = { email } when signed in; signinOn = the server can email sign-in links
 
 async function loadMe(again = true) {
-  try { const r = await api('/api/me'); me = r.user; signinOn = !!r.signin; plan = { plus: r.plus !== false, paywall: !!r.paywall, claim: r.claim || null, payments: !!r.payments, price: r.price || '', subscribed: !!r.subscribed }; serverToday = r.today || ''; if (me) { if (r.streak) adoptStreak(r.streak); else if (streakNow().n) api('/api/streak', { carry: store.get('outlier.streak', {}) }).then(adoptStreak).catch(() => {}); } } catch { me = null; }
+  try { const r = await api('/api/me'); me = r.user; signinOn = !!r.signin; plan = { plus: r.plus !== false, paywall: !!r.paywall, claim: r.claim || null, payments: !!r.payments, price: r.price || '', subscribed: !!r.subscribed, trialUntil: r.trialUntil || 0, refDays: r.refDays || 30 }; serverToday = r.today || ''; if (me) { if (r.streak) adoptStreak(r.streak); else if (streakNow().n) api('/api/streak', { carry: store.get('outlier.streak', {}) }).then(adoptStreak).catch(() => {}); } } catch { me = null; }
   if (!me && store.get('outlier.session', '')) {   // a stale saved token: drop it and let the sign-in cookie (if any) speak
     store.del('outlier.session');
     if (again) return loadMe(false);
@@ -1437,7 +1439,7 @@ async function loadMe(again = true) {
 function accountLine() {
   if (!me && !signinOn) return '';   // hidden until the server has email sending set up
   return me
-    ? `<p class="acct muted center">Signed in as <b>${esc(me.email)}</b>${plan.paywall && plan.plus ? ' · <b>Plus</b>' : ''}${plan.subscribed ? ' · <button class="link" id="manage">Manage</button>' : ''} · <button class="link" id="signout">Sign out</button></p>`
+    ? `<p class="acct muted center">Signed in as <b>${esc(me.email)}</b>${plan.paywall && plan.plus ? ` · <b>Plus</b>${!plan.subscribed && plan.trialUntil * 1000 > Date.now() ? ` free until ${trialEnd()}` : ''}` : ''}${plan.subscribed ? ' · <button class="link" id="manage">Manage</button>' : ''} · <button class="link" id="signout">Sign out</button></p>`
     : `<p class="acct muted center"><button class="link" id="signin">Sign in</button> to keep your history</p>`;
 }
 
@@ -1478,6 +1480,7 @@ function signInScreen(sent = null) {
         store.set('outlier.session', r.session);
         await loadMe();
         toast('Signed in');
+        await claimRef();
         home();
       } catch (e) { toast(e.message); $('#codego').disabled = false; }
     };
@@ -1507,6 +1510,47 @@ function signInScreen(sent = null) {
   $('#email').onkeydown = e => { if (e.key === 'Enter') go(); };
 }
 
+// ---- invite a friend: a new player who signs in from your link gets a free spell of Plus
+const refLength = (d = plan.refDays) => d % 7 === 0 && d < 28 ? (d === 7 ? 'week' : `${d / 7} weeks`) : d >= 28 && d <= 31 ? 'month' : `${d} days`;
+const trialEnd = () => new Date(plan.trialUntil * 1000).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+
+async function inviteFriend() {
+  let r;
+  try { r = await api('/api/ref/code', { cid: playerId() }); } catch (e) { return toast(e.message); }
+  const url = `${location.origin}/?ref=${r.code}`;
+  shareText(r.paywall ? `Try Outlier, the daily trivia game where the rarest right answer wins. This link gets you a free ${refLength(r.days)} of Outlier Plus:`
+    : 'Try Outlier, the daily trivia game where the rarest right answer wins:', url);
+}
+
+async function claimRef() {   // after signing in: start the free Plus from a friend's link, if one is waiting
+  const code = store.get('outlier.ref', '');
+  if (!code || !me) return;
+  try {
+    const r = await api('/api/ref/claim', { code, cid: playerId() });
+    store.del('outlier.ref');
+    await loadMe();
+    if (plan.paywall) toast(`Your free ${refLength(r.days)} of Outlier Plus has started`);
+  } catch (e) {
+    if (e.status !== 401) { store.del('outlier.ref'); if (plan.paywall) toast(e.message); }
+  }
+}
+
+function refWelcome(days) {
+  stopTimer();
+  const gift = plan.paywall && !plan.plus;
+  show(`<div class="hero"><div class="logo">Outl<b>i</b>er</div><p>Give the answer nobody else did.</p></div>
+    <div class="card center stack"><span class="mode-ic">${ic('sparkles')}</span>
+      <h2>${gift ? `A friend sent you a free ${refLength(days)} of Outlier Plus` : 'A friend sent you Outlier'}</h2>
+      <p class="muted">Every day there are seven new prompts. Any right answer scores, and the rarer it is, the more it is worth.</p>
+      ${gift ? `<p class="muted">${me ? 'Start it now to unlock' : 'Sign in with your email (free, no password) to start it. Plus unlocks'} quick games in any category, every daily, the archive and bigger party rooms.</p>` : ''}</div>
+    <button class="btn primary big" id="refDaily">${ic('calendar')}<span><b>Play today's Daily seven</b></span></button>
+    ${gift ? `<button class="btn" id="refClaim">${me ? `Start my free ${refLength(days)}` : `Sign in to start my free ${refLength(days)}`}</button>` : ''}
+    <button class="btn" id="refHome">Look around first</button>`);
+  $('#refDaily').onclick = () => startDaily('all');
+  $('#refHome').onclick = home;
+  if ($('#refClaim')) $('#refClaim').onclick = async () => { if (!me) return signInScreen(); await claimRef(); home(); };
+}
+
 async function finishLogin(token) {
   history.replaceState(null, '', location.pathname);
   try {
@@ -1514,6 +1558,7 @@ async function finishLogin(token) {
     store.set('outlier.session', r.session);
     await loadMe();
     toast('Signed in');
+    await claimRef();
   } catch (e) { toast(e.message); }
 }
 
@@ -4201,6 +4246,17 @@ async function pushBoot() {
     history.replaceState(null, '', location.pathname);
     for (let i = 0; i < 8 && !plan.subscribed; i++) { await new Promise(r => setTimeout(r, 1500)); await loadMe(); }
     toast(plan.subscribed ? 'Welcome to Outlier Plus!' : 'Payment received. Plus will switch on in a moment.');
+  }
+  if (params.get('ref')) {   // a friend's invite link
+    history.replaceState(null, '', location.pathname);
+    const code = params.get('ref').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+    let r = null;
+    try { r = await api(`/api/ref/check?code=${code}`); } catch { /* fall through to the menu */ }
+    if (r && r.ok) {
+      store.set('outlier.ref', code);
+      if (me) await claimRef();
+      return me && plan.plus && !plan.trialUntil ? home() : refWelcome(r.days);
+    }
   }
   const invite = params.get('room');
   const challenge = location.pathname.startsWith('/c/') && readChallenge(location.pathname);

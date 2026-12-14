@@ -66,6 +66,9 @@ REMIND_HOUR = 19   # UK time from which a streak at risk gets its one reminder o
 LOOK_RX = re.compile(r"[0-9a-z]{4,5}")   # a party character: head, eyes, mouth, hat, face (one character each)
 PASS_PREFIX = "pass:"   # pass accounts have no email; their "email" column is pass:<random>
 PLUS_EMAILS = {e.strip().lower() for e in os.environ.get("OUTLIER_PLUS_EMAILS", "").split(",") if e.strip()}   # always full access
+REF_DAYS = int(os.environ.get("OUTLIER_REF_DAYS", "30"))   # free Plus for a new player who comes in on a friend's invite link
+REF_NEW_DAYS = 3        # only accounts made in the last few days count as new players
+REF_CAP = 25            # most free trials one invite link can give out in 30 days
 STRIPE_KEY = os.environ.get("STRIPE_SECRET_KEY", "")          # Stripe secret key (sk_test_... while testing)
 STRIPE_PRICE = os.environ.get("STRIPE_PRICE_ID", "")           # the monthly Outlier Plus price (price_...)
 STRIPE_HOOK = os.environ.get("STRIPE_WEBHOOK_SECRET", "")      # signing secret of the webhook endpoint (whsec_...)
@@ -593,6 +596,8 @@ def open_db():
     DB.execute("CREATE TABLE IF NOT EXISTS leagues (code TEXT PRIMARY KEY, name TEXT, owner_cid TEXT, created INTEGER)")
     DB.execute("CREATE TABLE IF NOT EXISTS league_members (code TEXT, cid TEXT, name TEXT, joined INTEGER, PRIMARY KEY (code, cid))")
     DB.execute("CREATE INDEX IF NOT EXISTS league_members_cid ON league_members (cid)")
+    DB.execute("CREATE TABLE IF NOT EXISTS ref_codes (code TEXT PRIMARY KEY, cid TEXT UNIQUE, created INTEGER)")   # invite-a-friend links
+    DB.execute("CREATE TABLE IF NOT EXISTS plus_trials (user_id INTEGER PRIMARY KEY, until INTEGER, code TEXT, created INTEGER)")
     for table in ("scores", "league_members"):   # names from before the profanity filter
         rude = [n for (n,) in DB.execute(f"SELECT DISTINCT name FROM {table}") if is_rude(n)]
         DB.executemany(f"UPDATE {table} SET name = 'Player' WHERE name = ?", [(n,) for n in rude])
@@ -857,7 +862,75 @@ def is_plus(user=None):
     if not PAYWALL:
         return True
     return bool(user and (user["email"] in PLUS_EMAILS or (PASS_CODE and user["email"].startswith(PASS_PREFIX))
-                          or sub_status(user["id"]) in LIVE_SUB))
+                          or sub_status(user["id"]) in LIVE_SUB or trial_until(user["id"]) > time.time()))
+
+
+def trial_until(uid):
+    row = DB.execute("SELECT until FROM plus_trials WHERE user_id = ?", (uid,)).fetchone()
+    return row[0] if row else 0
+
+
+# ---- invite a friend: each device gets a short link; a new player who signs in from it gets REF_DAYS of Plus
+
+REF_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"   # no 0/O or 1/I
+
+
+def ref_code(body):
+    cid = clean_cid(body.get("cid"))
+    if len(cid) < 8:
+        raise ApiError(400, "Missing player id")
+    row = DB.execute("SELECT code FROM ref_codes WHERE cid = ?", (cid,)).fetchone()
+    if row:
+        return {"code": row[0], "days": REF_DAYS, "paywall": PAYWALL}
+    now = int(time.time())
+    if DB.execute("SELECT COUNT(*) FROM ref_codes WHERE created > ?", (now - 3600,)).fetchone()[0] >= 600:
+        raise ApiError(429, "Lots of people are inviting friends. Try again shortly.")
+    for _ in range(20):
+        code = "".join(secrets.choice(REF_ALPHABET) for _ in range(6))
+        try:
+            DB.execute("INSERT INTO ref_codes VALUES (?, ?, ?)", (code, cid, now))
+            DB.commit()
+            return {"code": code, "days": REF_DAYS, "paywall": PAYWALL}
+        except sqlite3.IntegrityError:
+            continue
+    raise ApiError(503, "Could not make an invite link. Try again.")
+
+
+def clean_ref(code):
+    return re.sub(r"[^A-Z0-9]", "", str(code or "").upper())[:6]
+
+
+def ref_check(q):
+    code = clean_ref(q.get("code"))
+    ok = bool(code and DB.execute("SELECT 1 FROM ref_codes WHERE code = ?", (code,)).fetchone())
+    return {"ok": ok, "days": REF_DAYS, "paywall": PAYWALL}
+
+
+def ref_claim(body):
+    user = current_user()
+    if not user:
+        raise ApiError(401, "Sign in (it is free) to start your free Plus")
+    code, cid = clean_ref(body.get("code")), clean_cid(body.get("cid"))
+    row = DB.execute("SELECT cid FROM ref_codes WHERE code = ?", (code,)).fetchone()
+    if not row:
+        raise ApiError(404, "That invite link is not valid")
+    if row[0] == cid or DB.execute("SELECT 1 FROM ref_codes WHERE code = ? AND cid IN "
+                                   "(SELECT cid FROM cid_plays WHERE user_id = ?)", (code, user["id"])).fetchone():
+        raise ApiError(400, "That is your own invite link. Send it to a friend instead.")
+    if user["email"].startswith(PASS_PREFIX) or user["email"] in PLUS_EMAILS or sub_status(user["id"]) in LIVE_SUB:
+        raise ApiError(400, "You already have Outlier Plus")
+    if DB.execute("SELECT 1 FROM plus_trials WHERE user_id = ?", (user["id"],)).fetchone():
+        raise ApiError(400, "You have already had a free Plus trial on this account")
+    now = int(time.time())
+    created = DB.execute("SELECT created FROM users WHERE id = ?", (user["id"],)).fetchone()[0] or 0
+    if created < now - REF_NEW_DAYS * 86400:
+        raise ApiError(400, "Free Plus from invite links is for new players")
+    if DB.execute("SELECT COUNT(*) FROM plus_trials WHERE code = ? AND created > ?", (code, now - 30 * 86400)).fetchone()[0] >= REF_CAP:
+        raise ApiError(429, "That invite link has given out all its free trials for now")
+    until = now + REF_DAYS * 86400
+    DB.execute("INSERT INTO plus_trials VALUES (?, ?, ?, ?)", (user["id"], until, code, now))
+    DB.commit()
+    return {"ok": True, "until": until, "days": REF_DAYS}
 
 
 LIVE_SUB = ("active", "trialing", "past_due")   # past_due keeps access while Stripe retries the card
@@ -3059,6 +3132,8 @@ def api_get(path, q):
         out = public_prompt(pick_balanced(q.get("cat", "all"), tags, ids, seen, 1)[0])
         out.update(roundMs=ROUND_S * 1000, poolSize=len(ids))
         return out
+    if path == "/api/ref/check":
+        return ref_check(q)
     if path == "/api/push/key":
         return {"enabled": PUSH, "key": VAPID_PUBLIC if PUSH else ""}
     if path == "/api/me":
@@ -3071,6 +3146,7 @@ def api_get(path, q):
                 "plus": is_plus(user), "paywall": PAYWALL, "claim": claim,
                 "payments": bool(STRIPE_KEY and STRIPE_PRICE), "price": PRICE_LABEL,
                 "subscribed": bool(user and sub_status(user["id"]) in LIVE_SUB),
+                "trialUntil": trial_until(user["id"]) if user else 0, "refDays": REF_DAYS,
                 "streak": streak_for(user["id"]) if user else None, "today": datetime.date.today().isoformat()}
     if path == "/api/stats":
         return stats()
@@ -3117,6 +3193,10 @@ def api_post(path, body):
         return cast_vote(body)
     if path == "/api/streak":
         return bump_streak(body)
+    if path == "/api/ref/code":
+        return ref_code(body)
+    if path == "/api/ref/claim":
+        return ref_claim(body)
     if path == "/api/push/subscribe":
         return push_subscribe(body)
     if path == "/api/push/unsubscribe":
