@@ -1288,7 +1288,7 @@ function home() {
         <button class="mini" id="board"><span class="mini-ic">${ic('trophy')}</span><b>Leaderboard</b><small>Today, week, all time</small></button>
         <button class="mini" id="you"><span class="mini-ic">${avatar(store.get('outlier.name', '') || 'You', store.get('outlier.color', 0), store.get('outlier.look'))}</span><b>You</b><small>Stats, badges &amp; look</small></button>
       </div>
-      ${mode('invite', 'share', 'Invite a friend', plan.paywall ? `They get a free ${refLength()} of Outlier Plus` : 'Send them a link to play')}
+      ${mode('invite', 'share', 'Invite a friend', plan.paywall ? `You both get a free ${refLength()} of Outlier Plus` : 'Send them a link to play')}
     </div>
     ${accountLine()}
     <details class="card how">
@@ -1305,7 +1305,7 @@ function home() {
   $('#party').onclick = () => partyMenu();
   $('#you').onclick = youPage;
   $('#board').onclick = () => boardMenu();
-  $('#invite').onclick = inviteFriend;
+  $('#invite').onclick = () => inviteFriend();
   $('#settings').onclick = () => settingsScreen();
   $('#dailyHome').onclick = () => startDaily('all');
   remindWire();
@@ -1429,7 +1429,7 @@ function dailyCardHTML() {
 let me = null, signinOn = false, plan = { plus: true, paywall: false, claim: null, payments: false, price: '', subscribed: false, trialUntil: 0, refDays: 30 };   // me = { email } when signed in; signinOn = the server can email sign-in links
 
 async function loadMe(again = true) {
-  try { const r = await api('/api/me'); me = r.user; signinOn = !!r.signin; plan = { plus: r.plus !== false, paywall: !!r.paywall, claim: r.claim || null, payments: !!r.payments, price: r.price || '', subscribed: !!r.subscribed, trialUntil: r.trialUntil || 0, refDays: r.refDays || 30 }; serverToday = r.today || ''; if (me) { if (r.streak) adoptStreak(r.streak); else if (streakNow().n) api('/api/streak', { carry: store.get('outlier.streak', {}) }).then(adoptStreak).catch(() => {}); } } catch { me = null; }
+  try { const r = await api('/api/me'); me = r.user; signinOn = !!r.signin; plan = { plus: r.plus !== false, paywall: !!r.paywall, claim: r.claim || null, payments: !!r.payments, price: r.price || '', subscribed: !!r.subscribed, trialUntil: r.trialUntil || 0, refDays: r.refDays || 30 }; serverToday = r.today || ''; refNews(r.refFriends || 0); if (me) { if (r.streak) adoptStreak(r.streak); else if (streakNow().n) api('/api/streak', { carry: store.get('outlier.streak', {}) }).then(adoptStreak).catch(() => {}); } } catch { me = null; }
   if (!me && store.get('outlier.session', '')) {   // a stale saved token: drop it and let the sign-in cookie (if any) speak
     store.del('outlier.session');
     if (again) return loadMe(false);
@@ -1514,7 +1514,27 @@ function signInScreen(sent = null) {
 const refLength = (d = plan.refDays) => d % 7 === 0 && d < 28 ? (d === 7 ? 'week' : `${d / 7} weeks`) : d >= 28 && d <= 31 ? 'month' : `${d} days`;
 const trialEnd = () => new Date(plan.trialUntil * 1000).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
 
-async function inviteFriend() {
+function refNews(n) {   // tell the sender when a friend's sign-up has earned them free Plus
+  if (!me) return;
+  const key = 'outlier.refSeen.' + me.email, seen = store.get(key, null);
+  store.set(key, n);
+  if (seen !== null && n > seen && plan.paywall) setTimeout(() => toast(`A friend joined from your invite. You've got a free ${refLength()} of Outlier Plus!`, 4500), 600);
+}
+
+async function inviteFriend(anyway = false) {
+  if (plan.paywall && !me && anyway !== true) {
+    stopTimer();
+    show(`${topbar('Invite a friend')}
+      <div class="card center stack"><span class="mode-ic">${ic('share')}</span>
+        <h2>Sign in first to get your free ${refLength()} too</h2>
+        <p class="muted">Your friend gets a free ${refLength()} of Outlier Plus when they sign up from your link. If you're signed in, you get one as well (up to 3 months ahead).</p></div>
+      <button class="btn primary" id="invSignin">Sign in (free)</button>
+      <button class="btn" id="invAnyway">Just send the link</button>`);
+    $('#back').onclick = home;
+    $('#invSignin').onclick = () => signInScreen();
+    $('#invAnyway').onclick = () => inviteFriend(true);
+    return;
+  }
   let r;
   try { r = await api('/api/ref/code', { cid: playerId() }); } catch (e) { return toast(e.message); }
   const url = `${location.origin}/?ref=${r.code}`;

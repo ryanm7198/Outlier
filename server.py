@@ -69,6 +69,7 @@ PLUS_EMAILS = {e.strip().lower() for e in os.environ.get("OUTLIER_PLUS_EMAILS", 
 REF_DAYS = int(os.environ.get("OUTLIER_REF_DAYS", "30"))   # free Plus for a new player who comes in on a friend's invite link
 REF_NEW_DAYS = 3        # only accounts made in the last few days count as new players
 REF_CAP = 25            # most free trials one invite link can give out in 30 days
+REF_SENDER_MAX = 90     # a sender's free Plus from invites can reach at most this many days ahead
 STRIPE_KEY = os.environ.get("STRIPE_SECRET_KEY", "")          # Stripe secret key (sk_test_... while testing)
 STRIPE_PRICE = os.environ.get("STRIPE_PRICE_ID", "")           # the monthly Outlier Plus price (price_...)
 STRIPE_HOOK = os.environ.get("STRIPE_WEBHOOK_SECRET", "")      # signing secret of the webhook endpoint (whsec_...)
@@ -597,7 +598,10 @@ def open_db():
     DB.execute("CREATE TABLE IF NOT EXISTS league_members (code TEXT, cid TEXT, name TEXT, joined INTEGER, PRIMARY KEY (code, cid))")
     DB.execute("CREATE INDEX IF NOT EXISTS league_members_cid ON league_members (cid)")
     DB.execute("CREATE TABLE IF NOT EXISTS ref_codes (code TEXT PRIMARY KEY, cid TEXT UNIQUE, created INTEGER)")   # invite-a-friend links
-    DB.execute("CREATE TABLE IF NOT EXISTS plus_trials (user_id INTEGER PRIMARY KEY, until INTEGER, code TEXT, created INTEGER)")
+    DB.execute("CREATE TABLE IF NOT EXISTS plus_trials (user_id INTEGER PRIMARY KEY, until INTEGER, code TEXT, created INTEGER)")   # code NULL: only sender rewards so far
+    if "user_id" not in [r[1] for r in DB.execute("PRAGMA table_info(ref_codes)")]:   # the sender's account, for their own free month
+        DB.execute("ALTER TABLE ref_codes ADD COLUMN user_id INTEGER")
+    DB.execute("CREATE TABLE IF NOT EXISTS ref_rewards (user_id INTEGER, friend_id INTEGER, code TEXT, ts INTEGER)")
     for table in ("scores", "league_members"):   # names from before the profanity filter
         rude = [n for (n,) in DB.execute(f"SELECT DISTINCT name FROM {table}") if is_rude(n)]
         DB.executemany(f"UPDATE {table} SET name = 'Player' WHERE name = ?", [(n,) for n in rude])
@@ -879,8 +883,12 @@ def ref_code(body):
     cid = clean_cid(body.get("cid"))
     if len(cid) < 8:
         raise ApiError(400, "Missing player id")
-    row = DB.execute("SELECT code FROM ref_codes WHERE cid = ?", (cid,)).fetchone()
+    user = current_user()
+    row = DB.execute("SELECT code, user_id FROM ref_codes WHERE cid = ?", (cid,)).fetchone()
     if row:
+        if user and row[1] != user["id"]:   # signed in since the link was made (or someone else now uses this browser)
+            DB.execute("UPDATE ref_codes SET user_id = ? WHERE code = ?", (user["id"], row[0]))
+            DB.commit()
         return {"code": row[0], "days": REF_DAYS, "paywall": PAYWALL}
     now = int(time.time())
     if DB.execute("SELECT COUNT(*) FROM ref_codes WHERE created > ?", (now - 3600,)).fetchone()[0] >= 600:
@@ -888,7 +896,7 @@ def ref_code(body):
     for _ in range(20):
         code = "".join(secrets.choice(REF_ALPHABET) for _ in range(6))
         try:
-            DB.execute("INSERT INTO ref_codes VALUES (?, ?, ?)", (code, cid, now))
+            DB.execute("INSERT INTO ref_codes (code, cid, created, user_id) VALUES (?, ?, ?, ?)", (code, cid, now, user["id"] if user else None))
             DB.commit()
             return {"code": code, "days": REF_DAYS, "paywall": PAYWALL}
         except sqlite3.IntegrityError:
@@ -911,15 +919,15 @@ def ref_claim(body):
     if not user:
         raise ApiError(401, "Sign in (it is free) to start your free Plus")
     code, cid = clean_ref(body.get("code")), clean_cid(body.get("cid"))
-    row = DB.execute("SELECT cid FROM ref_codes WHERE code = ?", (code,)).fetchone()
+    row = DB.execute("SELECT cid, user_id FROM ref_codes WHERE code = ?", (code,)).fetchone()
     if not row:
         raise ApiError(404, "That invite link is not valid")
-    if row[0] == cid or DB.execute("SELECT 1 FROM ref_codes WHERE code = ? AND cid IN "
+    if row[0] == cid or row[1] == user["id"] or DB.execute("SELECT 1 FROM ref_codes WHERE code = ? AND cid IN "
                                    "(SELECT cid FROM cid_plays WHERE user_id = ?)", (code, user["id"])).fetchone():
         raise ApiError(400, "That is your own invite link. Send it to a friend instead.")
     if user["email"].startswith(PASS_PREFIX) or user["email"] in PLUS_EMAILS or sub_status(user["id"]) in LIVE_SUB:
         raise ApiError(400, "You already have Outlier Plus")
-    if DB.execute("SELECT 1 FROM plus_trials WHERE user_id = ?", (user["id"],)).fetchone():
+    if DB.execute("SELECT 1 FROM plus_trials WHERE user_id = ? AND code IS NOT NULL", (user["id"],)).fetchone():
         raise ApiError(400, "You have already had a free Plus trial on this account")
     now = int(time.time())
     created = DB.execute("SELECT created FROM users WHERE id = ?", (user["id"],)).fetchone()[0] or 0
@@ -927,10 +935,28 @@ def ref_claim(body):
         raise ApiError(400, "Free Plus from invite links is for new players")
     if DB.execute("SELECT COUNT(*) FROM plus_trials WHERE code = ? AND created > ?", (code, now - 30 * 86400)).fetchone()[0] >= REF_CAP:
         raise ApiError(429, "That invite link has given out all its free trials for now")
-    until = now + REF_DAYS * 86400
-    DB.execute("INSERT INTO plus_trials VALUES (?, ?, ?, ?)", (user["id"], until, code, now))
+    until = max(trial_until(user["id"]), now) + REF_DAYS * 86400
+    DB.execute("INSERT INTO plus_trials VALUES (?, ?, ?, ?) ON CONFLICT (user_id) DO UPDATE SET until = excluded.until, "
+               "code = excluded.code, created = excluded.created", (user["id"], until, code, now))
+    reward_sender(row[1], user["id"], code, now)
     DB.commit()
     return {"ok": True, "until": until, "days": REF_DAYS}
+
+
+def reward_sender(uid, friend_id, code, now):
+    """The person who sent the link gets REF_DAYS too, added to any free time left, never more than REF_SENDER_MAX ahead.
+    Not for accounts that already have Plus another way (subscribers, the owner list, pass accounts)."""
+    if not uid or uid == friend_id:
+        return
+    row = DB.execute("SELECT email FROM users WHERE id = ?", (uid,)).fetchone()
+    if not row or row[0].startswith(PASS_PREFIX) or row[0] in PLUS_EMAILS or sub_status(uid) in LIVE_SUB:
+        return
+    until = min(max(trial_until(uid), now) + REF_DAYS * 86400, now + REF_SENDER_MAX * 86400)
+    if until <= trial_until(uid):
+        return   # already at the cap
+    DB.execute("INSERT INTO plus_trials VALUES (?, ?, NULL, ?) ON CONFLICT (user_id) DO UPDATE SET until = excluded.until",
+               (uid, until, now))
+    DB.execute("INSERT INTO ref_rewards VALUES (?, ?, ?, ?)", (uid, friend_id, code, now))
 
 
 LIVE_SUB = ("active", "trialing", "past_due")   # past_due keeps access while Stripe retries the card
@@ -3147,6 +3173,7 @@ def api_get(path, q):
                 "payments": bool(STRIPE_KEY and STRIPE_PRICE), "price": PRICE_LABEL,
                 "subscribed": bool(user and sub_status(user["id"]) in LIVE_SUB),
                 "trialUntil": trial_until(user["id"]) if user else 0, "refDays": REF_DAYS,
+                "refFriends": DB.execute("SELECT COUNT(*) FROM ref_rewards WHERE user_id = ?", (user["id"],)).fetchone()[0] if user else 0,
                 "streak": streak_for(user["id"]) if user else None, "today": datetime.date.today().isoformat()}
     if path == "/api/stats":
         return stats()
