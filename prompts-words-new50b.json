@@ -1,0 +1,375 @@
+{
+ "cat": "words",
+ "prompts": [
+  {
+   "id": "nq-words-surname",
+   "tags": [
+    "language"
+   ],
+   "text": "Name a British surname",
+   "answers": [
+    "Smith",
+    "Jones",
+    "Williams",
+    "Brown",
+    "Taylor",
+    "Davies",
+    "Evans",
+    "Wilson",
+    "Thomas",
+    "Johnson",
+    "Roberts",
+    "Robinson"
+   ]
+  },
+  {
+   "id": "nq-words-job-surname",
+   "tags": [
+    "language"
+   ],
+   "text": "Name a surname that's also a job or trade (like Smith or Baker)",
+   "answers": [
+    "Smith",
+    "Baker",
+    "Taylor",
+    "Cook",
+    "Carpenter",
+    "Butcher",
+    "Fisher",
+    "Miller",
+    "Potter",
+    "Turner",
+    "Shepherd",
+    "Thatcher"
+   ]
+  },
+  {
+   "id": "nq-words-girl-a",
+   "tags": [
+    "letters"
+   ],
+   "text": "Name a girl's name beginning with A",
+   "answers": [
+    "Amelia",
+    "Ava",
+    "Alice",
+    "Amy",
+    "Anna",
+    "Abigail",
+    "Aria",
+    "Amber",
+    "Annie",
+    "Aisha",
+    "Aimee",
+    "Alexandra"
+   ]
+  },
+  {
+   "id": "nq-words-boy-a",
+   "tags": [
+    "letters"
+   ],
+   "text": "Name a boy's name beginning with A",
+   "answers": [
+    "Alfie",
+    "Archie",
+    "Arthur",
+    "Adam",
+    "Alexander",
+    "Aaron",
+    "Andrew",
+    "Alex",
+    "Albert",
+    "Anthony",
+    "Austin",
+    "Ashley"
+   ]
+  },
+  {
+   "id": "nq-words-girl-l",
+   "tags": [
+    "letters"
+   ],
+   "text": "Name a girl's name beginning with L",
+   "answers": [
+    "Lily",
+    "Lucy",
+    "Laura",
+    "Lauren",
+    "Leah",
+    "Layla",
+    "Lola",
+    "Lisa",
+    "Louise",
+    "Lydia",
+    "Luna",
+    "Linda"
+   ]
+  },
+  {
+   "id": "nq-words-boy-d",
+   "tags": [
+    "letters"
+   ],
+   "text": "Name a boy's name beginning with D",
+   "answers": [
+    "David",
+    "Daniel",
+    "Dylan",
+    "Dexter",
+    "Dominic",
+    "Darren",
+    "Dean",
+    "Declan",
+    "Dennis",
+    "Derek",
+    "Douglas",
+    "Dan"
+   ]
+  },
+  {
+   "id": "nq-words-girl-c",
+   "tags": [
+    "letters"
+   ],
+   "text": "Name a girl's name beginning with C",
+   "answers": [
+    "Charlotte",
+    "Chloe",
+    "Caitlin",
+    "Claire",
+    "Charlie",
+    "Clara",
+    "Catherine",
+    "Courtney",
+    "Caroline",
+    "Chelsea",
+    "Christine",
+    "Carly"
+   ]
+  },
+  {
+   "id": "nq-words-boy-r",
+   "tags": [
+    "letters"
+   ],
+   "text": "Name a boy's name beginning with R",
+   "answers": [
+    "Robert",
+    "Ryan",
+    "Richard",
+    "Reuben",
+    "Rory",
+    "Riley",
+    "Ronnie",
+    "Ralph",
+    "Raymond",
+    "Rhys",
+    "Roman",
+    "Ross"
+   ]
+  },
+  {
+   "id": "nq-words-big-cat",
+   "tags": [
+    "kids"
+   ],
+   "text": "Name a famous fictional lion, tiger or other big cat (like Simba or Tigger)",
+   "answers": [
+    "Simba",
+    "Tigger",
+    "Aslan",
+    "Shere Khan",
+    "Mufasa",
+    "Scar",
+    "Tony the Tiger",
+    "Bagheera",
+    "Nala",
+    [
+     "Tiger who came to tea",
+     "The Tiger Who Came to Tea"
+    ],
+    [
+     "Alex the lion",
+     "Alex"
+    ],
+    "Hobbes"
+   ]
+  },
+  {
+   "id": "nq-words-fict-fish",
+   "tags": [
+    "kids"
+   ],
+   "text": "Name a famous fictional fish or sea creature (like Nemo or Flounder)",
+   "answers": [
+    "Nemo",
+    "Dory",
+    "Flounder",
+    "Marlin",
+    "Bruce",
+    "Jaws",
+    "Sebastian",
+    "Squidward",
+    "Mr Krabs",
+    [
+     "Patrick Star",
+     "Patrick"
+    ],
+    [
+     "SpongeBob SquarePants",
+     "SpongeBob"
+    ],
+    [
+     "Free Willy",
+     "Willy"
+    ]
+   ]
+  },
+  {
+   "id": "nq-words-fict-snake",
+   "tags": [
+    "kids"
+   ],
+   "text": "Name a famous fictional snake, lizard or crocodile (like Kaa or Tick-Tock)",
+   "answers": [
+    "Kaa",
+    [
+     "Tick-Tock",
+     "Tick Tock crocodile"
+    ],
+    "Nagini",
+    "Sir Hiss",
+    "Godzilla",
+    "Rango",
+    "Pascal",
+    "Mushu",
+    [
+     "The Enormous Crocodile",
+     "Enormous Crocodile"
+    ],
+    "Basilisk",
+    "Gex",
+    "Yoshi"
+   ]
+  },
+  {
+   "id": "nq-words-giant",
+   "tags": [
+    "books"
+   ],
+   "text": "Name a famous giant from a story, film or legend (like the BFG)",
+   "answers": [
+    [
+     "BFG",
+     "The BFG",
+     "Big Friendly Giant"
+    ],
+    "Goliath",
+    [
+     "Hagrid",
+     "Rubeus Hagrid"
+    ],
+    [
+     "Iron Giant",
+     "The Iron Giant"
+    ],
+    "Grawp",
+    "Fleshlumpeater",
+    "Jolly Green Giant",
+    [
+     "Cyclops",
+     "Polyphemus"
+    ],
+    [
+     "Giant from Jack and the Beanstalk",
+     "Jack and the Beanstalk giant"
+    ],
+    "Gulliver",
+    "Shrek",
+    [
+     "Finn McCool",
+     "Fionn mac Cumhaill"
+    ]
+   ]
+  },
+  {
+   "id": "nq-words-ghost",
+   "tags": [
+    "books"
+   ],
+   "text": "Name a famous ghost from a book, film, TV show or legend (like Casper)",
+   "answers": [
+    [
+     "Casper",
+     "Casper the Friendly Ghost"
+    ],
+    "Moaning Myrtle",
+    "Nearly Headless Nick",
+    "Slimer",
+    "Ghost of Christmas Past",
+    [
+     "Marley",
+     "Jacob Marley"
+    ],
+    "Peeves",
+    [
+     "Canterville Ghost",
+     "The Canterville Ghost"
+    ],
+    "Anne Boleyn",
+    "Grey Lady",
+    "Blinky",
+    "Bloody Mary"
+   ]
+  },
+  {
+   "id": "nq-words-sword",
+   "tags": [
+    "books"
+   ],
+   "text": "Name a famous sword from legend, fiction or history (like Excalibur)",
+   "answers": [
+    "Excalibur",
+    [
+     "Sword of Gryffindor",
+     "Gryffindor sword"
+    ],
+    "Sting",
+    "Master Sword",
+    [
+     "Anduril",
+     "Andúril"
+    ],
+    "Lightsaber",
+    "Glamdring",
+    "Narsil",
+    "Buster Sword",
+    "Longclaw",
+    "Ice",
+    "Needle"
+   ]
+  },
+  {
+   "id": "nq-words-girl-m",
+   "tags": [
+    "letters"
+   ],
+   "text": "Name a girl's name beginning with M",
+   "answers": [
+    "Mia",
+    "Millie",
+    "Maisie",
+    "Mary",
+    "Megan",
+    "Molly",
+    "Matilda",
+    "Maya",
+    "Michelle",
+    "Melissa",
+    "Madison",
+    "Margaret"
+   ]
+  }
+ ]
+}
