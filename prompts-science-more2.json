@@ -27,7 +27,8 @@
     "Pancreas",
     [
      "Pineal",
-     "pineal gland"
+     "pineal gland",
+     "Pineal body"
     ],
     [
      "Parathyroid",
@@ -131,7 +132,8 @@
     ],
     [
      "Meibomian",
-     "meibomian gland"
+     "meibomian gland",
+     "Tarsal glands"
     ],
     [
      "Gastric",
@@ -140,9 +142,14 @@
     ],
     "Apocrine sweat gland",
     "Eccrine sweat gland",
-    "Brunner's glands",
-    "Intestinal glands",
-    "Crypts of Lieberkühn",
+    [
+     "Brunner's glands",
+     "duodenal glands"
+    ],
+    [
+     "Intestinal glands",
+     "Crypts of Lieberkühn"
+    ],
     "Gastric pits",
     [
      "Pyloric glands",
@@ -153,10 +160,15 @@
      "Islets of Langerhans",
      "Pancreatic islets"
     ],
-    "Skene's glands",
+    [
+     "Skene's glands",
+     "Paraurethral glands"
+    ],
     "Seminal vesicles",
-    "Littre glands",
-    "Tarsal glands",
+    [
+     "Littre glands",
+     "urethral glands"
+    ],
     "Glands of Zeis",
     "Glands of Moll",
     "Accessory lacrimal glands",
@@ -173,16 +185,16 @@
     "Oesophageal glands",
     [
      "Olfactory glands",
-     "Olfactory gland"
+     "Olfactory gland",
+     "Bowman's glands"
     ],
-    "Bowman's glands",
-    "Montgomery glands",
-    "Areolar glands",
-    "Paraurethral glands",
+    [
+     "Montgomery glands",
+     "Areolar glands"
+    ],
     "Endocrine glands",
     "Exocrine glands",
     "Placenta",
-    "Pineal body",
     [
      "Merocrine sweat gland",
      "Merocrine gland",
@@ -766,7 +778,10 @@
      "subcutaneous layer",
      "subcutaneous tissue"
     ],
-    "Stratum corneum",
+    [
+     "Stratum corneum",
+     "Horny layer"
+    ],
     [
      "Stratum basale",
      "basal layer",
@@ -774,16 +789,26 @@
     ],
     [
      "Stratum spinosum",
-     "Spinous layer"
+     "Spinous layer",
+     "Prickle cell layer"
     ],
-    "Stratum granulosum",
+    [
+     "Stratum granulosum",
+     "Granular layer"
+    ],
     "Stratum lucidum",
     [
      "Hair follicle",
      "follicle"
     ],
-    "Sweat gland",
-    "Sebaceous gland",
+    [
+     "Sweat gland",
+     "sudoriferous gland"
+    ],
+    [
+     "Sebaceous gland",
+     "oil gland"
+    ],
     [
      "Melanocyte",
      "melanocytes"
@@ -848,7 +873,10 @@
     "Nerve endings",
     "Blood vessels",
     "Capillaries",
-    "Fat",
+    [
+     "Fat",
+     "adipose tissue"
+    ],
     "Subcutaneous fat",
     [
      "Collagen",
@@ -859,8 +887,10 @@
     "Keratin",
     "Melanin",
     "Fibroblasts",
-    "Adipocytes",
-    "Fat cells",
+    [
+     "Adipocytes",
+     "Fat cells"
+    ],
     "Mast cells",
     "Macrophages",
     "Dermal papillae",
@@ -870,6 +900,7 @@
     "Nail bed",
     "Cuticle",
     "Lunula",
+    "Blood",
     "Hair shaft",
     "Hair root",
     "Hair bulb",
@@ -885,9 +916,7 @@
     "Basement membrane",
     "Dermoepidermal junction",
     "Lymphatic vessels",
-    "Prickle cell layer",
-    "Granular layer",
-    "Horny layer",
+    "Skin cells",
     "Superficial fascia",
     "Acid mantle",
     "Veins",
@@ -946,6 +975,10 @@
      "Squamous cell"
     ],
     [
+     "Arteries",
+     "artery"
+    ],
+    [
      "Skin flora",
      "Skin microbiome",
      "Skin bacteria"
@@ -956,7 +989,10 @@
      "T cell"
     ],
     "White blood cells",
-    "Epidermal stem cells",
+    [
+     "Epidermal stem cells",
+     "stem cells"
+    ],
     "Malpighian layer",
     "Connective tissue",
     "Proteoglycans",
@@ -971,6 +1007,7 @@
      "Corneum disjunctum",
      "Stratum disjunctum"
     ],
+    "Red blood cells",
     "Lamina lucida",
     "Lamina densa",
     "Anchoring fibrils",
@@ -2530,7 +2567,10 @@
      "Statistics",
      "stats"
     ],
-    "Probability",
+    [
+     "Probability",
+     "Probability theory"
+    ],
     [
      "Arithmetic",
      "sums",
@@ -2579,18 +2619,30 @@
     "Abstract algebra",
     [
      "Coordinate geometry",
-     "analytic geometry"
+     "analytic geometry",
+     "Cartesian geometry"
     ],
     "Euclidean geometry",
     "Vector calculus",
     "Dynamical systems",
-    "Chaos theory",
-    "Maths",
-    "Pure mathematics",
-    "Applied mathematics",
+    [
+     "Chaos theory",
+     "Chaos"
+    ],
+    [
+     "Pure mathematics",
+     "pure maths"
+    ],
+    [
+     "Applied mathematics",
+     "applied maths"
+    ],
     "Mechanics",
     "Non-Euclidean geometry",
-    "Hyperbolic geometry",
+    [
+     "Hyperbolic geometry",
+     "Lobachevskian geometry"
+    ],
     "Spherical geometry",
     "Elliptic geometry",
     "Projective geometry",
@@ -2611,7 +2663,10 @@
     "Algebraic topology",
     "Differential topology",
     "Knot theory",
-    "Point-set topology",
+    [
+     "Point-set topology",
+     "General topology"
+    ],
     "Algebraic number theory",
     "Analytic number theory",
     "Ring theory",
@@ -2630,8 +2685,10 @@
     "Universal algebra",
     "Model theory",
     "Proof theory",
-    "Recursion theory",
-    "Computability theory",
+    [
+     "Computability theory",
+     "Recursion theory"
+    ],
     "Type theory",
     "Order theory",
     "Lattice theory",
@@ -2639,7 +2696,13 @@
     "Coding theory",
     "Cryptography",
     "Operations research",
-    "Optimisation",
+    [
+     "Optimisation",
+     "Mathematical optimisation",
+     "mathematical optimization",
+     "mathematical programming",
+     "optimization"
+    ],
     "Linear programming",
     "Control theory",
     "Mathematical physics",
@@ -2659,15 +2722,24 @@
     "Bayesian statistics",
     "Inferential statistics",
     "Descriptive statistics",
-    "Computational mathematics",
+    [
+     "Computational mathematics",
+     "computational maths"
+    ],
     "Numerical methods",
-    "Computer algebra",
+    [
+     "Computer algebra",
+     "Symbolic computation"
+    ],
     "Approximation theory",
     "Ergodic theory",
     "Catastrophe theory",
     "Fluid dynamics",
     "Continuum mechanics",
-    "Recreational mathematics",
+    [
+     "Recreational mathematics",
+     "recreational maths"
+    ],
     "Ethnomathematics",
     "Mensuration",
     "Statics",
@@ -2688,7 +2760,6 @@
     "Spectral theory",
     "Potential theory",
     "Complex dynamics",
-    "Chaos",
     "Vectors",
     "Matrices",
     "Sequences and series",
@@ -2720,7 +2791,10 @@
     "Extremal combinatorics",
     "Probabilistic combinatorics",
     "Additive combinatorics",
-    "Design theory",
+    [
+     "Design theory",
+     "Combinatorial design theory"
+    ],
     "Matroid theory",
     [
      "Combinatorial optimisation",
@@ -2766,7 +2840,10 @@
     "Computational number theory",
     "Probabilistic number theory",
     "Additive number theory",
-    "Geometry of numbers",
+    [
+     "Geometry of numbers",
+     "Geometric number theory"
+    ],
     "Transcendental number theory",
     "Multilinear algebra",
     [
@@ -2788,7 +2865,8 @@
     "Automata theory",
     [
      "Computational complexity theory",
-     "complexity theory"
+     "complexity theory",
+     "Computational complexity"
     ],
     "Formal language theory",
     "Lambda calculus",
@@ -2798,7 +2876,6 @@
     "Topological graph theory",
     "Spectral graph theory",
     "Algebraic graph theory",
-    "Probability theory",
     "Number",
     "Fractions",
     "Ratio and proportion",
@@ -2821,12 +2898,18 @@
     "Elementary algebra",
     "Elementary arithmetic",
     "Elementary mathematics",
-    "Higher mathematics",
+    [
+     "Higher mathematics",
+     "higher maths"
+    ],
     [
      "Further mathematics",
      "further maths"
     ],
-    "Engineering mathematics",
+    [
+     "Engineering mathematics",
+     "engineering maths"
+    ],
     "Experimental mathematics",
     "Metamathematics",
     "Constructive mathematics",
@@ -2840,7 +2923,6 @@
     "Exterior algebra",
     "Computational topology",
     "Digital geometry",
-    "General topology",
     "Combinatorial topology",
     "Algebraic analysis",
     "Algebraic K-theory",
@@ -2861,7 +2943,6 @@
     "Geometric combinatorics",
     "Arithmetic combinatorics",
     "Polyhedral combinatorics",
-    "Combinatorial design theory",
     "Finite model theory",
     "Singularity theory",
     "Bifurcation theory",
@@ -2877,7 +2958,6 @@
     "Geometric analysis",
     "Geometric measure theory",
     "Geometric function theory",
-    "Geometric number theory",
     [
      "Wavelets",
      "wavelet analysis"
@@ -2888,17 +2968,11 @@
     "Perturbation theory",
     "Set-theoretic topology",
     "Symbolic dynamics",
-    "Symbolic computation",
     "Arithmetic dynamics",
     "Classical mechanics",
     "Statistical mechanics",
     "Fluid mechanics",
     "Solid mechanics",
-    [
-     "Mathematical optimisation",
-     "mathematical optimization",
-     "mathematical programming"
-    ],
     "Optimal control",
     "Extremal graph theory",
     "Geometric graph theory",
@@ -2922,7 +2996,6 @@
     "Theoretical computer science",
     "Algorithms",
     "Error-correcting codes",
-    "Computational complexity",
     "Nevanlinna theory",
     "Iwasawa theory",
     "Class field theory",
@@ -2950,11 +3023,9 @@
     "Diophantine analysis",
     "Multiplicative number theory",
     "Analytic combinatorics",
-    "Cartesian geometry",
     "Ordered geometry",
     "Conformal geometry",
     "Inversive geometry",
-    "Lobachevskian geometry",
     "Kähler geometry",
     "Finsler geometry",
     "Contact geometry",

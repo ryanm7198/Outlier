@@ -10072,19 +10072,40 @@
    "text": "Name a spacecraft, probe or observatory launched by (or with) the European Space Agency or its predecessors",
    "answers": [
     "Giotto",
-    "Huygens",
+    [
+     "Huygens",
+     "Huygens probe"
+    ],
     "Rosetta",
     "Philae",
-    "Mars Express",
+    [
+     "Mars Express",
+     "Mars Express orbiter"
+    ],
     "Venus Express",
     "Beagle 2",
     "SMART-1",
-    "Hipparcos",
-    "Gaia",
-    "Herschel",
-    "Planck",
+    [
+     "Hipparcos",
+     "Hipparcos satellite"
+    ],
+    [
+     "Gaia",
+     "Gaia satellite"
+    ],
+    [
+     "Herschel",
+     "Herschel Space Observatory"
+    ],
+    [
+     "Planck",
+     "Planck satellite"
+    ],
     "Cluster",
-    "Ulysses",
+    [
+     "Ulysses",
+     "Ulysses probe"
+    ],
     "Solar Orbiter",
     "BepiColombo",
     [
@@ -10097,7 +10118,10 @@
      "Trace Gas Orbiter",
      "ExoMars"
     ],
-    "Hera",
+    [
+     "Hera",
+     "Hera mission"
+    ],
     "Euclid",
     [
      "Proba",
@@ -10117,21 +10141,33 @@
     "Swarm",
     "CryoSat",
     "Sentinel",
-    "Envisat",
+    [
+     "Envisat",
+     "Envisat satellite"
+    ],
     "ERS",
     [
      "Galileo",
      "Galileo satellites"
     ],
-    "Columbus",
+    [
+     "Columbus",
+     "Columbus laboratory"
+    ],
     "Spacelab",
     "Meteosat",
     "LISA Pathfinder",
     "GOCE",
-    "Aeolus",
+    [
+     "Aeolus",
+     "ADM-Aeolus"
+    ],
     "EarthCARE",
     "Biomass",
-    "Cassini-Huygens",
+    [
+     "Cassini-Huygens",
+     "Cassini"
+    ],
     "Exosat",
     "Cos-B",
     [
@@ -10145,10 +10181,8 @@
     ],
     [
      "ATV",
-     "Automated Transfer Vehicle",
-     "Jules Verne"
+     "Automated Transfer Vehicle"
     ],
-    "Huygens probe",
     "Sentinel-1",
     "Sentinel-2",
     "Sentinel-5P",
@@ -10156,13 +10190,15 @@
     "Proba-2",
     "Proba-3",
     "Proba-V",
-    "Jules Verne ATV",
+    [
+     "Jules Verne ATV",
+     "Jules Verne"
+    ],
     [
      "European Service Module",
      "Orion ESM",
      "ESM"
     ],
-    "Columbus laboratory",
     "Cupola",
     "Harmony",
     "Tranquility",
@@ -10170,66 +10206,93 @@
      "European Robotic Arm",
      "ERA"
     ],
-    "Mars Express orbiter",
     "Exomars 2016",
     "ESRO 1",
     "ESRO 2",
     "HEOS",
     "TD-1A",
-    "IUE",
-    "International Ultraviolet Explorer",
+    [
+     "IUE",
+     "International Ultraviolet Explorer"
+    ],
     "GEOS",
     "Ørsted",
-    "Envisat satellite",
     "MetOp",
     [
      "MSG",
      "Meteosat Second Generation"
     ],
+    "Smile",
     "SMOS",
     "CryoSat-2",
-    "ADM-Aeolus",
-    "Herschel Space Observatory",
-    "Planck satellite",
-    "Gaia satellite",
-    "Hipparcos satellite",
+    "FLEX",
     "Cluster II",
     "Double Star",
-    "Hera mission",
-    "MTG",
-    "Meteosat Third Generation",
+    "CoRoT",
+    [
+     "MTG",
+     "Meteosat Third Generation"
+    ],
     "Giove-A",
+    "Arctic Weather Satellite",
     "Giove-B",
     "Galileo IOV",
-    "Artemis satellite",
+    [
+     "IXV",
+     "Intermediate eXperimental Vehicle"
+    ],
+    [
+     "Artemis satellite",
+     "Artemis"
+    ],
     "Olympus",
+    [
+     "ARD",
+     "Atmospheric Reentry Demonstrator"
+    ],
     "Alphasat",
     "Hylas",
-    "Ulysses probe",
+    "ISEE-2",
     "EURECA",
+    "CryoSat-1",
     "Sentinel-3",
     [
      "Sentinel-6",
      "Sentinel-6 Michael Freilich"
     ],
+    "Phi-Sat-2",
     "Sentinel-4",
     "Sentinel-5",
+    "HydroGNSS",
     "MetOp-SG",
     "MTG-S1",
+    "Celeste",
     "ERS-1",
     "ERS-2",
+    [
+     "EDRS",
+     "European Data Relay System"
+    ],
     "Johannes Kepler ATV",
     "Edoardo Amaldi ATV",
+    "GOMX-3",
     "Albert Einstein ATV",
     "Georges Lemaître ATV",
+    [
+     "YPSat-1",
+     "YPSat"
+    ],
     "Bartolomeo",
     "OPS-SAT",
+    "YES2",
     [
      "PhiSat-1",
      "Φ-sat-1"
     ],
     "ESEO",
+    "TechDemoSat-1",
     "SSETI Express",
+    "QARMAN",
     "ESRO 4",
     "MARECS",
     [
@@ -45631,7 +45694,8 @@
      "Kilowatt hour",
      "kWh",
      "Unit",
-     "Board of Trade unit"
+     "Board of Trade unit",
+     "Unit of electricity"
     ],
     [
      "Watt",
@@ -45666,7 +45730,8 @@
     "Bar",
     [
      "Atmosphere",
-     "atm"
+     "atm",
+     "Standard atmosphere"
     ],
     [
      "PSI",
@@ -45696,7 +45761,8 @@
     ],
     [
      "Foot-pound",
-     "Foot pound"
+     "Foot pound",
+     "Foot-pound force"
     ],
     "Poundal",
     [
@@ -45730,7 +45796,8 @@
     ],
     [
      "Kilogram-force",
-     "kgf"
+     "kgf",
+     "Kilopond"
     ],
     [
      "Inch of mercury",
@@ -45740,9 +45807,10 @@
      "Terawatt",
      "TW"
     ],
-    "Unit of electricity",
-    "Volt-ampere",
-    "VA",
+    [
+     "Volt-ampere",
+     "VA"
+    ],
     "Joules per second",
     "Megawatt-hour",
     "Gigawatt-hour",
@@ -45755,11 +45823,13 @@
      "Metric horsepower",
      "Pferdestärke",
      "Cheval vapeur",
-     "CV"
+     "CV",
+     "PS"
     ],
-    "Brake horsepower",
-    "bhp",
-    "PS",
+    [
+     "Brake horsepower",
+     "bhp"
+    ],
     "Ton of refrigeration",
     [
      "Tonne of oil equivalent",
@@ -45772,11 +45842,13 @@
     "Ton of TNT",
     [
      "Kiloton",
-     "Kiloton of TNT"
+     "Kiloton of TNT",
+     "kilotonne"
     ],
     [
      "Megaton",
-     "Megaton of TNT"
+     "Megaton of TNT",
+     "megatonne"
     ],
     [
      "Quad",
@@ -45800,7 +45872,6 @@
      "Tera-electronvolt",
      "TeV"
     ],
-    "Foot-pound force",
     "Newton-metre",
     "Gigajoule",
     "Terajoule",
@@ -45817,14 +45888,17 @@
     "Centimetre of water",
     "Inch of water",
     "Technical atmosphere",
-    "Kilogram per square centimetre",
+    [
+     "Kilogram per square centimetre",
+     "Kilogram-force per square centimetre",
+     "kgf/cm2"
+    ],
     "Barye",
     "Pièze",
     [
      "Kip",
      "Kilopound"
     ],
-    "Kilopond",
     "Sthène",
     "Ton-force",
     "Ounce-force",
@@ -45833,7 +45907,6 @@
     "Millinewton",
     "Micronewton",
     "Piconewton",
-    "Standard atmosphere",
     "Microbar",
     "Kilobar",
     "Megabar",
@@ -45873,10 +45946,6 @@
      "BTU per hour",
      "BTU/h"
     ],
-    [
-     "Kilogram-force per square centimetre",
-     "kgf/cm2"
-    ],
     "Inch-pound",
     "Foot-poundal",
     "Nanowatt",
@@ -45892,6 +45961,7 @@
     "Microjoule",
     "Nanojoule",
     "Picojoule",
+    "Millimetre of water",
     "Attojoule",
     "Femtojoule",
     "Hectojoule",
