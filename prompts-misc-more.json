@@ -5779,7 +5779,8 @@
     [
      "Internet Explorer",
      "ie",
-     "microsoft internet explorer"
+     "microsoft internet explorer",
+     "Explorer"
     ],
     [
      "Opera",
@@ -5802,7 +5803,10 @@
      "Tor Browser",
      "tor"
     ],
-    "DuckDuckGo",
+    [
+     "DuckDuckGo",
+     "DuckDuckGo Private Browser"
+    ],
     "Arc",
     "Opera GX",
     "Opera Mini",
@@ -5812,7 +5816,10 @@
     ],
     "Lynx",
     "UC Browser",
-    "Yandex Browser",
+    [
+     "Yandex Browser",
+     "Yandex"
+    ],
     "Maxthon",
     "SeaMonkey",
     "Pale Moon",
@@ -5822,13 +5829,19 @@
     "Flock",
     "Epic",
     "Puffin",
-    "Dolphin",
+    [
+     "Dolphin",
+     "Dolphin Browser"
+    ],
     "Midori",
     [
      "GNOME Web",
      "epiphany"
     ],
-    "Falkon",
+    [
+     "Falkon",
+     "QupZilla"
+    ],
     "K-Meleon",
     "Ladybird",
     [
@@ -5889,7 +5902,10 @@
      "ChatGPT Atlas",
      "Atlas"
     ],
-    "Comet",
+    [
+     "Comet",
+     "Perplexity Comet"
+    ],
     "Sleipnir",
     "Lunascape",
     "AOL Explorer",
@@ -5901,9 +5917,13 @@
     "Iceweasel",
     [
      "GNU IceCat",
-     "IceCat"
+     "IceCat",
+     "Gnuzilla"
     ],
-    "Torch Browser",
+    [
+     "Torch Browser",
+     "Torch"
+    ],
     "Avast Secure Browser",
     [
      "Aloha",
@@ -5931,6 +5951,10 @@
     "Huawei Browser",
     "Vivo Browser",
     "Phoenix Browser",
+    [
+     "Android Browser",
+     "AOSP Browser"
+    ],
     "APUS Browser",
     "Ecosia Browser",
     "Atom Browser",
@@ -5953,7 +5977,10 @@
     "Fennec",
     "Minimo",
     "Skyfire",
-    "Bolt Browser",
+    [
+     "Bolt Browser",
+     "Bolt"
+    ],
     "Openwave",
     "NetFront",
     "Obigo",
@@ -5997,7 +6024,10 @@
     "NetPositive",
     "WebPositive",
     "Oregano",
-    "Fresco",
+    [
+     "Fresco",
+     "ANT Fresco"
+    ],
     "MSN Explorer",
     "WebTV",
     "Orbitum",
@@ -6015,13 +6045,11 @@
     "Island",
     "Opera Air",
     "Beonex Communicator",
-    "Bolt",
     "Comodo IceDragon",
     "Conkeror",
     "Deepnet Explorer",
     "Dooble",
     "Emacs/W3",
-    "Gnuzilla",
     "Grail",
     "GreenBrowser",
     "IBM WebExplorer",
@@ -6038,7 +6066,6 @@
     "TenFourFox",
     "Thunderhawk",
     "Timberwolf",
-    "Torch",
     "XB Browser",
     "Xombrero",
     "ZAC Browser",
@@ -6051,7 +6078,6 @@
     "TkWWW",
     "Ariadna",
     "UdiWWW",
-    "ANT Fresco",
     "NeoPlanet",
     "Nintendo DS Browser",
     [
@@ -6059,13 +6085,10 @@
      "Internet Channel"
     ],
     "Firefox Lite",
-    "DuckDuckGo Private Browser",
     "Edge Legacy",
     "Internet Explorer for UNIX",
     "Netscape Browser",
     "Netscape 6",
-    "Dolphin Browser",
-    "Yandex",
     "Browsh",
     "Classilla",
     "Helium",
@@ -7774,13 +7797,26 @@
     "Exabit",
     "Zettabit",
     "Yottabit",
-    "Crumb",
+    [
+     "Robibyte",
+     "RiB"
+    ],
+    [
+     "Crumb",
+     "dibit"
+    ],
     "Tebibit",
     "Pebibit",
+    [
+     "Quebibyte",
+     "QiB"
+    ],
     "Exbibit",
     "Zebibit",
+    "Page",
     "Yobibit",
     "Ronnabit",
+    "Block",
     "Quettabit",
     "Shannon",
     [
@@ -7788,6 +7824,7 @@
      "nit",
      "natural unit of information"
     ],
+    "Sector",
     [
      "Hartley",
      "ban",
@@ -7798,6 +7835,7 @@
      "dword",
      "double word"
     ],
+    "Paragraph",
     [
      "Quadword",
      "qword"
@@ -7937,7 +7975,6 @@
     ".tel",
     ".asia",
     ".cat",
-    ".post",
     ".xxx",
     ".nato"
    ],
@@ -18358,16 +18395,21 @@
      "Morrisons",
      "Morrisons Daily"
     ],
-    "Aldi",
+    [
+     "Aldi",
+     "Aldi Local"
+    ],
     "Lidl",
     [
      "Waitrose",
-     "Little Waitrose"
+     "Little Waitrose",
+     "Waitrose & Partners"
     ],
     [
      "Co-op",
      "co-operative",
-     "coop"
+     "coop",
+     "Co-op Food"
     ],
     "Iceland",
     [
@@ -18442,13 +18484,19 @@
     "Somerfield",
     "Safeway",
     "Kwik Save",
-    "Netto",
+    [
+     "Netto",
+     "Netto UK"
+    ],
     "Fine Fare",
     "Gateway",
     "Presto",
     "Jacksons",
     "One Stop",
-    "Heron Foods",
+    [
+     "Heron Foods",
+     "Heron"
+    ],
     "Fulton's Foods",
     "Scotmid",
     [
@@ -18459,7 +18507,11 @@
     "Bejam",
     "Victor Value",
     "Key Markets",
-    "International Stores",
+    [
+     "International Stores",
+     "International Tea Co.",
+     "International Tea Co. Stores"
+    ],
     "Home and Colonial",
     "Liptons",
     "David Greig",
@@ -18471,8 +18523,12 @@
     "Shoprite",
     "Food Giant",
     "Wellworths",
+    "Poundworld",
     "Amazon Fresh",
-    "Whole Foods Market",
+    [
+     "Whole Foods Market",
+     "Whole Foods"
+    ],
     "Planet Organic",
     "Cooltrader",
     "Centra",
@@ -18488,9 +18544,16 @@
     "Laws Stores",
     "Galbraith",
     "Carrefour",
+    [
+     "99p Stores",
+     "99p Store"
+    ],
     "Mainstop",
     "Crazy Prices",
-    "Stewarts",
+    [
+     "Stewarts",
+     "Stewarts Supermarket"
+    ],
     "Quality Fare",
     "Moores Stores",
     "Lowfreeze",
@@ -18538,6 +18601,7 @@
      "Walter Wilson"
     ],
     "My Local",
+    "Longdan",
     "Big W",
     "Argyll Foods",
     "Express Dairies",
@@ -18553,6 +18617,7 @@
      "cartiers"
     ],
     "FreshXpress",
+    "Loon Fung",
     [
      "Chelmsford Star Co-op",
      "Chelmsford Star",
@@ -18600,6 +18665,7 @@
      "H Mart",
      "HMart"
     ],
+    "Hoo Hing",
     [
      "GEM",
      "Government Exchange Mart"
@@ -18635,6 +18701,10 @@
      "Healds Day & Nite"
     ],
     [
+     "Harry Tuffins",
+     "Tuffins"
+    ],
+    [
      "Harts",
      "Harts the Grocer"
     ],
@@ -18645,24 +18715,13 @@
     ],
     "Bargain Booze",
     "United Co-operatives",
-    "Stewarts Supermarket",
     [
      "St Cuthbert's Co-op",
      "St Cuthbert's Co-operative Society"
     ],
     "EasyFoodstore",
-    "Co-op Food",
-    "Netto UK",
-    [
-     "International Tea Co.",
-     "International Tea Co. Stores"
-    ],
-    "Aldi Local",
     "M Local",
     "B&M",
-    "Heron",
-    "Whole Foods",
-    "Waitrose & Partners",
     [
      "F J Wallis",
      "Wallis"
@@ -18708,7 +18767,10 @@
     ],
     "Loganair",
     "Flybe",
-    "Monarch",
+    [
+     "Monarch",
+     "Monarch Airlines"
+    ],
     [
      "BMI",
      "British Midland",
@@ -18744,20 +18806,27 @@
     [
      "Excel Airways",
      "xl airways",
-     "xl"
+     "xl",
+     "XL Airways UK"
     ],
     [
      "Go",
      "go fly"
     ],
     "buzz",
-    "Astraeus",
+    [
+     "Astraeus",
+     "Astraeus Airlines"
+    ],
     "Air 2000",
     [
      "First Choice Airways",
      "first choice"
     ],
-    "Airtours",
+    [
+     "Airtours",
+     "Airtours International"
+    ],
     [
      "MyTravel Airways",
      "mytravel"
@@ -18767,8 +18836,14 @@
      "zoom"
     ],
     "Flyjet",
-    "Palmair",
-    "MyTravelLite",
+    [
+     "Palmair",
+     "Palmair European"
+    ],
+    [
+     "MyTravelLite",
+     "MyTravelLite Airlines"
+    ],
     "KLM UK",
     "Manx2",
     [
@@ -18783,28 +18858,41 @@
     "Titan Airways",
     "bmibaby",
     "Silverjet",
-    "Eos Airlines",
     "Air Southwest",
     "Jersey European",
     "Brymon Airways",
     "Air UK",
     "British Island Airways",
     "Caledonian Airways",
-    "British Eagle",
+    [
+     "British Eagle",
+     "British Eagle International Airlines"
+    ],
     "British United Airways",
     "Court Line",
-    "Invicta International",
+    [
+     "Invicta International",
+     "Invicta International Airlines"
+    ],
     "Air Europe",
     "British World Airlines",
     "Highland Airways",
     "Scot Airways",
     "Eastern Airways",
     "Blue Islands",
-    "Isles of Scilly Skybus",
+    [
+     "Isles of Scilly Skybus",
+     "Skybus"
+    ],
     "Hebridean Air Services",
-    "Little Red",
-    "Flybmi",
-    "bmi regional",
+    [
+     "Little Red",
+     "Virgin Atlantic Little Red"
+    ],
+    [
+     "bmi regional",
+     "Flybmi"
+    ],
     "Manx Airlines",
     "Business Air",
     "Gill Airways",
@@ -18816,7 +18904,10 @@
     "Cambrian Airways",
     "Skyways",
     "Autair",
-    "Hunting-Clan",
+    [
+     "Hunting-Clan",
+     "Hunting-Clan Air Transport"
+    ],
     "Imperial Airways",
     "Aer Lingus UK",
     "Global Airlines",
@@ -18846,21 +18937,30 @@
      "JMC Air",
      "jmc"
     ],
-    "Virgin Sun",
+    [
+     "Virgin Sun",
+     "Virgin Sun Airlines"
+    ],
     "Leisure International Airways",
     "Paramount Airways",
     "Inter European Airways",
     "Lloyd International Airways",
     "Air Charter",
     "Transmeridian Air Cargo",
-    "Cunard Eagle",
+    [
+     "Cunard Eagle",
+     "Cunard Eagle Airways"
+    ],
     "Jersey Airlines",
     "Railway Air Services",
     "Instone Air Line",
     "Handley Page Transport",
     "Aircraft Transport and Travel",
     "Daimler Airway",
-    "British Marine Air Navigation",
+    [
+     "British Marine Air Navigation",
+     "British Marine Air Navigation Co"
+    ],
     "Hillman's Airways",
     "Spartan Air Lines",
     "Allied Airways",
@@ -19014,7 +19114,6 @@
     "Airflight",
     "AirRep",
     "Airspan Travel",
-    "Airtours International",
     "Airviews",
     "Alan Cobham Aviation",
     "Alderney Air Charter",
@@ -19027,7 +19126,6 @@
     "Anglo European Airways",
     "Anglo Normandy Aviation",
     "Argus Air Transport",
-    "Astraeus Airlines",
     "Astral Aviation",
     "Atlanta Airways",
     "Atlantic Air Transport",
@@ -19062,11 +19160,9 @@
     "British Caledonian Charter",
     "British Cargo Airlines",
     "British Continental Airways",
-    "British Eagle International Airlines",
     "British Flying & Motor Services",
     "British Independent Airways",
     "British International Helicopters",
-    "British Marine Air Navigation Co",
     "British Nederland Air Services",
     "British NorthWest Airlines",
     "British Overseas Air Charter",
@@ -19098,7 +19194,6 @@
     "Crewsair",
     "Crilly Airways",
     "Culliford Airlines",
-    "Cunard Eagle Airways",
     "Daimler Air Hire",
     "Dan-Air Skyways",
     "De Havilland Aeroplane Hire",
@@ -19165,7 +19260,6 @@
     "Humber Airways",
     "Hunting Air Transport",
     "Hunting Air Travel",
-    "Hunting-Clan Air Transport",
     "IAS Cargo Airlines",
     "Independent Air Transport",
     "Inland Flying Service",
@@ -19177,7 +19271,6 @@
     "International Air Freight",
     "International Airways",
     "Invicta Airways",
-    "Invicta International Airlines",
     "Irelfly",
     "Island Air Charters",
     "Island Air Services",
@@ -19201,6 +19294,7 @@
     "Lundy & Atlantic Air Services",
     "Luton Airways",
     "Luxury Air Tours",
+    "Euravia",
     "Lynton Aviation",
     "Macedonian Aviation",
     "Magec Aviation",
@@ -19222,10 +19316,8 @@
     "Mid-Fly",
     "Midland Air Cargo",
     "Midland & Scottish Air Ferries",
-    "Monarch Airlines",
     "Mossair",
     "Murray Chown Aviation",
-    "MyTravelLite Airlines",
     "National Commuter Airways",
     "Newman Airways",
     "Newquay Air",
@@ -19246,8 +19338,8 @@
     "Orient Air",
     "OurJet",
     "Overseas Aviation",
-    "Palmair European",
     "Patrick Aviation",
+    "Sabre Airways",
     "Pelican Air Transport",
     "Peregrine Air Services",
     "Peters' Aviation",
@@ -19292,6 +19384,11 @@
     "South Coast Airways",
     "South East Air",
     "South West Aviation",
+    [
+     "Kestrel International Airways",
+     "Kestrel Airways",
+     "Kestrel"
+    ],
     "Southampton Air Services",
     "Southern Aircraft",
     "Southern Airways",
@@ -19323,8 +19420,6 @@
     "Venture Airways",
     "Veritair",
     "Vernair",
-    "Virgin Atlantic Little Red",
-    "Virgin Sun Airlines",
     "Waves",
     "Welsh Airways",
     "West Coast Air Services",
@@ -19339,7 +19434,6 @@
     "World Air Freight",
     "World Wide Aviation",
     "World Airlines",
-    "XL Airways UK",
     "Yeadon Aviation",
     "Yeoward Line Aviation",
     "Yorkshire European Airways",
@@ -19355,7 +19449,6 @@
     "Directflight",
     "Offshore Helicopter Services",
     "Babcock Mission Critical Services",
-    "Skybus",
     "Airtask"
    ]
   },

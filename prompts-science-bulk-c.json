@@ -2370,7 +2370,8 @@
     [
      "Plastic bottle",
      "empty bottle",
-     "bottle"
+     "bottle",
+     "water bottle"
     ],
     [
      "Float",
@@ -2627,7 +2628,8 @@
     ],
     [
      "Tree trunk",
-     "trunk"
+     "trunk",
+     "tree"
     ],
     "Bamboo",
     [
@@ -2937,6 +2939,10 @@
      "sea raft"
     ],
     [
+     "Glass bottle",
+     "empty glass bottle"
+    ],
+    [
      "Polypropylene",
      "PP"
     ],
@@ -3216,6 +3222,10 @@
      "packet of crisps"
     ],
     [
+     "Light bulb",
+     "lightbulb"
+    ],
+    [
      "Milk carton",
      "milk bottle",
      "empty milk bottle"
@@ -3272,6 +3282,10 @@
      "zorb ball"
     ],
     "Inflatable dolphin",
+    [
+     "Dumpling",
+     "dumplings"
+    ],
     "Inflatable crocodile",
     "Inflatable swan",
     "Inflatable chair",
@@ -3346,6 +3360,7 @@
      "Feather pillow",
      "pillow"
     ],
+    "Gnocchi",
     "Cushion",
     [
      "Polystyrene balls",
@@ -3401,6 +3416,7 @@
      "fire ants",
      "ant raft"
     ],
+    "Lithium",
     [
      "Spider",
      "raft spider"
@@ -3455,6 +3471,10 @@
     [
      "Cork board",
      "cork mat"
+    ],
+    [
+     "Wooden table",
+     "table"
     ],
     [
      "Ball cock",
@@ -6555,7 +6575,8 @@
     [
      "Gold",
      "gold bar",
-     "gold coin"
+     "gold coin",
+     "Gold bullion"
     ],
     [
      "Ring",
@@ -6754,12 +6775,13 @@
     ],
     [
      "Bolt",
-     "bolts",
-     "nut",
-     "nuts"
+     "bolts"
     ],
     "Hammer",
-    "Spanner",
+    [
+     "Spanner",
+     "wrench"
+    ],
     "Scissors",
     "Pliers",
     [
@@ -6804,7 +6826,10 @@
      "Bicycle",
      "bike"
     ],
-    "Shopping trolley",
+    [
+     "Shopping trolley",
+     "Supermarket trolley"
+    ],
     [
      "Rubbish",
      "litter"
@@ -7041,7 +7066,15 @@
      "skillet"
     ],
     "Zinc",
-    "Tin metal",
+    [
+     "Nut",
+     "nuts",
+     "metal nut"
+    ],
+    [
+     "Tin",
+     "Tin metal"
+    ],
     "Titanium",
     "Nickel",
     "Osmium",
@@ -7144,6 +7177,10 @@
      "drain cover"
     ],
     [
+     "Lorry",
+     "truck"
+    ],
+    [
      "Girder",
      "steel beam"
     ],
@@ -7217,9 +7254,7 @@
     "Bell",
     "Tuning fork",
     [
-     "Van",
-     "lorry",
-     "truck"
+     "Van"
     ],
     "Tractor",
     "Tank",
@@ -7228,7 +7263,6 @@
      "Scooter",
      "e-scooter"
     ],
-    "Supermarket trolley",
     [
      "Wheel",
      "car wheel"
@@ -7298,7 +7332,6 @@
     "Arrowhead",
     "Safe",
     "Cash box",
-    "Gold bullion",
     [
      "Car keys",
      "house keys"
@@ -7350,6 +7383,7 @@
      "playdough"
     ],
     "Blu Tack",
+    "Washing machine",
     "Chewing gum",
     [
      "Soap",
@@ -7432,6 +7466,7 @@
      "pineapple chunk"
     ],
     "Pomegranate seeds",
+    "Sausage",
     "Jelly babies",
     "Gummy bears",
     "Haribo",
@@ -7484,6 +7519,7 @@
      "wire wool"
     ],
     "Uranium",
+    "Book",
     "Plutonium",
     "Magnesium",
     "Iridium",
@@ -7491,7 +7527,6 @@
     "Chromium",
     "Manganese",
     "Bismuth",
-    "Tin",
     "Sterling silver",
     "White gold",
     "Rose gold",
@@ -7517,6 +7552,10 @@
     "Onyx",
     "Turquoise",
     "Lapis lazuli",
+    [
+     "Towel",
+     "wet towel"
+    ],
     "Topaz",
     "Garnet",
     "Moonstone",
@@ -7599,7 +7638,10 @@
     "Bus",
     "Train",
     "Helicopter",
-    "Wet clothes",
+    [
+     "Wet clothes",
+     "clothes"
+    ],
     [
      "Tin of tomatoes",
      "tinned food"
@@ -10102,14 +10144,16 @@
     ],
     [
      "Cliff",
-     "cliffs"
+     "cliffs",
+     "precipice"
     ],
     [
      "Waterfall",
      "waterfalls",
      "falls",
      "force",
-     "cascade"
+     "cascade",
+     "cataract"
     ],
     [
      "Cave",
@@ -10307,16 +10351,22 @@
     ],
     [
      "Stack",
-     "sea stack"
+     "sea stack",
+     "Rock stack"
     ],
     [
      "Stump",
      "sea stump"
     ],
     [
+     "Tree",
+     "trees"
+    ],
+    [
      "Arch",
      "sea arch",
-     "natural arch"
+     "natural arch",
+     "Rock arch"
     ],
     [
      "Wave-cut platform",
@@ -10369,7 +10419,8 @@
     [
      "Peak",
      "summit",
-     "pike"
+     "pike",
+     "Mountaintop"
     ],
     [
      "Fell",
@@ -10424,7 +10475,8 @@
     "Esker",
     [
      "Kettle hole",
-     "kettle lake"
+     "kettle lake",
+     "Kettle"
     ],
     [
      "Tarn",
@@ -10433,7 +10485,8 @@
     "Ribbon lake",
     [
      "Scree",
-     "scree slope"
+     "scree slope",
+     "Talus"
     ],
     [
      "Escarpment",
@@ -10535,7 +10588,8 @@
      "Sinkhole",
      "swallow hole",
      "pothole",
-     "shakehole"
+     "shakehole",
+     "Doline"
     ],
     [
      "Cenote"
@@ -10674,11 +10728,16 @@
     [
      "Rock pool",
      "rockpool",
-     "tide pool"
+     "tide pool",
+     "Tidal pool"
     ],
     [
      "Outcrop",
      "rock outcrop"
+    ],
+    [
+     "Field",
+     "fields"
     ],
     [
      "Pinnacle",
@@ -10791,6 +10850,12 @@
      "Clearing"
     ],
     "Grove",
+    [
+     "Seabed",
+     "sea bed",
+     "ocean floor",
+     "sea floor"
+    ],
     "Pasture",
     "Carr",
     "Linn",
@@ -10838,7 +10903,10 @@
     "Vent",
     "Submarine canyon",
     "Continental slope",
-    "Ocean basin",
+    [
+     "Ocean basin",
+     "Oceanic basin"
+    ],
     "Oceanic plateau",
     "Sea cliff",
     "Foreshore",
@@ -10854,7 +10922,6 @@
     "Depression",
     "Land bridge",
     "Valley floor",
-    "Mountaintop",
     "Ledge",
     "Overhang",
     "Rock shelter",
@@ -10862,7 +10929,6 @@
      "Boulder field",
      "Blockfield"
     ],
-    "Talus",
     "Terrace",
     "Terracette",
     "Dirt cone",
@@ -10890,7 +10956,6 @@
     "Fjard",
     "Tunnel valley",
     "Polje",
-    "Doline",
     [
      "Karst tower",
      "Tower karst"
@@ -10899,8 +10964,6 @@
     "Aquifer",
     "Bedrock",
     "Balancing rock",
-    "Rock arch",
-    "Rock stack",
     "Rock pillar",
     "Crest",
     [
@@ -10928,7 +10991,6 @@
     "Island chain",
     "Island arc",
     "Black sand beach",
-    "Tidal pool",
     "Tidal race",
     [
      "Natural harbour",
@@ -10958,7 +11020,6 @@
     "Gut",
     "Intertidal zone",
     "Narrows",
-    "Oceanic basin",
     "Presque-isle",
     "Pseudo-atoll",
     "Raised coral atoll",
@@ -10971,6 +11032,7 @@
     "Strandflat",
     "Surge channel",
     "Undersea mountain range",
+    "Crater lake",
     "Volcanic arc",
     "Alkali sink",
     "Alluvial plain",
@@ -11005,7 +11067,6 @@
     "Glacier cave",
     "Glacier foreland",
     "Kame delta",
-    "Kettle",
     "Marl lake",
     "Meltwater channel",
     "Moulin",

@@ -3187,7 +3187,8 @@
     [
      "Scotch",
      "Scottish",
-     "Scottish whisky"
+     "Scottish whisky",
+     "Scotch whisky"
     ],
     [
      "Irish",
@@ -3208,7 +3209,10 @@
      "Canadian Whisky"
     ],
     "Single malt Scotch",
-    "American whiskey",
+    [
+     "American whiskey",
+     "American"
+    ],
     "Rye whiskey",
     [
      "Wheated bourbon",
@@ -3281,11 +3285,26 @@
     "Vintage",
     "Age statement",
     "No age statement",
-    "Indian whisky",
-    "Taiwanese whisky",
-    "Welsh whisky",
-    "English whisky",
-    "Australian whisky",
+    [
+     "Indian whisky",
+     "Indian"
+    ],
+    [
+     "Taiwanese whisky",
+     "Taiwanese"
+    ],
+    [
+     "Welsh whisky",
+     "Welsh"
+    ],
+    [
+     "English whisky",
+     "English"
+    ],
+    [
+     "Australian whisky",
+     "Australian"
+    ],
     "Canadian rye",
     "Mizunara",
     "Kentucky straight bourbon",
@@ -3294,14 +3313,24 @@
     "Wheat whiskey",
     "Oat whiskey",
     "Rye malt",
-    "Flavoured whiskey",
-    "Honey whiskey",
-    "Cinnamon whisky",
+    [
+     "Flavoured whiskey",
+     "Flavoured"
+    ],
+    [
+     "Honey whiskey",
+     "Honey"
+    ],
+    [
+     "Cinnamon whisky",
+     "Cinnamon"
+    ],
     "Whisky liqueur",
     "Blended Malt",
     "Grain",
     "Corn",
     "Wheat",
+    "14 year old",
     "Malt",
     "Cask Strength",
     [
@@ -3310,6 +3339,7 @@
     ],
     "Single Cask",
     "Small Batch",
+    "16 year old",
     [
      "Straight Bourbon",
      "Straight bourbon whiskey"
@@ -3322,6 +3352,7 @@
      "Cask finish",
      "Finished whisky"
     ],
+    "8 year old",
     "Sherry finish",
     [
      "Madeira finish",
@@ -3330,6 +3361,7 @@
     "Wine finish",
     "Cognac cask finish",
     "Virgin oak",
+    "40 year old",
     [
      "Ex-bourbon cask",
      "Bourbon cask"
@@ -3342,6 +3374,7 @@
      "Islay malt",
      "Islay single malt"
     ],
+    "50 year old",
     [
      "Speyside malt",
      "Speyside single malt"
@@ -3360,6 +3393,7 @@
      "Campbeltown single malt"
     ],
     "Irish single malt",
+    "Double oak",
     [
      "Irish blend",
      "Blended Irish"
@@ -3368,29 +3402,70 @@
     "Japanese single malt",
     "Japanese blended",
     "American single malt",
+    [
+     "Malted barley",
+     "Barley"
+    ],
     "Indian single malt",
-    "Swedish whisky",
-    "French whisky",
-    "German whisky",
-    "Danish whisky",
-    "Dutch whisky",
+    [
+     "Swedish whisky",
+     "Swedish"
+    ],
+    [
+     "French whisky",
+     "French"
+    ],
+    [
+     "German whisky",
+     "German"
+    ],
+    [
+     "Danish whisky",
+     "Danish"
+    ],
+    [
+     "Dutch whisky",
+     "Dutch"
+    ],
+    [
+     "Norwegian whisky",
+     "Norwegian"
+    ],
     "Belgian whisky",
     "Swiss whisky",
     "Austrian whisky",
     "Spanish whisky",
     "Finnish whisky",
     "Icelandic whisky",
+    [
+     "Italian whisky",
+     "Italian"
+    ],
     "Israeli whisky",
     "South African whisky",
     "New Zealand whisky",
     "Tasmanian whisky",
     "Scandinavian whisky",
+    "Toffee whisky",
     "Nordic whisky",
-    "Texas whiskey",
-    "Kentucky whiskey",
-    "Apple whisky",
+    [
+     "Texas whiskey",
+     "Texas"
+    ],
+    [
+     "Kentucky whiskey",
+     "Kentucky"
+    ],
+    [
+     "Apple whisky",
+     "Apple"
+    ],
     "Peanut butter whiskey",
-    "Cherry whiskey",
+    [
+     "Cherry whiskey",
+     "Cherry"
+    ],
+    "Peated Scotch",
     "Maple whisky",
     "Spiced whisky",
     [
@@ -3632,7 +3707,8 @@
     "Kir",
     [
      "Bénédictine",
-     "Benedictine"
+     "Benedictine",
+     "Bénédictine D.O.M."
     ],
     [
      "Crème de Cassis",
@@ -3643,8 +3719,14 @@
      "Pineau des Charentes",
      "Pineau"
     ],
-    "Suze",
-    "Brandy",
+    [
+     "Suze",
+     "Suze Gentiane"
+    ],
+    [
+     "Brandy",
+     "Cognac brandy"
+    ],
     "Calvados Pays d'Auge",
     "Pommeau",
     "Kir Royal",
@@ -3659,14 +3741,15 @@
     "Pernod Absinthe",
     "Chartreuse Verte",
     "Chartreuse Jaune",
-    "Bénédictine D.O.M.",
     "Grand Marnier Cordon Rouge",
     "Cointreau Noir",
     "Triple Sec",
     "Curaçao",
     "Byrrh",
-    "Picon",
-    "Amer Picon",
+    [
+     "Amer Picon",
+     "Picon"
+    ],
     "Avèze",
     "Salers",
     "Bonal",
@@ -3681,7 +3764,11 @@
     "Teisseire",
     "Mathilde",
     "Massenez",
-    "Rhum agricole",
+    [
+     "Rhum agricole",
+     "Rhum",
+     "French rum"
+    ],
     "J.M",
     "Rhum Clément",
     "Saint James",
@@ -3725,19 +3812,26 @@
      "Henri Bardouin",
      "Pastis Henri Bardouin"
     ],
-    "Pastis Duval",
+    [
+     "Pastis Duval",
+     "Duval"
+    ],
     "Berger",
     "Anisette",
     "Marie Brizard Anisette",
     "Get 31",
     "Izarra",
     "Verveine du Velay",
-    "Suze Gentiane",
     "Gentiane",
     "Liqueur de Génépi",
     "Génépi",
     "Chartreuse VEP",
-    "1664 Blanc",
+    [
+     "1664 Blanc",
+     "Kronenbourg Blanc",
+     "Kronenbourg 1664 Blanc",
+     "Blanc"
+    ],
     "Pelforth",
     "Meteor",
     "Brasserie Lancelot",
@@ -3774,6 +3868,7 @@
     "Eau de vie",
     "Poire Williams",
     "Mirabelle",
+    "Yop",
     "Kirsch",
     "Framboise",
     "Lillet",
@@ -3784,11 +3879,17 @@
     "Badoit",
     "Volvic",
     "Vittel",
+    [
+     "French vermouth",
+     "Dry vermouth",
+     "Vermouth"
+    ],
     "Orangina",
     [
      "Kronenbourg",
      "Kronenbourg 1664",
-     "1664"
+     "1664",
+     "Kro"
     ],
     "Fischer",
     "Hennessy",
@@ -3808,6 +3909,10 @@
      "St Germain"
     ],
     "Get 27",
+    [
+     "French beer",
+     "Bière"
+    ],
     "Cusenier",
     "Cristaline",
     "Pernod Ricard",
@@ -3822,6 +3927,10 @@
     ],
     "Bisquit",
     "Larsen",
+    [
+     "Limonade",
+     "French lemonade"
+    ],
     "Meukow",
     "Tesseron",
     "Louis XIII",
@@ -3833,6 +3942,7 @@
     "Longueteau",
     "Père Labat",
     "Karukera",
+    "Carte Noire",
     "Savanna",
     "Charrette",
     "Isautier",
@@ -3843,6 +3953,7 @@
     "Boudier",
     "Janot",
     "Jade",
+    "Kanterbrau",
     "Emile Pernot",
     "Vieux Pontarlier",
     "La Fée",
@@ -3857,6 +3968,7 @@
      "Page 24",
      "Brasserie Saint-Germain"
     ],
+    "33 Export",
     [
      "Thiriez",
      "Brasserie Thiriez"
@@ -3871,6 +3983,7 @@
     "Ninkasi",
     "Mont Blanc beer",
     "Loïc Raison",
+    "Champomy",
     "Ecusson",
     "Kerisac",
     "Val de Rance",
@@ -3881,6 +3994,7 @@
     "Tropico",
     "Banania",
     "Poulain",
+    "Pulco",
     "Ricoré",
     "Grand-Mère",
     "Malongo",
@@ -3892,6 +4006,7 @@
     "Saint-Amand",
     "Mont Roucous",
     "Arvie",
+    "Candy Up",
     "Café au lait",
     "Chocolat chaud",
     "Diabolo menthe",
@@ -3945,6 +4060,7 @@
     "Cidre Breton",
     "Poiré Domfrontais",
     "Pommeau de Normandie",
+    "Banga",
     "Calvados Domfrontais",
     "Eau-de-vie de cidre",
     "Marc d'Alsace",
@@ -3969,6 +4085,7 @@
     "Crème de cerise",
     "Crème de noyaux",
     "Parfait d'amour",
+    "Pampryl",
     "X-Rated Fusion",
     "Nuvo",
     [
@@ -3995,6 +4112,7 @@
     "Braastad",
     "Moyet",
     "Belle de Brillet",
+    "Ricqlès",
     "Navan",
     "Stellina",
     "Micheline",
@@ -4002,7 +4120,10 @@
     "Garluche",
     "Carmelite Water",
     "Grenadine",
-    "Oasis",
+    [
+     "Oasis",
+     "Oasis drink"
+    ],
     [
      "Verveine",
      "verbena tea"
@@ -4022,10 +4143,10 @@
     "Sirop",
     "Bière de garde",
     "Sidecar",
+    "Jacques Vabre",
     "Between the sheets",
     "Boulevardier",
     "Champs-Élysées",
-    "Duval",
     "Severin",
     "Montebello",
     "Ti' Punch",
@@ -4044,6 +4165,10 @@
     "Hennessy XO",
     "Hennessy Paradis",
     "Rémy Martin VSOP",
+    [
+     "Napoleon brandy",
+     "Napoléon"
+    ],
     "Rémy Martin XO",
     [
      "Rémy Martin 1738",
@@ -4064,6 +4189,7 @@
     "Sempé",
     "Raynal",
     "Bardinet",
+    "Café noir",
     "Hpnotiq",
     [
      "Boudier Saffron Gin",
