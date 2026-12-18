@@ -2348,7 +2348,10 @@
      "Hungarian Opening",
      "kings fianchetto opening"
     ],
-    "Benko Opening",
+    [
+     "Benko Opening",
+     "Benko's Opening"
+    ],
     [
      "Damiano Defence",
      "damiano"
@@ -2503,7 +2506,6 @@
     "Barcza System",
     "Basman Defence",
     "Bellon Gambit",
-    "Benko's Opening",
     "Blackburne Shilling Gambit",
     "Boden–Kieseritzky Gambit",
     "Bongcloud Attack",
@@ -10807,23 +10809,38 @@
    ],
    "text": "Name a type of coat or jacket",
    "answers": [
-    "Trench coat",
-    "Parka",
+    [
+     "Trench coat",
+     "trench"
+    ],
+    [
+     "Parka",
+     "parka coat",
+     "parka jacket"
+    ],
     "Suit jacket",
-    "Hi-vis jacket",
+    [
+     "Hi-vis jacket",
+     "hi vis",
+     "high vis",
+     "high visibility jacket"
+    ],
     [
      "Lab coat",
-     "white coat"
+     "white coat",
+     "doctor's coat"
     ],
     [
      "Duffel coat",
-     "duffle coat"
+     "duffle coat",
+     "duffel"
     ],
     [
      "Pea coat",
      "peacoat",
      "pea jacket",
-     "reefer jacket"
+     "reefer jacket",
+     "Pea"
     ],
     [
      "Bomber jacket",
@@ -10831,17 +10848,26 @@
      "flight jacket",
      "ma-1"
     ],
-    "Blazer",
-    "Anorak",
+    [
+     "Blazer",
+     "blazer jacket"
+    ],
+    [
+     "Anorak",
+     "anorak jacket"
+    ],
     [
      "Cagoule",
      "kagoule",
-     "kagool"
+     "kagool",
+     "cagoule jacket"
     ],
     [
      "Mac",
      "mackintosh",
-     "macintosh"
+     "macintosh",
+     "rain mac",
+     "flasher mac"
     ],
     "Raincoat",
     [
@@ -10853,121 +10879,250 @@
     [
      "Gilet",
      "body warmer",
-     "bodywarmer"
+     "bodywarmer",
+     "puffer vest",
+     "padded gilet"
     ],
     "Overcoat",
-    "Crombie",
+    [
+     "Crombie",
+     "crombie coat"
+    ],
     [
      "Harrington jacket",
      "golf jacket",
      "baracuta",
-     "g9"
+     "g9",
+     "Harrington"
     ],
     "Donkey jacket",
     [
      "Biker jacket",
      "motorcycle jacket",
      "moto jacket",
-     "perfecto"
+     "perfecto",
+     "Motorbike jacket",
+     "Biker"
     ],
-    "Leather jacket",
+    [
+     "Leather jacket",
+     "leather"
+    ],
     [
      "Denim jacket",
      "jean jacket",
-     "trucker jacket"
+     "trucker jacket",
+     "denim"
     ],
     [
      "Fleece",
      "fleece jacket"
     ],
+    "Waistcoat",
     [
      "Windbreaker",
-     "windcheater"
+     "windcheater",
+     "Windbreaker jacket"
     ],
     "Cape",
     "Poncho",
     [
      "Tuxedo",
-     "dinner jacket"
+     "dinner jacket",
+     "tuxedo jacket",
+     "tux"
+    ],
+    [
+     "Dryrobe",
+     "changing robe"
     ],
     "Tailcoat",
-    "Frock coat",
+    [
+     "Frock coat",
+     "Frock"
+    ],
     [
      "Morning coat",
-     "cutaway"
+     "cutaway",
+     "Morning"
     ],
     [
      "Waxed jacket",
-     "wax jacket"
+     "wax jacket",
+     "Wax coat",
+     "Waxed"
     ],
     [
      "Barbour jacket",
      "barbour"
     ],
+    "Tweed coat",
     "Field jacket",
-    "Norfolk jacket",
+    [
+     "Norfolk jacket",
+     "Norfolk"
+    ],
     [
      "Safari jacket",
-     "bush jacket"
+     "bush jacket",
+     "Safari"
     ],
     "Fur jacket",
+    "Hoodie",
     "Leather coat",
     "Long coat",
     "Winter coat",
-    "Wool coat",
-    "Nehru jacket",
+    [
+     "Wool coat",
+     "Wool"
+    ],
+    [
+     "Nehru jacket",
+     "Nehru"
+    ],
+    "Cardigan",
     "Shacket",
     [
      "Varsity jacket",
      "letterman jacket",
-     "baseball jacket"
+     "baseball jacket",
+     "Varsity"
     ],
     "Blouson",
     "Bolero",
     "Shrug",
-    "Chesterfield",
-    "Ulster",
-    "Inverness cape",
+    "Dressing gown",
+    [
+     "Chesterfield",
+     "Chesterfield coat"
+    ],
+    [
+     "Ulster",
+     "Ulster coat"
+    ],
+    [
+     "Inverness cape",
+     "Inverness coat"
+    ],
     "Greatcoat",
-    "Car coat",
-    "Sports coat",
-    "Smoking jacket",
+    [
+     "Car coat",
+     "Car"
+    ],
+    [
+     "Sports coat",
+     "Sports jacket",
+     "Sports"
+    ],
+    [
+     "Smoking jacket",
+     "Smoking"
+    ],
     [
      "Sheepskin coat",
      "sheepskin"
     ],
-    "Afghan coat",
-    "Teddy coat",
-    "Fur coat",
+    [
+     "Afghan coat",
+     "Afghan"
+    ],
+    [
+     "Teddy coat",
+     "Teddy bear coat",
+     "Teddy"
+    ],
+    [
+     "Fur coat",
+     "fur"
+    ],
     [
      "Mink coat",
      "mink"
     ],
-    "Ski jacket",
-    "Softshell",
-    "Quilted jacket",
+    [
+     "Ski jacket",
+     "ski"
+    ],
+    [
+     "Softshell",
+     "Softshell jacket"
+    ],
+    [
+     "Quilted jacket",
+     "quilted"
+    ],
     "Chore jacket",
-    "Eisenhower jacket",
+    [
+     "Eisenhower jacket",
+     "Eisenhower"
+    ],
     "M-65",
-    "Mess jacket",
-    "Hacking jacket",
+    [
+     "Mess jacket",
+     "Mess"
+    ],
+    [
+     "Hacking jacket",
+     "Hacking"
+    ],
     "Shooting jacket",
-    "Duster",
-    "Swing coat",
-    "Wrap coat",
-    "Cocoon coat",
-    "Opera coat",
+    [
+     "Duster",
+     "Duster coat"
+    ],
+    [
+     "Swing coat",
+     "Swing"
+    ],
+    [
+     "Wrap coat",
+     "Wrap"
+    ],
+    "Coatigan",
+    [
+     "Cocoon coat",
+     "Cocoon"
+    ],
+    [
+     "Opera coat",
+     "Opera"
+    ],
+    "Housecoat",
     "Redingote",
     "Pelisse",
+    "Maxi coat",
     "Spencer",
     "Dolman",
-    "Matinee jacket",
-    "Shearling jacket",
-    "Aviator jacket",
+    "Borg coat",
+    [
+     "Matinee jacket",
+     "Matinee"
+    ],
+    [
+     "Shearling jacket",
+     "Shearling"
+    ],
+    "Bench coat",
+    [
+     "Aviator jacket",
+     "Aviator"
+    ],
+    [
+     "Manager's coat",
+     "football manager's coat",
+     "touchline coat",
+     "football coat"
+    ],
     "Gabardine",
     "Riding jacket",
+    [
+     "Fringed jacket",
+     "cowboy jacket",
+     "western jacket"
+    ],
     "Hunting jacket",
     "Haori",
+    "Flying jacket",
     [
      "Pac-a-mac",
      "pack-a-mac",
@@ -10976,96 +11131,238 @@
     [
      "Rain jacket",
      "waterproof",
-     "waterproof jacket"
+     "waterproof jacket",
+     "Waterproof coat"
     ],
-    "Down jacket",
-    "Camel coat",
-    "Covert coat",
-    "Polo coat",
+    "Cashmere coat",
+    [
+     "Down jacket",
+     "goose down jacket",
+     "Down"
+    ],
+    [
+     "Camel coat",
+     "Camel"
+    ],
+    "Velvet coat",
+    [
+     "Covert coat",
+     "Covert"
+    ],
+    "PVC coat",
+    [
+     "Polo coat",
+     "Polo"
+    ],
     "Balmacaan",
-    "Loden coat",
-    "Mackinaw",
-    "Coachman coat",
-    "Military jacket",
-    "Combat jacket",
-    "Utility jacket",
+    "Suede coat",
+    [
+     "Loden coat",
+     "Loden"
+    ],
+    [
+     "Mackinaw",
+     "Mackinaw jacket"
+    ],
+    "Denim coat",
+    [
+     "Coachman coat",
+     "Coachman"
+    ],
+    [
+     "Military jacket",
+     "Military"
+    ],
+    "Boucle jacket",
+    [
+     "Combat jacket",
+     "combat"
+    ],
+    [
+     "Utility jacket",
+     "Utility"
+    ],
+    "Sequin jacket",
     [
      "Track jacket",
      "tracksuit top",
-     "tracksuit jacket"
+     "tracksuit jacket",
+     "tracksuit",
+     "Track"
     ],
-    "Coach jacket",
+    [
+     "Coach jacket",
+     "Coach"
+    ],
+    [
+     "Astrakhan coat",
+     "astrakhan"
+    ],
     [
      "Fishtail parka",
      "mod parka"
     ],
+    "Dust jacket",
     "Snorkel parka",
-    "Bridge coat",
+    [
+     "Bridge coat",
+     "Bridge"
+    ],
+    "Green jacket",
     "Cloak",
     "Mantle",
+    "Red coat",
     "Paletot",
-    "Zouave jacket",
+    [
+     "Zouave jacket",
+     "Zouave"
+    ],
+    "Black coat",
     "Bed jacket",
-    "Peplum jacket",
-    "Tweed jacket",
-    "Corduroy jacket",
-    "Suede jacket",
+    [
+     "Peplum jacket",
+     "Peplum"
+    ],
+    [
+     "Bulletproof jacket",
+     "bulletproof vest",
+     "body armour"
+    ],
+    [
+     "Tweed jacket",
+     "Tweed"
+    ],
+    "Spring jacket",
+    [
+     "Corduroy jacket",
+     "Corduroy"
+    ],
+    [
+     "Suede jacket",
+     "Suede"
+    ],
+    "Autumn coat",
     "Cropped jacket",
     "Kimono jacket",
-    "Monkey jacket",
+    "Summer coat",
+    [
+     "Monkey jacket",
+     "Monkey"
+    ],
     [
      "Mao jacket",
-     "zhongshan suit"
+     "zhongshan suit",
+     "Mao"
     ],
-    "Chanel jacket",
+    "Swagger coat",
+    [
+     "Chanel jacket",
+     "Chanel"
+    ],
     [
      "Racer jacket",
-     "cafe racer jacket"
+     "cafe racer jacket",
+     "Racer"
     ],
+    "Reversible jacket",
     [
      "Sherpa jacket",
-     "borg jacket"
+     "borg jacket",
+     "Sherpa"
     ],
-    "Gore-Tex jacket",
+    [
+     "Gore-Tex jacket",
+     "Gore-Tex"
+    ],
+    "Dog coat",
     "Hardshell",
+    "Tabard",
     "Mountain jacket",
     "Overshirt",
-    "Prince Charlie jacket",
-    "Argyll jacket",
-    "Duvet coat",
-    "Happi coat",
+    "Gambeson",
+    [
+     "Prince Charlie jacket",
+     "Prince Charlie"
+    ],
+    [
+     "Argyll jacket",
+     "Argyll"
+    ],
+    "Petticoat",
+    [
+     "Duvet coat",
+     "Duvet"
+    ],
+    [
+     "Happi coat",
+     "Happi"
+    ],
+    [
+     "Motorcycle leathers",
+     "leathers"
+    ],
     "Hanten",
     "Chapan",
+    "Butcher's coat",
     "Chokha",
+    "Walking jacket",
     "Burnous",
     "Sherwani",
+    "Patchwork jacket",
     "Achkan",
     [
      "Bandhgala",
      "jodhpuri coat",
      "jodhpuri"
     ],
-    "Mandarin jacket",
+    "Pinstripe jacket",
+    [
+     "Mandarin jacket",
+     "Mandarin"
+    ],
     "Tulup",
+    [
+     "Baby coat",
+     "pram coat"
+    ],
     "Telogreika",
     "Bekesha",
+    "Knitted jacket",
     "Kontusz",
-    "Hussar jacket",
+    [
+     "Hussar jacket",
+     "Hussar"
+    ],
     "Doublet",
     "Jerkin",
     "Surcoat",
     "Houppelande",
     "Justaucorps",
     "Banyan",
-    "Carrick coat",
-    "Sack coat",
-    "Lounge jacket",
+    [
+     "Carrick coat",
+     "Carrick"
+    ],
+    [
+     "Sack coat",
+     "Sack"
+    ],
+    [
+     "Lounge jacket",
+     "Lounge"
+    ],
     [
      "Stroller",
      "stresemann"
     ],
-    "Shell jacket",
-    "Patrol jacket",
+    [
+     "Shell jacket",
+     "Shell"
+    ],
+    [
+     "Patrol jacket",
+     "Patrol"
+    ],
     "British warm",
     [
      "Oilskin",
@@ -11075,21 +11372,43 @@
     "Rain cape",
     "Cycling jacket",
     "Running jacket",
-    "Members Only jacket",
-    "A-2 jacket",
-    "B-3 jacket",
-    "Irvin jacket",
+    [
+     "Members Only jacket",
+     "Members Only"
+    ],
+    [
+     "A-2 jacket",
+     "A-2"
+    ],
+    [
+     "B-3 jacket",
+     "B-3"
+    ],
+    [
+     "Irvin jacket",
+     "Irvin"
+    ],
     [
      "Faux fur coat",
-     "fake fur coat"
+     "fake fur coat",
+     "Faux fur"
     ],
     "Arctic parka",
     "Wind jacket",
     "Topcoat",
     "Capelet",
-    "Blanket coat",
-    "Trapeze coat",
-    "Princess coat",
+    [
+     "Blanket coat",
+     "Blanket"
+    ],
+    [
+     "Trapeze coat",
+     "Trapeze"
+    ],
+    [
+     "Princess coat",
+     "Princess"
+    ],
     "Barn jacket",
     [
      "Chef's jacket",
@@ -11101,85 +11420,150 @@
      "warehouse coat",
      "brown coat"
     ],
-    "Snowboard jacket",
-    "Belay jacket",
-    "Insulated jacket",
+    [
+     "Snowboard jacket",
+     "Snowboard"
+    ],
+    [
+     "Belay jacket",
+     "Belay"
+    ],
+    [
+     "Insulated jacket",
+     "Insulated"
+    ],
     "Sailing jacket",
     [
      "Life jacket",
-     "lifejacket"
+     "lifejacket",
+     "life vest"
     ],
     [
      "Straitjacket",
      "straight jacket"
     ],
-    "Flak jacket",
+    [
+     "Flak jacket",
+     "Flak"
+    ],
     [
      "Eton jacket",
-     "bum freezer"
+     "bum freezer",
+     "Eton"
     ],
     "School blazer",
     "Boating blazer",
-    "CPO jacket",
-    "Velvet jacket",
-    "Linen jacket",
-    "Belted coat",
-    "Chesterfield coat",
+    [
+     "CPO jacket",
+     "CPO"
+    ],
+    [
+     "Velvet jacket",
+     "Velvet"
+    ],
+    [
+     "Linen jacket",
+     "Linen"
+    ],
+    [
+     "Belted coat",
+     "Belted"
+    ],
     "Cropped coat",
-    "Double-breasted coat",
+    [
+     "Double-breasted coat",
+     "Double-breasted"
+    ],
     "Double-breasted jacket",
     "Down coat",
-    "Duster coat",
     "Evening jacket",
     "Faux fur jacket",
-    "Faux leather coat",
+    [
+     "Faux leather coat",
+     "Faux leather"
+    ],
     "Faux leather jacket",
     "Fishing jacket",
-    "Full-length coat",
-    "Funnel neck coat",
+    [
+     "Full-length coat",
+     "Full-length"
+    ],
+    [
+     "Funnel neck coat",
+     "Funnel neck"
+    ],
     "Funnel neck jacket",
     "Guards coat",
     "Hiking jacket",
-    "Hooded coat",
+    [
+     "Hooded coat",
+     "Hooded"
+    ],
     "Hooded jacket",
-    "Inverness coat",
     "Kimono",
     "Lightweight jacket",
     "Long jacket",
-    "Longline coat",
-    "Mackinaw jacket",
-    "Motorbike jacket",
-    "Oversized coat",
+    [
+     "Longline coat",
+     "Longline"
+    ],
+    [
+     "Oversized coat",
+     "Oversized"
+    ],
     "Oversized jacket",
-    "Padded coat",
+    [
+     "Padded coat",
+     "Padded"
+    ],
     "Padded jacket",
     "Quilted coat",
     "Riding coat",
     "Shearling coat",
     "Ski coat",
-    "Sleeveless jacket",
-    "Softshell jacket",
-    "Sports jacket",
+    [
+     "Sleeveless jacket",
+     "Sleeveless"
+    ],
     "Suit coat",
     "Summer jacket",
-    "Tailored coat",
-    "Teddy bear coat",
-    "Ulster coat",
-    "Waterproof coat",
-    "Wax coat",
-    "Windbreaker jacket",
+    [
+     "Tailored coat",
+     "Tailored"
+    ],
     "Winter jacket",
     "Wool jacket",
     "Work coat",
     "Work jacket",
-    "Zip-up jacket",
-    "Check coat",
-    "Tartan coat",
-    "Leopard print coat",
-    "Heated jacket",
-    "Maternity coat",
+    [
+     "Zip-up jacket",
+     "Zip-up"
+    ],
+    [
+     "Check coat",
+     "Check"
+    ],
+    [
+     "Tartan coat",
+     "Tartan"
+    ],
+    [
+     "Leopard print coat",
+     "Leopard print"
+    ],
+    [
+     "Heated jacket",
+     "Heated"
+    ],
+    [
+     "Maternity coat",
+     "Maternity"
+    ],
     "School coat",
-    "Satin jacket",
+    [
+     "Satin jacket",
+     "Satin"
+    ],
     "Fitted jacket"
    ]
   },
@@ -19723,13 +20107,19 @@
    "answers": [
     "Peugeot",
     "Vauxhall",
-    "Fiat",
+    [
+     "Fiat",
+     "fiat professional"
+    ],
     [
      "Citroën",
      "citroen"
     ],
     "Jeep",
-    "Alfa Romeo",
+    [
+     "Alfa Romeo",
+     "alfa"
+    ],
     "Maserati",
     "Opel",
     [
@@ -19740,7 +20130,10 @@
     "Lancia",
     "Chrysler",
     "Dodge",
-    "Ram"
+    [
+     "Ram",
+     "dodge ram"
+    ]
    ],
    "deep": true
   },

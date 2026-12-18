@@ -891,7 +891,12 @@
     ],
     "Bitter lemon",
     "Pineapple and grapefruit",
-    "Vanilla cola",
+    [
+     "Vanilla cola",
+     "Cola and vanilla",
+     "vanilla and Cola",
+     "Cola vanilla"
+    ],
     [
      "Diet cola",
      "diet coke",
@@ -965,7 +970,10 @@
      "coke float",
      "cream soda float"
     ],
-    "Cherry and vanilla",
+    [
+     "Cherry and vanilla",
+     "Cherry vanilla"
+    ],
     "Raspberry and lime",
     "Lime and mint",
     [
@@ -1015,10 +1023,25 @@
     "Ginger and lemongrass",
     "Lemongrass",
     "Cherry vanilla cola",
-    "Lemon cola",
+    [
+     "Lemon cola",
+     "Cola and lemon",
+     "lemon and Cola",
+     "Cola lemon"
+    ],
     "Lime cola",
-    "Raspberry cola",
-    "Orange cola",
+    [
+     "Raspberry cola",
+     "Cola and raspberry",
+     "raspberry and Cola",
+     "Cola raspberry"
+    ],
+    [
+     "Orange cola",
+     "Cola and orange",
+     "orange and Cola",
+     "Cola orange"
+    ],
     "Coffee cola",
     [
      "Energy drink",
@@ -1115,27 +1138,6 @@
     "Melon soda",
     "Tamarind",
     "Mint",
-    [
-     "Cola and lemon",
-     "lemon and Cola",
-     "Cola lemon"
-    ],
-    [
-     "Cola and orange",
-     "orange and Cola",
-     "Cola orange"
-    ],
-    [
-     "Cola and vanilla",
-     "vanilla and Cola",
-     "Cola vanilla"
-    ],
-    [
-     "Cola and raspberry",
-     "raspberry and Cola",
-     "Cola raspberry"
-    ],
-    "Cherry vanilla",
     "Curiosity cola",
     [
      "Cola and cream",
@@ -2351,6 +2353,7 @@
     "Sloe gin",
     "Mulled ale",
     "Hot buttered rum",
+    "Wine",
     "Irish coffee",
     "Hot Vimto",
     "Lemonade",
@@ -2376,6 +2379,7 @@
     "Chocolate fireworks",
     "Pigs in blankets",
     "Chicken drumsticks",
+    "Cake",
     "Chicken wings",
     "Ribs",
     "Kebabs",
@@ -2406,6 +2410,7 @@
      "Cheeseburgers",
      "cheeseburger"
     ],
+    "Sandwiches",
     "Steak",
     "Steak sandwich",
     [
@@ -2425,6 +2430,7 @@
     "Goulash",
     "Beef stew",
     "Beef casserole",
+    "Vodka",
     "Dumplings",
     "Steak pie",
     "Meat and potato pie",
@@ -3600,7 +3606,10 @@
      "Sea salt and black pepper",
      "Sea Salt Black Pepper"
     ],
-    "Chilli and chocolate",
+    [
+     "Chilli and chocolate",
+     "Chilli Chocolate"
+    ],
     "Banana",
     "Mango",
     "Lemon meringue",
@@ -3819,7 +3828,6 @@
     "Mulled Wine",
     "Eggnog",
     "Yule Log",
-    "Chilli Chocolate",
     [
      "Cheddar & Smoked Paprika",
      "Cheddar Smoked Paprika"
@@ -4076,13 +4084,15 @@
      "Plantain chips",
      "plantain"
     ],
-    "Kumquats",
+    [
+     "Kumquats",
+     "Kumquat"
+    ],
     "Mandarin",
     [
      "Orange peel",
      "candied orange"
     ],
-    "Kumquat",
     "Quince",
     [
      "Hawthorn",
@@ -4287,6 +4297,7 @@
     "Ginger nuts",
     "Biscotti",
     "Amaretti",
+    "Scones",
     [
      "Sponge fingers",
      "ladyfingers"
@@ -4295,6 +4306,7 @@
     "Turkish delight",
     "Nougat",
     "Jelly babies",
+    "Toast",
     "Jelly beans",
     "Gummy bears",
     [
@@ -4306,6 +4318,10 @@
      "licorice"
     ],
     "Strawberry laces",
+    [
+     "Chips",
+     "Fries"
+    ],
     "Haribo",
     "Popcorn",
     [
@@ -4313,11 +4329,13 @@
      "potato chips"
     ],
     "Pringles",
+    "Rice cakes",
     "Nuts",
     "Almonds",
     "Hazelnuts",
     "Brazil nuts",
     "Peanuts",
+    "Sweets",
     "Cashews",
     [
      "Pecans",
@@ -4329,9 +4347,11 @@
     ],
     [
      "Pistachios",
-     "pistachio"
+     "pistachio",
+     "Pistachio nuts"
     ],
     "Bacon",
+    "Rocky road",
     [
      "Cheese",
      "cheddar"
@@ -4343,6 +4363,7 @@
      "cheesecake"
     ],
     "Toffee",
+    "Chilli",
     "Caramel",
     "Rolos",
     "Mini Eggs",
@@ -4351,6 +4372,7 @@
      "Kit Kat",
      "kitkat"
     ],
+    "Carrots",
     [
      "Fingers",
      "chocolate fingers"
@@ -4358,25 +4380,30 @@
     "Fruit",
     [
      "Fruit skewers",
-     "fruit kebabs"
+     "fruit kebabs",
+     "Fruit kebab"
     ],
     "Lychee",
     "Papaya",
+    "Bagel",
     "Pomegranate",
     "Cantaloupe",
     "Nectarine",
     "Plum",
     "Cinnamon sticks",
+    "Yorkshire pudding",
     "Candy canes",
     "Gingerbread men",
     "Mince pies",
     "Stollen",
     "Panettone",
+    "Spoon",
     "Hot cross buns",
     "Bread",
     "Crackers",
     "Graham crackers",
     "Tortilla chips",
+    "Tiffin",
     [
      "Muffins",
      "mini muffins"
@@ -4426,8 +4453,10 @@
     ],
     "Mini waffles",
     "Brioche buns",
-    "Cinnamon rolls",
-    "Cinnamon buns",
+    [
+     "Cinnamon rolls",
+     "Cinnamon buns"
+    ],
     "Danish pastries",
     "Chocolate eclairs",
     "Biscuit sticks",
@@ -4482,7 +4511,6 @@
     "Starfruit",
     "Melon slices",
     "Strawberries and marshmallows",
-    "Fruit kebab",
     [
      "Coconut pieces",
      "coconut chunks"
@@ -4494,7 +4522,6 @@
     "Macadamia nuts",
     "Mixed nuts",
     "Nut clusters",
-    "Pistachio nuts",
     "Granola bar",
     "Cereal bar",
     "Protein bar",
@@ -4507,7 +4534,10 @@
     "Marzipan",
     "Marzipan balls",
     "Nougat pieces",
-    "Cookie dough balls",
+    [
+     "Cookie dough balls",
+     "Cookie dough"
+    ],
     "Mini cheesecakes",
     "Meringue nests",
     "Cinnamon doughnuts"
@@ -4703,7 +4733,8 @@
     [
      "Chocolate orange",
      "terry's chocolate orange",
-     "jaffa"
+     "jaffa",
+     "Chocolate and orange"
     ],
     "Mint",
     [
@@ -4849,7 +4880,11 @@
      "Cinnamon roll",
      "cinnamon swirl"
     ],
-    "Apple cinnamon",
+    [
+     "Apple cinnamon",
+     "Apple and cinnamon",
+     "cinnamon and Apple"
+    ],
     "Sour cream",
     "Buttermilk",
     "Old fashioned",
@@ -4933,10 +4968,6 @@
     "Plum jam",
     "Vanilla cream",
     "Blueberry cheesecake",
-    [
-     "Apple and cinnamon",
-     "cinnamon and Apple"
-    ],
     "Tropical",
     [
      "Twist",
@@ -5122,7 +5153,6 @@
     "Apple cider",
     "Raisin",
     "Rose water",
-    "Chocolate and orange",
     "Strawberry shortcake",
     "Sata andagi"
    ]
@@ -5326,7 +5356,10 @@
      "Cookie",
      "cookies"
     ],
-    "Chocolate chip cookie",
+    [
+     "Chocolate chip cookie",
+     "Chocolate chip cookies"
+    ],
     [
      "Oatcake",
      "oatcakes"
@@ -5587,13 +5620,13 @@
     ],
     [
      "Potato scones",
-     "tattie scones"
+     "tattie scones",
+     "Tattie scone"
     ],
     "Oatmeal biscuit",
     "Cereal bar",
     "Nuts",
     "Popcorn",
-    "Chocolate chip cookies",
     "Chocolate shortbread",
     "Chocolate fudge cake",
     "Chocolate brownie",
@@ -6011,8 +6044,7 @@
      "fly cemetery"
     ],
     "Pineapple tart",
-    "Strawberry tart",
-    "Tattie scone"
+    "Strawberry tart"
    ]
   },
   {

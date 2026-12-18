@@ -11079,13 +11079,17 @@
    "answers": [
     [
      "Mountain bike",
-     "MTB"
+     "MTB",
+     "mountain"
     ],
     [
      "Road bike",
      "Racing bike",
      "Road racer",
-     "Racer"
+     "Racer",
+     "Racing bicycle",
+     "Road bicycle",
+     "road"
     ],
     [
      "BMX",
@@ -11093,11 +11097,14 @@
     ],
     [
      "Tandem",
-     "Tandem bicycle"
+     "Tandem bicycle",
+     "two seater bike",
+     "tandem bike"
     ],
     [
      "Penny-farthing",
-     "Ordinary"
+     "Ordinary",
+     "high wheeler"
     ],
     [
      "Folding bike",
@@ -11112,16 +11119,19 @@
     [
      "E-bike",
      "Electric bike",
-     "Pedelec"
+     "Pedelec",
+     "electric"
     ],
     [
      "Tricycle",
-     "Trike"
+     "Trike",
+     "three wheeler"
     ],
     "Unicycle",
     [
      "Recumbent",
-     "Recumbent bicycle"
+     "Recumbent bicycle",
+     "recumbent bike"
     ],
     [
      "Gravel bike",
@@ -11131,17 +11141,33 @@
     [
      "Fixie",
      "Fixed-gear",
-     "Fixed-gear bicycle"
+     "Fixed-gear bicycle",
+     "fixed wheel"
     ],
-    "Touring bike",
+    [
+     "Push bike",
+     "pedal bike"
+    ],
+    [
+     "Touring bike",
+     "Touring bicycle",
+     "Tourer",
+     "touring"
+    ],
     [
      "Cargo bike",
-     "Bakfiets"
+     "Bakfiets",
+     "cargo"
     ],
     [
      "Chopper",
      "Raleigh Chopper",
-     "Chopper bicycle"
+     "Chopper bicycle",
+     "chopper bike"
+    ],
+    [
+     "Lime bike",
+     "lime"
     ],
     [
      "Grifter",
@@ -11158,18 +11184,33 @@
     ],
     [
      "Exercise bike",
-     "Static bike"
+     "Static bike",
+     "Stationary bicycle",
+     "peloton"
+    ],
+    [
+     "Hire bike",
+     "rental bike"
     ],
     "Spin bike",
     [
      "Shopper",
      "Shopper bike"
     ],
-    "City bike",
+    [
+     "City bike",
+     "City bicycle"
+    ],
+    [
+     "Bike with stabilisers",
+     "stabilisers"
+    ],
     [
      "Step-through",
      "Step through bike",
-     "Ladies' bike"
+     "Ladies' bike",
+     "Step-through frame",
+     "ladies bicycle"
     ],
     "Hardtail",
     [
@@ -11177,20 +11218,30 @@
      "Full-sus",
      "Full suspension bike"
     ],
-    "Brompton",
+    [
+     "Brompton",
+     "brompton bike"
+    ],
     [
      "Track bike",
-     "Pista"
+     "Pista",
+     "Track bicycle",
+     "track"
     ],
     [
      "Cruiser",
-     "Cruiser bicycle"
+     "Cruiser bicycle",
+     "cruiser bike"
     ],
     "Beach cruiser",
-    "Balance bike",
+    [
+     "Balance bike",
+     "balance"
+    ],
     [
      "Dutch bike",
-     "Omafiets"
+     "Omafiets",
+     "dutch bicycle"
     ],
     "Boneshaker",
     "Velocipede",
@@ -11202,14 +11253,18 @@
     [
      "Time trial bike",
      "TT bike",
-     "Triathlon bike"
+     "Triathlon bike",
+     "Time trial bicycle"
     ],
-    "Fat bike",
+    [
+     "Fat bike",
+     "fat tyre bike"
+    ],
     [
      "Cyclocross bike",
      "Cyclo-cross"
     ],
-    "Tourer",
+    "Adventure bike",
     [
      "Commuter bike",
      "Commuter"
@@ -11218,33 +11273,63 @@
      "Boris bike",
      "Santander Cycles"
     ],
+    "Stunt bike",
     "Quadricycle",
+    [
+     "Women's bike",
+     "girls' bike"
+    ],
     [
      "Pedicab",
      "Rickshaw",
-     "Trishaw"
+     "Trishaw",
+     "Cycle rickshaw"
     ],
-    "Downhill bike",
+    [
+     "Downhill bike",
+     "downhill"
+    ],
+    [
+     "Men's bike",
+     "boys' bike"
+    ],
     "Enduro bike",
+    [
+     "Carbon bike",
+     "carbon fibre bike"
+    ],
     "Trials bike",
     [
      "Dirt jumper",
      "Jump bike"
     ],
-    "Hand cycle",
+    "Ice cream bike",
+    [
+     "Hand cycle",
+     "handbike"
+    ],
+    [
+     "Pub bike",
+     "beer bike"
+    ],
     "Pashley",
     [
      "Singlespeed",
      "Single-speed",
-     "Single speed"
+     "Single speed",
+     "single speed bike"
     ],
+    "Toddler bike",
     "Trail bike",
+    "Electric folding bike",
     [
      "Cross-country bike",
      "XC bike"
     ],
     "Aero bike",
+    "Speedway bike",
     "Endurance bike",
+    "Mini bike",
     [
      "Trailer bike",
      "Tag-along"
@@ -11254,26 +11339,48 @@
      "Trade bike",
      "Delivery bike"
     ],
+    "Vintage bike",
     "Safety bicycle",
+    "Electric cargo bike",
     [
      "Lowrider",
      "Lowrider bicycle"
     ],
     "Tall bike",
+    "Drop-bar bike",
     "Velomobile",
+    "Steel bike",
     "Moulton",
     "Strida",
+    "Aluminium bike",
     "Electric mountain bike",
+    "Titanium bike",
     "Longtail cargo bike",
+    "Adult tricycle",
     "Raleigh Twenty",
     "Raleigh Bomber",
+    "Polo bike",
     "Raleigh Tomahawk",
+    "Wheelchair bike",
     "Raleigh Vektar",
     "Raleigh Budgie",
+    "Electric road bike",
     "Raleigh Striker",
+    [
+     "Rigid mountain bike",
+     "rigid"
+    ],
     "Raleigh Activator",
     "Audax bike",
+    [
+     "Speed bike",
+     "s-pedelec"
+    ],
     "Randonneur",
+    [
+     "Motorised bicycle",
+     "motorised bike"
+    ],
     "Pursuit bike",
     "Freeride bike",
     "Freestyle BMX",
@@ -11292,14 +11399,19 @@
     "Water bike",
     "Post Office bike",
     "Porteur",
-    "Military bicycle",
+    [
+     "Military bicycle",
+     "army bike"
+    ],
     "Art bike",
     [
      "Party bike",
      "pedibus"
     ],
-    "Cycle rickshaw",
-    "Bamboo bicycle",
+    [
+     "Bamboo bicycle",
+     "bamboo bike"
+    ],
     "Shaft-driven bicycle",
     "Swing bike",
     "Amphibious bicycle",
@@ -11311,7 +11423,6 @@
     "Belt-driven bicycle",
     "Cargo tricycle",
     "Chainless bicycle",
-    "City bicycle",
     "Clown bicycle",
     "Crank forward",
     "Dekochari",
@@ -11322,22 +11433,21 @@
     "Monowheel",
     "Path racer",
     "Plastic bicycle",
-    "Racing bicycle",
-    "Road bicycle",
     "Rowing cycle",
     "Small-wheel bicycle",
-    "Stationary bicycle",
-    "Step-through frame",
     "Three-speed bicycle",
-    "Time trial bicycle",
-    "Touring bicycle",
-    "Track bicycle",
     "Treadle bicycle",
     "Upright bicycle",
     "Cardboard bicycle",
-    "Police bicycle",
+    [
+     "Police bicycle",
+     "police bike"
+    ],
     "Scraper bike",
-    "Wooden bicycle"
+    [
+     "Wooden bicycle",
+     "wooden bike"
+    ]
    ]
   },
   {
@@ -13288,10 +13398,16 @@
     "Ruby",
     "Emerald",
     "Sapphire",
-    "Amethyst",
+    [
+     "Amethyst",
+     "purple quartz"
+    ],
     "Topaz",
     "Opal",
-    "Garnet",
+    [
+     "Garnet",
+     "red garnet"
+    ],
     "Pearl",
     "Aquamarine",
     [
@@ -13334,7 +13450,10 @@
      "Clear quartz",
      "Rock crystal"
     ],
-    "Mother of pearl",
+    [
+     "Mother of pearl",
+     "Nacre"
+    ],
     "Fire opal",
     "Black opal",
     "Blue John",
@@ -13344,6 +13463,7 @@
     "Kunzite",
     "Iolite",
     "Carnelian",
+    "White diamond",
     "Chrysoprase",
     "Chalcedony",
     "Labradorite",
@@ -13355,17 +13475,37 @@
     ],
     [
      "Smoky quartz",
-     "Cairngorm"
+     "Cairngorm",
+     "Cairngorm quartz"
     ],
-    "Cubic zirconia",
-    "Moissanite",
+    [
+     "Cubic zirconia",
+     "CZ"
+    ],
+    [
+     "Moissanite",
+     "Silicon carbide"
+    ],
     "Charoite",
     "Larimar",
     "Ametrine",
     "Heliodor",
-    "Tsavorite",
-    "Demantoid",
-    "Rhodolite",
+    [
+     "Tsavorite",
+     "Tsavorite garnet"
+    ],
+    [
+     "Rhinestone",
+     "diamante"
+    ],
+    [
+     "Demantoid",
+     "demantoid garnet"
+    ],
+    [
+     "Rhodolite",
+     "Rhodolite garnet"
+    ],
     "Apatite",
     "Kyanite",
     "Aventurine",
@@ -13378,12 +13518,17 @@
      "Sphene",
      "Titanite"
     ],
-    "Rubellite",
+    [
+     "Rubellite",
+     "pink tourmaline",
+     "red tourmaline"
+    ],
     "Padparadscha",
     [
      "Bixbite",
      "Red beryl"
     ],
+    "Crystal",
     "Prehnite",
     "Andalusite",
     "Sugilite",
@@ -13407,11 +13552,26 @@
     "Sard",
     "Sardonyx",
     "Ammolite",
-    "Spessartine",
-    "Almandine",
-    "Pyrope",
-    "Hessonite",
-    "Grossular",
+    [
+     "Spessartine",
+     "spessartite"
+    ],
+    [
+     "Almandine",
+     "almandine garnet"
+    ],
+    [
+     "Pyrope",
+     "pyrope garnet"
+    ],
+    [
+     "Hessonite",
+     "cinnamon stone"
+    ],
+    [
+     "Grossular",
+     "grossularite"
+    ],
     "Uvarovite",
     "Scapolite",
     "Danburite",
@@ -13420,7 +13580,10 @@
     "Musgravite",
     "Moldavite",
     "Selenite",
-    "Celestite",
+    [
+     "Celestite",
+     "Celestine"
+    ],
     [
      "Pyrite",
      "Fool's gold"
@@ -13431,133 +13594,197 @@
     "Star ruby",
     "Paraíba tourmaline",
     "Watermelon tourmaline",
-    "Indicolite",
-    "Schorl",
+    [
+     "Indicolite",
+     "blue tourmaline"
+    ],
+    [
+     "Schorl",
+     "black tourmaline"
+    ],
     "Boulder opal",
     "Tahitian pearl",
+    "White opal",
     "South Sea pearl",
     "Baroque pearl",
     "Conch pearl",
+    "Pink opal",
     "Paua",
     "Copal",
     "Petrified wood",
+    "Blue opal",
     "Libyan desert glass",
     "Snowflake obsidian",
     "Apache tears",
+    "White topaz",
     "Tektite",
-    "Prasiolite",
+    [
+     "Prasiolite",
+     "green amethyst"
+    ],
     "Rutilated quartz",
+    "Pink topaz",
     "Strawberry quartz",
     "Herkimer diamond",
     "Milky quartz",
+    "Yellow topaz",
     "Hawk's eye",
     "Fire agate",
+    "White sapphire",
     "Crazy lace agate",
     "Dendritic agate",
     "Mookaite",
+    "Yellow sapphire",
     "Ocean jasper",
     "Red jasper",
     "Picture jasper",
+    "Green sapphire",
     "Dalmatian jasper",
     "Seraphinite",
     "Spodumene",
+    "Green diamond",
     "Petalite",
     "Jeremejevite",
     "Imperial topaz",
-    "Blue topaz",
+    [
+     "Chocolate diamond",
+     "brown diamond"
+    ],
+    [
+     "Blue topaz",
+     "swiss blue topaz",
+     "london blue topaz"
+    ],
     "Mystic topaz",
     "Mandarin garnet",
+    [
+     "Lab-grown diamond",
+     "lab diamond"
+    ],
     "Andradite",
     "Staurolite",
+    "Pink pearl",
     "Calcite",
     "Desert rose",
     "Marcasite",
+    "Black onyx",
     "Shungite",
     "Rainbow moonstone",
     "Spectrolite",
+    "Lemon quartz",
     "Black diamond",
     "Pink sapphire",
     "Blue sapphire",
+    "Blue quartz",
     "Pink diamond",
     "Blue diamond",
     "Yellow diamond",
+    "Angel aura quartz",
     "Red diamond",
     "Canary diamond",
     "Black pearl",
+    "Angelite",
     "Freshwater pearl",
     "Cultured pearl",
+    [
+     "Lava stone",
+     "lava rock"
+    ],
     "Keshi pearl",
     "Pink quartz",
     "Phantom quartz",
+    "Leopardskin jasper",
     "Star garnet",
-    "Rhodolite garnet",
     "Malaya garnet",
-    "Tsavorite garnet",
     "Melanite",
+    "Yellow jasper",
     "Hydrogrossular",
     "Golden beryl",
     "Maxixe",
+    "Green aventurine",
     "Jacinth",
     "Jargoon",
     "Turritella agate",
+    "Tree agate",
     "Thunderegg",
     "Lake Superior agate",
     "Iris agate",
+    "Banded agate",
     "Cacholong",
     "Adularia",
+    "Blue agate",
     "Orthoclase",
     "Sanidine",
     "Albite",
+    "Botswana agate",
     "Oligoclase",
     "Andesine",
     "Bytownite",
+    "Larvikite",
     "Anorthite",
     "Amblygonite",
     "Anatase",
+    "Black spinel",
     "Anglesite",
     "Anhydrite",
     "Apophyllite",
+    "Red spinel",
     "Aragonite",
     "Augelite",
     "Axinite",
+    "Green garnet",
     [
      "Barite",
      "baryte"
     ],
     "Beryllonite",
     "Boracite",
+    "Soapstone",
     "Brazilianite",
     "Bronzite",
+    "Alabaster",
     "Bustamite",
     "Cassiterite",
     "Cavansite",
+    "Flint",
     "Cerussite",
     "Chabazite",
     "Chalcopyrite",
+    "Marble",
     "Chiastolite",
     "Childrenite",
     "Chondrodite",
+    "Green jade",
     "Chromite",
     "Chrome diopside",
     "Cinnabar",
+    "White jade",
     "Clinohumite",
     "Clinozoisite",
     "Cobaltite",
+    "Red coral",
     "Colemanite",
     "Cordierite",
+    "Black star diopside",
     "Corundum",
     "Covellite",
     "Creedite",
+    "Blue amber",
     "Cuprite",
     "Datolite",
     [
      "Diaspore",
-     "csarite"
+     "csarite",
+     "Zultanite"
     ],
-    "Zultanite",
+    [
+     "Swarovski crystal",
+     "swarovski"
+    ],
     "Dumortierite",
     "Ekanite",
     "Elbaite",
+    "Sea glass",
     "Enstatite",
     "Eosphorite",
     "Epidote",
@@ -13576,8 +13803,10 @@
     "Herderite",
     "Hureaulite",
     "Hypersthene",
-    "Idocrase",
-    "Vesuvianite",
+    [
+     "Vesuvianite",
+     "Idocrase"
+    ],
     "Inderite",
     "Kornerupine",
     "Kurnakovite",
@@ -13671,11 +13900,13 @@
     "Strontium titanate",
     "Kashmir sapphire",
     "Cymophane",
-    "Verdelite",
+    [
+     "Verdelite",
+     "green tourmaline"
+    ],
     "Liddicoatite",
     "Ivory",
     "Abalone",
-    "Nacre",
     "Bayldonite",
     "Brucite",
     "Canasite",
@@ -13692,7 +13923,6 @@
     "Afghanite",
     "Augite",
     "Azurmalachite",
-    "Celestine",
     "Chlorastrolite",
     "Dallasite",
     "Fluorapatite",
@@ -13707,10 +13937,8 @@
     "Petoskey stone",
     "Pounamu",
     "Rainbow lattice sunstone",
-    "Silicon carbide",
     "Verd antique",
     "Xenotime",
-    "Cairngorm quartz",
     "Chrome chalcedony",
     "Grape agate",
     "Jaspillite",
@@ -16465,7 +16693,10 @@
     "USB4",
     "2.5mm jack",
     "TRRS",
-    "Binding posts",
+    [
+     "Binding posts",
+     "Binding post"
+    ],
     "Spade connector",
     "SATA power",
     "PCIe power connector",
@@ -16637,7 +16868,6 @@
     ],
     "DC power connector",
     "Coaxial power connector",
-    "Binding post",
     "Terminal block",
     "Screw terminal",
     "Euroblock",
@@ -17724,12 +17954,15 @@
     ],
     [
      "RAM",
-     "Memory"
+     "Memory",
+     "random access memory",
+     "RAM stick"
     ],
     [
      "Hard drive",
      "Hard disk",
-     "HDD"
+     "HDD",
+     "hard disk drive"
     ],
     [
      "SSD",
@@ -17738,7 +17971,8 @@
     [
      "Power supply",
      "PSU",
-     "Power supply unit"
+     "Power supply unit",
+     "power pack"
     ],
     [
      "Fan",
@@ -17749,25 +17983,48 @@
     [
      "Network card",
      "Network adapter",
-     "NIC"
+     "NIC",
+     "Network interface controller"
     ],
     [
      "Optical drive",
-     "Disc drive"
+     "Disc drive",
+     "Optical disc drive"
     ],
-    "Blu-ray drive",
-    "CD drive",
-    "DVD drive",
+    [
+     "Blu-ray drive",
+     "blu-ray player"
+    ],
+    [
+     "CD drive",
+     "CD-ROM",
+     "CD-ROM drive"
+    ],
+    [
+     "DVD drive",
+     "DVD player",
+     "DVD burner"
+    ],
     [
      "BIOS chip",
      "BIOS",
      "UEFI"
     ],
-    "CMOS battery",
+    [
+     "CMOS battery",
+     "CMOS",
+     "motherboard battery"
+    ],
+    [
+     "Ethernet port",
+     "LAN port",
+     "Network port"
+    ],
     [
      "Case",
      "Chassis",
-     "Tower"
+     "Tower",
+     "computer case"
     ],
     [
      "Cooler",
@@ -17781,10 +18038,18 @@
      "All-in-one cooler"
     ],
     "Thermal paste",
+    [
+     "Intel Core",
+     "Intel"
+    ],
     "SATA cable",
     "Expansion card",
     "PCIe slot",
     "PCI slot",
+    [
+     "Storage",
+     "Internal storage"
+    ],
     [
      "RAM slot",
      "DIMM"
@@ -17793,6 +18058,7 @@
     "Bus",
     "Capacitor",
     "Heat pipe",
+    "Dust",
     "Floppy drive",
     "Cables",
     [
@@ -17827,11 +18093,18 @@
     "Card reader",
     [
      "VRM",
-     "Voltage regulator"
+     "Voltage regulator",
+     "Voltage regulator module"
     ],
+    "Thunderbolt port",
     "Northbridge",
     "Southbridge",
     "Jumper",
+    [
+     "Power cable",
+     "Power lead",
+     "Kettle lead"
+    ],
     [
      "I/O shield",
      "IO shield"
@@ -17842,46 +18115,79 @@
      "Internal speaker"
     ],
     "Ribbon cable",
+    "Logic gates",
     [
      "Standoffs",
      "Motherboard standoffs"
     ],
     "Water block",
     "Pump",
+    "Control unit",
     "Reservoir",
     "TV tuner card",
+    [
+     "ALU",
+     "Arithmetic logic unit"
+    ],
     "Resistor",
     "Transistor",
     "Integrated graphics",
-    "VRAM",
-    "Cache",
+    [
+     "Platter",
+     "Hard disk platter"
+    ],
+    [
+     "VRAM",
+     "video memory",
+     "graphics memory"
+    ],
+    [
+     "Cache",
+     "cache memory"
+    ],
     "Integrated heat spreader",
+    "Read/write head",
     "Backplate",
     "Fan header",
     "Power button",
+    "Antenna",
     "Reset button",
     "Modular cables",
     "24-pin connector",
+    "Motor",
     "SATA power cable",
     "PCIe power cable",
     "IDE cable",
+    "Fan blades",
     "CPU fan",
     "Tubing",
     "Fittings",
+    "Solder",
     "Coolant",
     "Liquid metal",
+    "Semiconductor",
     "Hard drive caddy",
     "GPU support bracket",
     "Slot cover",
+    [
+     "Cable ties",
+     "Zip ties"
+    ],
     "Screws",
     "Crystal oscillator",
     "Super I/O chip",
+    "Microcontroller",
     "Audio codec",
     "Bluetooth module",
     "Wi-Fi antenna",
+    "Buzzer",
     "Optane memory",
     "Zip drive",
     "Tape drive",
+    [
+     "Glass panel",
+     "Tempered glass panel"
+    ],
     "USB ports",
     "Audio jacks",
     "I/O panel",
@@ -17899,7 +18205,11 @@
     "Diode",
     "Fuse",
     "Integrated circuit",
-    "Circuit board",
+    [
+     "PCB",
+     "Printed circuit board",
+     "Circuit board"
+    ],
     "DIP switch",
     "Power LED",
     "Side panel",
@@ -17910,7 +18220,8 @@
     ],
     [
      "SATA port",
-     "SATA"
+     "SATA",
+     "Serial ATA"
     ],
     [
      "ZIF socket",
@@ -17935,7 +18246,10 @@
      "Battery",
      "Coin cell"
     ],
-    "ROM",
+    [
+     "ROM",
+     "read only memory"
+    ],
     "Flash memory",
     "SRAM",
     "DRAM",
@@ -17983,7 +18297,6 @@
     ],
     "FPGA",
     "ASIC",
-    "Network interface controller",
     [
      "Audio chip",
      "Sound chip"
@@ -17999,16 +18312,11 @@
      "Wiring"
     ],
     [
-     "PCB",
-     "Printed circuit board"
-    ],
-    [
      "Chip",
      "Microchip",
      "Silicon chip"
     ],
     "Microprocessor",
-    "Voltage regulator module",
     [
      "LED",
      "LEDs"
@@ -18025,14 +18333,17 @@
      "SSHD"
     ],
     "M.2 SSD",
-    "Optical disc drive",
-    "Serial ATA",
     "Power connector",
-    "AMD Ryzen",
+    [
+     "AMD Ryzen",
+     "Ryzen",
+     "AMD"
+    ],
     "Pentium",
     [
      "Nvidia GeForce",
-     "GeForce"
+     "GeForce",
+     "Nvidia"
     ],
     "Radeon"
    ]
@@ -20043,7 +20354,8 @@
     [
      "Amazon",
      "Amazon Prime",
-     "Amazon.co.uk"
+     "Amazon.co.uk",
+     "Amazon Marketplace"
     ],
     "eBay",
     "Etsy",
@@ -20051,13 +20363,17 @@
     "Gumtree",
     [
      "Facebook Marketplace",
-     "Marketplace"
+     "Marketplace",
+     "facebook"
     ],
     "Temu",
     "AliExpress",
     "Argos",
     "ASOS",
-    "TikTok Shop",
+    [
+     "TikTok Shop",
+     "tiktok"
+    ],
     "Very",
     "Ocado",
     [
@@ -20070,7 +20386,8 @@
     "Next",
     [
      "AO.com",
-     "AO"
+     "AO",
+     "AO World"
     ],
     "Groupon",
     "Wowcher",
@@ -20084,6 +20401,7 @@
     "Farfetch",
     "Net-a-Porter",
     "QVC",
+    "H&M",
     "Back Market",
     [
      "musicMagpie",
@@ -20091,29 +20409,37 @@
     ],
     [
      "CeX",
-     "webuy"
+     "webuy",
+     "computer exchange"
     ],
+    "Zara",
     "Screwfix",
     "Wayfair",
+    "River Island",
     "Depop",
     "Shein",
     "Shpock",
+    "New Look",
     "Alibaba",
     "Wish",
+    "IKEA",
     [
      "Rakuten",
      "Rakuten.co.uk"
     ],
     "Walmart",
+    "Aldi",
     "Zalando",
     "Mercari",
     "Craigslist",
+    "Lidl",
     "OLX",
     [
      "Marks & Spencer",
      "m&s",
      "marks & sparks"
     ],
+    "JD Sports",
     [
      "B&Q",
      "diy.com"
@@ -20122,11 +20448,14 @@
      "Debenhams",
      "debenhams.com"
     ],
+    "Nike",
     "Viagogo",
     "The Range",
     "Barnes & Noble",
+    "Adidas",
     "Wiggle",
     "Maplin",
+    "TK Maxx",
     [
      "Sports Direct",
      "sportsdirect.com"
@@ -20136,31 +20465,38 @@
      "plt",
      "pretty little thing"
     ],
+    "HMV",
     [
      "Smyths Toys",
      "smyths"
     ],
     "Littlewoods",
     "Preloved",
+    "Apple",
     "Wallapop",
     "Poshmark",
+    "Ticketmaster",
     [
      "Not On The High Street",
      "NOTHS",
      "Notonthehighstreet"
     ],
     "Fruugo",
+    "Airbnb",
     "Trade Me",
     "Kijiji",
     "Allegro",
+    "Instagram",
     [
      "Bol.com",
      "Bol"
     ],
     "Cdiscount",
+    "B&M",
     "Flipkart",
     "Myntra",
     "Snapdeal",
+    "Primark",
     "Jumia",
     "Takealot",
     "Lazada",
@@ -20192,104 +20528,231 @@
     "Cinch",
     "Reverb",
     "Discogs",
+    "Matalan",
     "AbeBooks",
+    "Dunelm",
     "World of Books",
+    "Halfords",
     "Bookshop.org",
+    "Wickes",
     "Book Depository",
+    "Toolstation",
     "Steam",
+    "Hobbycraft",
     "Ziffit",
+    "Gymshark",
     [
      "Vestiaire Collective",
      "Vestiaire"
     ],
+    "Uniqlo",
     "Ebuyer",
+    "Mango",
     "Scan",
+    "Urban Outfitters",
     "Overclockers",
+    "Selfridges",
     "LightInTheBox",
+    "Harrods",
+    "Harvey Nichols",
     "DHgate",
+    "House of Fraser",
     "Banggood",
+    "Game",
     "Gearbest",
+    "Samsung",
     "Joom",
+    "Dell",
     "Leboncoin",
-    "Avito",
+    "Pets at Home",
+    [
+     "Avito",
+     "Avito.ru"
+    ],
+    "Simply Be",
     "Marktplaats",
+    "Jacamo",
     "Blocket",
+    "JD Williams",
     "Ozon",
+    "Freemans",
     "Wildberries",
+    "Grattan",
     "Trendyol",
+    "La Redoute",
     "Hepsiburada",
+    "Oliver Bonas",
     "Noon",
+    "Card Factory",
+    "Interflora",
     "Souq",
+    "Bloom & Wild",
     "Daraz",
+    "Habitat",
     "Meesho",
+    "Homebase",
     "Qoo10",
+    "Robert Dyas",
     "Yahoo Auctions",
+    "Lakeland",
     "Yahoo Shopping",
+    "Hotel Chocolat",
     "Americanas",
+    "Holland & Barrett",
     "Google Shopping",
+    "Space NK",
     "Ideal World",
+    "Sephora",
     "1stDibs",
+    "Beauty Bay",
     "Catawiki",
+    "Fragrance Direct",
     "the-saleroom",
+    "The Perfume Shop",
+    "Lush",
     "Target",
+    "The Body Shop",
     "Best Buy",
+    "Schuh",
     "Zooplus",
+    "Clarks",
     "Shopify",
+    "Foot Locker",
     "Funky Pigeon",
+    "Decathlon",
     "Box.co.uk",
+    "Go Outdoors",
     "Zavvi",
+    "Evans Cycles",
     "The Hut",
+    "StubHub",
     "Lookfantastic",
+    "Rightmove",
     "Cult Beauty",
+    "Zoopla",
     "Feelunique",
+    "Booking.com",
     "Boots",
+    "Photobox",
+    "Vistaprint",
     "Superdrug",
+    "Secret Sales",
     "Sainsbury's",
-    "Asda",
+    "BrandAlley",
+    [
+     "Asda",
+     "george"
+    ],
+    [
+     "MandM Direct",
+     "mandm"
+    ],
     "Morrisons",
+    "End Clothing",
     "Waitrose",
+    "Mr Porter",
     "Iceland",
+    "Flannels",
     "Deliveroo",
+    "Mytheresa",
     "Just Eat",
+    "Nasty Gal",
     "Uber Eats",
+    "In The Style",
     "Motors.co.uk",
+    "Oh Polly",
     "PistonHeads",
+    "Ann Summers",
     "Car & Classic",
+    "Victoria's Secret",
+    "Grailed",
     "Collecting Cars",
+    "Whatnot",
     "We Buy Any Car",
+    "Carousell",
     "Carwow",
+    "OpenSea",
     "WeBuyBooks",
+    "Silk Road",
     "Wordery",
+    "Home Bargains",
     "Waterstones",
+    "Poundland",
     "Hive",
+    "Play.com",
     "Bandcamp",
+    "Lego",
     "Juno Records",
+    "Hamleys",
     "Epic Games Store",
+    "The Entertainer",
     "GOG",
-    "PlayStation Store",
-    "Microsoft Store",
-    "Nintendo eShop",
+    "Superdry",
+    "Wilko",
+    [
+     "PlayStation Store",
+     "psn store"
+    ],
+    "Woolworths",
+    [
+     "Microsoft Store",
+     "xbox store"
+    ],
+    "Gap",
+    [
+     "Nintendo eShop",
+     "eshop"
+    ],
+    "Majestic Wine",
     "Humble Bundle",
+    "Build-A-Bear",
     "itch.io",
+    "Disney Store",
     "Green Man Gaming",
+    "Fortnum & Mason",
     "CDKeys",
+    "Co-op",
     "G2A",
+    "Bonprix",
     "Eneba",
-    "App Store",
-    "Google Play",
+    "Bensons for Beds",
+    [
+     "App Store",
+     "apple app store"
+    ],
+    "Dreams",
+    [
+     "Google Play",
+     "play store"
+    ],
+    "Specsavers",
     "Zappos",
+    "Topshop",
     "Chewy",
+    "Dorothy Perkins",
+    "Levi's",
     "Costco",
+    "Joules",
     "Home Depot",
+    "Fat Face",
     "Lowe's",
+    "White Stuff",
     "Macy's",
+    "Monsoon",
     "Nordstrom",
+    "Pandora",
     "Kohl's",
+    "H Samuel",
     "HSN",
+    "HelloFresh",
     "Konga",
+    "Trainline",
     "Nykaa",
+    "SpareRoom",
     "Ajio",
+    "CarGurus",
     "Tata Cliq",
+    "Anthropologie",
     "JioMart",
     "BigBasket",
     "Bukalapak",
@@ -20334,7 +20797,6 @@
     "Missguided",
     "Studio",
     "Made.com",
-    "Amazon Marketplace",
     "Thrift+",
     "Gear4music",
     "Quicksales",
@@ -20403,7 +20865,6 @@
      "Fivesquid.com",
      "Fivesquid"
     ],
-    "AO World",
     "Andertons Music Co.",
     "Bathrooms.com",
     "Beauty Pie",
@@ -20418,7 +20879,6 @@
     "Seatwave",
     "Vision Direct",
     "Allbiz",
-    "Avito.ru",
     "CGTrader",
     "IBazar",
     "Listia",

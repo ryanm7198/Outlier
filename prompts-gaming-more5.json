@@ -831,7 +831,8 @@
     "Detective Pikachu Returns",
     [
      "Pokémon Trozei",
-     "Trozei"
+     "Trozei",
+     "Pokémon Link!"
     ],
     [
      "PokéPark",
@@ -885,7 +886,6 @@
      "Pokémon Typing Adventure",
      "Learn with Pokémon: Typing Adventure"
     ],
-    "Pokémon Link!",
     [
      "Pokémon Dash",
      "Dash"
@@ -922,7 +922,8 @@
     ],
     [
      "Pokémon Trading Card Game 2: The Invasion of Team GR!",
-     "Pokémon Card GB2"
+     "Pokémon Card GB2",
+     "Pokémon Card GB2: Here Comes Great Team Rocket!"
     ],
     "Pokémon Play It!",
     [
@@ -978,6 +979,10 @@
     "Pokémon: Masters Arena",
     "Pokémon: Team Turbo",
     "Pokémon Team Rocket Blast Off",
+    [
+     "Pokémon Frienda",
+     "Frienda"
+    ],
     "Pokémon Poké Ball Launcher",
     "Pokémon Seek & Find",
     "Pokémon Medallion Battle",
@@ -989,6 +994,7 @@
     "Pokémon Race mini",
     "Pichu Bros. mini",
     "Togepi's Great Adventure",
+    "The Thieves and the 1000 Pokémon",
     "Pokémon Breeder mini",
     "Pokémon Battrio",
     "Pokémon Ga-Olé",
@@ -1000,7 +1006,6 @@
      "PokéROM"
     ],
     "Pokémon Shuffle Mobile",
-    "Pokémon Card GB2: Here Comes Great Team Rocket!",
     "Pokémon Trading Card Game Card Dex",
     "Pokémon Play It! Version 2",
     "Pokédex 3D Pro",
@@ -1182,18 +1187,29 @@
      "Classic",
      "Minecraft Classic"
     ],
+    "Gear VR Edition",
     [
      "Minecraft Earth",
      "Earth"
     ],
+    "Apple TV Edition",
     "Windows 10 Edition",
+    "Fire TV Edition",
     [
      "Nintendo Switch Edition",
      "Switch Edition"
     ],
     [
+     "Minecraft Alpha",
+     "Alpha"
+    ],
+    [
      "PlayStation 4 Edition",
      "PS4 Edition"
+    ],
+    [
+     "Minecraft Beta",
+     "Beta"
     ],
     [
      "Pi Edition",
@@ -1201,8 +1217,16 @@
      "Minecraft Pi"
     ],
     [
+     "Indev",
+     "Minecraft Indev"
+    ],
+    [
      "Legacy Console Edition",
      "Console Edition"
+    ],
+    [
+     "Infdev",
+     "Minecraft Infdev"
     ],
     [
      "PlayStation 3 Edition",
@@ -4322,7 +4346,8 @@
    "answers": [
     [
      "Silencer",
-     "Suppressor"
+     "Suppressor",
+     "Monolithic Suppressor"
     ],
     [
      "Red Dot Sight",
@@ -4330,14 +4355,23 @@
      "Reflex Sight",
      "Reflex"
     ],
+    "Barrel",
     [
      "Extended Mags",
      "Extended Magazine",
      "Extended Mag"
     ],
     [
+     "Magazine",
+     "Mag"
+    ],
+    [
      "ACOG",
      "ACOG Scope"
+    ],
+    [
+     "Iron Sights",
+     "Upgraded Iron Sights"
     ],
     [
      "Grip",
@@ -4345,6 +4379,7 @@
      "Vertical Grip",
      "Fore Grip"
     ],
+    "Sniper Scope",
     "Optic",
     [
      "Holographic Sight",
@@ -4355,29 +4390,62 @@
      "Laser Sight",
      "Laser"
     ],
+    "Tactical Knife",
     [
      "Thermal Scope",
      "Thermal Sight",
      "Thermal"
     ],
     [
+     "Long Barrel",
+     "Extended Barrel"
+    ],
+    "Select Fire",
+    [
      "Akimbo",
      "Dual Wield"
+    ],
+    "Target Finder",
+    [
+     "Hybrid Sight",
+     "Hybrid Optic",
+     "Hybrid"
+    ],
+    [
+     "Infrared Scope",
+     "Infrared"
     ],
     [
      "FMJ",
      "Full Metal Jacket"
     ],
+    "Dual Band",
+    "Rear Grip",
     "Rapid Fire",
+    "Adjustable Stock",
+    [
+     "High Caliber",
+     "High Calibre"
+    ],
     [
      "Fast Mags",
      "Fast Magazine",
      "Quick Mag"
     ],
+    "Speed Reloader",
+    "Snub Nose",
     "Heartbeat Sensor",
+    "Drum Mag",
+    "Telescopic Sight",
     [
      "Variable Zoom",
      "Variable Zoom Scope"
+    ],
+    "Aperture Sight",
+    [
+     "Millimeter Scanner",
+     "Millimetre Scanner",
+     "MMS"
     ],
     [
      "Dual Mags",
@@ -4388,7 +4456,10 @@
      "Underbarrel Grenade Launcher",
      "GL"
     ],
-    "Masterkey",
+    [
+     "Masterkey",
+     "Shotgun"
+    ],
     "Flamethrower",
     "Bayonet",
     "Stock",
@@ -4762,46 +4833,101 @@
      "AN94"
     ],
     "M8A1",
+    "MP5",
     "Type 25",
+    [
+     "AK-74u",
+     "AK74u"
+    ],
     [
      "SCAR-H",
      "SCAR"
     ],
+    "RPG",
     [
      "DSR 50",
      "DSR-50"
     ],
+    "Ray Gun",
     "Ballista",
+    [
+     "Ray Gun Mark II",
+     "Ray Gun Mark 2"
+    ],
     "Skorpion EVO",
     "MTAR",
     "SMR",
     "MSMC",
     [
+     "M1216",
+     "SRM1216"
+    ],
+    [
      "Chicom CQB",
      "Chicom"
     ],
+    "M14",
+    "Olympia",
     "Vector K10",
+    "M16",
+    "M1911",
     [
      "FAL OSW",
      "FAL"
     ],
+    "Galil",
+    "War Machine",
     "M27",
+    "Python",
+    [
+     "Barrett M82A1",
+     "Barrett"
+    ],
     [
      "SWAT-556",
      "SWAT 556"
     ],
+    "MP40",
+    [
+     "STG-44",
+     "STG44"
+    ],
     "HAMR",
+    [
+     "Thompson",
+     "M1927"
+    ],
+    "Uzi",
     "RPD",
+    [
+     "Mauser C96",
+     "Mauser"
+    ],
+    [
+     "MG08/15",
+     "MG08"
+    ],
     [
      "Mk 48",
      "MK48"
     ],
+    "Remington New Model Army",
+    "Jet Gun",
+    "Sliquifier",
     "LSAT",
+    "Blundergat",
+    "Paralyzer",
     "QBB LSW",
+    [
+     "Titus-6",
+     "Titus"
+    ],
+    "Storm PSR",
     [
      "SVU-AS",
      "SVU"
     ],
+    "Death Machine",
     [
      "XPR-50",
      "XPR"
@@ -4812,8 +4938,10 @@
      "R870",
      "Remington 870"
     ],
-    "S12",
-    "Saiga 12",
+    [
+     "S12",
+     "Saiga 12"
+    ],
     "B23R",
     [
      "Five-seven",
@@ -4970,6 +5098,10 @@
      "de_overpass"
     ],
     [
+     "Pool Day",
+     "ar_pool_day"
+    ],
+    [
      "Cobblestone",
      "Cobble",
      "de_cbble"
@@ -4978,18 +5110,25 @@
      "Vertigo",
      "de_vertigo"
     ],
+    "Assembly",
     [
      "Ancient",
      "de_ancient"
     ],
     [
+     "Iceworld",
+     "fy_iceworld"
+    ],
+    [
      "Anubis",
      "de_anubis"
     ],
+    "Siege",
     [
      "Aztec",
      "de_aztec"
     ],
+    "Estate",
     [
      "Office",
      "cs_office"
@@ -5003,33 +5142,80 @@
      "cs_assault"
     ],
     [
+     "Shoots",
+     "ar_shoots"
+    ],
+    [
+     "Baggage",
+     "ar_baggage"
+    ],
+    "Warden",
+    [
      "Militia",
      "cs_militia"
     ],
+    "Stronghold",
+    "Alpine",
+    "Debris",
+    "El Dorado",
+    "Poseidon",
     [
      "Agency",
      "cs_agency"
     ],
+    "Sanctum",
+    "Palacio",
+    "Golden",
+    "Splinter",
+    "Season",
     [
      "Prodigy",
      "de_prodigy"
     ],
+    "Jura",
+    "Grail",
+    "Mills",
+    "Thera",
+    "Memento",
     [
      "Chateau",
      "de_chateau"
     ],
+    "Basalt",
+    "Edin",
+    "Palais",
+    "Whistle",
+    "Brewery",
     [
      "Tuscan",
      "de_tuscan"
     ],
+    "Dogtown",
+    "Monastery",
+    "Lunacy",
+    "Bank",
+    "Sugarcane",
     [
      "Havana",
      "cs_havana"
     ],
+    "St. Marc",
+    [
+     "Shortdust",
+     "Short Dust"
+    ],
+    "Storm",
+    "Survivor",
     [
      "Canals",
      "de_canals"
     ],
+    "Back Alley",
+    "Port",
+    "Piranesi",
+    "Compound",
+    "Blacksite",
+    "Sirocco",
     [
      "Lake",
      "de_lake"
@@ -6881,6 +7067,11 @@
      "Chips Dubbo",
      "Private Dubbo"
     ],
+    [
+     "Foehammer",
+     "Foe Hammer",
+     "Carol Rawley"
+    ],
     "Private Jenkins",
     [
      "Colonel Holland",
@@ -6892,6 +7083,10 @@
      "Del Rio"
     ],
     [
+     "Auntie Dot",
+     "Dot"
+    ],
+    [
      "Henry Glassman",
      "Dr Glassman"
     ],
@@ -6900,31 +7095,57 @@
      "Spartan Thorne",
      "Thorne"
     ],
+    "Mendicant Bias",
     "The Harbinger",
     "Exuberant Witness",
     "Yapyap",
+    "Offensive Bias",
     "Hyperius",
     "Tovarus",
+    [
+     "2401 Penitent Tangent",
+     "Penitent Tangent"
+    ],
     "Bassus",
     "Chak 'Lok",
     "Jega 'Rdomnai",
+    [
+     "Spartan Agryna",
+     "Agryna",
+     "Laurette Agryna"
+    ],
     [
      "Adjutant Resolution",
      "Adjutant"
     ],
     "Grunt",
+    "N'tho 'Sraom",
     "Elite",
     "Brute",
     "Jackal",
+    "Usze 'Taham",
     "Hunter",
     "Drone",
+    [
+     "Sadie Endesha",
+     "Sadie"
+    ],
     "Engineer",
     "Skirmisher",
     "Flood",
+    [
+     "Governor Sloan",
+     "Sloan"
+    ],
     "Sentinel",
     [
      "Promethean Knight",
      "Knight"
+    ],
+    [
+     "Dr. Tillson",
+     "Tillson",
+     "Sandra Tillson"
     ],
     "Crawler",
     "Watcher",
@@ -10956,17 +11177,28 @@
      "Lockwell"
     ],
     "Donny Vermillion",
+    "Adjutant",
     "Cooper",
     "Zurvan",
     "Brakk",
     "Yagdra",
+    [
+     "Carolina Davis",
+     "General Davis",
+     "Davis"
+    ],
     "Slivan",
     "Kraith",
     "Niadra",
+    [
+     "Milo Kachinsky",
+     "Kachinsky"
+    ],
     "Naktul",
     "Kilysa",
     "Ouros",
     "Mohandar",
+    "Reigel",
     "Urun",
     "Kaldalis",
     "Clolarion",
@@ -11162,12 +11394,14 @@
     ],
     "Frost Giant",
     "Stone Giant",
+    "Felguard",
     "Sea Giant",
     "Wendigo",
     "Yeti",
     "Sasquatch",
     "Silithid",
     "Qiraji",
+    "Doomguard",
     "Anubisath",
     "Aqir",
     [
@@ -11181,6 +11415,7 @@
      "Gilblin",
      "Gilblins"
     ],
+    "Infernal",
     [
      "Sporeling",
      "Sporelings"
@@ -11194,6 +11429,7 @@
     "Botani",
     "Podling",
     "Mok'nathal",
+    "Felhunter",
     "Ogre Mage",
     "Two-headed Ogre",
     [
@@ -11206,6 +11442,7 @@
      "Tortollan",
      "Tortollans"
     ],
+    "Dragonkin",
     "Drust",
     "Wyrmtongue",
     "Drogbar",

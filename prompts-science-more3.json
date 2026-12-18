@@ -1351,7 +1351,10 @@
     "Aerobee",
     "WAC Corporal",
     "Bumper",
-    "Goddard rocket",
+    [
+     "Goddard rocket",
+     "Goddard's rocket"
+    ],
     "Congreve rocket",
     "Saturn C-5",
     "Nova",
@@ -1494,7 +1497,6 @@
     "Polaris",
     "Wasserfall",
     "Katyusha",
-    "Goddard's rocket",
     "SpaceX Starship",
     "Long March 1D",
     "Long March 2",
@@ -2396,7 +2398,10 @@
     ],
     "John Russell Hind",
     "James Challis",
-    "Richard Proctor",
+    [
+     "Richard Proctor",
+     "Richard A. Proctor"
+    ],
     "Isaac Roberts",
     "Andrew Ainslie Common",
     "William Henry Smyth",
@@ -9744,7 +9749,6 @@
     "William Parsons, 3rd Earl of Rosse",
     "Robert Peirson",
     "Francis Penrose",
-    "Richard A. Proctor",
     "Arthur Cowper Ranyard",
     "Stephen Peter Rigaud",
     "Henry Skey",
@@ -10711,6 +10715,7 @@
     "Kosmos 557",
     "Kosmos 573",
     "Kosmos 605",
+    "Soyuz MS-29",
     "Kosmos 613",
     "Kosmos 638",
     "Kosmos 672",
@@ -13805,26 +13810,35 @@
      "Royal Observatory Greenwich",
      "Greenwich Observatory",
      "Royal Observatory",
-     "Royal Greenwich Observatory"
+     "Royal Greenwich Observatory",
+     "Greenwich"
     ],
-    "Mauna Kea",
+    [
+     "Mauna Kea",
+     "Mauna Kea Observatories",
+     "Mauna Kea Observatory"
+    ],
     [
      "Palomar",
      "Palomar Observatory",
-     "Hale Telescope"
+     "Hale Telescope",
+     "Mount Palomar"
     ],
     [
      "Arecibo",
-     "Arecibo Observatory"
+     "Arecibo Observatory",
+     "Arecibo Telescope"
     ],
     [
      "Paranal",
      "Very Large Telescope",
-     "VLT"
+     "VLT",
+     "Paranal Observatory"
     ],
     [
      "ALMA",
-     "Atacama Large Millimeter Array"
+     "Atacama Large Millimeter Array",
+     "Atacama"
     ],
     [
      "Mount Wilson",
@@ -13849,7 +13863,10 @@
      "The Dish",
      "Murriyang"
     ],
-    "Green Bank",
+    [
+     "Green Bank",
+     "Green Bank Telescope"
+    ],
     "Effelsberg",
     [
      "Gran Telescopio Canarias",
@@ -13862,7 +13879,8 @@
     ],
     [
      "Very Large Array",
-     "VLA"
+     "VLA",
+     "Jansky VLA"
     ],
     [
      "Keck",
@@ -13888,21 +13906,28 @@
      "Armagh"
     ],
     "Herstmonceux",
-    "La Silla",
+    [
+     "La Silla",
+     "La Silla Observatory"
+    ],
     [
      "Square Kilometre Array",
      "SKA"
     ],
     [
      "Vera C. Rubin Observatory",
-     "Rubin Observatory"
+     "Rubin Observatory",
+     "Vera Rubin"
     ],
     "Allen Telescope Array",
     "Isaac Newton Telescope",
     "Anglo-Australian Telescope",
     "William Herschel Telescope",
     "Pic du Midi",
-    "Mount Stromlo",
+    [
+     "Mount Stromlo",
+     "Mount Stromlo Observatory"
+    ],
     [
      "SALT",
      "Southern African Large Telescope"
@@ -13912,27 +13937,52 @@
      "Birr Castle",
      "Leviathan of Parsonstown"
     ],
-    "Meudon",
+    [
+     "Meudon",
+     "Meudon Observatory"
+    ],
     "Pulkovo",
-    "Kodaikanal",
+    [
+     "Kodaikanal",
+     "Kodaikanal Solar Observatory"
+    ],
     "Hobby-Eberly Telescope",
     "Large Binocular Telescope",
-    "Teide Observatory",
-    "Haystack",
+    [
+     "Teide Observatory",
+     "Mount Teide"
+    ],
+    [
+     "Haystack",
+     "Haystack Observatory"
+    ],
     "MeerKAT",
     "LOFAR",
     [
      "Extremely Large Telescope",
-     "ELT"
+     "ELT",
+     "European Extremely Large Telescope",
+     "E-ELT"
     ],
-    "Thirty Meter Telescope",
-    "Giant Magellan Telescope",
-    "Las Campanas",
+    [
+     "Thirty Meter Telescope",
+     "TMT"
+    ],
+    [
+     "Giant Magellan Telescope",
+     "GMT"
+    ],
+    [
+     "Las Campanas",
+     "Las Campanas Observatory"
+    ],
     "Mullard Radio Astronomy Observatory",
     "Cambridge Observatory",
     "Radcliffe Observatory",
-    "Mount Teide",
-    "Griffith Observatory",
+    [
+     "Griffith Observatory",
+     "Griffith"
+    ],
     "Lowell Discovery Telescope",
     "South Pole Telescope",
     "IceCube",
@@ -13945,7 +13995,10 @@
      "Murchison"
     ],
     "Royal Observatory Edinburgh",
-    "Kielder Observatory",
+    [
+     "Kielder Observatory",
+     "Kielder"
+    ],
     "Goonhilly",
     "Chilbolton Observatory",
     "Norman Lockyer Observatory",
@@ -13954,21 +14007,22 @@
     "Coats Observatory",
     "Jeremiah Horrocks Observatory",
     "Liverpool Telescope",
-    "Mauna Kea Observatories",
     "Event Horizon Telescope",
     "James Clerk Maxwell Telescope",
-    "UKIRT",
+    [
+     "UKIRT",
+     "United Kingdom Infrared Telescope"
+    ],
     "Canada-France-Hawaii Telescope",
     "Gemini North",
     "Gemini South",
     "Magellan Telescopes",
-    "Vera Rubin",
     "Simonyi Survey Telescope",
-    "Arecibo Telescope",
-    "Green Bank Telescope",
     "Very Long Baseline Array",
-    "Westerbork",
-    "Jansky VLA",
+    [
+     "Westerbork",
+     "Westerbork Synthesis Radio Telescope"
+    ],
     "Atacama Cosmology Telescope",
     "Simons Observatory",
     "BICEP",
@@ -13992,8 +14046,14 @@
     "Flagstaff",
     "Sutherland",
     "South African Astronomical Observatory",
-    "Mount Graham",
-    "Calar Alto",
+    [
+     "Mount Graham",
+     "Mount Graham International Observatory"
+    ],
+    [
+     "Calar Alto",
+     "Calar Alto Observatory"
+    ],
     "Haute-Provence Observatory",
     "Paris Observatory",
     "Uraniborg",
@@ -14006,24 +14066,41 @@
     "Stonehenge",
     "Chankillo",
     "Tartu Observatory",
-    "Ondřejov",
+    [
+     "Ondřejov",
+     "Ondřejov Observatory"
+    ],
     "Special Astrophysical Observatory",
     "BTA-6",
     "RATAN-600",
     "Crimean Astrophysical Observatory",
     "Byurakan",
-    "Nanjing Purple Mountain Observatory",
+    [
+     "Purple Mountain Observatory",
+     "Nanjing Purple Mountain Observatory"
+    ],
     "LAMOST",
     "Xinglong",
     "Devasthal",
     "Mount Abu",
-    "Hanle",
-    "Indian Astronomical Observatory",
+    [
+     "Indian Astronomical Observatory",
+     "Hanle"
+    ],
     "Ooty Radio Telescope",
-    "Molonglo",
-    "Australia Telescope Compact Array",
+    [
+     "Molonglo",
+     "Molonglo Observatory Synthesis Telescope"
+    ],
+    [
+     "Australia Telescope Compact Array",
+     "Australia Telescope"
+    ],
     "Narrabri",
-    "Tidbinbilla",
+    [
+     "Tidbinbilla",
+     "Canberra Deep Space Communication Complex"
+    ],
     "Goldstone",
     "Madrid Deep Space Communications Complex",
     "Mount Lemmon",
@@ -14031,22 +14108,29 @@
     "Pan-STARRS",
     "ATLAS",
     "Zwicky Transient Facility",
-    "Mount Palomar",
     "Dominion Astrophysical Observatory",
     "David Dunlap Observatory",
-    "Mount Megantic",
+    [
+     "Mount Megantic",
+     "Mont Mégantic Observatory"
+    ],
     "Cerro Pachón",
     "Cerro Armazones",
-    "Llano de Chajnantor",
+    [
+     "Llano de Chajnantor",
+     "Llano de Chajnantor Observatory"
+    ],
     "Leiden Observatory",
     "Uppsala Observatory",
     "Copenhagen Observatory",
     "Royal Observatory Cape of Good Hope",
     "Sydney Observatory",
     "Melbourne Observatory",
-    "Kodaikanal Solar Observatory",
     "Big Bear Solar Observatory",
-    "Daniel K. Inouye Solar Telescope",
+    [
+     "Daniel K. Inouye Solar Telescope",
+     "DKIST"
+    ],
     "Swedish Solar Telescope",
     "Kitt Peak McMath-Pierce",
     [
@@ -14064,12 +14148,22 @@
     "IRAM 30m telescope",
     [
      "NOEMA",
-     "Plateau de Bure"
+     "Plateau de Bure",
+     "Plateau de Bure Interferometer"
     ],
-    "Nançay Radio Observatory",
+    [
+     "Nançay Radio Observatory",
+     "Nançay Radio Telescope"
+    ],
     "Mayall Telescope",
-    "WIYN Observatory",
-    "Blanco Telescope",
+    [
+     "WIYN Observatory",
+     "WIYN Telescope"
+    ],
+    [
+     "Blanco Telescope",
+     "Víctor M. Blanco Telescope"
+    ],
     "SOAR Telescope",
     "VISTA",
     "VLT Survey Telescope",
@@ -14146,51 +14240,38 @@
      "ESO"
     ],
     "Harvard College Observatory",
-    "United States Naval Observatory",
+    [
+     "United States Naval Observatory",
+     "U.S. Naval Observatory"
+    ],
     "Allegheny Observatory",
     "Algonquin Radio Observatory",
     "Antarctic Submillimeter Telescope",
-    "Westerbork Synthesis Radio Telescope",
-    "Llano de Chajnantor Observatory",
     "Bordeaux Observatory",
-    "Calar Alto Observatory",
     "Daocheng Solar Radio Telescope",
     "Dominion Radio Astrophysical Observatory",
-    "La Silla Observatory",
     "New Technology Telescope",
-    "Paranal Observatory",
     "Five College Radio Astronomy Observatory",
     "Gauribidanur Radio Observatory",
     "Guillermo Haro Observatory",
-    "Haystack Observatory",
     "Iranian National Observatory",
     "James Gregory Telescope",
     "Karl Schwarzschild Observatory",
     "Large Millimeter Telescope",
-    "Las Campanas Observatory",
     "Long Wavelength Array",
     "Lulin Observatory",
     "Magdalena Ridge Observatory",
     "Magdalena Ridge Observatory Interferometer",
     "Marseille Observatory",
-    "Mauna Kea Observatory",
     "MDM Observatory",
-    "Meudon Observatory",
     "Toulouse Observatory",
-    "Molonglo Observatory Synthesis Telescope",
-    "Mont Mégantic Observatory",
-    "Mount Graham International Observatory",
-    "Mount Stromlo Observatory",
-    "Nançay Radio Telescope",
     "TÜBİTAK National Observatory",
     "Eastern Anatolia Observatory",
     "National Radio Astronomy Observatory",
     "Nizamia Observatory",
     "Nordic Optical Telescope",
-    "Ondřejov Observatory",
     "Peach Mountain Observatory",
     "Perkins Observatory",
-    "Purple Mountain Observatory",
     "Rothney Astrophysical Observatory",
     "Rozhen Observatory",
     "Shanghai Astronomical Observatory",
@@ -14201,17 +14282,11 @@
     "Stockholm Observatory",
     "Taeduk Radio Astronomy Observatory",
     "Tien Shan Astronomical Observatory",
-    "U.S. Naval Observatory",
     "Warkworth Radio Observatory",
     "Xinjiang Astronomical Observatory",
     "Keck Interferometer",
-    "Víctor M. Blanco Telescope",
-    "United Kingdom Infrared Telescope",
     "AEOS Telescope",
-    "WIYN Telescope",
-    "Shane Telescope",
-    "Australia Telescope",
-    "Plateau de Bure Interferometer"
+    "Shane Telescope"
    ]
   },
   {
@@ -15578,7 +15653,8 @@
      "Wheat",
      "Rye",
      "Barley",
-     "Oats"
+     "Oats",
+     "Spelt"
     ],
     "Fish",
     [
@@ -15596,7 +15672,8 @@
     [
      "Soya",
      "Soy",
-     "Soybeans"
+     "Soybeans",
+     "Soya beans"
     ],
     [
      "Sesame",
@@ -15606,15 +15683,24 @@
      "Crustaceans",
      "Prawns",
      "Crab",
-     "Lobster"
+     "Lobster",
+     "Shellfish",
+     "Shrimp",
+     "Langoustine"
     ],
     "Mustard",
-    "Celery",
+    [
+     "Celery",
+     "Celeriac"
+    ],
     [
      "Molluscs",
      "Mussels",
      "Oysters",
-     "Squid"
+     "Squid",
+     "Clams",
+     "Scallops",
+     "Snails"
     ],
     [
      "Sulphur dioxide",
@@ -16881,8 +16967,14 @@
      "Fauces",
      "isthmus of the fauces"
     ],
-    "Palatine tonsils",
-    "Lingual tonsil",
+    [
+     "Palatine tonsils",
+     "Palatine tonsil"
+    ],
+    [
+     "Lingual tonsil",
+     "Lingual tonsils"
+    ],
     "Palatoglossal arch",
     "Palatopharyngeal arch",
     "Oropharynx",
@@ -17019,7 +17111,6 @@
     "Gingival margin",
     "Palatine raphe",
     "Palatine bone",
-    "Palatine tonsil",
     "Palatoglossus muscle",
     "Palatopharyngeus",
     "Musculus uvulae",
@@ -17039,7 +17130,6 @@
     "Depressor anguli oris",
     "Mentalis",
     "Lingual septum",
-    "Lingual tonsils",
     "Oral cavity proper",
     "Dental pulp",
     "Alveolar bone",
@@ -18458,8 +18548,14 @@
     "Saline nasal spray",
     "Decongestant",
     "Painkillers",
-    "Laxative",
-    "Antacid",
+    [
+     "Laxative",
+     "Laxatives"
+    ],
+    [
+     "Antacid",
+     "Antacids"
+    ],
     "Menthol crystals",
     "Vapour rub",
     "Afterbite",
@@ -18588,7 +18684,6 @@
     "Vitamin E",
     "Kids' vitamins",
     "Antihistamines",
-    "Laxatives",
     "Antiseptic",
     "Vitamins",
     "Mouthwash",
@@ -18596,7 +18691,6 @@
      "Contraceptive pill",
      "mini pill"
     ],
-    "Antacids",
     "Dihydrocodeine",
     "Caffeine",
     "Panadol Extra",
@@ -18709,7 +18803,8 @@
      "Division sign",
      "Obelus",
      "Division",
-     "divided by"
+     "divided by",
+     "Divides"
     ],
     [
      "Equals",
@@ -18969,7 +19064,6 @@
      "Circle operator"
     ],
     "Convolution",
-    "Divides",
     "Does not divide",
     [
      "Modulo",
@@ -40012,11 +40106,13 @@
     "Oblique",
     [
      "Exterior",
-     "Exterior angle"
+     "Exterior angle",
+     "Exterior angles"
     ],
     [
      "Interior",
-     "Interior angle"
+     "Interior angle",
+     "Interior angles"
     ],
     "Acute angle",
     "Obtuse angle",
@@ -40047,8 +40143,14 @@
     "Angle of depression",
     "Dihedral angle",
     "Solid angle",
-    "Base angles",
-    "Opposite angles",
+    [
+     "Base angles",
+     "Base angle"
+    ],
+    [
+     "Opposite angles",
+     "Opposite angle"
+    ],
     "Equal angles",
     "Congruent angles",
     "Bisected angle",
@@ -40095,13 +40197,9 @@
      "Angles round a point",
      "angles around a point"
     ],
-    "Interior angles",
-    "Exterior angles",
     "Angle bisector",
     "Vertex angle",
     "Apex angle",
-    "Base angle",
-    "Opposite angle",
     [
      "90 degrees",
      "90 degree angle"
@@ -40413,7 +40511,8 @@
    "answers": [
     [
      "Dozen",
-     "doz"
+     "doz",
+     "Dozens"
     ],
     [
      "Score",
@@ -40464,7 +40563,8 @@
     "Fortnight",
     [
      "Quadruplet",
-     "Quad"
+     "Quad",
+     "Quadruplets"
     ],
     [
      "Octet",
@@ -40479,16 +40579,26 @@
     "Triad",
     "Tetrad",
     "Lustrum",
-    "Single",
+    [
+     "Single",
+     "Singles"
+    ],
     "Solo",
     "Duo",
-    "Twin",
-    "Twins",
+    [
+     "Twin",
+     "Twins"
+    ],
     "Triplets",
-    "Quadruplets",
     "Quintuplets",
-    "Sextuplets",
-    "Octuplets",
+    [
+     "Sextuplets",
+     "Sextuplet"
+    ],
+    [
+     "Octuplets",
+     "Octuplet"
+    ],
     [
      "Hat-trick",
      "three goals"
@@ -40568,8 +40678,14 @@
     "Tetralogy",
     "Trilogy",
     "Duology",
-    "Septuplets",
-    "Nonuplets",
+    [
+     "Septuplets",
+     "Septuplet"
+    ],
+    [
+     "Nonuplets",
+     "Nonuplet"
+    ],
     "Triumvirate",
     "Quartette",
     "Quaternion",
@@ -40661,10 +40777,6 @@
     "Doublet",
     "Duplicate",
     "Quintuplicate",
-    "Sextuplet",
-    "Septuplet",
-    "Octuplet",
-    "Nonuplet",
     "Duodecet",
     [
      "Dectet",
@@ -40691,7 +40803,6 @@
     "Quindecennial",
     "Vicennial",
     "Two dozen",
-    "Dozens",
     "Twofold",
     "Fourfold",
     "Nelson",
@@ -40723,8 +40834,7 @@
     "Undecillion",
     "Duodecillion",
     "Tredecillion",
-    "Vigintillion",
-    "Singles"
+    "Vigintillion"
    ]
   },
   {
@@ -41364,7 +41474,10 @@
      "Kinetic",
      "Movement energy",
      "moving energy",
-     "Kinetic energy"
+     "Kinetic energy",
+     "Movement",
+     "Motion",
+     "Kinetic store"
     ],
     [
      "Potential",
@@ -41375,69 +41488,95 @@
      "Thermal",
      "Heat",
      "Heat energy",
-     "warmth"
+     "warmth",
+     "Thermal store",
+     "Thermal energy"
     ],
     [
      "Chemical",
-     "Chemical energy"
+     "Chemical energy",
+     "Chemical store"
     ],
     [
      "Electrical",
      "Electric",
-     "electricity"
+     "electricity",
+     "Electrical energy",
+     "Electric energy"
     ],
     [
      "Nuclear",
-     "atomic energy"
+     "atomic energy",
+     "Atomic",
+     "Nuclear store",
+     "Nuclear energy"
     ],
     [
      "Light",
      "Radiant",
      "luminous energy",
-     "Light energy"
+     "Light energy",
+     "Radiant energy"
     ],
     [
      "Sound",
      "noise energy",
-     "Sound energy"
+     "Sound energy",
+     "Acoustic"
     ],
     [
      "Gravitational",
      "Gravitational potential",
-     "GPE"
+     "GPE",
+     "Gravitational store",
+     "Gravitational potential energy",
+     "Gravitational energy"
     ],
     [
      "Elastic",
      "Strain",
      "Elastic potential",
      "Strain energy",
-     "Spring energy"
+     "Spring energy",
+     "Elastic store",
+     "Elastic strain",
+     "Elastic potential energy",
+     "Elastic energy"
     ],
-    "Magnetic",
-    "Mechanical",
-    "Electromagnetic",
-    "Internal",
+    [
+     "Magnetic",
+     "Magnetic store",
+     "Magnetic energy"
+    ],
+    [
+     "Mechanical",
+     "Mechanical energy"
+    ],
+    [
+     "Electromagnetic",
+     "Electromagnetic energy"
+    ],
+    [
+     "Internal",
+     "Internal energy"
+    ],
     "Rotational",
-    "Movement",
-    "Motion",
     "Stored energy",
     "Chemical potential",
     [
      "Solar",
-     "sun"
+     "sun",
+     "Photovoltaic",
+     "Solar energy"
     ],
-    "Atomic",
-    "Kinetic store",
-    "Thermal store",
-    "Chemical store",
-    "Nuclear store",
-    "Elastic store",
-    "Magnetic store",
-    "Electrostatic",
-    "Electrostatic store",
-    "Gravitational store",
-    "Vibrational",
-    "Acoustic",
+    [
+     "Electrostatic",
+     "Electrostatic store"
+    ],
+    [
+     "Vibrational",
+     "Vibration"
+    ],
     "Ionisation",
     "Dark energy",
     [
@@ -41447,18 +41586,41 @@
     "Rest energy",
     "Zero-point energy",
     "Vacuum energy",
-    "Binding energy",
-    "Electric potential energy",
+    [
+     "Nuclear binding energy",
+     "Binding energy"
+    ],
+    [
+     "Electric potential energy",
+     "Electrical potential"
+    ],
     "Surface energy",
     "Seismic energy",
     "Photon energy",
-    "Wind",
-    "Wind energy",
-    "Wave",
-    "Wave energy",
-    "Tidal",
-    "Hydroelectric",
-    "Geothermal",
+    [
+     "Wind",
+     "Wind energy",
+     "Wind power"
+    ],
+    [
+     "Wave",
+     "Wave energy"
+    ],
+    [
+     "Tidal",
+     "Tidal energy",
+     "Tidal power"
+    ],
+    [
+     "Hydroelectric",
+     "Hydro",
+     "Hydroelectric energy",
+     "Hydropower"
+    ],
+    [
+     "Geothermal",
+     "Geothermal energy"
+    ],
     "Biomass",
     [
      "Electrochemical",
@@ -41485,14 +41647,11 @@
     "Bond energy",
     "Activation energy",
     "Lattice energy",
-    "Nuclear binding energy",
     "Nuclear fission",
-    "Nuclear fusion",
-    "Fusion energy",
-    "Geothermal energy",
-    "Hydro",
-    "Elastic strain",
-    "Electrical potential",
+    [
+     "Nuclear fusion",
+     "Fusion energy"
+    ],
     "Infrared",
     "Microwave",
     "Ultraviolet",
@@ -41501,8 +41660,6 @@
     "Radioactive",
     "Interaction energy",
     "Gravitational binding energy",
-    "Photovoltaic",
-    "Vibration",
     [
      "Biological",
      "biochemical"
@@ -41822,12 +41979,12 @@
     [
      "Transistor",
      "NPN",
-     "PNP"
+     "PNP",
+     "NPN transistor"
     ],
     [
      "Battery",
      "Cell",
-     "Power supply",
      "batteries"
     ],
     [
@@ -41838,7 +41995,9 @@
     [
      "Bulb",
      "Lamp",
-     "Light bulb"
+     "Light bulb",
+     "Light",
+     "Torch bulb"
     ],
     [
      "LED",
@@ -41892,17 +42051,29 @@
     ],
     "Logic gate",
     "Crystal oscillator",
-    "Earth",
+    [
+     "Earth",
+     "Ground",
+     "earth connection"
+    ],
     "Bell",
     "Generator",
     "Solenoid",
     "Electromagnet",
     "Photodiode",
-    "Thyristor",
+    [
+     "Thyristor",
+     "Silicon controlled rectifier"
+    ],
     "Zener diode",
     "Terminal",
     "Connector",
-    "Push switch",
+    [
+     "Push switch",
+     "Push button",
+     "button",
+     "push-button switch"
+    ],
     "Toggle switch",
     "Reed switch",
     "Dimmer switch",
@@ -41926,12 +42097,17 @@
     "Fixed resistor",
     "Thermostat",
     "Phototransistor",
-    "Optocoupler",
-    "Opto-isolator",
+    [
+     "Optocoupler",
+     "Opto-isolator"
+    ],
     "Varistor",
     "Thermocouple",
     "Strain gauge",
-    "Hall sensor",
+    [
+     "Hall sensor",
+     "Hall effect sensor"
+    ],
     "Piezo buzzer",
     "Piezoelectric crystal",
     "Electrolytic capacitor",
@@ -41947,8 +42123,10 @@
     "JFET",
     "Bipolar junction transistor",
     "Darlington pair",
-    "Op-amp",
-    "Operational amplifier",
+    [
+     "Op-amp",
+     "Operational amplifier"
+    ],
     "Amplifier",
     "555 timer",
     "Microcontroller",
@@ -41966,7 +42144,10 @@
     "Decoder",
     "Multiplexer",
     "Seven-segment display",
-    "LCD",
+    [
+     "LCD",
+     "Liquid crystal display"
+    ],
     "Display",
     "Oscillator",
     "Crystal",
@@ -41975,14 +42156,22 @@
     "Ferrite bead",
     "Transducer",
     "Sensor",
-    "Aerial",
-    "Antenna",
+    [
+     "Aerial",
+     "Antenna"
+    ],
     "Headphones",
     "Earpiece",
-    "Lamp holder",
+    [
+     "Lamp holder",
+     "Bulb holder"
+    ],
     "Battery holder",
-    "Printed circuit board",
-    "PCB",
+    [
+     "Printed circuit board",
+     "PCB",
+     "Circuit board"
+    ],
     "Breadboard",
     "Solder",
     "Heat sink",
@@ -41990,9 +42179,11 @@
     "MCB",
     "Spark gap",
     "Neon lamp",
-    "Vacuum tube",
-    "Valve",
-    "Thermionic valve",
+    [
+     "Valve",
+     "Vacuum tube",
+     "Thermionic valve"
+    ],
     "Cathode ray tube",
     "Magnet",
     "Reed relay",
@@ -42003,13 +42194,18 @@
     ],
     "Stepper motor",
     "Servo",
-    "Solar cell",
-    "Photovoltaic cell",
+    [
+     "Solar cell",
+     "Photovoltaic cell"
+    ],
     "Fuel cell",
     "Dynamo",
     "Alternator",
     "Memristor",
-    "Filament lamp",
+    [
+     "Filament lamp",
+     "Incandescent lamp"
+    ],
     "Photocell",
     "Rocker switch",
     "Slide switch",
@@ -42028,7 +42224,10 @@
     "Ultrasonic sensor",
     "Accelerometer",
     "Gyroscope",
-    "Potential divider",
+    [
+     "Potential divider",
+     "Voltage divider"
+    ],
     "Wheatstone bridge",
     "Shunt resistor",
     "Ballast",
@@ -42075,7 +42274,10 @@
     "PIN diode",
     "Avalanche diode",
     "TVS diode",
-    "IGBT",
+    [
+     "IGBT",
+     "Insulated-gate bipolar transistor"
+    ],
     [
      "Analogue-to-digital converter",
      "ADC"
@@ -42105,10 +42307,16 @@
     "Thermopile",
     "Peltier module",
     "Earth leakage circuit breaker",
-    "Fuse box",
-    "Consumer unit",
+    [
+     "Consumer unit",
+     "Fuse box"
+    ],
     "Junction box",
-    "Power supply unit",
+    [
+     "Power supply unit",
+     "Power supply",
+     "Power source"
+    ],
     "DC power supply",
     "AC power supply",
     "Dry cell",
@@ -42116,17 +42324,15 @@
     "Lithium-ion battery",
     "Galvanic cell",
     "Fan",
-    "Alarm",
+    [
+     "Alarm",
+     "Siren"
+    ],
     [
      "Heating element",
      "heater coil"
     ],
     "Electric heater",
-    [
-     "Push button",
-     "button",
-     "push-button switch"
-    ],
     "Limit switch",
     "Light switch",
     "Knife switch",
@@ -42141,9 +42347,7 @@
     "Pressure sensor",
     "Proximity sensor",
     "Magnetic sensor",
-    "Hall effect sensor",
     "Magnetometer",
-    "Voltage divider",
     "Attenuator",
     "Surface mount resistor",
     "Shunt",
@@ -42180,15 +42384,12 @@
      "cat's whisker"
     ],
     "Selenium rectifier",
-    "Silicon controlled rectifier",
-    "NPN transistor",
     [
      "Field-effect transistor",
      "FET"
     ],
     "Junction transistor",
     "Unijunction transistor",
-    "Insulated-gate bipolar transistor",
     "Power transistor",
     "Thin-film transistor",
     "CMOS",
@@ -42200,14 +42401,13 @@
     "Klystron",
     "Magnetron",
     "Travelling-wave tube",
+    "Wattmeter",
     [
      "Fluorescent tube",
      "fluorescent lamp"
     ],
-    "Incandescent lamp",
     "Starter",
     "Dot matrix display",
-    "Liquid crystal display",
     "Plasma display",
     "Vacuum fluorescent display",
     "LED matrix",
@@ -42246,6 +42446,7 @@
     "Coaxial cable",
     "Copper wire",
     "Fuse wire",
+    "Joulemeter",
     "Insulated wire",
     "Conductor",
     "Insulator",
@@ -42257,7 +42458,6 @@
      "Veroboard"
     ],
     "Perfboard",
-    "Circuit board",
     "Motherboard",
     "Test point",
     "Via",
@@ -42287,10 +42487,6 @@
     "Snubber",
     "Metal-oxide varistor",
     "Thermal cutoff",
-    [
-     "Ground",
-     "earth connection"
-    ],
     "Digital potentiometer",
     "Slider",
     "Induction motor",
@@ -42846,7 +43042,10 @@
      "Peroxyacetic acid",
      "Peracetic acid"
     ],
-    "Chloroacetic acid",
+    [
+     "Chloroacetic acid",
+     "Chloroacetic acids"
+    ],
     "Trichloroacetic acid",
     "Trifluoroacetic acid",
     "Pyruvic acid",
@@ -45338,7 +45537,6 @@
     "Volatile acid",
     "5-Fluoroorotic acid",
     "(6S)-6-Fluoroshikimic acid",
-    "Chloroacetic acids",
     "3,4-Dihydroxyphenylacetic acid",
     "9-Hydroxyoctadecadienoic acid",
     "13-Hydroxyoctadecadienoic acid",
@@ -45489,7 +45687,8 @@
     [
      "mmHg",
      "Millimetres of mercury",
-     "Millimeters of mercury"
+     "Millimeters of mercury",
+     "Millimetre of mercury"
     ],
     [
      "Kilopascal",
@@ -45615,7 +45814,6 @@
     "Large calorie",
     "Megapascal",
     "Gigapascal",
-    "Millimetre of mercury",
     "Centimetre of water",
     "Inch of water",
     "Technical atmosphere",
