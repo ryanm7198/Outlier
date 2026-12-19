@@ -3088,12 +3088,15 @@
     [
      "Square",
      "square number",
-     "square numbers"
+     "square numbers",
+     "Perfect square"
     ],
     [
      "Cube",
      "cube number",
-     "cubes"
+     "cubes",
+     "Cubic number",
+     "Perfect cube"
     ],
     [
      "Triangular",
@@ -3152,7 +3155,8 @@
     [
      "Binary",
      "binary number",
-     "base 2"
+     "base 2",
+     "base two"
     ],
     [
      "Surd",
@@ -3189,6 +3193,10 @@
      "fractions"
     ],
     [
+     "Round number",
+     "rounded number"
+    ],
+    [
      "Transcendental",
      "transcendental number"
     ],
@@ -3214,6 +3222,10 @@
      "palindrome"
     ],
     [
+     "Percentage",
+     "percent"
+    ],
+    [
      "Amicable",
      "amicable numbers"
     ],
@@ -3234,31 +3246,53 @@
      "Mixed number",
      "mixed fraction"
     ],
-    "Improper fraction",
+    [
+     "Improper fraction",
+     "Top-heavy fraction"
+    ],
     [
      "Armstrong",
      "armstrong number",
      "narcissistic number"
+    ],
+    [
+     "Double digit",
+     "two-digit number"
     ],
     "Happy number",
     "Pentagonal number",
     "Lucas number",
     "Fermat number",
     "Sophie Germain prime",
-    "Zero",
+    [
+     "Zero",
+     "nought"
+    ],
     "Infinitesimal",
+    [
+     "Telephone number",
+     "phone number",
+     "mobile number"
+    ],
     "Hyperreal",
     "Surreal number",
     "Quaternion",
     "Octonion",
     "Dual number",
     "Split-complex number",
+    [
+     "Square root",
+     "root"
+    ],
     "p-adic number",
     "Constructible number",
     "Computable number",
     "Normal number",
     "Liouville number",
-    "Gaussian integer",
+    [
+     "Gaussian integer",
+     "complex integer"
+    ],
     "Eisenstein integer",
     "Square-free number",
     "Semiprime",
@@ -3269,8 +3303,10 @@
     "Sociable number",
     "Multiply perfect number",
     "Superperfect number",
-    "Harshad number",
-    "Niven number",
+    [
+     "Harshad number",
+     "Niven number"
+    ],
     "Kaprekar number",
     "Automorphic number",
     "Repunit",
@@ -3279,8 +3315,10 @@
     "Lucky number",
     "Ulam number",
     "Polite number",
-    "Pronic number",
-    "Oblong number",
+    [
+     "Pronic number",
+     "Oblong number"
+    ],
     "Tetrahedral number",
     "Hexagonal number",
     "Figurate number",
@@ -3289,51 +3327,71 @@
     "Star number",
     "Catalan number",
     "Bell number",
+    "Cube root",
     "Stirling number",
     "Bernoulli number",
     "Euler number",
     "Pell number",
     "Tribonacci number",
+    [
+     "Power",
+     "exponent",
+     "index"
+    ],
     "Perrin number",
     "Padovan number",
     "Carmichael number",
     "Pseudoprime",
+    "Ratio",
     "Safe prime",
     "Cousin prime",
     "Sexy prime",
     "Emirp",
     "Palindromic prime",
+    [
+     "Triple digit",
+     "three-digit number"
+    ],
     "Circular prime",
     "Wieferich prime",
     "Wilson prime",
     "Wall-Sun-Sun prime",
+    "Numerator",
     "Factorial prime",
     "Primorial",
     "Fermat prime",
     "Gaussian prime",
     "Regular prime",
+    "Denominator",
     "Ramanujan prime",
     "Cuban prime",
     "Chen prime",
     "Balanced prime",
+    "Divisor",
     "Titanic prime",
     "Gigantic prime",
     "Megaprime",
     "Prime power",
     "Perfect power",
-    "Perfect square",
-    "Perfect cube",
+    "Non-integer",
     "Powerful number",
     "Achilles number",
     "Cyclic number",
     "Hyperbolic number",
+    "Page number",
     "Nominal number",
-    "Vulgar fraction",
-    "Common fraction",
+    [
+     "Vulgar fraction",
+     "Common fraction",
+     "Simple fraction"
+    ],
     "Equivalent fraction",
-    "Directed number",
-    "Signed number",
+    [
+     "Directed number",
+     "Signed number"
+    ],
     "Reciprocal",
+    "House number",
     "Multiple",
     "Factor",
     "Prime factor",
@@ -3342,7 +3400,11 @@
      "octal number",
      "base 8"
     ],
-    "Duodecimal",
+    "Serial number",
+    [
+     "Duodecimal",
+     "base 12"
+    ],
     [
      "Floating-point number",
      "floating point"
@@ -3352,15 +3414,24 @@
      "scientific notation"
     ],
     "Algebraic integer",
-    "Hypercomplex number",
+    [
+     "Hypercomplex number",
+     "Hypercomplex"
+    ],
+    [
+     "PIN number",
+     "PIN"
+    ],
     "Sedenion",
     "Transfinite number",
     "Vampire number",
     "Keith number",
+    "Atomic number",
     "Self number",
     "Frugal number",
     "Extravagant number",
     "Equidigital number",
+    "Unlucky number",
     "Sphenic number",
     "Smooth number",
     "Rough number",
@@ -3372,19 +3443,27 @@
      "Harmonic divisor number",
      "Ore number"
     ],
+    "Consecutive number",
     "Superabundant number",
     "Colossally abundant number",
     "Highly abundant number",
     "Refactorable number",
+    "Average",
     "Square triangular number",
     "Centred hexagonal number",
     "Centred triangular number",
     "Octahedral number",
     "Square pyramidal number",
+    [
+     "Ternary",
+     "base 3",
+     "base three"
+    ],
     "Heptagonal number",
     "Octagonal number",
     "Decagonal number",
     "Lychrel number",
+    "Quantum number",
     "Strobogrammatic number",
     "Pandigital number",
     "Munchausen number",
@@ -3405,125 +3484,268 @@
     "Perfect totient number",
     "Singly even number",
     "Doubly even number",
+    "Fibonacci prime",
     "Evil number",
+    "Lucas prime",
     "Odious number",
+    "Pell prime",
+    "Repunit prime",
     [
      "Regular number",
      "Hamming number",
      "5-smooth number"
     ],
-    "Cubic number",
+    [
+     "Super-prime",
+     "higher-order prime"
+    ],
     [
      "Denary number",
-     "denary"
+     "denary",
+     "Base ten"
+    ],
+    [
+     "Truncatable prime",
+     "left-truncatable prime",
+     "right-truncatable prime"
     ],
     "Digit",
+    "Mills prime",
     "Single digit",
+    "Home prime",
+    [
+     "Delicate prime",
+     "digitally delicate prime",
+     "weakly prime number"
+    ],
     "Terminating decimal",
+    "Additive prime",
     "Infinite decimal",
+    "Higgs prime",
     "Infinity",
-    "Base ten",
+    "Happy prime",
     "Quaternary",
+    "Good prime",
     "Vigesimal",
+    "Stern prime",
+    [
+     "Newman-Shanks-Williams prime",
+     "NSW prime"
+    ],
     "Sexagesimal",
+    "Cullen prime",
     "Unary",
+    "Woodall prime",
     [
      "Arabic numeral",
      "Arabic numerals",
      "Hindu-Arabic numeral"
     ],
+    "Carol prime",
     "Egyptian fraction",
+    "Kynea prime",
+    "Dihedral prime",
     [
      "Dyadic rational",
      "dyadic fraction"
     ],
+    "Prime quintuplet",
     "Decimal fraction",
-    "Simple fraction",
-    "Top-heavy fraction",
+    "Minimal prime",
     "Continued fraction",
-    "Constant",
-    "Mathematical constant",
-    "Large number",
+    "Solinas prime",
+    [
+     "Mathematical constant",
+     "Constant"
+    ],
+    "Irregular prime",
+    [
+     "Large number",
+     "big number"
+    ],
+    "Centred square prime",
+    [
+     "Taxicab number",
+     "Hardy-Ramanujan number"
+    ],
     "Random number",
+    "Cabtaxi number",
     [
      "Coprime",
      "co-prime numbers",
      "relatively prime"
     ],
+    "Undulating number",
     "Non-negative integer",
+    "Cake number",
     "Positive integer",
+    "Lazy caterer number",
+    "Delannoy number",
     "Negative integer",
+    "Schröder number",
     "Factorial",
+    "Narayana number",
     "Factorion",
+    "Eulerian number",
     "Magic number",
+    "Markov number",
     "Primitive abundant number",
+    "Carol number",
+    "Kynea number",
     "Primitive semiperfect number",
+    "Idoneal number",
     "Primary pseudoperfect number",
+    "Congruent number",
     "Quasiperfect number",
+    "Pernicious number",
     "Almost perfect number",
+    [
+     "Betrothed number",
+     "quasi-amicable number"
+    ],
+    "Zeisel number",
     "Hyperperfect number",
+    "Stella octangula number",
     "Unitary perfect number",
+    "Centred cube number",
     "Friendly number",
+    "Centred pentagonal number",
     "Arithmetic number",
+    "Icosahedral number",
     "Harmonic number",
+    "Dodecahedral number",
+    "Cyclops number",
     "Highly cototient number",
+    "Parasitic number",
     "Highly totient number",
+    "Dudeney number",
     "Noncototient",
+    "Sum-product number",
     "Nontotient",
+    "Self-descriptive number",
+    "Autobiographical number",
     "Almost prime",
+    "Smarandache-Wellin number",
     "Probable prime",
+    "Polydivisible number",
     "Strong pseudoprime",
+    "Tetradic number",
     "Fermat pseudoprime",
+    [
+     "Pisot number",
+     "Pisot-Vijayaraghavan number"
+    ],
     "Euler pseudoprime",
+    "Salem number",
+    [
+     "Uncomputable number",
+     "incomputable number"
+    ],
     "Lucas pseudoprime",
+    "Grassmann number",
     "Proth prime",
+    "Tessarine",
     "Primorial prime",
+    "Dual quaternion",
     "Permutable prime",
+    "Multicomplex number",
+    [
+     "Hurwitz quaternion",
+     "Hurwitz integer"
+    ],
     "Lucky prime",
+    "Inaccessible cardinal",
     "Illegal prime",
+    "Large cardinal",
     "Unique prime",
+    "Beth number",
     "Motzkin number",
+    [
+     "Sylvester number",
+     "Sylvester's sequence number"
+    ],
     "Jacobsthal number",
+    "Golomb number",
+    "Leonardo number",
     "Double Mersenne number",
+    "Pentatope number",
     "Mersenne number",
+    "Squared triangular number",
     "Eisenstein prime",
+    "Superior highly composite number",
     "Full reptend prime",
+    "Descartes number",
     "Pierpont prime",
+    "Erdős–Woods number",
+    "Erdős–Nicolas number",
     "Prime quadruplet",
+    "Moran number",
     "Giuga number",
+    "Ruth-Aaron pair",
     "Blum integer",
+    "Sad number",
     "Euclid number",
+    "Lah number",
+    "Genocchi number",
     "Primeval number",
+    "Fubini number",
     "Definable number",
+    "Ordered Bell number",
     "Quadratic irrational",
+    "Dedekind number",
     "Algebraic irrational",
+    "Ramsey number",
     "Complex conjugate",
+    "Betti number",
+    "Winding number",
     "Profinite integer",
+    "Chromatic number",
     "Supernatural number",
+    "Crossing number",
     "Superreal number",
+    "Kissing number",
     "Infinite ordinal",
+    "Cyclotomic integer",
+    "Quadratic integer",
     "Infinite cardinal",
+    "Fixed-point number",
     [
      "Aleph number",
      "aleph"
     ],
+    "Double-precision number",
     "Limit ordinal",
+    "Non-positive integer",
     "Split-quaternion",
+    "Metallic mean",
     "Split-octonion",
+    "Heegner number",
+    "Lehmer number",
     "Biquaternion",
+    "Størmer number",
     "Bicomplex number",
+    "Knödel number",
     "Trigintaduonion",
-    "Hypercomplex",
+    "Poulet number",
     [
      "Nonagonal number",
      "enneagonal number"
     ],
+    "Balanced ternary",
+    "Negative fraction",
     "Hendecagonal number",
+    "Mass number",
     "Dodecagonal number",
+    "Index number",
     "Pyramidal number",
+    "Reynolds number",
     "Pentagonal pyramidal number",
+    "Mach number",
     "Hexagonal pyramidal number",
+    "E number",
+    "Avogadro number",
     "Heptagonal pyramidal number",
+    "Ludic number",
     "Fourth power",
     "Fifth power",
     "Power of two",

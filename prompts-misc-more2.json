@@ -9958,7 +9958,11 @@
      "gpt4",
      "gpt-4o",
      "gpt-5",
-     "gpt5"
+     "gpt5",
+     "GPT-3",
+     "GPT-3.5",
+     "GPT-5.1",
+     "Open AI"
     ],
     [
      "Siri",
@@ -9968,31 +9972,54 @@
      "Alexa",
      "alexa+",
      "alexa plus",
-     "amazon alexa"
+     "amazon alexa",
+     "Amazon",
+     "Echo",
+     "Amazon Echo"
     ],
     [
      "Gemini",
      "google gemini",
      "duet ai",
-     "gemini pro"
+     "gemini pro",
+     "Google AI",
+     "Gemini Flash",
+     "Gemini Nano"
     ],
     [
      "Copilot",
      "microsoft copilot",
-     "bing copilot"
+     "bing copilot",
+     "Microsoft",
+     "Windows Copilot",
+     "Microsoft 365 Copilot"
     ],
     "GitHub Copilot",
     [
      "Google Assistant",
      "ok google",
-     "hey google"
+     "hey google",
+     "Google",
+     "Google Home",
+     "Google Nest"
     ],
-    "Grok",
+    [
+     "Grok",
+     "xAI",
+     "Grok AI"
+    ],
     [
      "Claude",
-     "anthropic"
+     "anthropic",
+     "Claude AI",
+     "Claude Sonnet",
+     "Claude Opus",
+     "Claude Haiku"
     ],
-    "Perplexity",
+    [
+     "Perplexity",
+     "Perplexity AI"
+    ],
     [
      "Llama",
      "meta llama"
@@ -10003,10 +10030,19 @@
     ],
     [
      "Meta AI",
-     "whatsapp ai"
+     "whatsapp ai",
+     "Meta",
+     "Facebook AI",
+     "Instagram AI"
     ],
-    "Apple Intelligence",
-    "Galaxy AI",
+    [
+     "Apple Intelligence",
+     "Apple AI"
+    ],
+    [
+     "Galaxy AI",
+     "Samsung AI"
+    ],
     [
      "Bard",
      "google bard"
@@ -10014,9 +10050,13 @@
     [
      "Bing Chat",
      "bing",
-     "Sydney"
+     "Sydney",
+     "Bing AI"
     ],
-    "Cortana",
+    [
+     "Cortana",
+     "Microsoft Cortana"
+    ],
     [
      "Le Chat",
      "mistral",
@@ -10028,7 +10068,8 @@
     ],
     [
      "Pi",
-     "inflection pi"
+     "inflection pi",
+     "Pi AI"
     ],
     [
      "Ernie",
@@ -10037,35 +10078,60 @@
     ],
     [
      "Qwen",
-     "Tongyi Qianwen"
+     "Tongyi Qianwen",
+     "Alibaba AI"
     ],
-    "Kimi",
-    "Replika",
-    "Poe",
-    "Jasper",
+    [
+     "Kimi",
+     "Moonshot AI",
+     "Moonshot"
+    ],
+    [
+     "Replika",
+     "Replika AI"
+    ],
+    [
+     "Poe",
+     "Quora Poe"
+    ],
+    [
+     "Jasper",
+     "Jasper AI"
+    ],
     [
      "ELIZA",
      "doctor"
     ],
     "Cleverbot",
-    "Tay",
+    [
+     "Tay",
+     "Microsoft Tay"
+    ],
     [
      "Bixby",
      "samsung bixby"
     ],
     [
      "My AI",
-     "snapchat my ai"
+     "snapchat my ai",
+     "Snapchat",
+     "Snapchat AI",
+     "Snap AI"
     ],
     [
      "Alice",
      "yandex alice"
     ],
-    "Watson",
+    [
+     "Watson",
+     "IBM Watson",
+     "Watsonx"
+    ],
     [
      "Clippy",
      "clippit",
-     "office assistant"
+     "office assistant",
+     "Microsoft Clippy"
     ],
     "Google Now",
     "SmarterChild",
@@ -10082,6 +10148,7 @@
      "alicebot"
     ],
     "Parry",
+    "Claude Code",
     [
      "HuggingChat",
      "hugging chat"
@@ -10091,12 +10158,24 @@
      "you.com"
     ],
     "Doubao",
+    "Cursor",
     "Manus",
-    "Lumo",
-    "Rufus",
+    [
+     "Lumo",
+     "Proton Lumo"
+    ],
+    [
+     "Rufus",
+     "Amazon Rufus"
+    ],
+    "Grammarly",
     "Mycroft",
     "Erica",
     "NotebookLM",
+    [
+     "BonziBuddy",
+     "Bonzi"
+    ],
     [
      "Duck.ai",
      "duckduckgo ai chat"
@@ -10109,18 +10188,28 @@
      "Opera Aria",
      "aria"
     ],
+    "Khanmigo",
     "Chai",
     "Talkie",
     "Janitor AI",
+    [
+     "Google AI Mode",
+     "AI Mode"
+    ],
     "Nomi",
     "Kindroid",
     "Woebot",
+    [
+     "Google AI Overviews",
+     "AI Overviews"
+    ],
     "Wysa",
     [
      "Ada",
      "ada health"
     ],
     "Babylon",
+    "Cleo",
     [
      "Cora",
      "natwest cora"
@@ -10130,17 +10219,26 @@
      "hsbc amy"
     ],
     "Nina",
+    "TOBi",
     [
      "S Voice",
      "samsung s voice"
     ],
     "Viv",
     [
+     "Daisy",
+     "AI Granny"
+    ],
+    [
      "Hound",
      "soundhound"
     ],
     "Jibo",
     "Hunyuan",
+    [
+     "ChatGPT Atlas",
+     "Atlas"
+    ],
     "Yuanbao",
     [
      "ChatGLM",
@@ -10151,12 +10249,20 @@
      "MiniMax",
      "hailuo"
     ],
+    [
+     "Comet",
+     "Perplexity Comet"
+    ],
     "Baichuan",
     [
      "Spark",
      "iflytek spark"
     ],
     "Phind",
+    [
+     "Ask Jeeves",
+     "Jeeves"
+    ],
     [
      "Chatsonic",
      "writesonic"
@@ -10168,78 +10274,145 @@
     "Dr. Sbaitso",
     "Eugene Goostman",
     "BlenderBot",
-    "LaMDA",
+    [
+     "LaMDA",
+     "Google LaMDA"
+    ],
     "Sparrow",
     "Andi",
     "Genspark",
+    "Sandi",
     "Monica",
+    "Eno",
     "Amazon Q",
     "Elbot",
+    [
+     "Anna",
+     "IKEA Anna"
+    ],
     [
      "Codex",
      "openai codex"
     ],
     "Gemini Live",
+    [
+     "Einstein",
+     "Salesforce Einstein"
+    ],
     "Tidio",
     [
      "Intercom Fin",
      "fin"
     ],
+    "Agentforce",
     "Drift",
+    [
+     "Rabbit R1",
+     "Rabbit"
+    ],
     "LivePerson",
     "Albert One",
+    [
+     "Humane AI Pin",
+     "AI Pin"
+    ],
     [
      "AliGenie",
      "Tmall Genie"
     ],
     "Braina",
     [
+     "Ani",
+     "Grok Ani"
+    ],
+    [
      "CarynAI",
      "Caryn AI"
     ],
     "Celia",
+    "Windsurf",
     [
      "Clova",
      "Naver Clova"
+    ],
+    [
+     "Replit Agent",
+     "Replit"
     ],
     "Cohere",
     [
      "Devin",
      "Devin AI"
     ],
+    "Tabnine",
     "Fred the Webmate",
     "GPT4-Chan",
+    "Ms. Dewey",
     "Gemma",
     "GigaChat",
+    "DoNotPay",
     "GooglyMinotaur",
+    "Luzia",
     "Harvey",
     "Jais",
+    "Maluuba",
     [
      "Jeeney AI",
      "Jeeney"
     ],
     "Mark V. Shaney",
+    "Friend",
     "Mya",
+    "Amelia",
     "Negobot",
     "Neuro-sama",
+    [
+     "Jules",
+     "Google Jules"
+    ],
     "SGT STAR",
     [
      "Sherpa.ai",
      "Sherpa"
     ],
+    [
+     "Rover",
+     "Microsoft Bob"
+    ],
     "SimSimi",
     "Talking Angela",
+    [
+     "Project Astra",
+     "Astra"
+    ],
     "Verbot",
+    "AutoGPT",
     "Vicuna",
     "Voice Mate",
+    [
+     "Billie",
+     "IKEA Billie"
+    ],
     "WolframAlpha",
     "Xiaowei",
+    [
+     "Dom",
+     "Domino's Dom"
+    ],
     "YandexGPT",
     "Yellow.ai",
+    [
+     "Otter",
+     "Otter.ai"
+    ],
     "Ultra Hal",
     "Evi",
     "Speaktoit",
-    "OpenClaw",
+    [
+     "OpenClaw",
+     "Clawdbot",
+     "Moltbot"
+    ],
     "CALO",
     "Silvia"
    ]
@@ -10256,7 +10429,10 @@
      "Amazon Prime Video",
      "prime video",
      "amazon prime",
-     "prime"
+     "prime",
+     "Amazon",
+     "Amazon Video",
+     "Amazon Instant Video"
     ],
     [
      "Disney+",
@@ -10266,20 +10442,27 @@
     "Spotify",
     [
      "BBC iPlayer",
-     "iplayer"
+     "iplayer",
+     "BBC",
+     "BBC One"
     ],
-    "YouTube",
+    [
+     "YouTube",
+     "YouTube Shorts"
+    ],
     "YouTube Premium",
     [
      "Apple TV+",
      "apple tv",
-     "apple tv plus"
+     "apple tv plus",
+     "Apple"
     ],
     [
      "ITVX",
      "itv hub",
      "itv player",
-     "itv"
+     "itv",
+     "ITVX Premium"
     ],
     [
      "NOW",
@@ -10314,12 +10497,15 @@
     [
      "U",
      "uktv play",
-     "uktv"
+     "uktv",
+     "Dave",
+     "U&Dave"
     ],
     "DAZN",
     [
      "TNT Sports",
-     "tnt sports app"
+     "tnt sports app",
+     "TNT"
     ],
     "Sky Store",
     [
@@ -10340,10 +10526,17 @@
     "Vevo",
     [
      "The Roku Channel",
-     "Roku"
+     "Roku",
+     "Roku TV"
     ],
-    "Samsung TV Plus",
-    "Absolute Radio",
+    [
+     "Samsung TV Plus",
+     "Samsung TV"
+    ],
+    [
+     "Absolute Radio",
+     "Absolute"
+    ],
     "Mixer",
     "Blockbuster",
     "Freesat",
@@ -10352,7 +10545,11 @@
      "Myspace Music"
     ],
     "Vine",
-    "Amazon Music",
+    [
+     "Amazon Music",
+     "Amazon Music Unlimited",
+     "Amazon Prime Music"
+    ],
     "Deezer",
     "Tidal",
     "Crunchyroll",
@@ -10363,7 +10560,8 @@
     "Twitch",
     [
      "National Theatre at Home",
-     "NT at Home"
+     "NT at Home",
+     "National Theatre"
     ],
     [
      "MUTV",
@@ -10372,9 +10570,15 @@
     "Pluto TV",
     "Tubi",
     "Freely",
-    "STV Player",
+    [
+     "STV Player",
+     "STV"
+    ],
     "Sky Go",
-    "Lovefilm",
+    [
+     "Lovefilm",
+     "Lovefilm Instant"
+    ],
     "Blinkbox",
     [
      "Rakuten TV",
@@ -10385,17 +10589,24 @@
     "Napster",
     "SoundCloud",
     "Qobuz",
-    "BFI Player",
+    [
+     "BFI Player",
+     "BFI"
+    ],
     [
      "Curzon Home Cinema",
-     "curzon"
+     "curzon",
+     "Curzon on Demand"
     ],
     "Now Music",
     "Sky Q",
     "Virgin TV Go",
     "Vimeo",
     "Dailymotion",
-    "Acorn TV",
+    [
+     "Acorn TV",
+     "Acorn"
+    ],
     "Sundance Now",
     [
      "Arrow Player",
@@ -10403,95 +10614,160 @@
     ],
     "Viaplay",
     [
+     "Sky Sports",
+     "Sky Sports app"
+    ],
+    [
      "Amazon Freevee",
      "freevee",
      "imdb tv"
     ],
     "Chili",
     "BT TV",
+    "Sky",
     "BT Sport",
     "Quibi",
-    "WWE Network",
+    [
+     "WWE Network",
+     "WWE"
+    ],
+    [
+     "Virgin Media",
+     "Virgin TV"
+    ],
     "Funimation",
     "Hidive",
+    "Freeview",
     "Kick",
     "Facebook Watch",
     [
      "S4C Clic",
-     "clic"
+     "clic",
+     "S4C"
     ],
+    "BT Vision",
     "Seesaw",
     "YouTube Kids",
+    "TikTok",
     "Google Play Music",
     [
      "Groove Music",
-     "xbox music"
+     "xbox music",
+     "Groove"
     ],
     "Rdio",
+    "Sky Glass",
     "Grooveshark",
     "We7",
+    "MGM+",
     [
      "Last.fm",
      "lastfm"
     ],
     "Bandcamp",
     "Mixcloud",
+    "BBC Three",
     "Global Player",
     "Radioplayer",
+    "CBeebies",
     "Sky Stream",
-    "EE TV",
+    [
+     "EE TV",
+     "EE"
+    ],
     "TalkTalk TV",
+    "CBBC",
     "YouView",
     "Freeview Play",
+    "Sky Kids",
     [
      "Lionsgate+",
      "starzplay",
      "starz play"
     ],
     "Eurosport Player",
-    "Premier Sports",
-    "UFC Fight Pass",
-    "NFL Game Pass",
-    "NBA League Pass",
-    "F1 TV",
-    "MLB.tv",
+    [
+     "Premier Sports",
+     "Premier Player"
+    ],
+    "Sky News",
+    [
+     "UFC Fight Pass",
+     "UFC"
+    ],
+    [
+     "NFL Game Pass",
+     "NFL"
+    ],
+    "Film4",
+    [
+     "NBA League Pass",
+     "NBA"
+    ],
+    [
+     "F1 TV",
+     "Formula 1 TV",
+     "F1 TV Pro"
+    ],
+    [
+     "MLB.tv",
+     "MLB"
+    ],
+    [
+     "RTÉ Player",
+     "RTE"
+    ],
     "FITE",
     "Planet Radio",
+    "Instagram Live",
     "Rayo",
     "TuneIn",
     [
      "MixRadio",
      "nokia mixradio"
     ],
+    "Facebook Live",
     "Sky Songs",
     "7digital",
     "Beatport",
+    "Celtic TV",
     "Audiomack",
     "Primephonic",
+    "Rangers TV",
     "Idagio",
     "Apple Music Classical",
     "Disney Life",
+    [
+     "LFC TV",
+     "LFCTV Go"
+    ],
     "FilmFlex",
     "Sky Player",
+    "FIFA+",
     [
      "Microsoft Movies & TV",
      "movies and tv"
     ],
     "Xbox Video",
     "PlayStation Video",
+    "PBS America",
     "Gaia",
     "CuriosityStream",
+    "Racing TV",
     "Nebula",
     "Dropout",
     "Kanopy",
+    "Classic FM",
     "TV Player",
     "Filmon",
+    "talkSPORT",
     "TVCatchup",
     "Crackle",
     [
      "Rakuten Viki",
      "viki"
     ],
+    "LBC",
     "Blinkbox Music",
     "Sky Box Office",
     [
@@ -10518,88 +10794,140 @@
     "BroadwayHD",
     "Walter Presents",
     "iQIYI",
+    "Marquee TV",
     "Zee5",
     [
      "Hotstar",
      "Disney+ Hotstar"
     ],
+    "GCN+",
     "SonyLIV",
     "Eros Now",
     "ALTBalaji",
+    [
+     "ESPN Player",
+     "ESPN"
+    ],
     "YuppTV",
     [
      "iROKOtv",
      "Iroko"
     ],
     "Triller TV",
+    "Tennis TV",
     "Spotify Kids",
     [
      "Music Unlimited",
      "Sony Music Unlimited"
     ],
     "Zune",
+    [
+     "RugbyPass TV",
+     "RugbyPass"
+    ],
     "Radio Garden",
-    "Roxi",
+    [
+     "Roxi",
+     "Electric Jukebox"
+    ],
     "Babelgum",
+    [
+     "GAAGO",
+     "GAA+"
+    ],
     "Justin.tv",
     "Rumble",
+    "UEFA.tv",
     "Sony Pictures Core",
     "WOW Presents Plus",
     "OFTV",
+    [
+     "Rally.TV",
+     "WRC+"
+    ],
     "Spotify Premium",
     "Joost",
     "Veoh",
+    [
+     "Clubcard TV",
+     "Tesco Clubcard TV"
+    ],
     "History Hit",
     "Medici.tv",
     "Digital Theatre",
+    "Zattoo",
     "Cinema Paradiso",
     "Popcornflix",
     "Boiler Room",
+    "Bloom.fm",
     "YouTube Gaming",
     "Caffeine",
+    "VidZone",
     "Trovo",
     [
      "Picturebox",
      "Picturebox Films"
     ],
     "OneFootball",
+    "Samsung Music Hub",
     "imeem",
     "eMusic",
     "Jamendo",
+    [
+     "MSN Video",
+     "MSN Video Player"
+    ],
     "SomaFM",
     "NTS Radio",
     "Rinse FM",
+    "Naxos Music Library",
     "Triller",
     "Periscope",
     "Bigo Live",
+    [
+     "Digital Concert Hall",
+     "Berlin Philharmonic"
+    ],
     "Odysee",
     "BitChute",
+    "Globe Player",
     "Floatplane",
     "Means TV",
     [
      "Wondrium",
      "The Great Courses"
     ],
+    "Sonos Radio",
     "MX Player",
     "Shahid",
     "Hoichoi",
+    "StudioCanal Presents",
     "Kocowa",
     "Bilibili",
     "GagaOOLala",
+    "BoxNation",
     "Revry",
     "Google Video",
     "Viewster",
+    "Tastemade",
     "Blip",
     "Metacafe",
+    "LIVENow",
     "LiveLeak",
     "Wakanim",
     "8tracks",
+    "Klassiki",
     "DAFilms",
     "Kidoodle.TV",
     "Toon Goggles",
+    [
+     "MotoGP VideoPass",
+     "MotoGP"
+    ],
     "DLive",
     "UltraViolet",
     "Flixster",
+    "Chelsea TV",
     "HomeChoice",
     "Tiscali TV",
     "Yahoo Music",
@@ -30925,14 +31253,28 @@
     [
      "Cha-cha-cha",
      "cha cha cha",
-     "cha cha"
+     "cha cha",
+     "Cha"
     ],
-    "Waltz",
-    "Foxtrot",
+    [
+     "Waltz",
+     "Slow waltz",
+     "English waltz"
+    ],
+    [
+     "Foxtrot",
+     "Slow foxtrot"
+    ],
     "Quickstep",
     "Tango",
-    "Viennese Waltz",
-    "Rumba",
+    [
+     "Viennese Waltz",
+     "Viennese"
+    ],
+    [
+     "Rumba",
+     "Rhumba"
+    ],
     [
      "Paso Doble",
      "paso"
@@ -30948,26 +31290,45 @@
      "couples choice"
     ],
     [
+     "Swing",
+     "Group swing",
+     "Swing-a-thon"
+    ],
+    [
      "Street/Commercial",
      "street commercial",
      "street",
-     "commercial"
+     "commercial",
+     "Street dance",
+     "Commercial dance"
     ],
     [
      "Showdance",
      "show dance"
     ],
     [
-     "Contemporary"
+     "Merengue",
+     "Group merengue"
+    ],
+    [
+     "Contemporary",
+     "Contemporary dance"
+    ],
+    [
+     "Mambo",
+     "Group mambo"
     ],
     [
      "Theatre/Jazz",
      "jazz",
      "musical theatre",
-     "theatre jazz"
+     "theatre jazz",
+     "Theatre",
+     "Jazz dance"
     ],
     [
-     "Lindy Hop"
+     "Lindy Hop",
+     "Lindy"
     ],
     [
      "Rock 'n' Roll",

@@ -4556,11 +4556,15 @@
    ],
    "text": "Name something that dissolves in water",
    "answers": [
-    "Sugar",
+    [
+     "Sugar",
+     "Table sugar"
+    ],
     [
      "Salt",
      "table salt",
-     "sodium chloride"
+     "sodium chloride",
+     "Cooking salt"
     ],
     [
      "Instant coffee",
@@ -4596,8 +4600,16 @@
      "drinking chocolate"
     ],
     "Bath salts",
-    "Bath bomb",
-    "Epsom salts",
+    [
+     "Bath bomb",
+     "Bath fizzer",
+     "Bath fizz"
+    ],
+    [
+     "Epsom salts",
+     "magnesium sulphate",
+     "magnesium sulfate"
+    ],
     [
      "Soluble aspirin",
      "aspirin"
@@ -4638,6 +4650,7 @@
      "Chlorine tablets",
      "chlorine tablet"
     ],
+    "Paracetamol",
     [
      "Denture cleaning tablets",
      "Steradent"
@@ -4665,6 +4678,7 @@
      "Sweets",
      "boiled sweets"
     ],
+    "Tablets",
     "Mints",
     [
      "Polo mints",
@@ -4683,6 +4697,7 @@
      "gelatin"
     ],
     "Icing sugar",
+    "Medicine",
     "Brown sugar",
     "Caster sugar",
     "Glucose",
@@ -4717,12 +4732,14 @@
     [
      "Fertiliser",
      "plant food",
-     "Miracle-Gro"
+     "Miracle-Gro",
+     "Plant food powder"
     ],
     [
      "Rock salt",
      "road salt",
-     "grit"
+     "grit",
+     "halite"
     ],
     "Sea salt",
     "Salt crystals",
@@ -4741,139 +4758,243 @@
      "Caustic soda",
      "sodium hydroxide"
     ],
+    "Disprin",
     "Ammonia",
+    [
+     "Andrews Salts",
+     "Andrews Liver Salts",
+     "Andrews"
+    ],
     [
      "Carbon dioxide",
      "CO2"
     ],
+    "Resolve",
     "Oxygen",
+    "Solpadeine",
     [
      "Alcohol",
      "ethanol"
     ],
+    "Eno",
     "Vinegar",
+    "Nesquik",
     "Acid",
+    "Milo",
     "Hydrochloric acid",
+    "Ribena",
     [
      "Sulphuric acid",
      "sulfuric acid"
     ],
+    "Vimto",
     [
      "Instant soup",
      "cup-a-soup",
      "Cup a Soup"
     ],
+    "Robinsons",
     "Isotonic powder",
+    "Tang",
     [
      "Kool-Aid",
      "drink powder"
     ],
+    "Lucozade",
     "Lemonade powder",
+    "Lemonade",
     "Instant tea",
+    "Wine",
     [
      "Rice paper",
      "edible paper",
      "wafer paper"
     ],
+    "Beer",
     "Dissolvable paper",
+    [
+     "Whisky",
+     "whiskey"
+    ],
     [
      "Starch packing peanuts",
      "biodegradable packing peanuts"
     ],
+    "Gin",
     [
      "Polyvinyl alcohol",
      "PVA"
     ],
+    "Rum",
     "Urea",
+    "Tequila",
     "Nitrates",
+    "Love Hearts",
     "Descaler",
+    "Refreshers",
     "Dishwasher salt",
+    "Parma Violets",
     "Water softener salt",
+    "Dip Dab",
     [
      "Stain remover powder",
      "Vanish"
     ],
+    "Tic Tac",
     "Bleach powder",
+    "Haribo",
+    "Wine gums",
     [
      "Oral rehydration salts",
      "rehydration salts",
      "rehydration sachet"
     ],
+    "Fruit gums",
     "Glucose tablets",
+    "Jelly beans",
     "Dextrose",
+    "Skittles",
     "Lactose",
+    "Gobstopper",
     "Maltodextrin",
+    "Toffee",
     "Molasses",
+    "Fudge",
     "Maple syrup",
+    "Caramel",
     [
      "Coffee creamer",
      "Coffee-mate"
     ],
+    "Meringue",
     "Ovaltine",
+    [
+     "Werther's Original",
+     "Werther's"
+    ],
     "Horlicks",
+    "Murray Mints",
     "Marmite",
+    [
+     "Glacier Mints",
+     "Fox's Glacier Mints"
+    ],
     [
      "Bouillon",
      "Marigold bouillon"
     ],
+    "Strepsils",
     [
      "Coffee powder",
      "Nescafé"
     ],
+    "Halls",
     "Demerara sugar",
+    "Lockets",
     "Granulated sugar",
+    "Fisherman's Friend",
     "Muscovado sugar",
+    "Candy",
     "Cane sugar",
+    "Chewits",
     "White sugar",
+    [
+     "Dye",
+     "clothes dye",
+     "Dylon"
+    ],
     "Jam sugar",
+    "Paint",
     "Fruit sugar",
+    "Fairy Liquid",
     "Sucrose",
+    "Persil",
     "Xylitol",
+    "Ariel",
     "Stevia",
+    "Daz",
     "Maple sugar",
+    "Fairy",
+    "Finish",
     [
      "Sweeteners tablet",
      "Sweetener tablet"
     ],
+    "Calgon",
     [
      "Agave syrup",
      "Agave nectar"
     ],
+    "Conditioner",
     "Corn syrup",
+    [
+     "Antifreeze",
+     "ethylene glycol"
+    ],
     "Treacle",
+    [
+     "Hydrogen peroxide",
+     "peroxide"
+    ],
     "Glucose syrup",
+    "Nitrogen",
     "Simple syrup",
+    "Air",
     "Orange squash",
+    "Chloride",
     "Fruit juice",
+    "Vitamins",
     "Elderflower cordial",
+    "Vitamin B",
     "Iced tea powder",
+    "Minerals",
     [
      "Whey powder",
      "Whey protein"
     ],
+    "Caffeine",
     "Creatine",
+    "Cocaine",
     "BCAA powder",
+    [
+     "MDMA",
+     "ecstasy"
+    ],
     "Collagen powder",
+    "Ketamine",
     "Electrolyte powder",
+    "Salt lick",
     "Lucozade powder",
+    [
+     "Glue",
+     "PVA glue"
+    ],
     "Meal replacement powder",
-    "Table sugar",
+    "Nicotine",
     [
      "Himalayan salt",
      "Pink salt"
     ],
-    "Cooking salt",
+    [
+     "Methylated spirits",
+     "meths"
+    ],
     "Celery salt",
+    "Fruit salts",
     "Iodised salt",
+    "Soy sauce",
     [
      "MSG",
      "Monosodium glutamate"
     ],
+    "Agar",
     "Cream of tartar",
+    "Hand sanitiser",
     [
      "Vegetable stock cube",
      "Veg stock cube"
     ],
+    "Hair gel",
     "Chicken stock cube",
     "Beef stock cube",
     "Bouillon cube",
@@ -4899,160 +5020,306 @@
      "Seaside rock"
     ],
     "Popping candy",
+    "Potassium chloride",
     "Barley sugar",
+    "Calcium chloride",
     "Mint imperials",
+    "Magnesium chloride",
     "Humbugs",
+    "Silver nitrate",
     "Pear drops",
+    [
+     "Potassium nitrate",
+     "saltpetre"
+    ],
     "Extra strong mints",
+    "Ammonium nitrate",
+    [
+     "Ammonium chloride",
+     "sal ammoniac"
+    ],
     "Softmints",
+    "Sodium nitrate",
     [
      "M&M's shell",
      "Smarties shell"
     ],
+    "Sodium nitrite",
     [
      "Marshmallow",
      "Marshmallows"
     ],
+    "Potassium iodide",
     "Fondant",
+    "Copper chloride",
     [
      "Icing",
      "Royal icing"
     ],
     [
+     "Iron sulphate",
+     "ferrous sulphate"
+    ],
+    "Zinc sulphate",
+    [
      "Cake sprinkles",
      "Hundreds and thousands",
      "Sprinkles"
     ],
+    "Sodium sulphate",
     "Sugar paste",
+    [
+     "Sodium thiosulphate",
+     "hypo"
+    ],
     "Gummy bears",
+    "Sodium acetate",
     "Jelly babies",
+    [
+     "Potassium carbonate",
+     "potash"
+    ],
     "Candy cane",
+    [
+     "Potassium hydroxide",
+     "caustic potash"
+    ],
+    "Lithium chloride",
     "Sugar glass",
-    "Glucose powder",
-    "Powdered glucose",
+    "Cobalt chloride",
+    [
+     "Glucose powder",
+     "Powdered glucose"
+    ],
+    "Sodium chlorate",
     "Pectin",
+    [
+     "Sodium percarbonate",
+     "oxygen bleach"
+    ],
     [
      "Cold and flu powder",
      "Cold remedy",
      "Flu sachet"
     ],
+    [
+     "Sodium metabisulphite",
+     "Campden tablet"
+    ],
     "Alka-Seltzer XS",
+    [
+     "Sulphur dioxide",
+     "sulfur dioxide"
+    ],
+    "Hydrogen chloride",
     [
      "Co-codamol soluble",
      "Soluble co-codamol"
     ],
+    "Nitric acid",
     [
      "Vitamin C",
      "Ascorbic acid"
     ],
+    "Phosphoric acid",
     "Effervescent vitamin C",
+    [
+     "Acetic acid",
+     "ethanoic acid"
+    ],
     "Laxative powder",
+    "Formic acid",
     [
      "Drug capsules",
      "Capsule shell",
      "Gelatine capsule",
      "Pill capsule"
     ],
+    "Oxalic acid",
+    "Tartaric acid",
     "Mouthwash tablet",
+    "Malic acid",
     "Toothpaste",
+    "Lactic acid",
     "Toothpaste tablet",
+    "Carbonic acid",
     "Shampoo",
+    "Boric acid",
     "Shampoo bar",
+    "Nitrous oxide",
+    "Ozone",
     "Shower gel",
+    "Methane",
     "Bubble bath",
-    [
-     "Bath fizzer",
-     "Bath fizz"
-    ],
+    "Argon",
     "Bath foam",
+    [
+     "Isopropyl alcohol",
+     "isopropanol",
+     "rubbing alcohol"
+    ],
     [
      "Foot soak",
      "Foot soak salts"
     ],
+    "Formaldehyde",
     "Dead Sea salt",
+    "Propylene glycol",
+    "Galactose",
     "Bar of soap",
+    "Maltose",
     "Hand soap",
+    "Sorbitol",
     "Soap powder",
+    "Erythritol",
     "Washing-up liquid",
+    "Mannitol",
     [
      "Laundry detergent",
      "Detergent"
     ],
+    "Trehalose",
+    "Inulin",
     [
      "Dishwasher pod",
      "Dishwasher capsule"
     ],
+    "Gum arabic",
     [
      "Laundry sheet",
      "Laundry detergent sheet"
     ],
+    "Amino acids",
     [
      "Toilet cleaner tablet",
      "Toilet bomb"
     ],
+    "Taurine",
     "Bleach",
+    [
+     "Amphetamine",
+     "speed"
+    ],
     "Bleach tablet",
+    "GHB",
+    "Ibuprofen lysine",
     [
      "Water purification tablet",
      "Water purifying tablet"
+    ],
+    [
+     "Slaked lime",
+     "calcium hydroxide"
     ],
     [
      "Swimming pool chlorine",
      "Pool chlorine",
      "Chlorine"
     ],
+    "Lidocaine",
     "Chlorine granules",
+    [
+     "Laxido",
+     "macrogol"
+    ],
     "Bromine tablets",
+    "Night Nurse",
     [
      "Descaling tablet",
      "Kettle descaler"
     ],
+    "Complan",
+    [
+     "Nuun tablet",
+     "nuun"
+    ],
     "Coffee machine cleaning tablet",
+    [
+     "Zero tablet",
+     "High5 Zero"
+    ],
     "Retainer cleaner",
+    "SIS Hydro",
     [
      "Glycerine",
      "Glycerol"
     ],
+    "Phizz",
     "Methanol",
+    "Liquid IV",
     "Acetone",
+    [
+     "Panela",
+     "jaggery"
+    ],
+    "Palm sugar",
     "Vodka",
+    "Turbinado sugar",
     "Poster paint",
+    "Rock candy",
     "Water-based paint",
+    "Cola cubes",
     "Washable ink",
+    [
+     "Rhubarb and custard sweets",
+     "rhubarb and custards"
+    ],
     "Watercolour pencil",
+    "Aniseed balls",
+    "Everton mints",
     "Water-soluble thread",
+    "Edinburgh rock",
     [
      "Water-soluble film",
      "Dissolvable film"
     ],
+    "Soor plooms",
     [
      "PVA bag",
      "Dissolvable dog poo bag",
      "Dissolvable laundry bag"
     ],
+    "Kendal Mint Cake",
     "Dissolvable stitches",
+    "Fizzers",
     [
      "Dissolvable strip",
      "Listerine strip"
     ],
+    "Fizz Wiz",
+    "Nerds",
     "Dissolvable confetti",
+    "Jolly Ranchers",
     "Communion wafer",
+    "Iron tablet",
     "Flying saucer",
+    "Effervescent magnesium",
     "Sherbet lemon",
+    "Multivitamin tablet",
     [
      "Plant feed",
      "Tomorite",
      "Tomato feed"
     ],
-    "Plant food powder",
+    [
+     "Dashi powder",
+     "dashi"
+    ],
+    "Garlic salt",
     [
      "Cut flower food",
      "Flower food"
     ],
+    "Onion salt",
     "Aquarium salt",
+    "Oxtail soup powder",
     "Pond salt",
+    "Chicken soup powder",
     "De-icing salt",
+    "Cola syrup",
     "Candied sugar",
+    "Grenadine",
+    "Caramel colouring",
     "Bicarbonate tablets",
     "Beet sugar",
     "Dishwasher powder",

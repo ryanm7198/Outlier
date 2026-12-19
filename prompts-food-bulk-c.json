@@ -46,7 +46,9 @@
      "whole milk",
      "semi-skimmed milk",
      "skimmed milk",
-     "cow's milk"
+     "cow's milk",
+     "blue milk",
+     "green milk"
     ],
     [
      "Oats",
@@ -98,7 +100,8 @@
      "Protein powder",
      "protein",
      "protein shake",
-     "vegan protein powder"
+     "vegan protein powder",
+     "vegan protein"
     ],
     [
      "Whey protein",
@@ -294,6 +297,7 @@
      "Cauliflower",
      "frozen cauliflower"
     ],
+    "Tropical fruit",
     "Sweet potato",
     [
      "Pumpkin",
@@ -307,6 +311,7 @@
      "Rocket",
      "arugula"
     ],
+    "Citrus fruit",
     [
      "Swiss chard",
      "chard"
@@ -321,6 +326,10 @@
      "superfood powder"
     ],
     [
+     "Egg",
+     "raw egg"
+    ],
+    [
      "AG1",
      "athletic greens"
     ],
@@ -333,12 +342,17 @@
      "collagen powder"
     ],
     "Almond butter",
+    "Nutella",
     "Cashew butter",
     "Nut butter",
     "Tahini",
     [
      "Almonds",
      "almond"
+    ],
+    [
+     "Biscoff",
+     "lotus biscoff"
     ],
     [
      "Cashews",
@@ -361,6 +375,7 @@
      "Pecans",
      "pecan"
     ],
+    "Oreos",
     [
      "Hemp seeds",
      "hemp hearts",
@@ -372,6 +387,7 @@
     ],
     "Sunflower seeds",
     "Sesame seeds",
+    "Cereal",
     [
      "Dates",
      "date",
@@ -389,6 +405,7 @@
      "Raisins",
      "raisin"
     ],
+    "Jam",
     [
      "Sultanas",
      "sultana"
@@ -404,6 +421,7 @@
      "Sweetener",
      "sweeteners"
     ],
+    "Vodka",
     "Stevia",
     [
      "Ice cream",
@@ -414,6 +432,7 @@
      "froyo"
     ],
     "Kefir",
+    "Alcohol",
     "Skyr",
     "Cottage cheese",
     [
@@ -426,10 +445,12 @@
      "Tofu",
      "silken tofu"
     ],
+    "Cabbage",
     "Rice milk",
     "Cashew milk",
     "Hazelnut milk",
     "Hemp milk",
+    "Peas",
     "Pea milk",
     [
      "Plant milk",
@@ -442,11 +463,16 @@
      "lactofree"
     ],
     "Water",
+    [
+     "Milkshake powder",
+     "Nesquik"
+    ],
     "Sparkling water",
     "Lemonade",
     "Pineapple juice",
     "Mango juice",
     "Carrot juice",
+    "Frozen avocado",
     "Beetroot juice",
     [
      "Grapefruit"
@@ -458,6 +484,7 @@
      "Clementine",
      "clementines"
     ],
+    "Syrup",
     [
      "Satsuma",
      "satsumas"
@@ -473,6 +500,10 @@
     [
      "Plums",
      "plum"
+    ],
+    [
+     "Salt",
+     "sea salt"
     ],
     [
      "Lychee",
@@ -493,7 +524,10 @@
      "Elderberries",
      "elderberry"
     ],
-    "Physalis",
+    [
+     "Physalis",
+     "cape gooseberry"
+    ],
     "Kumquat",
     [
      "Persimmon",
@@ -510,124 +544,232 @@
     ],
     "Bee pollen",
     "Ashwagandha",
-    "Creatine",
+    [
+     "Creatine",
+     "creatine monohydrate"
+    ],
     [
      "Psyllium husk",
      "psyllium"
     ],
-    "Wheat germ",
+    [
+     "Wheat germ",
+     "wheatgerm"
+    ],
     [
      "Bran",
      "oat bran"
     ],
+    "Egg white",
     "Granola",
+    "Huel",
     "Weetabix",
+    "Baileys",
     "Muesli",
+    "Gin",
     [
      "Baobab",
      "baobab powder"
     ],
+    "Tequila",
     "Moringa",
+    "Strawberry jam",
     [
      "Cayenne pepper",
      "cayenne"
     ],
+    "Biscuits",
     "Black pepper",
+    "Cornflakes",
     "Cardamom",
+    "Jelly",
     [
      "Rosewater",
      "rose water"
     ],
+    "Custard",
     "Coconut yoghurt",
+    "Condensed milk",
     "MCT oil",
+    "Evaporated milk",
     "Coconut oil",
+    [
+     "Treacle",
+     "molasses",
+     "blackstrap molasses"
+    ],
     "Olive oil",
+    "Red cabbage",
     [
      "Nuts",
      "mixed nuts"
     ],
     [
+     "Pak choi",
+     "bok choy"
+    ],
+    [
      "Seeds",
      "mixed seeds"
     ],
+    "Dandelion greens",
     [
      "Vegetables",
      "veg",
      "veggies"
     ],
     [
+     "Aloe vera",
+     "aloe vera juice"
+    ],
+    [
      "Sorbet"
     ],
+    "Chilli",
     [
      "Parsley"
     ],
     [
+     "Coriander",
+     "cilantro"
+    ],
+    [
      "Watercress"
     ],
+    "Lemongrass",
     "Banana yoghurt",
+    "Mulberries",
     "Strawberry yoghurt",
+    "Boysenberries",
     "Vanilla yoghurt",
+    "Loganberries",
     "Raspberry yoghurt",
+    "Tayberries",
     "Blueberry yoghurt",
+    "Bilberries",
     "Fruit yoghurt",
+    "Quince",
     "Strawberry juice",
+    "Soursop",
     "Blueberry juice",
+    "Tamarind",
     "Raspberry juice",
+    "Sweetcorn",
     "Cherry juice",
+    "Chickpeas",
     "Peach juice",
+    "Black beans",
     "Pear juice",
+    "White beans",
     "Grape juice",
+    "Quinoa",
     "Tomato juice",
     "Tropical juice",
+    "Chai",
     "Kale juice",
+    "Ovaltine",
     "Strawberry milk",
+    "Horlicks",
     "Chocolate milk",
+    [
+     "Cola",
+     "coke"
+    ],
     "Banana milk",
+    "Ginger ale",
     "Goat's milk",
+    "Ginger beer",
     "Strawberry ice cream",
+    "Electrolytes",
     "Chocolate ice cream",
+    "Probiotics",
     "Frozen strawberries",
+    "Vitamin powder",
     "Frozen blueberries",
+    "Lion's mane",
     "Frozen raspberries",
+    "Mushroom powder",
     "Frozen cherries",
+    "Colostrum",
     "Frozen pineapple",
+    "Camu camu",
     "Frozen spinach",
+    [
+     "Acerola",
+     "acerola cherry"
+    ],
     "Frozen peaches",
+    "Lucuma",
     "Tinned peaches",
+    "Hibiscus tea",
     "Tinned pineapple",
+    "Star anise",
     "Dried fruit",
+    "Allspice",
     "Dried mango",
+    "Cloves",
     "Dried apricots",
+    "Pumpkin spice",
     "Dried cranberries",
+    "Thyme",
     "Blood orange",
+    "Rosemary",
     "Tomato",
+    "Lavender",
     "Red pepper",
+    "Almond extract",
     "Broccoli",
+    "Strawberry syrup",
     "Butternut squash",
+    "Vanilla syrup",
     "Fennel",
+    [
+     "Caramel",
+     "caramel sauce"
+    ],
     "Beetroot powder",
+    "Marshmallow",
     "Tea",
+    "Malt powder",
     "Peanuts",
+    "Frozen grapes",
     [
      "Peanut butter powder",
      "powdered peanut butter"
     ],
+    "Frozen kale",
     "Pistachios",
+    "Frozen blackberries",
     "Macadamia nuts",
+    "Pink grapefruit",
     "Pistachio butter",
+    "Pomelo",
     "Hazelnut butter",
+    "Mangosteen",
     "Brown sugar",
+    "Prune juice",
     "Golden syrup",
+    [
+     "Ribena",
+     "blackcurrant cordial"
+    ],
     "Date syrup",
+    "Squash",
     "Whipped cream",
+    "Crème fraîche",
     "Coconut cream",
+    "Mascarpone",
     "Cream cheese",
+    "Ricotta",
     "Chocolate chips",
+    "Quark",
     [
      "Chocolate powder",
      "hot chocolate powder"
     ],
+    "Manuka honey",
     "Chocolate protein powder",
+    "Macadamia milk",
     "Vanilla protein powder",
     "Strawberry protein powder",
     "Protein yoghurt",

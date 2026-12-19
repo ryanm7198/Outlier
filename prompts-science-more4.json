@@ -1024,7 +1024,8 @@
     [
      "Depression",
      "depressed",
-     "the blues"
+     "the blues",
+     "depressive disorder"
     ],
     [
      "Anxiety",
@@ -1061,7 +1062,8 @@
      "Autism spectrum disorder",
      "ASD",
      "high-functioning autism",
-     "ASC"
+     "ASC",
+     "autistic"
     ],
     [
      "Anorexia",
@@ -1076,11 +1078,16 @@
     "Binge eating disorder",
     "Stress",
     "Eating disorder",
-    "Addiction",
+    [
+     "Addiction",
+     "addict"
+    ],
     [
      "Alcoholism",
      "alcohol addiction",
-     "alcohol dependence"
+     "alcohol dependence",
+     "alcoholic",
+     "alcohol abuse disorder"
     ],
     [
      "Self-harm",
@@ -1089,18 +1096,25 @@
     "Burnout",
     [
      "Major depressive disorder",
-     "clinical depression"
+     "clinical depression",
+     "Major depression"
     ],
     [
      "Panic disorder",
-     "Panic attacks"
+     "Panic attacks",
+     "panic"
     ],
     "Phobia",
     [
      "Borderline personality disorder",
-     "BPD"
+     "BPD",
+     "Emotionally unstable personality disorder",
+     "EUPD"
     ],
-    "Psychosis",
+    [
+     "Psychosis",
+     "psychotic"
+    ],
     [
      "Social anxiety",
      "Social phobia",
@@ -1109,7 +1123,8 @@
     [
      "Agoraphobia",
      "fear of going outside",
-     "fear of leaving the house"
+     "fear of leaving the house",
+     "fear of open spaces"
     ],
     [
      "Dementia",
@@ -1123,7 +1138,8 @@
      "Hypochondria",
      "Health anxiety",
      "Hypochondriasis",
-     "hypochondriac"
+     "hypochondriac",
+     "Illness anxiety disorder"
     ],
     [
      "Seasonal affective disorder",
@@ -1152,7 +1168,8 @@
      "Multiple personality disorder",
      "Split personality",
      "Split personality disorder",
-     "split personallity disorder"
+     "split personallity disorder",
+     "DID"
     ],
     [
      "Kleptomania",
@@ -1163,10 +1180,16 @@
      "Trichotillomania",
      "hair pulling"
     ],
-    "Paranoia",
+    [
+     "Paranoia",
+     "paranoid"
+    ],
     "Delusional disorder",
     "Cyclothymia",
-    "Dysthymia",
+    [
+     "Dysthymia",
+     "Persistent depressive disorder"
+    ],
     "Selective mutism",
     [
      "Separation anxiety",
@@ -1181,12 +1204,14 @@
      "Psychopathy",
      "psychopath",
      "sociopath",
-     "ASPD"
+     "ASPD",
+     "Sociopathy"
     ],
     "Conduct disorder",
     [
      "Oppositional defiant disorder",
-     "ODD"
+     "ODD",
+     "oppositional defiance disorder"
     ],
     [
      "Pyromania",
@@ -1195,7 +1220,8 @@
     [
      "Hoarding disorder",
      "Hoarding",
-     "Compulsive hoarding"
+     "Compulsive hoarding",
+     "hoarder"
     ],
     "Anxiety disorder",
     "Schizoaffective disorder",
@@ -1203,37 +1229,54 @@
     "Orthorexia",
     "Pica",
     "Gambling addiction",
-    "Drug addiction",
+    [
+     "Drug addiction",
+     "drug addict"
+    ],
     [
      "Postnatal psychosis",
      "Postpartum psychosis"
     ],
-    "Premenstrual dysphoric disorder",
+    [
+     "Premenstrual dysphoric disorder",
+     "PMDD"
+    ],
     "Adjustment disorder",
     "Acute stress disorder",
-    "Complex PTSD",
+    [
+     "Complex PTSD",
+     "CPTSD"
+    ],
     "Conversion disorder",
     [
      "Somatic symptom disorder",
      "Somatisation disorder"
     ],
-    "Illness anxiety disorder",
     [
      "Depersonalisation disorder",
      "Depersonalisation",
      "Derealisation"
     ],
-    "Dissociative amnesia",
+    [
+     "Dissociative amnesia",
+     "Psychogenic amnesia"
+    ],
     "Histrionic personality disorder",
     "Paranoid personality disorder",
     "Schizoid personality disorder",
     "Schizotypal personality disorder",
     "Dependent personality disorder",
-    "Obsessive-compulsive personality disorder",
-    "Emotionally unstable personality disorder",
+    [
+     "Obsessive-compulsive personality disorder",
+     "OCPD",
+     "anankastic personality disorder"
+    ],
     "Personality disorder",
     "Catatonia",
-    "Mania",
+    [
+     "Mania",
+     "manic"
+    ],
     "Hypomania",
     "Delirium",
     "Alzheimer's disease",
@@ -1249,7 +1292,8 @@
     [
      "Excoriation disorder",
      "skin picking",
-     "Dermatillomania"
+     "Dermatillomania",
+     "skin-picking disorder"
     ],
     [
      "Night terrors",
@@ -1273,12 +1317,21 @@
      "Hypersexuality"
     ],
     "Internet addiction",
-    "Gaming disorder",
+    [
+     "Gaming disorder",
+     "Video game addiction"
+    ],
     [
      "Shopping addiction",
-     "Compulsive buying"
+     "Compulsive buying",
+     "shopaholic"
     ],
-    "Claustrophobia",
+    [
+     "Claustrophobia",
+     "cleithrophobia",
+     "fear of enclosed spaces",
+     "fear of small spaces"
+    ],
     [
      "Arachnophobia",
      "Fear of spiders"
@@ -1287,10 +1340,12 @@
      "Acrophobia",
      "Fear of heights"
     ],
-    "Emetophobia",
+    [
+     "Emetophobia",
+     "Fear of vomiting"
+    ],
     "Nervous breakdown",
     "Psychotic depression",
-    "Persistent depressive disorder",
     "Capgras delusion",
     "Cotard's syndrome",
     "Erotomania",
@@ -1298,7 +1353,10 @@
      "Folie à deux",
      "Shared psychotic disorder"
     ],
-    "Asperger's syndrome",
+    [
+     "Asperger's syndrome",
+     "Asperger's"
+    ],
     "Attachment disorder",
     "Reactive attachment disorder",
     "Factitious disorder",
@@ -1308,28 +1366,51 @@
     ],
     "Hypersomnia",
     [
+     "Insanity",
+     "madness",
+     "insane"
+    ],
+    [
      "Stammering",
      "Stuttering"
     ],
     "Specific phobia",
     "Bipolar I",
+    "Obsession",
     "Bipolar II",
     "Paranoid schizophrenia",
     "Catatonic schizophrenia",
     "Brief psychotic disorder",
+    "AuDHD",
     "Schizophreniform disorder",
     "Drug-induced psychosis",
     "Alcohol use disorder",
+    "High-functioning anxiety",
     "Substance use disorder",
     "Opioid addiction",
     "Cocaine addiction",
+    [
+     "High-functioning depression",
+     "smiling depression"
+    ],
     "Cannabis addiction",
     "Nicotine addiction",
     "Prescription drug addiction",
     "Food addiction",
+    [
+     "Performance anxiety",
+     "stage fright"
+    ],
     "Pornography addiction",
     "Love addiction",
-    "Workaholism",
+    [
+     "Workaholism",
+     "workaholic"
+    ],
+    [
+     "Exam stress",
+     "test anxiety"
+    ],
     "Codependency",
     [
      "Wernicke-Korsakoff syndrome",
@@ -1337,66 +1418,124 @@
     ],
     "Vascular dementia",
     "Lewy body dementia",
+    [
+     "Work-related stress",
+     "work stress"
+    ],
     "Frontotemporal dementia",
     "Early-onset dementia",
     "Specific learning difficulty",
+    "Heroin addiction",
     "Dysgraphia",
     "Language disorder",
-    "Developmental language disorder",
+    [
+     "Developmental language disorder",
+     "DLD"
+    ],
     "Speech sound disorder",
+    "Caffeine addiction",
     "Intellectual disability",
     "Disruptive mood dysregulation disorder",
     "Night eating syndrome",
+    "Sugar addiction",
     "Diabulimia",
     [
      "OSFED",
      "EDNOS"
     ],
     "Compulsive overeating",
+    [
+     "Phone addiction",
+     "smartphone addiction"
+    ],
     "Sleep paralysis",
     "Nightmare disorder",
     "REM sleep behaviour disorder",
     "Circadian rhythm sleep disorder",
+    "Smoking addiction",
     "Delayed sleep phase syndrome",
     [
      "Functional neurological disorder",
      "FND"
     ],
     "Psychogenic non-epileptic seizures",
+    "Crack addiction",
     "Dissociative disorder",
     "Dissociative fugue",
     "Baby blues",
     "Perinatal depression",
+    [
+     "Fear of failure",
+     "atychiphobia"
+    ],
     "Perinatal anxiety",
-    "Tokophobia",
-    "Postnatal PTSD",
+    [
+     "Tokophobia",
+     "Fear of childbirth"
+    ],
+    [
+     "Postnatal PTSD",
+     "birth trauma"
+    ],
+    [
+     "Fear of death",
+     "thanatophobia"
+    ],
     "Compassion fatigue",
     "Chronic stress",
     "Neurosis",
+    [
+     "Fear of the sea",
+     "thalassophobia"
+    ],
     "Hysteria",
     "Melancholia",
     "Shell shock",
     "Combat stress",
+    [
+     "Fear of cats",
+     "ailurophobia"
+    ],
     "Survivor's guilt",
     "Moral injury",
     "Imposter syndrome",
+    [
+     "Fear of birds",
+     "ornithophobia"
+    ],
     "Anger issues",
     [
      "Suicidal thoughts",
-     "Suicidal ideation"
+     "Suicidal ideation",
+     "Suicidal"
     ],
-    "Sociopathy",
     "Sadistic personality disorder",
-    "Masochistic personality disorder",
+    [
+     "Masochistic personality disorder",
+     "Self-defeating personality disorder"
+    ],
+    [
+     "Fear of animals",
+     "zoophobia"
+    ],
     "Passive-aggressive personality disorder",
     "Paraphilia",
     "Fetishism",
+    [
+     "Fear of being alone",
+     "autophobia",
+     "monophobia"
+    ],
     "Exhibitionism",
     "Voyeurism",
     "Paedophilia",
     [
      "School phobia",
      "School refusal"
+    ],
+    [
+     "Fear of mice",
+     "musophobia"
     ],
     "Encopresis",
     [
@@ -1405,7 +1544,12 @@
     ],
     [
      "Nail biting",
-     "Onychophagia"
+     "Onychophagia",
+     "nail biter"
+    ],
+    [
+     "Fear of commitment",
+     "gamophobia"
     ],
     [
      "Compulsive lying",
@@ -1418,6 +1562,10 @@
      "Fabricated or induced illness"
     ],
     "Body integrity identity disorder",
+    [
+     "Fear of buttons",
+     "koumpounophobia"
+    ],
     "Fregoli delusion",
     [
      "Ekbom syndrome",
@@ -1425,24 +1573,42 @@
     ],
     "Jerusalem syndrome",
     "Stendhal syndrome",
+    [
+     "Fear of doctors",
+     "iatrophobia"
+    ],
     "Paris syndrome",
     "Stockholm syndrome",
     "Lima syndrome",
+    [
+     "Fear of love",
+     "philophobia"
+    ],
     "Koro",
     "Amok",
     "Windigo psychosis",
     "Clinical lycanthropy",
+    [
+     "Fear of driving",
+     "amaxophobia"
+    ],
     "Boanthropy",
     "Treatment-resistant depression",
     "Atypical depression",
+    "Disordered eating",
     "Melancholic depression",
     "Double depression",
     "Recurrent depressive disorder",
+    [
+     "Antenatal depression",
+     "prenatal depression"
+    ],
     "Mixed anxiety and depression",
     [
      "Fear of flying",
      "Aviophobia",
-     "aerophobia"
+     "aerophobia",
+     "pteromerhanophobia"
     ],
     [
      "Fear of needles",
@@ -1451,6 +1617,10 @@
     [
      "Fear of the dark",
      "Nyctophobia"
+    ],
+    [
+     "Eco-anxiety",
+     "climate anxiety"
     ],
     [
      "Fear of dentists",
@@ -1502,160 +1672,293 @@
     "Megalomania",
     "Grief",
     "Low self-esteem",
+    [
+     "Hallucinogen persisting perception disorder",
+     "HPPD"
+    ],
     "Low mood",
     "Anger",
+    [
+     "Situational depression",
+     "reactive depression"
+    ],
     "Trauma",
+    "Catatonic depression",
     "Mood swings",
+    "Endogenous depression",
     "Mood disorder",
+    [
+     "Vicarious trauma",
+     "secondary trauma",
+     "secondary traumatic stress"
+    ],
     "Psychotic disorder",
     "Sleep disorder",
+    "Sexsomnia",
     "Delusions",
+    [
+     "Methamphetamine addiction",
+     "meth addiction"
+    ],
     [
      "Hallucinations",
      "hallucination"
     ],
+    "Ketamine addiction",
     "Hearing voices",
     "Memory loss",
+    "Amphetamine addiction",
     "Amnesia",
-    "Suicidal",
+    "Caffeine withdrawal",
     [
      "Drug abuse",
      "drug dependence"
     ],
+    "Caffeine use disorder",
     "Alcohol abuse",
+    "Cannabis-induced psychosis",
     "Alcohol withdrawal",
     "Delirium tremens",
+    "Stimulant use disorder",
     "Drug withdrawal",
+    "Inhalant use disorder",
     "Substance abuse",
+    [
+     "Postnatal OCD",
+     "perinatal OCD",
+     "maternal OCD"
+    ],
     "Substance dependence",
+    "Antenatal anxiety",
     "Benzodiazepine dependence",
     "Polysubstance dependence",
+    [
+     "Social pragmatic communication disorder",
+     "social communication disorder"
+    ],
     "Tobacco use disorder",
+    "Taijin kyofusho",
     "Cannabis use disorder",
+    "Ataque de nervios",
     "Opioid use disorder",
     "Caffeine-induced anxiety disorder",
+    "Hwabyung",
     "Social media addiction",
-    "Video game addiction",
+    "Susto",
     "Television addiction",
+    "Latah",
     [
      "Problem gambling",
      "pathological gambling"
     ],
+    "Hikikomori",
     "Chronic insomnia",
-    "Major depression",
     "Manic episode",
+    "Pseudobulbar affect",
     [
      "Mixed episode",
      "mixed affective state"
     ],
+    [
+     "Chronic traumatic encephalopathy",
+     "CTE"
+    ],
     "Rapid cycling",
+    "Pick's disease",
     "First episode psychosis",
     "Childhood schizophrenia",
+    "Posterior cortical atrophy",
     "Paraphrenia",
+    "Transient global amnesia",
     "Schizotypy",
+    "Anterograde amnesia",
     "Tardive psychosis",
+    "Retrograde amnesia",
     "Oneiroid syndrome",
     "Akathisia",
+    "Alice in Wonderland syndrome",
     [
      "Premenstrual syndrome",
      "PMS"
     ],
+    "Foreign accent syndrome",
     "Olfactory reference syndrome",
+    [
+     "Frotteurism",
+     "frotteuristic disorder"
+    ],
     "Stereotypic movement disorder",
     "Trichophagia",
+    "Necrophilia",
     [
      "Body-focused repetitive behaviour",
      "body-focused repetitive behavior"
     ],
+    "Zoophilia",
     "Lip biting",
+    "Erectile disorder",
     "Impulse control disorder",
+    "Premature ejaculation",
     "Behavioural addiction",
     "Anorgasmia",
+    "Delayed ejaculation",
     "Hypoactive sexual desire disorder",
+    "Panic disorder with agoraphobia",
     "Vaginismus",
+    "Premenstrual exacerbation",
     "Dyspareunia",
     "Sexual dysfunction",
+    "Schizotypal disorder",
     "Gender dysphoria",
+    "Acute and transient psychotic disorder",
     [
      "Masochism",
      "sexual masochism disorder"
     ],
     [
+     "Late-onset schizophrenia",
+     "very late-onset schizophrenia"
+    ],
+    [
      "Sexual sadism disorder",
      "sadism"
     ],
+    [
+     "Disorganised schizophrenia",
+     "hebephrenic schizophrenia",
+     "hebephrenia"
+    ],
     "Depressive personality disorder",
-    "Self-defeating personality disorder",
     "Dissociation",
+    "Residual schizophrenia",
     "Ganser syndrome",
-    "Psychogenic amnesia",
+    "Undifferentiated schizophrenia",
     "Mass psychogenic illness",
+    "Simple schizophrenia",
     "Somatoform disorder",
     [
      "Cognitive impairment",
      "mild cognitive impairment"
     ],
+    "Schizophasia",
     "Cognitive disorder",
+    "Agitated depression",
     "Neurocognitive disorder",
+    "Recurrent brief depression",
     "Parkinson's disease dementia",
+    "Dysphoria",
     "Alcohol-related dementia",
     "Pseudodementia",
+    "Bipolar III",
     "HIV-associated neurocognitive disorder",
+    "Ultra-rapid cycling",
     "Sundowning",
+    "Survivor syndrome",
     "Organic brain syndrome",
-    "Asperger's",
     "Rett syndrome",
+    "Sluggish schizophrenia",
     "Childhood disintegrative disorder",
+    "Diogenes syndrome",
     "Pervasive developmental disorder",
+    "Peter Pan syndrome",
     "PDD-NOS",
+    "Kluver-Bucy syndrome",
     [
      "ADD",
      "attention deficit disorder"
     ],
     "Auditory processing disorder",
+    "Truman Show delusion",
     "Expressive language disorder",
+    "Reduplicative paramnesia",
     "Mixed receptive-expressive language disorder",
+    "Hybristophilia",
     "Cluttering",
     "Communication disorder",
+    "Maladaptive daydreaming",
     "Nonverbal learning disorder",
+    "Bruxism",
     "Developmental disorder",
+    "Oniomania",
     "Learning difficulties",
+    "Dipsomania",
     "Neurodevelopmental disorder",
     "Disinhibited social engagement disorder",
+    "Monomania",
     "Intellectual developmental disorder",
+    "Gerascophobia",
     "Nightmares",
+    "Chronophobia",
     "Restless legs syndrome",
     "Sleep-related eating disorder",
+    [
+     "Triskaidekaphobia",
+     "fear of number 13"
+    ],
     "Parasomnia",
+    "Hexakosioihexekontahexaphobia",
     "Exploding head syndrome",
+    "Pogonophobia",
     "Confusional arousals",
+    "Arachibutyrophobia",
     "Cataplexy",
     "Existential crisis",
+    "Megalophobia",
     [
      "Delusions of grandeur",
      "grandiose delusions"
     ],
+    "Submechanophobia",
     [
      "Delusional jealousy",
      "Othello syndrome",
      "morbid jealousy"
     ],
+    "Agyrophobia",
     "Syndrome of subjective doubles",
     "Thought disorder",
+    "Ablutophobia",
     "Thought insertion",
+    [
+     "Apiphobia",
+     "fear of bees",
+     "melissophobia"
+    ],
     "Alexithymia",
+    [
+     "Automatonophobia",
+     "fear of dummies"
+    ],
     "Anhedonia",
+    [
+     "Pediophobia",
+     "fear of dolls"
+    ],
     "Apathy",
     "Avolition",
+    [
+     "Pyrophobia",
+     "fear of fire"
+    ],
     "Prosopagnosia",
+    "Erythrophobia",
     "Perfectionism",
+    "Taphophobia",
     "Morgellons",
+    "Emotional dysregulation",
     "Dhat syndrome",
     "Neurasthenia",
+    [
+     "Rejection sensitive dysphoria",
+     "RSD"
+    ],
     "Internet gaming disorder",
+    "Kleine-Levin syndrome",
     "Pagophagia",
+    "Idiopathic hypersomnia",
     "Purging disorder",
     "Atypical anorexia",
+    "Shift work sleep disorder",
     "Drunkorexia",
     "Pregorexia",
     "Emotional eating",
@@ -1678,7 +1981,6 @@
      "Fear of insects",
      "entomophobia"
     ],
-    "Fear of vomiting",
     [
      "Fear of crowds",
      "enochlophobia",
@@ -1688,7 +1990,6 @@
      "Fear of strangers",
      "xenophobia"
     ],
-    "Fear of childbirth",
     [
      "Fear of sleep",
      "somniphobia"
@@ -48348,7 +48649,10 @@
      "Sea of Tranquility",
      "Sea of Tranquillity",
      "Tranquility Base",
-     "Tranquillity"
+     "Tranquillity",
+     "Tranquillitatis",
+     "Tranquility",
+     "Tranquil Sea"
     ],
     [
      "Mare Imbrium",
@@ -48359,28 +48663,33 @@
     [
      "Mare Serenitatis",
      "Sea of Serenity",
-     "Serenitatis"
+     "Serenitatis",
+     "Serenity"
     ],
     [
      "Mare Crisium",
      "Sea of Crises",
-     "Crisium"
+     "Crisium",
+     "Sea of Crisis"
     ],
     [
      "Mare Fecunditatis",
      "Sea of Fertility",
      "Fecunditatis",
-     "Sea of Plenty"
+     "Sea of Plenty",
+     "Sea of Fecundity"
     ],
     [
      "Mare Nectaris",
      "Sea of Nectar",
-     "Nectaris"
+     "Nectaris",
+     "Nectar Sea"
     ],
     [
      "Mare Nubium",
      "Sea of Clouds",
-     "Nubium"
+     "Nubium",
+     "Cloud Sea"
     ],
     [
      "Mare Cognitum",
@@ -48392,12 +48701,15 @@
     [
      "Mare Humorum",
      "Sea of Moisture",
-     "Humorum"
+     "Humorum",
+     "Sea of Humours",
+     "Sea of Humors"
     ],
     [
      "Mare Frigoris",
      "Sea of Cold",
-     "Frigoris"
+     "Frigoris",
+     "Cold Sea"
     ],
     [
      "Mare Vaporum",
@@ -48408,66 +48720,82 @@
     [
      "Oceanus Procellarum",
      "Ocean of Storms",
-     "Procellarum"
+     "Procellarum",
+     "Sea of Storms"
     ],
     [
      "Mare Orientale",
      "Eastern Sea",
-     "Orientale"
+     "Orientale",
+     "Eastern Mare"
     ],
     [
      "Mare Australe",
      "Southern Sea",
-     "Australe"
+     "Australe",
+     "Sea of the South"
     ],
     [
      "Mare Marginis",
      "Marginal Sea",
      "Marginis",
      "Sea of the Edge",
-     "Border Sea"
+     "Border Sea",
+     "Sea of the Margin",
+     "Edge Sea"
     ],
     [
      "Mare Smythii",
      "Smyth's Sea",
-     "Smythii"
+     "Smythii",
+     "Sea of Smyth"
     ],
     [
      "Mare Humboldtianum",
      "Humboldt's Sea",
-     "Humboldtianum"
+     "Humboldtianum",
+     "Sea of Humboldt",
+     "Sea of Alexander von Humboldt"
     ],
     [
      "Mare Moscoviense",
      "Sea of Moscow",
      "Moscoviense",
-     "Sea of Muscovy"
+     "Sea of Muscovy",
+     "Moscow Sea"
     ],
     [
      "Mare Ingenii",
      "Sea of Ingenuity",
      "Ingenii",
-     "Sea of Cleverness"
+     "Sea of Cleverness",
+     "Sea of the Clever"
     ],
     [
      "Mare Insularum",
      "Sea of Islands",
-     "Insularum"
+     "Insularum",
+     "Island Sea"
     ],
     [
      "Mare Anguis",
      "Serpent Sea",
-     "Anguis"
+     "Anguis",
+     "Sea of Serpents",
+     "Snake Sea",
+     "Sea of Snakes"
     ],
     [
      "Mare Undarum",
      "Sea of Waves",
-     "Undarum"
+     "Undarum",
+     "Sea of Billows"
     ],
     [
      "Mare Spumans",
      "Foaming Sea",
-     "Spumans"
+     "Spumans",
+     "Sea of Foam"
     ]
    ]
   },
@@ -49891,26 +50219,35 @@
     ],
     [
      "Sunspot",
-     "Sunspots"
+     "Sunspots",
+     "dark spots"
     ],
     [
      "Solar flare",
      "Flare"
     ],
-    "Photosphere",
+    [
+     "Photosphere",
+     "visible surface"
+    ],
     [
      "Chromosphere",
      "Solar chromosphere"
     ],
-    "Prominence",
+    [
+     "Prominence",
+     "Solar prominence"
+    ],
     "Solar wind",
     [
      "Radiative zone",
-     "Radiation zone"
+     "Radiation zone",
+     "radiation layer"
     ],
     [
      "Convection zone",
-     "Convective zone"
+     "Convective zone",
+     "convection layer"
     ],
     [
      "Coronal mass ejection",
@@ -49919,17 +50256,21 @@
     [
      "Granule",
      "Granulation",
-     "Solar granule"
+     "Solar granule",
+     "Convection cells"
     ],
     "Tachocline",
-    "Faculae",
+    [
+     "Faculae",
+     "facula",
+     "solar faculae"
+    ],
     "Surface",
     [
      "Atmosphere",
      "Solar atmosphere",
      "The Sun's atmosphere"
     ],
-    "Solar prominence",
     "Coronal loop",
     [
      "Transition region",
@@ -49941,8 +50282,14 @@
      "Solar plasma"
     ],
     "Nuclear fusion",
-    "Penumbra",
-    "Umbra",
+    [
+     "Penumbra",
+     "sunspot penumbra"
+    ],
+    [
+     "Umbra",
+     "sunspot umbra"
+    ],
     "Active region",
     "Spicule",
     "Filament",
@@ -49953,7 +50300,10 @@
     ],
     "Plage",
     "Helmet streamer",
-    "Solar storm",
+    [
+     "Solar storm",
+     "sun storm"
+    ],
     "Solar activity",
     [
      "Magnetic field",
@@ -49965,12 +50315,21 @@
      "Limb",
      "Solar limb"
     ],
-    "Supergranule",
+    [
+     "Supergranule",
+     "Supergranulation"
+    ],
     "Solar maximum",
-    "Solar minimum",
+    [
+     "Solar minimum",
+     "grand solar minimum"
+    ],
     "Light bridge",
     "Moreton wave",
-    "Sunquake",
+    [
+     "Sunquake",
+     "solar quake"
+    ],
     "Ellerman bomb",
     "Nanoflare",
     "Solar jet",
@@ -49989,6 +50348,11 @@
     "Parker spiral",
     "Heliospheric current sheet",
     "Limb darkening",
+    [
+     "Sunlight",
+     "light",
+     "light rays"
+    ],
     "Baily's beads",
     "Diamond ring",
     "Sunspot group",
@@ -49996,13 +50360,22 @@
     "Penumbral filament",
     "Wilson effect",
     "Mesogranulation",
-    "Supergranulation",
+    [
+     "Solar eruption",
+     "eruption"
+    ],
     "Chromospheric network",
     "Fibrils",
     "Mottles",
     "Filament channel",
     "Quiescent prominence",
     "Eruptive prominence",
+    [
+     "Solar rays",
+     "rays",
+     "sun rays",
+     "sunrays"
+    ],
     "Loop prominence",
     "Hedgerow prominence",
     "Arch filament system",
@@ -50010,12 +50383,14 @@
     "Pseudostreamer",
     "Coronal cavity",
     "Coronal dimming",
+    "Inner core",
     "Coronal bright point",
     "X-ray bright point",
     "Coronal jet",
     "Polar crown",
     "Polar coronal hole",
     "Solar flare ribbon",
+    "Outer layer",
     "Flare loops",
     "Post-flare loops",
     "White-light flare",
@@ -50026,12 +50401,14 @@
      "Solar energetic particles",
      "Solar particle event"
     ],
+    "Magnetic poles",
     "Proton event",
     "Radio burst",
     "Type II radio burst",
     "Type III radio burst",
     "EIT wave",
     "Coronal wave",
+    "Loops",
     "Solar tsunami",
     "Solar tornado",
     "Magnetic reconnection",
@@ -50039,7 +50416,10 @@
     "Flux rope",
     "Flux tube",
     "Sigmoid",
-    "Delta sunspot",
+    [
+     "Delta sunspot",
+     "delta spot"
+    ],
     "Magnetic carpet",
     "Ephemeral region",
     "Network field",
@@ -50053,62 +50433,125 @@
      "11-year cycle"
     ],
     [
+     "Coronal arcade",
+     "arcade"
+    ],
+    [
      "Hale cycle",
      "22-year cycle"
     ],
+    "Macrospicule",
     "Gleissberg cycle",
+    "Solar moss",
     "Dalton minimum",
+    "Blinkers",
     "Spörer minimum",
+    "Umbral dots",
     "Wolf minimum",
+    "Naked sunspot",
     "Oort minimum",
+    "Bipolar region",
     "Medieval maximum",
+    "Giant cells",
     "Modern maximum",
+    [
+     "Rossby waves",
+     "solar Rossby waves"
+    ],
     [
      "Wolf number",
      "Sunspot number"
     ],
     "Solar constant",
+    "Photospheric network",
     "Solar irradiance",
+    "Nanojets",
     "Solar luminosity",
+    "Microflare",
     "Solar radiation",
+    "Filament eruption",
     "Solar spectrum",
+    "B-class flare",
     "Fraunhofer lines",
+    "Type IV radio burst",
     "Inner corona",
+    "Magnetic arcade",
     "Outer corona",
+    "Plasmoid",
     "K-corona",
+    "Magnetic flux",
     "F-corona",
+    "Anti-Hale sunspot",
     "E-corona",
+    "Solar plumes",
     "Heliosheath",
     "Heliopause",
+    "Coronal plume",
     "Astrosphere",
+    "Coronal heating",
     "Fast solar wind",
+    "Radiative envelope",
     "Slow solar wind",
+    "Convective envelope",
     "Corotating interaction region",
+    "Supergranular network",
     "Interplanetary magnetic field",
+    "Enhanced network",
     "Solar rotation",
+    "Inter-network",
     "Carrington rotation",
-    "Solar equator",
-    "Solar poles",
+    "Omega loop",
+    [
+     "Solar equator",
+     "equator"
+    ],
+    "S-web",
+    [
+     "Solar poles",
+     "north pole",
+     "south pole"
+    ],
+    "Coronal seismology",
     "P-modes",
+    "Gamma ray flare",
     "G-modes",
     "Helioseismology",
+    [
+     "Solar X-rays",
+     "X-rays"
+    ],
     "Five-minute oscillation",
+    [
+     "Ultraviolet radiation",
+     "UV light"
+    ],
     "Radiative diffusion",
-    "Convection cells",
+    "Infrared radiation",
     "Overshoot layer",
+    [
+     "Sunspot moat",
+     "moat flow"
+    ],
     "Near-surface shear layer",
+    "Alpha sunspot",
     "Leptocline",
+    "Beta sunspot",
     "Meridional flow",
+    "Gamma sunspot",
     "Torsional oscillation",
+    "Limb brightening",
     [
      "Sun's disc",
      "Solar disc"
     ],
+    "Limb flare",
     "Solar interior",
+    "Homologous flare",
     [
      "Campfires",
      "Solar campfires"
     ],
+    "Polar faculae",
     [
      "Magnetic switchbacks",
      "Switchbacks",
@@ -50118,22 +50561,33 @@
      "Alfvén surface",
      "Alfvén point"
     ],
+    "Photospheric faculae",
     [
      "Alfvén wave",
      "Alfvén waves"
     ],
+    "Magnetic bright points",
     [
      "Evershed effect",
      "Evershed flow"
     ],
     [
+     "Vortex",
+     "solar vortex"
+    ],
+    [
      "Temperature minimum",
      "Temperature minimum region"
     ],
+    "Penumbral waves",
     "Magnetic field lines",
+    "Umbral flashes",
     "Superflare",
+    "Penumbral grains",
     "A-class flare",
+    "Penumbral microjets",
     "Two-ribbon flare",
+    "Heliographic latitude",
     "Compact flare",
     "Hyder flare",
     "Solar wind streams",

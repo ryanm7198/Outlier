@@ -2100,7 +2100,8 @@
      "Reverse round a corner",
      "Reversing round a corner",
      "Reverse round the corner",
-     "Reversing"
+     "Reversing",
+     "Reverse left"
     ],
     [
      "Bay parking",
@@ -2111,7 +2112,9 @@
      "Parking in a bay",
      "Forward bay parking",
      "Drive into a bay",
-     "Reverse out of a bay"
+     "Reverse out of a bay",
+     "Reversing into a parking space",
+     "Driving forward into a parking bay"
     ],
     [
      "Pull up on the right",
@@ -2131,21 +2134,49 @@
      "Eye test",
      "Read the number plate"
     ],
-    "Reversing into a parking space",
-    "Driving forward into a parking bay",
     "Parking",
     [
+     "Giving way",
+     "Give way"
+    ],
+    [
      "Moving off",
-     "pulling away"
+     "pulling away",
+     "Move off",
+     "Setting off",
+     "Pulling off"
     ],
     "Moving off on a hill",
-    "Checking your mirrors",
-    "Checking blind spots",
-    "Signalling",
+    [
+     "Checking your mirrors",
+     "Mirrors",
+     "Mirror checks"
+    ],
+    [
+     "Mirror, signal, manoeuvre",
+     "MSM"
+    ],
+    [
+     "Checking blind spots",
+     "Blind spot",
+     "Blind spot check",
+     "Shoulder check"
+    ],
+    [
+     "Signalling",
+     "Indicating",
+     "Signals",
+     "Indicate"
+    ],
     [
      "Show me tell me",
      "Show me tell me questions",
      "Vehicle safety questions"
+    ],
+    [
+     "Speed limit questions",
+     "Speed limits",
+     "Speeding"
     ],
     [
      "Show me question",
@@ -2162,7 +2193,9 @@
      "Independent drive",
      "Follow road signs",
      "Following traffic signs",
-     "Following signs"
+     "Following signs",
+     "Following road signs",
+     "20 minutes of independent driving"
     ],
     [
      "Following a sat nav",
@@ -2212,10 +2245,18 @@
      "Brake test"
     ],
     [
+     "CPR questions",
+     "CPR"
+    ],
+    [
      "Checking tyre pressure",
      "Tyre pressure",
      "Tyre pressures",
      "Check tyre pressure"
+    ],
+    [
+     "Defibrillator questions",
+     "Defibrillator"
     ],
     [
      "Checking tyre tread",
@@ -2223,7 +2264,12 @@
      "Tread depth",
      "Check the tyres",
      "Tyres",
-     "Tyre condition"
+     "Tyre condition",
+     "Checking the tyres"
+    ],
+    [
+     "Pedestrians",
+     "Giving way to pedestrians"
     ],
     [
      "Checking the engine oil",
@@ -2235,36 +2281,53 @@
      "Checking the oil"
     ],
     [
+     "Cyclists",
+     "Passing cyclists"
+    ],
+    [
      "Checking the coolant",
      "Coolant",
      "Engine coolant",
      "Coolant level",
      "Antifreeze"
     ],
+    "Passing parked cars",
     [
      "Checking the brake fluid",
      "Brake fluid",
      "Brake fluid level"
     ],
     [
+     "Meeting traffic",
+     "Meeting oncoming traffic"
+    ],
+    "Lane discipline",
+    [
      "Checking the headlights",
      "Headlights and tail lights",
      "Headlights",
      "Tail lights",
      "Check the lights",
-     "Lights"
+     "Lights",
+     "Checking lights"
     ],
+    "Observation",
     [
      "Switching on dipped headlights",
      "Dipped headlights",
      "Dipped beam",
      "Turn on the headlights"
     ],
+    "Mini roundabouts",
     [
      "Main beam",
      "Full beam",
      "High beam",
      "Switch on full beam"
+    ],
+    [
+     "Box junctions",
+     "Yellow box junction"
     ],
     [
      "Rear fog light",
@@ -2273,20 +2336,32 @@
      "Fog light",
      "Switch on fog lights"
     ],
+    "T-junction",
     [
      "Checking the brake lights",
      "Brake lights",
      "Brake light check"
     ],
+    "Level crossings",
     [
      "Checking the indicators",
      "Indicators",
      "Direction indicators"
     ],
+    "Road markings",
+    [
+     "Drink driving questions",
+     "Drink driving",
+     "Alcohol limit"
+    ],
     [
      "Checking the power steering",
      "Power steering",
      "Power-assisted steering"
+    ],
+    [
+     "Mobile phone questions",
+     "Mobile phone"
     ],
     [
      "Checking the ABS",
@@ -2295,6 +2370,7 @@
      "Anti-lock brakes",
      "Anti-lock braking system"
     ],
+    "Zebra crossings",
     [
      "Adjusting the head restraint",
      "Head restraint",
@@ -2302,6 +2378,7 @@
      "Head rest",
      "Adjust the headrest"
     ],
+    "Stop signs",
     [
      "Sounding the horn",
      "Horn",
@@ -2309,6 +2386,7 @@
      "Beep the horn",
      "Sound the horn"
     ],
+    "Vulnerable road users",
     [
      "Washing the windscreen",
      "Windscreen washers",
@@ -2319,11 +2397,21 @@
      "Screenwash",
      "Front windscreen washers"
     ],
+    "Manoeuvres",
     [
      "Rear windscreen wiper",
      "Rear wiper",
      "Clean the rear windscreen",
      "Rear windscreen washer"
+    ],
+    [
+     "Country roads",
+     "Driving on country roads"
+    ],
+    [
+     "Bad weather questions",
+     "Bad weather",
+     "Driving in bad weather"
     ],
     [
      "Demisting the windscreen",
@@ -2334,10 +2422,18 @@
      "Demist"
     ],
     [
+     "Road positioning",
+     "Positioning"
+    ],
+    [
      "Rear demister",
      "Heated rear window",
      "Rear window demister",
      "Demist the rear window"
+    ],
+    [
+     "Awareness and planning",
+     "Awareness"
     ],
     [
      "Opening a side window",
@@ -2347,58 +2443,203 @@
      "Wind down the window",
      "Electric windows"
     ],
+    "Developing hazard",
     [
      "General driving",
      "General driving ability",
      "Driving on different roads",
      "Driving in traffic"
     ],
-    "Roundabouts",
-    "Changing lanes",
-    "Overtaking",
-    "Changing gear",
-    "Clutch control",
+    [
+     "Hesitation",
+     "Undue hesitation"
+    ],
+    [
+     "Roundabouts",
+     "Going round a roundabout"
+    ],
+    "Making progress",
+    [
+     "Changing lanes",
+     "Lane change"
+    ],
+    [
+     "Following distance",
+     "Safe distance",
+     "Keeping a safe distance"
+    ],
+    [
+     "Documents",
+     "Car documents"
+    ],
+    [
+     "Overtaking",
+     "Overtake"
+    ],
+    [
+     "Changing gear",
+     "Gears",
+     "Gear changes"
+    ],
+    [
+     "Clutch control",
+     "Clutch",
+     "Biting point"
+    ],
     "Steering",
     "Stopping",
-    "Using the handbrake",
+    [
+     "Using the handbrake",
+     "Handbrake"
+    ],
+    "Alertness",
     [
      "Showing your licence",
-     "provisional licence"
+     "provisional licence",
+     "ID check",
+     "Licence check",
+     "Driving licence"
     ],
-    "Following road signs",
+    "Attitude",
     "Following directions",
-    "Driving on a dual carriageway",
+    [
+     "Driving on a dual carriageway",
+     "Dual carriageway"
+    ],
+    "Safety margins",
     [
      "Dealing with junctions",
      "junctions"
     ],
+    "Vehicle handling",
     "Right turns",
+    "Vehicle loading",
     "Left turns",
+    "Rules of the road",
     "Crossroads",
+    "Other types of vehicle",
     "Traffic lights",
-    "Pedestrian crossings",
+    "Safety and your vehicle",
+    [
+     "Pedestrian crossings",
+     "Pelican crossing",
+     "Puffin crossing"
+    ],
+    [
+     "Incidents, accidents and emergencies",
+     "Accidents"
+    ],
     "Keeping to the speed limit",
-    "Stopping distances",
-    "Road signs questions",
-    "Highway Code questions",
-    "Case study",
+    [
+     "Smart motorway questions",
+     "Smart motorways"
+    ],
+    [
+     "Stopping distances",
+     "Thinking distance"
+    ],
+    [
+     "Skidding questions",
+     "Skidding"
+    ],
+    [
+     "Road signs questions",
+     "Road signs",
+     "Traffic signs"
+    ],
+    [
+     "Tiredness questions",
+     "Tiredness"
+    ],
+    [
+     "Highway Code questions",
+     "Highway Code"
+    ],
+    [
+     "Horses on the road questions",
+     "Horses"
+    ],
+    [
+     "Case study",
+     "Case studies"
+    ],
+    "Bus lanes",
     "Video clips",
-    "First aid questions",
-    "Motorway rules questions",
+    "One-way streets",
+    [
+     "First aid questions",
+     "First aid"
+    ],
+    "Slip roads",
+    [
+     "Motorway rules questions",
+     "Motorway rules",
+     "Motorways",
+     "Motorway signs"
+    ],
+    "Merging",
     "Braking distance",
+    [
+     "Trams",
+     "Tram questions"
+    ],
     "Reversing in a straight line",
-    "Hand signals",
-    "Driving at night questions",
+    [
+     "Towing questions",
+     "Towing"
+    ],
+    [
+     "Hand signals",
+     "Arm signals"
+    ],
+    [
+     "Child car seat questions",
+     "Child seats"
+    ],
+    [
+     "Driving at night questions",
+     "Driving at night",
+     "Night driving"
+    ],
+    [
+     "Eco-safe driving",
+     "Eco driving",
+     "Fuel-efficient driving"
+    ],
     "Checking the washer fluid",
-    "Checking lights",
-    "Checking the tyres",
+    "Starting the engine",
     "Checking the engine",
-    "Checking the seat",
-    "Adjusting the mirrors",
-    "Putting on your seatbelt",
+    "Bends",
+    [
+     "Checking the seat",
+     "Adjusting the seat",
+     "Seat position"
+    ],
+    [
+     "Signing the declaration",
+     "Insurance declaration"
+    ],
+    [
+     "Adjusting the mirrors",
+     "Adjust your mirrors"
+    ],
+    "Emergency vehicles",
+    [
+     "Putting on your seatbelt",
+     "Seatbelt",
+     "Seat belt"
+    ],
     "Cockpit drill",
-    "Lifting the bonnet",
-    "Two-second rule"
+    [
+     "Lifting the bonnet",
+     "Open the bonnet",
+     "Opening the bonnet",
+     "Under the bonnet"
+    ],
+    [
+     "Two-second rule",
+     "2 second rule"
+    ]
    ]
   },
   {
@@ -4916,7 +5157,9 @@
      "Drained battery",
      "Battery dead",
      "Failing battery",
-     "Battery fault"
+     "Battery fault",
+     "Car battery",
+     "Jump start"
     ],
     [
      "Flat tyre",
@@ -4949,7 +5192,11 @@
      "Ran out of petrol",
      "No petrol",
      "Empty tank",
-     "Run out of diesel"
+     "Run out of diesel",
+     "Out of gas",
+     "No fuel",
+     "No diesel",
+     "Low fuel"
     ],
     [
      "Overheating",
@@ -4976,7 +5223,8 @@
      "Slipping clutch",
      "Sticky clutch",
      "Burnt clutch",
-     "Clutch burnout"
+     "Clutch burnout",
+     "Burnt out clutch"
     ],
     [
      "Alternator failure",
@@ -4999,7 +5247,9 @@
      "Snapped cambelt",
      "Broken cambelt",
      "Timing belt snapped",
-     "Cam belt"
+     "Cam belt",
+     "Cambelt gone",
+     "Timing belt failure"
     ],
     [
      "Brake failure",
@@ -5018,7 +5268,8 @@
      "Worn brake discs",
      "Brake discs",
      "Warped discs",
-     "Warped rotors"
+     "Warped rotors",
+     "Warped brake discs"
     ],
     [
      "Squeaky brakes",
@@ -5072,16 +5323,39 @@
     ],
     [
      "Loose wheel nuts",
-     "loose wheel"
+     "loose wheel",
+     "Wheel nuts"
     ],
     [
      "Stolen car",
      "car theft",
-     "being stolen"
+     "being stolen",
+     "Stolen",
+     "Hotwired",
+     "Joyriders"
     ],
-    "Broken into",
-    "Exhaust falling off",
-    "Hole in the exhaust",
+    [
+     "Broken into",
+     "Break-in",
+     "Car break-in"
+    ],
+    [
+     "Exhaust problems",
+     "Exhaust",
+     "Broken exhaust",
+     "Blowing exhaust",
+     "Exhaust blowing",
+     "Hole in exhaust",
+     "Exhaust fell off",
+     "Exhaust leak",
+     "Blown exhaust",
+     "Rusty exhaust",
+     "Exhaust hanging off",
+     "Hole in the exhaust",
+     "Exhaust falling off",
+     "Broken exhaust pipe",
+     "Exhaust pipe"
+    ],
     [
      "Car fire",
      "engine fire",
@@ -5091,7 +5365,6 @@
      "Snapped clutch cable",
      "broken clutch cable"
     ],
-    "Burnt out clutch",
     "Stolen wheels",
     "Timing chain",
     [
@@ -5126,7 +5399,9 @@
      "Keeps stalling",
      "Engine stalling",
      "Engine cutting out",
-     "Cutting out"
+     "Cutting out",
+     "Conking out",
+     "Conked out"
     ],
     [
      "Misfire",
@@ -5170,7 +5445,8 @@
      "No oil",
      "Oil level low",
      "Low engine oil",
-     "Oil change needed"
+     "Oil change needed",
+     "Out of oil"
     ],
     [
      "Engine failure",
@@ -5182,20 +5458,8 @@
      "Engine fault",
      "Engine problems",
      "Engine trouble",
-     "Dead engine"
-    ],
-    [
-     "Exhaust problems",
-     "Exhaust",
-     "Broken exhaust",
-     "Blowing exhaust",
-     "Exhaust blowing",
-     "Hole in exhaust",
-     "Exhaust fell off",
-     "Exhaust leak",
-     "Blown exhaust",
-     "Rusty exhaust",
-     "Exhaust hanging off"
+     "Dead engine",
+     "Broken engine"
     ],
     [
      "Blocked DPF",
@@ -5253,7 +5517,8 @@
     [
      "Thermostat",
      "Faulty thermostat",
-     "Stuck thermostat"
+     "Stuck thermostat",
+     "Thermostat failure"
     ],
     [
      "Radiator",
@@ -5274,7 +5539,8 @@
      "Burst hose",
      "Leaking hose",
      "Hose",
-     "Hoses"
+     "Hoses",
+     "Broken hose"
     ],
     [
      "Fan belt",
@@ -5323,7 +5589,9 @@
      "Brake light out",
      "Indicator bulb",
      "Light out",
-     "Lights not working"
+     "Lights not working",
+     "Dead headlight bulb",
+     "headlight bulb"
     ],
     [
      "Cracked windscreen",
@@ -5339,6 +5607,7 @@
      "Smashed side window",
      "Broken car window"
     ],
+    "Brakes locking up",
     [
      "Windscreen chip",
      "Chipped windscreen",
@@ -5357,10 +5626,20 @@
      "Scraped"
     ],
     [
+     "Clamped",
+     "Wheel clamp",
+     "Clamping"
+    ],
+    [
      "Vandalism",
      "Vandalised",
      "Vandalized",
-     "Vandals"
+     "Vandals",
+     "Vandalising"
+    ],
+    [
+     "Towed away",
+     "Towed"
     ],
     [
      "Dent",
@@ -5375,7 +5654,12 @@
      "Rusting",
      "Corrosion",
      "Rust holes",
-     "Rot"
+     "Rot",
+     "Rusted"
+    ],
+    [
+     "Airbags going off",
+     "Airbag"
     ],
     [
      "Paint damage",
@@ -5383,7 +5667,12 @@
      "Faded paint",
      "Paint chips",
      "Peeling lacquer",
-     "Clearcoat peeling"
+     "Clearcoat peeling",
+     "Chipped paint"
+    ],
+    [
+     "Noisy exhaust",
+     "Loud exhaust"
     ],
     [
      "Broken wing mirror",
@@ -5393,23 +5682,37 @@
      "Broken mirror"
     ],
     [
+     "Heat shield rattling",
+     "Heat shield"
+    ],
+    [
      "Broken wipers",
      "Wipers",
      "Wiper blades",
      "Worn wipers",
      "Wiper motor",
-     "Wipers not working"
+     "Wipers not working",
+     "Worn wiper blades"
     ],
     [
      "Suspension problems",
      "Suspension",
-     "Suspension failure"
+     "Suspension failure",
+     "Broken suspension"
+    ],
+    [
+     "Emissions",
+     "High emissions"
     ],
     [
      "Broken spring",
      "Snapped spring",
      "Broken coil spring",
      "Snapped coil spring"
+    ],
+    [
+     "Locking wheel nut lost",
+     "Locking wheel nut"
     ],
     [
      "Worn shock absorbers",
@@ -5419,6 +5722,7 @@
      "Worn struts",
      "Leaking shock absorber"
     ],
+    "Indicator",
     [
      "Wheel alignment",
      "Tracking",
@@ -5433,12 +5737,21 @@
      "Uneven wear"
     ],
     [
+     "Headlight",
+     "Broken lights"
+    ],
+    [
      "Kerbed wheels",
      "Kerbed alloys",
      "Kerb damage",
      "Curbed wheels",
      "Scuffed alloys",
      "Kerbed"
+    ],
+    [
+     "Tail light",
+     "Broken tail light",
+     "Smashed tail light"
     ],
     [
      "Pothole damage",
@@ -5457,16 +5770,26 @@
      "Steering problems",
      "Steering"
     ],
+    "Brake light",
     [
      "Ball joints",
      "Worn ball joints",
      "Ball joint"
     ],
     [
+     "Bonnet",
+     "Bonnet catch"
+    ],
+    [
      "Track rod ends",
      "Tie rods",
      "Worn tie rods",
      "Track rod end"
+    ],
+    [
+     "Petrol tank leak",
+     "Hole in the petrol tank",
+     "Fuel tank"
     ],
     [
      "Wheel bearing",
@@ -5486,11 +5809,16 @@
      "Low refrigerant"
     ],
     [
+     "Rusted chassis",
+     "Chassis"
+    ],
+    [
      "Blower not working",
      "Fan not working",
      "Heater fan",
      "Blower motor"
     ],
+    "Subframe",
     [
      "Oxygen sensor",
      "Lambda sensor",
@@ -5499,6 +5827,7 @@
      "Sensor fault",
      "Sensors"
     ],
+    "Tyre bulge",
     [
      "EGR valve",
      "EGR",
@@ -5511,6 +5840,10 @@
      "Turbo gone"
     ],
     [
+     "Nail in the tyre",
+     "Nail in tyre"
+    ],
+    [
      "Smoke from the exhaust",
      "Smoking",
      "Smoke",
@@ -5518,6 +5851,10 @@
      "Blue smoke",
      "Black smoke",
      "Smoke from engine"
+    ],
+    [
+     "Broken dashboard",
+     "Dashboard"
     ],
     [
      "Steam from the bonnet",
@@ -5535,17 +5872,26 @@
      "Squealing"
     ],
     [
+     "Broken radio",
+     "Radio"
+    ],
+    [
      "Knocking",
      "Knocking noise",
      "Engine knocking",
      "Knocking engine",
      "engine knock"
     ],
+    "Steering rack",
     [
      "Rattling",
      "Rattle",
      "Rattling noise",
      "Rattles"
+    ],
+    [
+     "Air con compressor",
+     "Compressor"
     ],
     [
      "Squeaking",
@@ -5559,15 +5905,21 @@
      "Boiled brake fluid"
     ],
     [
+     "Hit an animal",
+     "Hit a deer"
+    ],
+    [
      "Brake lines",
      "Cracked brake lines",
      "Brake pipes",
      "Corroded brake pipes"
     ],
+    "Stuck in a ditch",
     [
      "Master cylinder",
      "Brake master cylinder"
     ],
+    "No MOT",
     [
      "Handbrake failure",
      "Handbrake",
@@ -5583,22 +5935,29 @@
      "Sticking brakes",
      "Caliper"
     ],
+    "No tax",
     [
      "Flywheel",
      "Dual mass flywheel",
      "DMF",
      "Flywheel failure"
     ],
+    "No insurance",
     [
      "Lost car keys",
      "Lost keys",
      "Lost key",
-     "Car key"
+     "Car key",
+     "Losing the keys"
     ],
     [
      "Broken key",
      "Key broken",
      "Snapped key"
+    ],
+    [
+     "Bluetooth not working",
+     "Bluetooth"
     ],
     [
      "Key fob not working",
@@ -5608,12 +5967,20 @@
      "Flat key fob battery"
     ],
     [
+     "Horn",
+     "Broken horn"
+    ],
+    [
      "Central locking",
      "Central locking failure",
      "Doors won't lock",
      "Doors won't open",
      "Broken lock",
      "Lock jammed"
+    ],
+    [
+     "Speedometer",
+     "Broken speedometer"
     ],
     [
      "Electric windows",
@@ -5638,6 +6005,10 @@
      "Rear-ended"
     ],
     [
+     "Boot",
+     "Broken boot"
+    ],
+    [
      "Water ingress",
      "Damp",
      "Wet carpets",
@@ -5646,9 +6017,17 @@
      "mould"
     ],
     [
+     "Door",
+     "Broken door"
+    ],
+    [
      "Leaking sunroof",
      "Sunroof leak",
      "Blocked sunroof drains"
+    ],
+    [
+     "Keyless theft",
+     "Relay theft"
     ],
     [
      "Failed MOT",
@@ -5663,12 +6042,18 @@
      "AdBlue problems"
     ],
     [
+     "Soft top stuck",
+     "Soft top",
+     "Convertible roof stuck"
+    ],
+    [
      "Loose fuel cap",
      "Fuel cap",
      "Petrol cap",
      "Gas cap",
      "Missing fuel cap"
     ],
+    "Tyres",
     [
      "Steering wheel shaking",
      "vibration",
@@ -5678,47 +6063,115 @@
      "Locked keys in the car",
      "locked out"
     ],
-    "Immobiliser fault",
+    "Wheels",
+    [
+     "Immobiliser fault",
+     "Immobiliser"
+    ],
+    [
+     "Paintwork",
+     "Paint"
+    ],
     [
      "Faulty alarm",
-     "alarm going off"
+     "alarm going off",
+     "Car alarm",
+     "Alarm"
     ],
+    "Slashed tyres",
     "Broken door handle",
     "Door won't shut",
+    [
+     "Rolling away",
+     "Rolled down a hill"
+    ],
     [
      "Boot won't open",
      "boot won't close"
     ],
+    "Understeer",
     [
      "Bonnet flying up",
      "bonnet won't open"
     ],
+    "Oversteer",
     [
      "Broken seatbelt",
-     "seatbelt stuck"
+     "seatbelt stuck",
+     "Seatbelt",
+     "Seat belt"
     ],
     "Seat stuck",
+    [
+     "Overturned",
+     "Rolled",
+     "Rollover"
+    ],
     "Horn not working",
-    "Radio not working",
-    "Sat nav not working",
+    [
+     "Missing hubcap",
+     "Hubcap",
+     "Lost hubcap",
+     "Wheel trim"
+    ],
+    [
+     "Radio not working",
+     "Stereo not working",
+     "No radio"
+    ],
+    [
+     "Sat nav not working",
+     "Sat nav"
+    ],
+    [
+     "Petrol theft",
+     "Fuel theft",
+     "Siphoned petrol"
+    ],
     "Speedometer not working",
-    "Fuel gauge not working",
-    "Heater not working",
+    "Wheelspin",
+    [
+     "Fuel gauge not working",
+     "Fuel gauge",
+     "Petrol gauge"
+    ],
+    "Frozen locks",
+    [
+     "Heater not working",
+     "Broken heater",
+     "Heater",
+     "No heating"
+    ],
     "Heated rear window not working",
+    "Water in the headlight",
     [
      "Windscreen steaming up",
-     "condensation"
+     "condensation",
+     "Steamed up windows",
+     "Misted windows",
+     "Fogged windows"
     ],
-    "Frozen windscreen",
+    [
+     "Tree fell on it",
+     "Fallen tree"
+    ],
+    [
+     "Frozen windscreen",
+     "Iced up windscreen",
+     "Frosted windscreen"
+    ],
     "Frozen doors",
     [
      "Out of screen wash",
      "no screen wash"
     ],
     "Blocked washer jets",
-    "Worn wiper blades",
     "Leaking windscreen",
-    "Bad smell",
+    [
+     "Bad smell",
+     "Smell",
+     "Smelly car"
+    ],
     "Burning smell",
     [
      "Fuel leak",
@@ -5731,156 +6184,322 @@
     ],
     [
      "Loss of power",
-     "power loss"
+     "power loss",
+     "No power",
+     "Losing power"
     ],
-    "Limp mode",
+    [
+     "Limp mode",
+     "Limp home mode"
+    ],
     "Poor acceleration",
     "Poor fuel economy",
     "Rough idle",
+    [
+     "Tappets",
+     "Noisy tappets"
+    ],
     "Backfiring",
+    "Crankshaft sensor",
     [
      "Struggling to start",
      "hard to start"
     ],
+    "Camshaft sensor",
     "Battery drain",
     "Corroded battery terminals",
+    [
+     "Mass air flow sensor",
+     "MAF sensor",
+     "Air flow meter"
+    ],
     "Loose battery",
-    "Parking sensor fault",
-    "Tyre pressure warning light",
+    [
+     "Throttle body",
+     "Throttle"
+    ],
+    [
+     "Parking sensor fault",
+     "Parking sensors"
+    ],
+    [
+     "Pre-ignition",
+     "Pinking"
+    ],
+    [
+     "Tyre pressure warning light",
+     "TPMS",
+     "TPMS fault"
+    ],
+    [
+     "Oil pressure",
+     "Low oil pressure"
+    ],
     [
      "ABS fault",
      "abs light"
     ],
+    "Burning oil",
     [
      "Airbag light",
-     "airbag fault"
+     "airbag fault",
+     "Airbag warning light"
     ],
     "Software glitch",
+    "Oil contamination",
     "Touchscreen not working",
-    "Broken aerial",
+    [
+     "Cracked engine block",
+     "Engine block"
+    ],
+    [
+     "Broken aerial",
+     "Aerial",
+     "Snapped aerial"
+    ],
+    [
+     "Big end bearing",
+     "Big end gone",
+     "Big end"
+    ],
     [
      "Lost number plate",
      "broken number plate"
     ],
     [
+     "Cylinder head",
+     "Warped cylinder head"
+    ],
+    [
      "Cloudy headlights",
      "faded headlights"
     ],
-    "Chipped paint",
+    [
+     "Wet belt failure",
+     "Wet belt"
+    ],
     [
      "Broken bumper",
      "bumper falling off"
     ],
     "Hail damage",
+    "Engine mounts",
     "Bird poo",
+    "Solenoid",
     "Flood damage",
+    [
+     "Earth fault",
+     "Bad earth"
+    ],
     [
      "Rodent damage",
      "mice chewing wires"
     ],
+    "Short circuit",
     "Rusty wheel arches",
+    [
+     "Slave cylinder",
+     "Clutch slave cylinder"
+    ],
     "Rusty sills",
     "Broken axle",
+    "Release bearing",
     [
      "CV joint",
      "broken driveshaft",
-     "driveshaft"
+     "driveshaft",
+     "Worn CV joint"
+    ],
+    [
+     "Clutch pedal stuck",
+     "Clutch pedal"
     ],
     "Split CV boot",
+    "Mechatronic unit",
     [
      "Wishbone",
      "broken suspension arm"
     ],
+    "Brake drums",
     "Anti-roll bar",
+    "Brake shoes",
     [
      "Worn bushes",
      "bushes"
     ],
-    "Crankshaft",
+    [
+     "Crankshaft",
+     "Broken crankshaft"
+    ],
+    [
+     "Electronic handbrake fault",
+     "Electronic parking brake"
+    ],
     "Camshaft",
+    "Drop links",
     [
      "Pistons",
      "piston rings"
     ],
+    "Air suspension",
     "Bent valves",
+    "Top mounts",
     "Cracked cylinder head",
+    [
+     "Undertray hanging off",
+     "Undertray"
+    ],
     [
      "Thrown rod",
      "con rod"
     ],
     "Oil light",
+    "Alloy corrosion",
     "Oil pump",
+    "Tyre valve",
     "Oil filter",
+    "Fuel sender",
     [
      "Air filter",
      "blocked air filter"
     ],
+    "Vapour lock",
     [
      "Cracked sump",
      "sump damage"
     ],
-    "Carburettor",
+    "Airlock",
+    [
+     "Carburettor",
+     "Carb"
+    ],
     "Choke",
+    "Frozen radiator",
     "Distributor",
+    [
+     "Diesel waxing",
+     "Waxed diesel"
+    ],
     [
      "Ignition coil",
      "coil pack"
     ],
+    "Tree sap",
     [
      "Ignition",
-     "ignition barrel"
+     "ignition barrel",
+     "Faulty ignition"
     ],
+    "Door hinge",
     "Intercooler",
+    [
+     "Petrol flap stuck",
+     "Fuel flap"
+    ],
     [
      "Belt tensioner",
      "tensioner"
     ],
     "Torque converter",
-    "Differential",
+    [
+     "Child lock stuck",
+     "Child lock"
+    ],
+    [
+     "Differential",
+     "Diff"
+    ],
+    "Rev counter",
     "Prop shaft",
+    "Temperature gauge",
     "Transmission fluid leak",
+    [
+     "Clocked",
+     "Clocking"
+    ],
     "Power steering leak",
-    "Wheel balancing",
-    "Warped brake discs",
+    [
+     "Start-stop not working",
+     "Start-stop"
+    ],
+    [
+     "Wheel balancing",
+     "Unbalanced wheels",
+     "Wheels out of balance"
+    ],
     "Brake servo",
+    "Keys stuck in the ignition",
     "Spongy brakes",
-    "Stuck in mud",
+    "Charging port",
+    [
+     "Stuck in mud",
+     "Stuck in the mud"
+    ],
+    "Battery fire",
     "Stuck in snow",
+    [
+     "Hybrid battery",
+     "Hybrid battery failure"
+    ],
     "Aquaplaning",
+    "Phantom braking",
     "Skidding",
     "Broken roof rack",
+    "Runaway diesel",
     "Broken tow bar",
+    [
+     "Squirrel in the engine",
+     "Cat in the engine"
+    ],
     "Catalytic converter theft",
+    "Wasps' nest",
     [
      "Electric car battery degradation",
-     "loss of range"
+     "loss of range",
+     "Battery degradation"
     ],
+    "Graffiti",
     [
      "Won't charge",
      "charging fault"
     ],
-    "Recall",
+    "Egged",
+    [
+     "Recall",
+     "Safety recall"
+    ],
     [
      "Fuel pump relay",
      "relay"
     ],
+    "Sugar in the petrol tank",
     "Broken sun visor",
+    "Vacuum leak",
     [
      "Stained seats",
      "torn seats"
     ],
+    [
+     "Engine sludge",
+     "Sludge"
+    ],
     "Broken heated seats",
     [
-     "Dead headlight bulb",
-     "headlight bulb"
+     "Synchromesh",
+     "Synchro"
     ],
     "Reversing camera fault",
+    "Cracked dashboard",
     "Reversing light not working",
     "Number plate light not working",
+    "Sun damage",
     "Cruise control not working",
     "Broken gearstick",
     "Fluid leak",
-    "Dashcam not working",
+    [
+     "Dashcam not working",
+     "Dashcam"
+    ],
     "Broken parcel shelf",
     "No spare tyre",
     [

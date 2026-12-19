@@ -4243,7 +4243,11 @@
    "text": "Name an Italian drink or drinks brand (not wine)",
    "answers": [
     "Aperol",
-    "Peroni",
+    [
+     "Peroni",
+     "birra peroni",
+     "peroni beer"
+    ],
     "Campari",
     "Limoncello",
     "Amaretto",
@@ -4260,7 +4264,8 @@
     ],
     [
      "Birra Moretti",
-     "Moretti"
+     "Moretti",
+     "moretti beer"
     ],
     "Grappa",
     "Cinzano",
@@ -4303,8 +4308,14 @@
      "Gassosa",
      "Gazzosa"
     ],
-    "Estathé",
-    "Amaro Montenegro",
+    [
+     "Estathé",
+     "esta the"
+    ],
+    [
+     "Amaro Montenegro",
+     "Montenegro"
+    ],
     [
      "Amaro Nonino",
      "Nonino"
@@ -4313,8 +4324,14 @@
      "Amaro Lucano",
      "Lucano"
     ],
-    "Amaro del Capo",
-    "Braulio",
+    [
+     "Amaro del Capo",
+     "Vecchio Amaro del Capo"
+    ],
+    [
+     "Braulio",
+     "Amaro Bràulio"
+    ],
     [
      "Ramazzotti",
      "Amaro Ramazzotti"
@@ -4325,7 +4342,6 @@
      "Amaro Ciociaro",
      "CioCiaro"
     ],
-    "Vecchio Amaro del Capo",
     "Disaronno Velvet",
     "Black Sambuca",
     "Luxardo Amaretto",
@@ -4343,35 +4359,55 @@
      "Genepì",
      "Genepy"
     ],
-    "Nardini",
-    "Grappa Nonino",
-    "Bortolo Nardini",
-    "Poli",
-    "Sambuca Molinari",
-    "Molinari",
+    [
+     "Nardini",
+     "Bortolo Nardini"
+    ],
+    [
+     "Grappa Nonino",
+     "Nonino Grappa"
+    ],
+    [
+     "Poli",
+     "Jacopo Poli"
+    ],
+    [
+     "Molinari",
+     "Sambuca Molinari"
+    ],
     "Romana Sambuca",
     "Ramazzotti Sambuca",
     "Vecchia Romagna",
     "Stock",
     "Stock 84",
-    "Borghetti",
-    "Caffè Borghetti",
+    [
+     "Borghetti",
+     "Caffè Borghetti"
+    ],
     "Tuaca",
     "Galliano L'Autentico",
-    "Liquore Strega",
+    [
+     "Strega",
+     "Liquore Strega"
+    ],
     "Nocello",
     "Mandarinetto",
     "Rosolio",
     "Martini Bitter",
-    "Select Aperitivo",
+    [
+     "Select",
+     "Select Aperitivo"
+    ],
     [
      "Cappelletti",
      "Aperitivo Cappelletti"
     ],
     "Contratto",
     "Biancosarti",
-    "Rabarbaro Zucca",
-    "Zucca",
+    [
+     "Rabarbaro Zucca",
+     "Zucca"
+    ],
     [
      "China Martini",
      "Elixir di China"
@@ -4379,7 +4415,10 @@
     "Cynar 70",
     "Vermouth di Torino",
     "Peroni Gran Riserva",
-    "Birra Messina",
+    [
+     "Messina",
+     "Birra Messina"
+    ],
     "Forst",
     [
      "Poretti",
@@ -4411,6 +4450,10 @@
     "Limoncino",
     "Meloncello",
     "Crema di limoncello",
+    [
+     "Mocha",
+     "mocaccino"
+    ],
     "Fragolino",
     "Vin Brulé",
     "Caffè corretto",
@@ -4419,6 +4462,10 @@
     "Latte macchiato",
     "Marocchino",
     "Bicerin",
+    [
+     "Coffee",
+     "Italian coffee"
+    ],
     "Affogato",
     "Granita",
     "Chinotto San Pellegrino",
@@ -4426,7 +4473,6 @@
      "Aranciata Rossa",
      "San Pellegrino Aranciata Rossa"
     ],
-    "Strega",
     [
      "Fernet-Branca",
      "Fernet Branca",
@@ -4436,34 +4482,50 @@
     "Nocino",
     "Amaro",
     "Cynar",
-    "Nastro Azzurro",
+    "Iced coffee",
+    [
+     "Nastro Azzurro",
+     "Peroni Nastro Azzurro"
+    ],
     "Menabrea",
     "Ichnusa",
-    "Messina",
     [
      "Averna",
      "Amaro Averna"
     ],
-    "Montenegro",
-    "Select",
-    "Punt e Mes",
+    [
+     "Punt e Mes",
+     "punt y mes"
+    ],
     "Maraschino",
     "Luxardo",
     "Chinotto",
+    "Iced latte",
     "Illy",
-    "Lavazza",
+    [
+     "Lavazza",
+     "lavazza coffee"
+    ],
     [
      "Sanbittèr",
      "Sanbitter"
     ],
-    "Aranciata",
+    [
+     "Aranciata",
+     "san pellegrino orange",
+     "san pellegrino aranciata"
+    ],
     "Cocchi Americano",
     "Cocchi Vermouth di Torino",
     "Del Professore",
     "Mancino",
     "Martini Riserva Speciale",
+    "Italian soda",
     "Martini Fiero",
-    "Martini Extra Dry",
+    [
+     "Martini Extra Dry",
+     "martini dry"
+    ],
     "Martini Rosato",
     "Cinzano Rosso",
     "Cinzano Bianco",
@@ -4473,6 +4535,7 @@
     ],
     "Amaro Sibilla",
     "Varnelli",
+    "Cynar Spritz",
     "Amaro dell'Etna",
     "Amaro Santa Maria al Monte",
     "Amaro Abano",
@@ -4482,9 +4545,13 @@
      "Pallini",
      "Pallini Limoncello"
     ],
-    "Villa Massa",
+    [
+     "Villa Massa",
+     "Villa Massa Limoncello"
+    ],
     "Limoncello di Capri",
     "Vov",
+    "Campari and tonic",
     "Bombardino",
     "Alchermes",
     [
@@ -4502,6 +4569,7 @@
      "Grappa Berta",
      "Berta"
     ],
+    "Martini Dolce",
     "Bocchino",
     "Marolo",
     "Sibona",
@@ -4513,6 +4581,7 @@
      "Peroni 0.0",
      "Peroni Libera"
     ],
+    "Martini Vibrante",
     "Peroni Capri",
     "Birrificio Italiano",
     "Lambrate",
@@ -4526,20 +4595,24 @@
     "Birra Antoniana",
     [
      "San Pellegrino Limonata",
-     "Limonata"
+     "Limonata",
+     "san pellegrino lemon"
     ],
+    "Martini Floreale",
     "San Pellegrino Melograno e Arancia",
     "Pompelmo",
     [
      "Cedrata",
      "Cedrata Tassoni",
-     "Tassoni"
+     "Tassoni",
+     "tassoni soda"
     ],
     "Galvanina",
     "Lurisia",
     "Chinò",
     "Beverly",
     "Uliveto",
+    "Nastro Azzurro 0.0",
     "Rocchetta",
     "Vera",
     "Fiuggi",
@@ -4579,38 +4652,59 @@
      "Caffè d'orzo",
      "Orzo"
     ],
+    "Pirlo",
     [
      "Cioccolata calda",
      "Italian hot chocolate",
      "Hot Chocolate"
     ],
     "Cappuccino freddo",
+    "Campari Shakerato",
     "Ammazzacaffè",
     [
      "Negroni Sbagliato",
      "Sbagliato"
     ],
+    "Savoia Americano",
     "Garibaldi",
     "Puccini",
+    "Fiorente",
     "Tintoretto",
+    [
+     "Malfy Rosa",
+     "Malfy Gin Rosa"
+    ],
     "Limoncello Spritz",
     "Campari Spritz",
+    "Zabov",
     "Campari Orange",
     "Select Spritz",
+    "Fabbri",
     "Cardinale",
+    "Orzata",
     "Americano Perfecto",
     [
      "Sambuca con la mosca",
      "Con la mosca"
     ],
+    "Caffè in ghiaccio",
     "Grappa di Barolo",
     "Grappa di Prosecco",
+    [
+     "Caffè al ginseng",
+     "ginseng coffee"
+    ],
     "Grappa barricata",
     "Liquore al caffè",
+    [
+     "Caffè con panna",
+     "espresso con panna"
+    ],
     [
      "Liquore alla liquirizia",
      "Liquirizia"
     ],
+    "Santal",
     [
      "Liquore di finocchietto",
      "Finocchietto"
@@ -4620,133 +4714,199 @@
      "Pistachio liqueur",
      "Pistacchio"
     ],
+    "Yoga",
     "Crema di melone",
     "Nocino di Modena",
+    "Zuegg",
     "Aperitivo",
     "Limoncé",
+    "Valfrutta",
     "Bottega",
+    "Costadoro",
     "Arancello",
     [
      "Gianduiotto",
      "Gianduja Liqueur"
     ],
+    "Caffè Mauro",
     "Sassolino",
     "Ratafia",
+    "Musetti",
     "Galliano Vanilla",
     "Galliano Ristretto",
+    "Gimoka",
     "Vermouth",
+    "Covim",
     "Martini Riserva",
     "Cinzano Extra Dry",
+    "Bristot",
     "Gancia",
     "O'ndina",
+    "Filicori Zecchini",
     "Roberto Cavalli",
     "Amaretto Sour",
+    "Caffè Corsini",
     "Tiziano",
+    "Izzo",
     "Latte",
     "Doppio",
+    "Attibassi",
     "Espresso Doppio",
     [
      "Americano Coffee",
      "Caffè Americano"
     ],
+    "Niasca Portofino",
     [
      "Caffè Crema",
      "Crema di Caffè"
     ],
     "Espressino",
+    "Molecola",
     [
      "San Pellegrino Clementina",
      "Clementina"
     ],
+    "Plose",
     "San Pellegrino Zero",
     "Brio",
+    "Maniva",
     [
      "Latte di Mandorla",
      "Almond Milk"
     ],
     "Barbajada",
+    "San Bernardo",
     "Birra",
+    "Guizza",
     [
      "Moretti Sale di Mare",
      "Birra Moretti Sale di Mare"
     ],
     "Peroni Red",
+    "Egeria",
     "Collesi",
     "Moretti Lager",
+    "Acqua frizzante",
     "Rinomato",
     "ISOLABELLA",
+    "Ichnusa Ambra Limpida",
     "Amaro dell'Erborista",
+    "Menabrea Ambrata",
     [
      "Amaretto Adriatico",
      "Adriatico"
     ],
     "Lazzaroni Amaretto",
     [
+     "Moretti Filtrata a Freddo",
+     "Birra Moretti Filtrata a Freddo"
+    ],
+    [
      "Antica Raspberry",
      "Raspberry Sambuca"
     ],
     "San Pellegrino Essenza",
+    "Brewfist",
     "Amaro Tosolini",
-    "Amaro Bràulio",
     [
      "Amaro Quintessentia",
      "quintessentia"
     ],
+    "Extraomnes",
     "Amaro Santoni",
+    "Almond '22",
     "Amaro Camatti",
     "Cardamaro",
+    "Mastri Birrai Umbri",
     "Barolo Chinato",
     "Cocchi Barolo Chinato",
+    "Amaro Jannamico",
     "Carpano Classico",
     "Carpano Bianco",
+    "Amaro Formidabile",
     [
      "Gozio",
      "amaretto gozio"
     ],
+    "Amaro Sfumato",
     [
      "Sambuca Vaccari",
      "vaccari"
     ],
     "Sambuca dei Cesari",
+    [
+     "Elisir Novasalus",
+     "Novasalus"
+    ],
     "Isolabella Sambuca",
     "Toschi",
+    [
+     "Aperitivo Nonino",
+     "L'Aperitivo Nonino"
+    ],
     "Luxardo Espresso",
     "Luxardo Sour Cherry Gin",
+    "Anisetta",
     "Luxardo Passione Nera",
+    "Mistrà",
     "Gran Gala",
     "Vecchia Romagna Etichetta Nera",
+    [
+     "Liquore d'alloro",
+     "laurino"
+    ],
     "Caffo",
     "Grappa Bianca",
+    "Ponce alla livornese",
     "Grappa di Moscato",
     "Grappa di Amarone",
+    "Punch Barbieri",
     "Grappa di Brunello",
+    "Caffè valdostano",
     "Grappa Julia",
-    "Jacopo Poli",
-    "Nonino Grappa",
     "Marzadro",
+    "Vermouth Rosso",
     "Segnana",
-    "Peroni Nastro Azzurro",
     "Birra Morena",
+    "Vermouth Bianco",
     "Quaglia",
+    "Vermouth Dry",
     "Bitter Bianco",
     "Spritz Veneziano",
+    [
+     "Candolini",
+     "Grappa Candolini"
+    ],
     [
      "Negroni Bianco",
      "white negroni"
     ],
     "Bicicletta",
+    [
+     "Puni",
+     "Puni whisky"
+    ],
     "Acqua minerale",
     "Caffè leccese",
+    "Italian brandy",
     [
      "Moka",
      "moka coffee"
     ],
+    "Gin del Professore",
     "Acquavite",
     "Mirto Rosso",
+    [
+     "VII Hills",
+     "VII Hills gin"
+    ],
     "Zedda Piras",
     "Rosolio di Bergamotto",
+    "Rivo Gin",
     "Malfy Con Limone",
     "Malfy Con Arancia",
+    "Mi-To",
     "Malfy Originale",
     "Villa Ascenti",
     [
@@ -4765,7 +4925,6 @@
     "Bottega Limoncino",
     "Bottega Pistacchio",
     "Bottega Gianduia",
-    "Villa Massa Limoncello",
     "Rabarbaro",
     "Amalfi Spritz",
     [

@@ -1277,7 +1277,10 @@
    "text": "Name something that can cause an explosion or blast in Minecraft (as of 2026)",
    "answers": [
     "Creeper",
-    "TNT",
+    [
+     "TNT",
+     "Primed TNT"
+    ],
     [
      "Ghast",
      "Ghast Fireball",
@@ -1288,9 +1291,15 @@
      "TNT Minecart",
      "Minecart with TNT"
     ],
+    "Breeze",
     [
      "End Crystal",
      "Ender Crystal"
+    ],
+    [
+     "Wind Burst",
+     "Mace",
+     "Mace with Wind Burst"
     ],
     [
      "Bed",
@@ -1298,11 +1307,16 @@
     ],
     "Wither",
     "Respawn Anchor",
-    "Wither Skull",
+    "Underwater TNT",
+    [
+     "Wither Skull",
+     "Blue Wither Skull"
+    ],
     [
      "Sulfur Cube",
      "Sulfur Cube with TNT"
     ],
+    "Lab Table",
     [
      "Firework Rocket",
      "Firework"
@@ -1690,8 +1704,14 @@
    ],
    "text": "Name an item that you can craft nine of into a single storage block in Minecraft (such as nine iron ingots)",
    "answers": [
-    "Iron Ingot",
-    "Gold Ingot",
+    [
+     "Iron Ingot",
+     "Iron"
+    ],
+    [
+     "Gold Ingot",
+     "Gold"
+    ],
     "Diamond",
     "Emerald",
     "Coal",
@@ -1703,12 +1723,19 @@
      "Lapis Lazuli",
      "Lapis"
     ],
-    "Copper Ingot",
-    "Netherite Ingot",
+    [
+     "Copper Ingot",
+     "Copper"
+    ],
+    [
+     "Netherite Ingot",
+     "Netherite"
+    ],
     "Wheat",
     [
      "Slime Ball",
-     "Slimeball"
+     "Slimeball",
+     "Slime"
     ],
     [
      "Melon Slice",
@@ -1716,12 +1743,18 @@
     ],
     "Bone Meal",
     "Nether Wart",
-    "Resin Clump",
+    [
+     "Resin Clump",
+     "Resin"
+    ],
     "Raw Iron",
     "Bamboo",
     "Raw Gold",
     "Raw Copper",
-    "Dried Kelp"
+    [
+     "Dried Kelp",
+     "Kelp"
+    ]
    ]
   },
   {
@@ -3327,16 +3360,28 @@
     "Mario Tennis",
     [
      "Super Mario RPG",
-     "Mario RPG"
+     "Mario RPG",
+     "Legend of the Seven Stars"
     ],
     "Mario Golf",
     "Super Mario Maker",
     "Mario Tennis Aces",
     "Super Paper Mario",
-    "Paper Mario: The Thousand-Year Door",
-    "Mario + Rabbids Sparks of Hope",
+    [
+     "Paper Mario: The Thousand-Year Door",
+     "Thousand-Year Door",
+     "TTYD"
+    ],
+    [
+     "Mario + Rabbids Sparks of Hope",
+     "Sparks of Hope"
+    ],
     "Dr. Luigi",
-    "Mario Power Tennis",
+    "WarioWare",
+    [
+     "Mario Power Tennis",
+     "Power Tennis"
+    ],
     "Hotel Mario",
     "Dr. Mario",
     [
@@ -3351,6 +3396,7 @@
      "Mario Rabbids",
      "Mario Plus Rabbids"
     ],
+    "Wario Land",
     "Super Mario Run",
     "Mario Paint",
     [
@@ -3387,41 +3433,83 @@
      "Dance Dance Revolution: Mario Mix",
      "Mario Mix"
     ],
+    "Yoshi's Island",
     [
      "Mario Hoops 3-on-3",
      "Mario Hoops"
     ],
     "Mario Sports Superstars",
-    "Mario Slam Basketball",
+    "Yoshi's Story",
+    [
+     "Mario Slam Basketball",
+     "Mario Basketball"
+    ],
     "Wrecking Crew",
+    "Yoshi's Crafted World",
     "Mario's Time Machine",
     "Mario's Early Years",
+    "Yoshi's Woolly World",
     "Mario Clash",
     "Mario & Wario",
+    "Yoshi and the Mysterious Book",
     "Yoshi's Cookie",
     [
      "Mario Bros.",
      "Mario Brothers"
     ],
+    "Wario World",
     [
      "Mario & Sonic at the Olympic Games",
      "Mario and Sonic"
     ],
     "Mario Artist",
-    "Mario & Luigi: Superstar Saga",
+    [
+     "WarioWare, Inc.",
+     "WarioWare, Inc.: Mega Microgames!"
+    ],
+    [
+     "Mario & Luigi: Superstar Saga",
+     "Superstar Saga"
+    ],
     "Luigi's Mansion 3",
-    "Luigi's Mansion: Dark Moon",
+    "WarioWare: Smooth Moves",
+    [
+     "Luigi's Mansion: Dark Moon",
+     "Luigi's Mansion 2",
+     "Dark Moon"
+    ],
     "Super Mario Maker 2",
-    "Paper Mario: The Origami King",
-    "Mario Golf: Super Rush",
-    "Mario & Luigi: Bowser's Inside Story",
+    "WarioWare: Get It Together!",
+    [
+     "Paper Mario: The Origami King",
+     "Origami King"
+    ],
+    [
+     "Mario Golf: Super Rush",
+     "Super Rush"
+    ],
+    "WarioWare: Move It!",
+    [
+     "Mario & Luigi: Bowser's Inside Story",
+     "Bowser's Inside Story"
+    ],
     "Mario & Luigi: Partners in Time",
+    "Luigi's Mansion Arcade",
     "Mario & Luigi: Dream Team",
     "Mario & Luigi: Paper Jam",
-    "Mario & Luigi: Brothership",
+    [
+     "Yoshi",
+     "Mario & Yoshi"
+    ],
+    [
+     "Mario & Luigi: Brothership",
+     "Brothership"
+    ],
     "Paper Mario: Sticker Star",
+    "Wario's Woods",
     "Paper Mario: Color Splash",
     "Dr. Mario World",
+    "NES Open Tournament Golf",
     "Dr. Mario 64",
     "Mario Tennis Open",
     "Mario Tennis: Ultra Smash",
@@ -3430,36 +3518,89 @@
     "Mario Golf: World Tour",
     "Mario Golf: Advance Tour",
     "Mario Tennis: Power Tour",
+    "WarioWare Gold",
+    "WarioWare: Touched!",
     "Mario & Sonic at the Olympic Winter Games",
+    "WarioWare: Twisted!",
     "Mario & Sonic at the London 2012 Olympic Games",
+    "WarioWare: D.I.Y.",
+    "Game & Wario",
     "Mario & Sonic at the Rio 2016 Olympic Games",
+    "Wario Land 3",
     "Mario & Sonic at the Olympic Games Tokyo 2020",
+    "Wario Land 4",
+    "Wario Land II",
     "Mario & Sonic at the Sochi 2014 Olympic Winter Games",
+    [
+     "Wario Land: Shake It!",
+     "Wario Land: The Shake Dimension"
+    ],
     "Mario's Tennis",
+    "Virtual Boy Wario Land",
     "Mario's Super Picross",
+    "Wario: Master of Disguise",
+    "Wario Blast: Featuring Bomberman!",
     "Mario vs. Donkey Kong 2: March of the Minis",
+    "Yoshi's New Island",
     "Mario vs. Donkey Kong: Minis March Again!",
+    "Yoshi's Island DS",
+    "Yoshi Touch & Go",
     "Mario vs. Donkey Kong: Mini-Land Mayhem!",
+    [
+     "Yoshi Topsy-Turvy",
+     "Yoshi's Universal Gravitation"
+    ],
     "Mario and Donkey Kong: Minis on the Move",
+    "Yoshi's Safari",
     "Mario vs. Donkey Kong: Tipping Stars",
+    "Poochy & Yoshi's Woolly World",
+    "Wrecking Crew '98",
     "Mini Mario & Friends: Amiibo Challenge",
+    "Mario Artist: Communication Kit",
     "Dr. Mario: Miracle Cure",
+    "Mario Roulette",
+    "Mario Calculator",
     "Dr. Mario Online Rx",
+    "Mario Clock",
     "Dr. Mario Express",
+    "Photos with Mario",
+    "Puzzle & Dragons: Super Mario Bros. Edition",
     "Dr. Mario & Puzzle League",
+    [
+     "Fortune Street",
+     "Boom Street"
+    ],
     "Tetris & Dr. Mario",
+    "Excitebike: Bun Bun Mario Battle",
     "Mario's Cement Factory",
+    "Undake 30: Same Game",
+    "Luigi's Hammer Toss",
     "Mario's Bombs Away",
+    "Princess Toadstool's Castle Run",
     "Mario the Juggler",
+    "Mario's Egg Catch",
+    "I Am a Teacher: Super Mario Sweater",
     "Mario's Game Gallery",
+    "Super Mario Bros. & Friends: When I Grow Up",
     "Mario's FUNdamentals",
+    "Super Mario Bros. Print World",
+    "Famicom Grand Prix II: 3D Hot Rally",
     "Mario Teaches Typing 2",
+    "Mario Bowl",
     "Mario Artist: Paint Studio",
+    "Mario Undōkai",
     "Mario Artist: Talent Studio",
+    "Super Mario Fushigi no Janjan Land",
+    "Guru Guru Mario",
     "Mario Artist: Polygon Studio",
+    "Hello, Yoshi",
     "Punch Ball Mario Bros.",
+    "Hello, Luigi",
+    "Hello, Peach",
     "Mario Bros. Special",
+    "Mario Family",
     "Super Mario Maker for Nintendo 3DS",
+    "Super Mario Attack",
     "Luigi's Mansion 2 HD",
     "Mario's Time Machine Deluxe",
     "Mario no Photopi",
@@ -4840,17 +4981,21 @@
      "ACR 6.8",
      "ACR"
     ],
+    "MK14",
     [
      "UMP45",
      "UMP"
     ],
     [
      "Barrett .50cal",
-     "Barrett"
+     "Barrett",
+     ".50 cal",
+     "Barrett M82"
     ],
     [
      "SPAS-12",
-     "SPAS12"
+     "SPAS12",
+     "SPAS"
     ],
     [
      "AA-12",
@@ -4858,16 +5003,38 @@
     ],
     "FAD",
     "Type 95",
-    "G36C",
+    [
+     "G36C",
+     "G36"
+    ],
     "CM901",
     "PP90M1",
+    [
+     "P99",
+     "Walther P99"
+    ],
     [
      "PM-9",
      "PM9"
     ],
+    "M14 EBR",
     "MP7",
-    "Vector",
-    "Striker",
+    [
+     "Vector",
+     "Kriss Vector"
+    ],
+    [
+     "AK-74u",
+     "AKS-74U"
+    ],
+    [
+     "Striker",
+     "Striker 12"
+    ],
+    [
+     "M1911",
+     "Colt 45"
+    ],
     [
      "USAS-12",
      "USAS12"
@@ -4876,11 +5043,24 @@
      "KSG 12",
      "KSG"
     ],
+    "Minigun",
     "M1014",
-    "Model 1887",
-    "L118A",
+    [
+     "Model 1887",
+     "1887"
+    ],
+    "XM25",
+    [
+     "L118A",
+     "L118A1"
+    ],
+    [
+     "M320 GLM",
+     "M320"
+    ],
     "MSR",
     "RSASS",
+    "M240",
     "Dragunov",
     "AS50",
     [
@@ -4892,25 +5072,71 @@
      "M60E4",
      "M60"
     ],
+    "M21",
     [
      "PKP Pecheneg",
      "PKP"
     ],
+    "Ranger",
     "MG36",
-    "G18",
-    "M9",
+    [
+     "G18",
+     "Glock 18",
+     "Glock"
+    ],
+    [
+     "Browning M2",
+     "M2 Browning"
+    ],
+    [
+     "M9",
+     "Beretta M9",
+     "Beretta"
+    ],
+    "Mk 19",
     [
      "USP .45",
      "USP"
     ],
+    "DShK",
     "Five-seven",
-    "Desert Eagle",
+    "Mk 47 Mod 0",
+    [
+     "Desert Eagle",
+     "Deagle"
+    ],
     "MP412",
-    "44 Magnum",
-    "FMG9",
+    [
+     "M61 Vulcan Cannon",
+     "M61 Vulcan"
+    ],
+    [
+     "44 Magnum",
+     "Magnum"
+    ],
+    [
+     "Remote Turret",
+     "Sentry Gun"
+    ],
+    [
+     "FMG9",
+     "FMG"
+    ],
+    [
+     "Bofors 40mm",
+     "Bofors"
+    ],
     "MP9",
-    "Skorpion",
+    [
+     "Skorpion",
+     "Scorpion"
+    ],
+    "Starstreak",
     "Javelin",
+    [
+     "Phalanx CIWS",
+     "Phalanx"
+    ],
     [
      "RPG-7",
      "RPG"
@@ -6332,9 +6558,9 @@
      "Hang Em High"
     ],
     "Ascension",
-    "Chiller",
     "Damnation",
     "Guardian",
+    "Chill Out",
     [
      "The Pit",
      "Pit"
@@ -6349,52 +6575,204 @@
     "Gephyrophobia",
     "Danger Canyon",
     "Beaver Creek",
+    "Sword Base",
+    "Countdown",
     "Death Island",
+    "Zealot",
+    "Powerhouse",
+    "Boardwalk",
     "Ice Fields",
+    "Reflection",
+    "Spire",
     "Infinity",
+    "Hemorrhage",
+    "Boneyard",
     "Timberland",
+    "Forge World",
+    "The Cage",
+    "Haven",
     "Carousel",
+    "Ragnarok",
+    "Exile",
     "Longest",
+    "Adrift",
+    "Abandon",
+    "Solace",
     "Battle Creek",
+    "Longbow",
+    "Complex",
     "Coagulation",
+    "Coliseum",
+    "Truth",
     "Burial Mounds",
+    "Plaza",
+    "The Rig",
+    "Recharge",
     "Colossus",
+    "Bazaar",
+    "Aquarius",
     "Containment",
+    "Live Fire",
+    "Streets",
     "Foundation",
+    "Launch Site",
+    "Behemoth",
+    "Fragmentation",
     "Headlong",
+    "Highpower",
+    "Deadlock",
     "Waterworks",
+    "Citadel",
+    "Zenith",
+    "Lockdown",
     "Warlock",
+    "Stonetown",
+    "Bloodline",
     "Terminal",
+    "Warlord",
+    "Shrine",
     "Tombstone",
+    "Breakpoint",
+    "Anchor 9",
+    "Tempest",
     "Turf",
+    "Asylum",
+    "Pinnacle",
     "Uplift",
+    "Forge Island",
     "Backwash",
     "Elongation",
     "Gemini",
     "Relic",
+    "Chiron TL-34",
+    "Icebox",
+    "Highlands",
+    "Condemned",
+    "Paradiso",
     "District",
+    "Uncaged",
+    "Arena Zealot",
+    "Penance",
+    "Battle Canyon",
+    "High Noon",
     "Ivory Tower",
+    "Breakneck",
+    "Ridgeline",
+    "Solitary",
+    "Meltdown",
+    "Vortex",
     "Sanctuary",
+    "Impact",
+    "Erosion",
+    "Ravine",
+    "Harvest",
+    "Shatter",
     "Desolation",
+    "Wreckage",
+    "Landfall",
+    "Monolith",
+    "Skyline",
+    "Daybreak",
     "Narrows",
+    "Outcast",
+    "Perdition",
+    "Pitfall",
+    "Vertigo",
+    "Settler",
     "Epitaph",
+    "Relay",
+    "Ascent",
+    "Grifball Court",
+    "Awash",
+    "Nebula",
     "Snowbound",
+    "Remnant",
+    "Skyward",
+    "Regret",
+    "Fathom",
+    "Eden",
+    "Empire",
     "Sandtrap",
+    "Overgrowth",
+    "Riptide",
+    "Torque",
+    "Tyrant",
+    "Mercy",
     "Last Resort",
+    "Stasis",
+    "Molten",
+    "Array",
+    "Altitude",
+    "Pegasus",
     [
      "Rat's Nest",
      "Rats Nest"
     ],
+    "Trident",
+    "Crossfire",
+    "Antifreeze",
+    "Attack on Sanctum",
+    "Battle of Noctus",
     "Standoff",
+    "Skirmish at Darkstar",
+    "Dispatch",
+    "Prospect",
+    "Summit",
+    "Temple",
     "Isolation",
+    "Urban",
+    "Orion",
+    "Gambol",
+    "Guillotine",
+    "Entombed",
     "Construct",
+    "Tidal",
+    "Trench",
+    "Recurve",
+    "Basin",
+    "Depths",
     "Cold Storage",
+    "Parallax",
+    "Alpine",
+    "Glacier",
+    "Barrens",
+    "Raid on Apex 7",
     "Avalanche",
+    "March on Stormbreak",
+    "Escape from A.R.C.",
+    "Breakout Arena",
+    "Argyle",
+    "Breaker",
     "Blackout",
+    "Catalyst",
+    "Detachment",
+    "Empyrean",
+    "Cliffhanger",
+    "Chasm",
     "Ghost Town",
+    "Oasis",
+    "Scarr",
+    "Forbidden",
+    "Forest",
+    "Illusion",
     "Foundry",
+    "Prism",
+    "Dredge",
+    "Solitude",
+    "Arid",
+    "Barrage",
     "Heretic",
+    "Corrosion",
+    "Ecliptic",
+    "Elevation",
+    "House of Reckoning",
+    "Institute",
     "Orbital",
+    "Interference",
+    "Mires",
+    "Permafrost",
+    "Seafloor",
+    "Void",
     "Sandbox",
     "Assembly",
     "Longshore"
@@ -9762,10 +10140,15 @@
     "Cosmo Canyon",
     [
      "Shinra Building",
-     "Shinra HQ"
+     "Shinra HQ",
+     "Shinra Headquarters",
+     "Shinra Tower"
     ],
     "Sector 7 Slums",
-    "Shinra Headquarters",
+    [
+     "Seventh Heaven",
+     "7th Heaven"
+    ],
     "Battle Square",
     "The Northern Cave",
     "Sector 7",
@@ -9774,53 +10157,136 @@
     "Kalm",
     "Wall Market",
     "Mideel",
+    "Sector 5",
     "Rocket Town",
-    "Wutai",
+    "Sector 6",
+    "Sector 5 Slums",
+    [
+     "Wutai",
+     "Wutai Village"
+    ],
+    "Sector 1",
     "Icicle Inn",
+    "Sector 8",
     [
      "Corel",
      "North Corel"
     ],
+    "Honey Bee Inn",
+    "Train Graveyard",
     "Fort Condor",
+    "Aerith's House",
     [
      "Forgotten Capital",
-     "City of the Ancients"
+     "City of the Ancients",
+     "Forgotten City"
     ],
-    "North Crater",
+    [
+     "Shinra Manor",
+     "Shinra Mansion"
+    ],
+    [
+     "North Crater",
+     "The Crater"
+    ],
+    [
+     "Chocobo Farm",
+     "Bill's Ranch",
+     "Chocobo Ranch"
+    ],
+    "Sleeping Forest",
     [
      "Sector 5 Church",
-     "Aerith's Church"
+     "Aerith's Church",
+     "The Church",
+     "Sector 5 Slums Church"
     ],
+    "Gaea's Cliff",
     "Temple of the Ancients",
+    "Whirlwind Maze",
+    "Cave of the Gi",
     [
      "Mt. Nibel",
      "Mount Nibel",
      "Mt Nibel"
     ],
+    "Lucrecia's Cave",
     "Mythril Mine",
-    "Gongaga",
+    [
+     "Mako Reactor 1",
+     "Sector 1 Reactor",
+     "No. 1 Reactor"
+    ],
+    [
+     "Gongaga",
+     "Gongaga Village"
+    ],
+    "Ghost Square",
+    [
+     "Midgar Slums",
+     "The Slums"
+    ],
     "Bone Village",
     "Great Glacier",
-    "Mount Corel",
-    "Don Corneo's Mansion",
+    [
+     "Mount Corel",
+     "Mt. Corel"
+    ],
+    [
+     "Don Corneo's Mansion",
+     "Corneo's Mansion"
+    ],
+    "Sector 4",
     "Junon Harbor",
-    "Shinra Cargo Ship",
+    "Sector 0",
+    [
+     "Shinra Cargo Ship",
+     "Cargo Ship"
+    ],
+    [
+     "Nibel Reactor",
+     "Nibelheim Reactor"
+    ],
     "Corel Prison",
-    "Gongaga Village",
+    "Corel Valley",
     "Chocobo Square",
+    "Corkscrew Tunnel",
     "Wonder Square",
+    [
+     "Sewer System",
+     "Midgar Sewers"
+    ],
+    "Under Junon",
     "Speed Square",
+    "Event Square",
     "North Mako Reactor",
-    "Sector 5 Reactor",
-    "Underwater Reactor",
+    "Round Square",
+    [
+     "Sector 5 Reactor",
+     "Mako Reactor 5",
+     "No. 5 Reactor"
+    ],
+    "Collapsed Expressway",
+    [
+     "Underwater Reactor",
+     "Junon Underwater Reactor"
+    ],
+    "Midgar Expressway",
     "Ancient Forest",
+    "Midgar Wasteland",
     "Materia Caves",
-    "Gelnika",
+    "Grasslands",
+    [
+     "Gelnika",
+     "Sunken Gelnika"
+    ],
+    "Marshes",
+    "Evergreen Park",
     "The Waterfall Cave",
+    "Promised Land",
     "Turtle's Paradise",
     "Pagoda of the Five Mighty Gods",
-    "Da-Chao Statue",
-    "The Crater"
+    "Da-Chao Statue"
    ]
   },
   {
@@ -9969,17 +10435,27 @@
      "New Vegas Strip"
     ],
     "Goodsprings",
-    "Lucky 38",
+    [
+     "Lucky 38",
+     "Lucky 38 Casino"
+    ],
     "Hoover Dam",
     "Primm",
     "Novac",
-    "Nellis Air Force Base",
+    [
+     "Nellis Air Force Base",
+     "Nellis",
+     "Nellis AFB"
+    ],
     "Vault 11",
     "Vault 22",
     "Vault 34",
     "Vault 19",
     "Vault 3",
-    "Hidden Valley",
+    [
+     "Hidden Valley",
+     "Hidden Valley Bunker"
+    ],
     "Westside",
     "Freeside",
     "Nipton",
@@ -9987,57 +10463,318 @@
     "Black Mountain",
     "Boulder City",
     "Jacobstown",
-    "Gomorrah",
-    "The Tops",
+    [
+     "Gomorrah",
+     "Gomorrah Casino"
+    ],
+    "Quarry Junction",
+    [
+     "The Tops",
+     "The Tops Casino"
+    ],
+    "The Divide",
     [
      "Ultra-Luxe",
      "Ultra Luxe"
     ],
+    [
+     "Zion Canyon",
+     "Zion",
+     "Zion National Park"
+    ],
     "Vault 21",
+    [
+     "Mojave Wasteland",
+     "The Mojave"
+    ],
     "Red Rock Canyon",
+    "Old Mormon Fort",
+    [
+     "Atomic Wrangler Casino",
+     "Atomic Wrangler"
+    ],
     "Cottonwood Cove",
+    "Silver Rush",
     "Nelson",
+    "Prospector Saloon",
     "Searchlight",
-    "Camp Forlorn Hope",
+    [
+     "Doc Mitchell's House",
+     "Doc Mitchell's"
+    ],
+    [
+     "Camp Forlorn Hope",
+     "Forlorn Hope"
+    ],
+    "Goodsprings Cemetery",
     "Mojave Outpost",
+    "Goodsprings Source",
     "Sloan",
+    "Vault 24",
     "Camp Golf",
+    [
+     "Dinky the T-Rex",
+     "Dinky the Dinosaur",
+     "Dinky"
+    ],
     "Repconn",
-    "Helios One",
-    "The Fort",
+    [
+     "Bison Steve Hotel",
+     "Bison Steve"
+    ],
+    [
+     "Helios One",
+     "Helios"
+    ],
+    "Vikki and Vance Casino",
+    [
+     "The Fort",
+     "Caesar's Fort"
+    ],
+    [
+     "Sunset Sarsaparilla Headquarters",
+     "Sunset Sarsaparilla HQ"
+    ],
     "Fortification Hill",
-    "Big MT",
-    "Sierra Madre",
+    "REPCONN Test Site",
+    [
+     "Big MT",
+     "Big Mountain",
+     "The Big Empty"
+    ],
+    [
+     "REPCONN Headquarters",
+     "REPCONN HQ"
+    ],
+    [
+     "Sierra Madre",
+     "Sierra Madre Casino"
+    ],
+    "The Sink",
+    "The Think Tank",
     "North Vegas Square",
+    "Hopeville",
     "Bitter Springs",
     "Camp Searchlight",
     "Gun Runners",
-    "Crimson Caravan Company",
-    "Legate's Camp",
-    "NCR Correctional Facility",
+    [
+     "Crimson Caravan Company",
+     "Crimson Caravan"
+    ],
+    [
+     "Legate's Camp",
+     "Legate Camp"
+    ],
+    "Dino Dee-lite Motel",
+    "Goodsprings Schoolhouse",
+    "Goodsprings General Store",
+    "Victor's Shack",
+    "Guardian Peak",
+    [
+     "NCR Correctional Facility",
+     "NCRCF"
+    ],
+    "Jean Sky Diving",
+    "Primm Pass",
+    "Nipton Town Hall",
+    "Nipton Hotel",
+    "Nipton Road Reststop",
+    "Nipton Road Pit Stop",
+    "Cerulean Robotics",
     "188 Trading Post",
+    "King's School of Impersonation",
+    "Mick & Ralph's",
+    "NCR Embassy",
+    "Michael Angelo's Workshop",
+    "Casa Madrid Apartments",
+    [
+     "Klamath Bob's Liquor Store",
+     "Klamath Bob's"
+    ],
+    "The Thorn",
     "NCR Sharecropper Farms",
+    "Las Vegas Boulevard Station",
+    [
+     "The Aces",
+     "The Aces Theater"
+    ],
+    "Brimstone",
+    "The Gourmand",
+    "Securitron Vault",
+    "Caesar's Tent",
+    "Legion Arena",
     "Grub n' Gulp Rest Stop",
-    "Great Khan Encampment",
-    "Abandoned BoS Bunker",
+    "Techatticup Mine",
+    "Malpais Legionnaire Camp",
+    "Legion Raid Camp",
+    "Dry Wells",
+    "Camp Willow",
+    "Great Khan Longhouse",
+    "Red Rock Drug Lab",
+    [
+     "Great Khan Encampment",
+     "Great Khan Camp"
+    ],
+    "Allied Technologies Offices",
+    "Black Rock Cave",
+    "Bloodborne Cave",
+    "Blue Paradise Vacation Rentals",
+    "Bonnie Springs",
+    "Boulder Beach Campground",
+    "Bradley's Shack",
+    "Brewer's Beer Bootlegging",
+    [
+     "Abandoned BoS Bunker",
+     "Abandoned Brotherhood of Steel Bunker"
+    ],
+    "Broc Flower Cave",
+    "Brooks Tumbleweed Ranch",
+    "Calada",
+    "California Sunset Drive-in",
+    "Callville Bay",
+    "Cannibal Johnson's Cave",
+    "Canyon Wreckage",
     "Remnants Bunker",
+    "Cap Counterfeiting Shack",
+    "Cassidy Caravans Wreckage",
+    "Cazador Nest",
+    "Charleston Cave",
+    "Clark Field",
+    "Cliffside Prospector Camp",
+    [
+     "Corn Creek Dunes",
+     "Corn Creek"
+    ],
     "Brotherhood of Steel Safehouse",
+    "Coyote Den",
+    "Coyote Mines",
+    "Coyote Tail Ridge",
+    "Crashed B-29",
+    "Crashed Vertibird",
+    "Crescent Canyon",
+    "Dead Wind Cavern",
     "NCR Ranger Safehouse",
+    "Devil's Gullet",
+    "Devil's Throat",
+    "Devil Peak",
+    "East Pump Station",
+    "West Pump Station",
+    "El Dorado Dry Lake",
+    "El Dorado Gas & Service",
     "Caesar's Legion Safehouse",
+    "El Dorado Substation",
+    "El Rey Motel",
+    "Emergency Service Railyard",
+    "Fields' Shack",
+    "Fire Root Cavern",
+    "Fisherman's Pride Shack",
+    "Floyd Lamb State Park",
     "Ranger Station Bravo",
+    "Followers' Outpost",
+    "Followers Safehouse",
+    "Gibson Scrap Yard",
+    "Gypsum Train Yard",
+    "Harper's Shack",
+    "Hidden Supply Cave",
+    "Horowitz Farmstead",
     "Ranger Station Foxtrot",
+    "Hunter's Farm",
+    "Ivanpah Dry Lake",
+    "Ivanpah Race Track",
+    "Jack Rabbit Springs",
+    "Junction 15 Railway Station",
+    "Lake Las Vegas",
+    "Lake Mead Cave",
     "Camp Guardian",
+    "Lone Wolf Radio",
+    "Lucky Jim Mine",
+    "Matthews Animal Husbandry Farm",
+    [
+     "Mesquite Mountains Crater",
+     "Mesquite Mountains"
+    ],
+    "Mojave Drive-in",
+    "Mole Rat Ranch",
+    "Monte Carlo Suites",
     "Ranger Station Alpha",
+    "Morning Star Cavern",
+    "Mountain Shadows Campground",
+    "Neil's Shack",
+    "Nevada Highway Patrol Station",
+    "New Vegas Steel",
+    "New Vegas Medical Clinic",
+    "Nopah Cave",
     "Ranger Station Delta",
+    "Old Nuclear Test Site",
+    "Poseidon Gas Station",
+    "Powder Ganger Camp",
+    "Raul's Shack",
+    "Ruby Hill Mine",
+    "Samson Rock Crushing Plant",
+    "Scorpion Gulch",
     "Ranger Station Charlie",
+    "Searchlight Airport",
+    "Searchlight North Gold Mine",
+    "Searchlight East Gold Mine",
+    "Silver Peak Mine",
+    "Smith Mesa Prospector Camp",
+    "Sniper's Nest",
+    "Southern Nevada Wind Farm",
     "Ranger Station Echo",
+    "South Vegas Ruins",
+    "Spring Mt. Ranch State Park",
+    "The Prospector's Den",
+    "The Basincreek Building",
+    "Toxic Dump Site",
+    "Tribal Village",
+    "Valley of Fire",
     "Aerotech Office Park",
+    "Walking Box Cavern",
+    "Westside Co-op",
+    "Whittaker Farmstead",
+    "Wolfhorn Ranch",
+    "Yangtze Memorial",
+    "Wrecked Highwayman",
+    [
+     "Fabulous New Vegas Sign",
+     "Welcome to Fabulous New Vegas Sign"
+    ],
+    "Unification Monument",
     "H&H Tools Factory",
-    "New Vegas",
+    "Ranger Substation Osprey",
+    "Ranger Substation Eagle",
+    "Ranger Substation Peregrine",
+    "Angel Cave",
+    "The Narrows",
+    "Three Marys",
+    "Higgs Village",
+    [
+     "New Vegas",
+     "Vegas"
+    ],
+    "Little Yangtze",
+    "Elijah's Watch",
+    "X-8 Research Center",
+    "X-13 Research Facility",
+    "X-22 Botanical Garden",
+    [
+     "The Villa",
+     "Sierra Madre Villa"
+    ],
+    "Puesta del Sol",
     "Lake Mead",
+    "Salida del Sol",
+    "Ashton",
+    "High Road",
+    "The Courier's Mile",
+    "Ulysses' Temple",
+    "Cave of the Abaddon",
     "Colorado River",
     "Highway 95",
-    "Long 15"
+    [
+     "Long 15",
+     "Interstate 15"
+    ]
    ]
   },
   {

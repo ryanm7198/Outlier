@@ -1036,12 +1036,19 @@
      "Footpath",
      "path"
     ],
-    "Golf cart path",
+    [
+     "Golf cart path",
+     "Trolley path"
+    ],
     "Fence",
     "Wall",
     "Road",
     "Restaurant",
     "Café",
+    [
+     "Forest",
+     "Woodland"
+    ],
     "Changing rooms",
     "Golf shop",
     [
@@ -1054,21 +1061,33 @@
      "hole sign"
     ],
     [
+     "Casual water",
+     "Temporary water",
+     "Puddle"
+    ],
+    [
      "Scoreboard",
      "leaderboard"
     ],
     "Dogleg left",
     "Dogleg right",
+    "Blind hole",
     "Double dogleg",
     "Front of the green",
     "Back of the green",
+    [
+     "Contours",
+     "Undulations"
+    ],
     "Edge of the green",
     "Centre of the green",
     "Sloping green",
     "Raised green",
+    "The turn",
     "Raised tee",
     "Temporary green",
     "Winter green",
+    "Black tees",
     [
      "Marsh",
      "swamp",
@@ -1076,13 +1095,16 @@
     ],
     "Cliff",
     "Ocean",
+    "Gold tees",
     "Red penalty area",
     "Yellow penalty area",
     "Boundary",
     "Boundary fence",
+    "Pitch and putt",
     "White posts",
     "Red posts",
     "Yellow posts",
+    "Duck pond",
     "Sprinkler",
     "Drain",
     [
@@ -1091,34 +1113,59 @@
      "ball mark"
     ],
     "Turf",
+    [
+     "Caddie shack",
+     "Caddy shack"
+    ],
     "Practice putting green",
     "Chipping area",
     "Sandy waste",
+    [
+     "Railway line",
+     "Railway"
+    ],
     "Deep bunker",
     "Junior tees",
     [
      "Nineteenth hole",
      "nineteenth"
     ],
+    [
+     "Drinking fountain",
+     "Water fountain"
+    ],
     "Bermuda grass",
     "Heath",
     "Divot",
     "Pot bunker",
     [
+     "Flower beds",
+     "Flowers"
+    ],
+    [
      "Creek",
      "burn"
     ],
-    "Pro shop",
+    [
+     "Pro shop",
+     "Professional's shop"
+    ],
     "Deep rough",
+    "Members' bar",
     "Ditch",
     "Gorse",
     "Heather",
+    "Hell Bunker",
     "Penalty area",
     "Lateral hazard",
     "Island green",
     "Double green",
+    "Rae's Creek",
     "Chipping green",
-    "Halfway house",
+    [
+     "Halfway house",
+     "Halfway hut"
+    ],
     "Starter's hut",
     [
      "Tee marker",
@@ -1138,13 +1185,22 @@
     "Back nine",
     "Bench",
     "Practice bunker",
+    "Medal tee",
     "Short game area",
     [
      "Approach",
      "approach area"
     ],
+    [
+     "Trolley store",
+     "Trolley shed"
+    ],
     "Plateau green",
     "Elevated tee",
+    [
+     "Railway sleepers",
+     "Sleepers"
+    ],
     "Elevated green",
     [
      "Two-tier green",
@@ -1152,25 +1208,35 @@
      "tier"
     ],
     "Ridge",
+    "Bell",
     [
      "Mound",
      "mounds"
     ],
     "Hollow",
+    "Bunker steps",
     "Valley of Sin",
     "Road Hole",
+    "Bail-out area",
     "Swilcan Bridge",
     "Postage Stamp",
+    "Punchbowl green",
     "Amen Corner",
     "Church pews",
     "Stream",
+    [
+     "Redan hole",
+     "Redan"
+    ],
     "River",
     "Sea",
+    "Cape hole",
     "Beach",
     [
      "Dunes",
      "sand dunes"
     ],
+    "Biarritz green",
     "Bracken",
     "Rough grass",
     [
@@ -1178,19 +1244,26 @@
      "OB stakes",
      "white stakes"
     ],
+    "Fescue",
     "Red stakes",
     "Yellow stakes",
+    "Himalayas",
     "Drop zone",
     [
      "Ground under repair",
      "GUR"
     ],
+    "Magnolia Lane",
     [
      "Distance marker",
      "150 marker",
      "150-yard marker"
     ],
     "Sprinkler head",
+    [
+     "Stone wall",
+     "Dry stone wall"
+    ],
     [
      "Back tee",
      "championship tee",
@@ -1206,12 +1279,18 @@
      "Men's tee",
      "men's tees"
     ],
+    "Aiming post",
     "White tees",
     "Blue tees",
+    "Grandstand",
     "Green tees",
     [
      "Par 3",
      "par three"
+    ],
+    [
+     "Terrace",
+     "Patio"
     ],
     [
      "Par 4",
@@ -1221,12 +1300,14 @@
      "Par 5",
      "par five"
     ],
+    "Gully",
     "Par 6",
     "Signature hole",
     [
      "Pin position",
      "pin placement"
     ],
+    "Rocks",
     [
      "Flagpole",
      "flag pole"
@@ -1235,10 +1316,16 @@
      "Hole cup",
      "hole liner"
     ],
+    "Native area",
     "Cross bunker",
     "Waste bunker",
+    [
+     "Par-three course",
+     "Short course"
+    ],
     "Grass bunker",
     "Revetted bunker",
+    "Gate",
     [
      "Bunker rake",
      "rake"
@@ -1252,12 +1339,18 @@
      "Fairway landing area",
      "landing area"
     ],
+    "Shrubs",
     "Layup area",
     "Tree line",
+    "Loch",
     "Woods",
     [
      "Shelter",
      "rain shelter"
+    ],
+    [
+     "Irrigation system",
+     "Sprinkler system"
     ],
     [
      "Toilet block",
@@ -1265,6 +1358,10 @@
     ],
     "Locker room",
     "Bar",
+    [
+     "10th hole",
+     "Tenth hole"
+    ],
     [
      "Buggy shed",
      "cart barn"
@@ -3309,15 +3406,18 @@
    "answers": [
     [
      "Björn Borg",
-     "Borg"
+     "Borg",
+     "Ice Borg"
     ],
     [
      "Andre Agassi",
-     "Agassi"
+     "Agassi",
+     "Andre"
     ],
     [
      "Pete Sampras",
-     "Sampras"
+     "Sampras",
+     "Pistol Pete"
     ],
     [
      "John McEnroe",
@@ -3327,7 +3427,8 @@
     [
      "Boris Becker",
      "Boom Boom",
-     "Becker"
+     "Becker",
+     "Boris"
     ],
     [
      "Ivan Lendl",
@@ -3335,7 +3436,8 @@
     ],
     [
      "Jimmy Connors",
-     "Connors"
+     "Connors",
+     "Jimbo"
     ],
     [
      "Stefan Edberg",
@@ -3368,7 +3470,8 @@
     ],
     [
      "Ilie Năstase",
-     "Năstase"
+     "Năstase",
+     "Nasty"
     ],
     [
      "Guillermo Vilas",
@@ -4981,11 +5084,13 @@
    "answers": [
     [
      "Finn Russell",
-     "Russell"
+     "Russell",
+     "Finn"
     ],
     [
      "Stuart Hogg",
-     "Hogg"
+     "Hogg",
+     "Hoggy"
     ],
     [
      "Greig Laidlaw",
@@ -4993,7 +5098,8 @@
     ],
     [
      "Hamish Watson",
-     "Watson"
+     "Watson",
+     "Mish"
     ],
     [
      "Jonny Gray",
@@ -5025,7 +5131,8 @@
     ],
     [
      "WP Nel",
-     "Nel"
+     "Nel",
+     "Willem Nel"
     ],
     [
      "Stuart McInally",
@@ -6003,14 +6110,18 @@
    ],
    "text": "Name a player in the British & Irish Lions squad for the 2021 tour of South Africa (including call-ups and players who later withdrew)",
    "answers": [
-    "Alun Wyn Jones",
+    [
+     "Alun Wyn Jones",
+     "AWJ"
+    ],
     [
      "Maro Itoje",
      "Itoje"
     ],
     [
      "Owen Farrell",
-     "Farrell"
+     "Farrell",
+     "Faz"
     ],
     [
      "Dan Biggar",
@@ -6026,7 +6137,8 @@
     ],
     [
      "Stuart Hogg",
-     "Hogg"
+     "Hogg",
+     "Hoggy"
     ],
     [
      "Liam Williams",
@@ -6038,7 +6150,9 @@
     ],
     [
      "Duhan van der Merwe",
-     "Merwe"
+     "Merwe",
+     "van der Merwe",
+     "Duhan"
     ],
     [
      "Josh Adams",
@@ -6054,7 +6168,8 @@
     ],
     [
      "Bundee Aki",
-     "Aki"
+     "Aki",
+     "Bundee"
     ],
     [
      "Tadhg Furlong",
@@ -6082,7 +6197,8 @@
     ],
     [
      "Taulupe Faletau",
-     "Faletau"
+     "Faletau",
+     "Toby Faletau"
     ],
     [
      "Justin Tipuric",
@@ -6157,7 +6273,8 @@
     ],
     [
      "Louis Rees-Zammit",
-     "Rees-Zammit"
+     "Rees-Zammit",
+     "LRZ"
     ]
    ]
   },
@@ -9788,7 +9905,12 @@
     [
      "Eight-ball",
      "8-ball",
-     "Eight-ball pool"
+     "Eight-ball pool",
+     "American pool",
+     "Spots and stripes",
+     "Stripes and solids",
+     "Solids and stripes",
+     "American eight-ball"
     ],
     [
      "Nine-ball",
@@ -9797,7 +9919,10 @@
     [
      "Blackball",
      "English pool",
-     "UK eight-ball"
+     "UK eight-ball",
+     "Reds and yellows",
+     "English eight-ball",
+     "British pool"
     ],
     [
      "Straight pool",
@@ -9806,11 +9931,15 @@
      "14.1 continuous"
     ],
     "Cutthroat",
+    "Winner stays on",
     [
      "Ten-ball",
      "10-ball"
     ],
-    "One-pocket",
+    [
+     "One-pocket",
+     "One-pocket pool"
+    ],
     [
      "Bank pool",
      "banks",
@@ -9828,14 +9957,23 @@
      "Seven-ball",
      "7-ball"
     ],
-    "Chicago",
+    [
+     "Chicago",
+     "Chicago pool"
+    ],
+    "Doubles",
     [
      "Six-ball",
      "6-ball"
     ],
     "Speed pool",
+    "Pub pool",
     "Bowlliards",
     "Honolulu",
+    [
+     "Two-ball",
+     "2-ball"
+    ],
     [
      "Baseball pool",
      "Baseball"
@@ -9847,40 +9985,78 @@
      "pill pool"
     ],
     [
+     "Four-ball",
+     "4-ball"
+    ],
+    [
      "Fifteen-ball",
      "15-ball"
     ],
-    "Golf",
+    "Bumper pool",
+    [
+     "Golf",
+     "Golf pool"
+    ],
     "Three-ball",
     "Bottle pool",
-    "Cowboy",
+    [
+     "Cowboy",
+     "Cowboy pool"
+    ],
     "Last pocket",
     [
-     "Heyball",
-     "Chinese eight-ball"
+     "Backwards eight-ball",
+     "Backwards 8-ball"
     ],
+    [
+     "Heyball",
+     "Chinese eight-ball",
+     "Chinese pool"
+    ],
+    "Eight-ball rotation",
     "Equal offense",
+    "Poker pool",
     "Scotch doubles",
     [
      "Ghost",
      "nine-ball ghost"
     ],
+    "Life pool",
     [
      "Cribbage",
      "cribbage pool"
     ],
+    "Pyramid pool",
     [
      "Basic pocket billiards",
      "BPB"
     ],
+    "World rules pool",
     "One-ball",
+    "Mixed doubles",
     "Ultimate Pool",
+    [
+     "Two-shot pool",
+     "Two shots"
+    ],
     [
      "Bank the eight",
      "bank the 8"
     ],
-    "Russian pyramid",
-    "Artistic pool",
+    [
+     "Five-ball",
+     "5-ball"
+    ],
+    [
+     "Russian pyramid",
+     "Russian pool",
+     "Russian billiards"
+    ],
+    [
+     "Artistic pool",
+     "Trick shot pool",
+     "Trick shots"
+    ],
     "Kaisa"
    ]
   },
@@ -12788,17 +12964,29 @@
    ],
    "text": "Name a professional road cycling race",
    "answers": [
-    "Tour de France",
+    [
+     "Tour de France",
+     "Le Tour",
+     "TdF",
+     "The Tour"
+    ],
     [
      "Giro d'Italia",
-     "Giro"
+     "Giro",
+     "Tour of Italy"
     ],
     [
      "Vuelta a Espana",
      "Vuelta",
-     "Tour of Spain"
+     "Tour of Spain",
+     "La Vuelta"
     ],
-    "Paris-Roubaix",
+    [
+     "Paris-Roubaix",
+     "Hell of the North",
+     "Roubaix",
+     "Queen of the Classics"
+    ],
     [
      "Tour of Britain",
      "Milk Race",
@@ -12808,19 +12996,37 @@
     ],
     [
      "Tour of Flanders",
-     "Ronde van Vlaanderen"
+     "Ronde van Vlaanderen",
+     "De Ronde",
+     "Flanders"
     ],
-    "Milan-San Remo",
-    "Liege-Bastogne-Liege",
+    [
+     "Milan-San Remo",
+     "La Classicissima",
+     "La Primavera",
+     "Milano-Sanremo"
+    ],
+    [
+     "Liege-Bastogne-Liege",
+     "La Doyenne"
+    ],
     [
      "Il Lombardia",
      "Tour of Lombardy",
-     "Giro di Lombardia"
+     "Giro di Lombardia",
+     "Race of the Falling Leaves",
+     "Lombardy"
     ],
-    "Paris-Nice",
+    [
+     "Paris-Nice",
+     "Race to the Sun"
+    ],
     "Tour Down Under",
     "Strade Bianche",
-    "Tirreno-Adriatico",
+    [
+     "Tirreno-Adriatico",
+     "Race of the Two Seas"
+    ],
     [
      "Criterium du Dauphine",
      "Dauphine"
@@ -12845,7 +13051,8 @@
     "Tour of California",
     [
      "Volta a Catalunya",
-     "Tour of Catalonia"
+     "Tour of Catalonia",
+     "Volta Ciclista a Catalunya"
     ],
     [
      "E3 Saxo Classic",
@@ -12864,7 +13071,8 @@
     "Tour de Yorkshire",
     [
      "Tour of the Basque Country",
-     "Itzulia"
+     "Itzulia",
+     "Vuelta al País Vasco"
     ],
     [
      "Clásica San Sebastián",
@@ -12885,7 +13093,10 @@
      "RideLondon Classic",
      "London-Surrey Classic"
     ],
-    "Tour of Turkey",
+    [
+     "Tour of Turkey",
+     "Tour of Turkiye"
+    ],
     "Arctic Race of Norway",
     "Saudi Tour",
     "Tour of Guangxi",
@@ -12908,10 +13119,25 @@
      "GP de Plouay",
      "GP Ouest-France"
     ],
-    "Tour de France Femmes",
+    [
+     "Tour de France Femmes",
+     "Women's Tour de France",
+     "Tour de France Women"
+    ],
     "Women's Tour",
-    "World Championships road race",
-    "Olympic road race",
+    [
+     "World Championships road race",
+     "Road World Championships",
+     "UCI Road World Championships",
+     "World Championships",
+     "The Worlds",
+     "World Road Race Championships"
+    ],
+    [
+     "Olympic road race",
+     "Olympics road race",
+     "Olympics"
+    ],
     "Herald Sun Tour",
     "Tour of Qatar",
     "Volta ao Algarve",
@@ -13074,7 +13300,10 @@
      "Sparkassen Münsterland Giro",
      "Münsterland Giro"
     ],
-    "Tour of Qinghai Lake",
+    [
+     "Tour of Qinghai Lake",
+     "Tour of Magnificent Qinghai"
+    ],
     "Tour of Hellas",
     "Tour of Croatia",
     "Tour of Hungary",
@@ -13099,15 +13328,23 @@
      "National Road Championships",
      "British National Road Race Championships",
      "National Road Race Championships",
-     "National Championships"
+     "National Championships",
+     "British Championships",
+     "Nationals"
     ],
-    "Commonwealth Games road race",
+    [
+     "Commonwealth Games road race",
+     "Commonwealth Games"
+    ],
     "European Championships road race",
     "World Championships time trial",
     "Olympic time trial",
     [
      "Giro d'Italia Women",
-     "Giro Donne"
+     "Giro Donne",
+     "Giro Rosa",
+     "Giro d'Italia Femminile",
+     "Giro d'Italia Donne"
     ],
     "La Vuelta Femenina",
     "Paris-Roubaix Femmes",
@@ -13117,10 +13354,14 @@
      "La Course"
     ],
     "Grand Prix de Plouay",
-    "Women's Tour de Suisse",
+    [
+     "Women's Tour de Suisse",
+     "Tour de Suisse Women"
+    ],
     [
      "Simac Ladies Tour",
-     "Holland Ladies Tour"
+     "Holland Ladies Tour",
+     "Boels Ladies Tour"
     ],
     "Thüringen Ladies Tour",
     "Lotto Belgium Tour",
@@ -13252,6 +13493,7 @@
     "GP Hydraulika Mikolasek",
     "GP Industria & Artigianato di Larciano",
     "GP Internacional Paredes Rota dos Móveis",
+    "Dubai Tour",
     "GP Internacional do Guadiana",
     "GP Kranj",
     "GP Liberty Seguros",
@@ -13276,6 +13518,7 @@
     "Giro della Provincia di Reggio Calabria",
     "Giro della Regione Friuli Venezia Giulia",
     "Giro della Romagna",
+    "Critérium International",
     "Giro delle Regioni",
     "Giro di Padania",
     "Giro di Sardegna",
@@ -13300,6 +13543,7 @@
     "Gran Premio di Lugano",
     "Gran Premio di Poggiana",
     "Grand Prix Alanya",
+    "Hammer Series",
     "Grand Prix Albert Fauville-Baulet",
     "Grand Prix Bradlo",
     "Grand Prix Cappadocia",
@@ -13323,6 +13567,7 @@
     "Grand Prix Sarajevo",
     "Grand Prix Südkärnten",
     "Grand Prix Velo Alanya",
+    "Japan Cup",
     "Grand Prix Velo Erciyes",
     "Grand Prix Velo Manavgat",
     "Grand Prix World's Best High Altitude",
@@ -13347,6 +13592,7 @@
     "Grand Prix of Sochi",
     "Grand Prix of Sochi Mayor",
     "Grand Prix of Vinnytsia",
+    "National Time Trial Championships",
     "Grande Prémio Anicolor",
     "Grande Prémio Internacional Costa Azul",
     "Great War Remembrance Race",
@@ -13370,13 +13616,17 @@
     "Krasnodar–Anapa",
     "Kreiz Breizh Elites",
     "La Côte Picarde",
+    "World Championships team time trial",
     "La Drôme Classic",
     "La Méditerranéenne",
     "La Popolarissima",
     "La Roue Tourangelle",
     "Les 3 Jours de Vaucluse",
     "Lillehammer GP",
-    "Lincoln Grand Prix",
+    [
+     "Lincoln Grand Prix",
+     "Lincoln GP"
+    ],
     "Mainfranken-Tour",
     "Maykop–Ulyap–Maykop",
     "Memorial Cimurri",
@@ -13394,6 +13644,10 @@
     "Mont Ventoux Dénivelé Challenge",
     "Muur Classic Geraardsbergen",
     "Neuseen Classics",
+    [
+     "Tour Méditerranéen",
+     "Tour of the Mediterranean"
+    ],
     "Niedersachsen Rundfahrt",
     "O Gran Camiño",
     "Oberösterreich Rundfahrt",
@@ -13418,6 +13672,7 @@
     "Pomerania Tour",
     "Poreč Classic",
     "Prague–Karlovy Vary–Prague",
+    "Grand Prix des Nations",
     "Princess Anna Vasa Tour",
     "Prueba Villafranca de Ordizia",
     "Puchar Ministra Obrony Narodowej",
@@ -13441,10 +13696,14 @@
     "Rund um Düren",
     "Rund um Sebnitz",
     "Rund um den Sachsenring",
+    "Commonwealth Games time trial",
     "Rund um die Hainleite",
     "Rund um die Nürnberger Altstadt",
     "Ruota d'Oro",
-    "Rutland–Melton CiCLE Classic",
+    [
+     "Rutland–Melton CiCLE Classic",
+     "CiCLE Classic"
+    ],
     "Région Pays de la Loire Tour",
     "Sachsen Tour",
     "Scandinavian Open Road Race",
@@ -13465,6 +13724,7 @@
     "Szlakiem Walk Majora Hubala",
     "Tacx Pro Classic",
     "Tallinn–Tartu GP",
+    "London Nocturne",
     "Tartu GP",
     "The Paths of King Nikola",
     "Toscana-Terra di Ciclismo",
@@ -13488,6 +13748,7 @@
     "Tour de Vendée",
     "Tour de la Mirabelle",
     "Tour des Fjords",
+    "Saitama Critérium",
     "Tour des Pyrénées",
     "Tour du Finistère",
     "Tour du Gévaudan Occitanie",
@@ -13570,6 +13831,7 @@
     "World Ports Classic",
     "ZLM Tour",
     "Zellik–Galmaarden",
+    "UAE Tour Women",
     "Bordeaux–Paris",
     "Classique des Alpes",
     "Giro dell'Umbria",
@@ -13578,9 +13840,21 @@
     "Milano–Modena",
     "Rund um Berlin",
     "Trofeo dello Scalatore",
-    "Wincanton Classic",
-    "Züri-Metzgete",
+    [
+     "Wincanton Classic",
+     "Leeds Classic",
+     "Rochester Classic"
+    ],
+    [
+     "Züri-Metzgete",
+     "Championship of Zurich"
+    ],
     "Acht van Chaam",
+    [
+     "Challenge by La Vuelta",
+     "Madrid Challenge",
+     "La Madrid Challenge by La Vuelta"
+    ],
     "Amstel Curaçao Race",
     "Beverley to Perth Cycle Race",
     "Clasico FVCiclismo Corre Por la VIDA",
@@ -13591,8 +13865,13 @@
     "Draai van de Kaai",
     "Fitchburg Longsjo Classic",
     "GP Wolber",
+    "RideLondon Classique",
     "Genoa–Nice",
-    "Giro Next Gen",
+    [
+     "Giro Next Gen",
+     "Baby Giro",
+     "Girobio"
+    ],
     "Giro dell'Etna",
     "Giro della Liguria",
     "Giro di Campania",
@@ -13602,6 +13881,7 @@
     "Grand Prix Stan Ockers",
     "Grand Prix du Midi Libre",
     "Joseph Sunde Memorial",
+    "European Championships time trial",
     "Lancaster Classic",
     "LuK Challenge Chrono",
     "Main Divide Cycle Race",
@@ -13613,9 +13893,13 @@
     "Parel van de Veluwe",
     "Paris–Luxembourg",
     "Peperbus Profspektakel",
+    "Girvan Three Day",
     "Porto–Lisboa",
     "RaboRonde Heerlen",
-    "Red Zinger Bicycle Classic",
+    [
+     "Red Zinger Bicycle Classic",
+     "Coors Classic"
+    ],
     "Redlands Bicycle Classic",
     "Ridderronde Maastricht",
     "Shay Elliott Memorial Race",
@@ -13623,7 +13907,11 @@
     "Stafford GP",
     "The REV Classic",
     "The Reading 120",
-    "Tour DuPont",
+    [
+     "Tour DuPont",
+     "Tour de Trump"
+    ],
+    "Lancaster Grand Prix",
     "Tour de Pakistan",
     "Tour de Vineyards",
     "Tour de l'Avenir",
@@ -13635,6 +13923,7 @@
     "Tour of Somerville",
     "Tour of Sweden",
     "Tour of Ulster",
+    "Chorley Grand Prix",
     "Tour of Virginia",
     "Tour of the Bahamas",
     "Trofeo Pantalica",
@@ -13645,6 +13934,7 @@
     "Vuelta a Perú",
     "Vuelta a Tenerife",
     "Vuelta al Tolima",
+    "Ryedale Grand Prix",
     "Vuelta al Valle del Cauca",
     "Vuelta de la Juventud de Colombia",
     "7-Dorpenomloop Aalburg",
@@ -13656,6 +13946,7 @@
     "Bretagne Ladies Tour",
     "Celtic Chrono",
     "China Scenic Avenue",
+    "Tour of the Reservoir",
     "Chrono Gatineau",
     "Classic Lorient Agglomération",
     "Classica Citta di Padova",
@@ -13667,6 +13958,7 @@
     "Dwars door de Westhoek",
     "Emakumeen Euskal Bira",
     "Emakumeen Nafarroako Klasikoa",
+    "Otley Grand Prix",
     "Erondegemse Pijl",
     "Flanders Diamond Tour",
     "Flanders Ladies Classic",
@@ -13678,6 +13970,7 @@
     "GP Memorial Bruno Caloi",
     "GP Oetingen",
     "GP Stad Roeselare",
+    "Stockton Grand Prix",
     "Giro della Toscana Int. Femminile – Memorial Michela Fanini",
     "Giro delle Marche in Rosa",
     "Giro di San Marino",
@@ -13689,6 +13982,7 @@
     "Grand Prix Elsy Jacobs",
     "Grand Prix Féminin de Chambéry",
     "Grand Prix GSB",
+    "Vuelta a Costa Rica",
     "Grand Prix Leende",
     "Grand Prix Stuttgart & Region",
     "Grand Prix de Dottignies",
@@ -13699,6 +13993,7 @@
     "Holland Hills Classic",
     "Konvert Koerse",
     "Kreiz Breizh Elites Dames",
+    "Vuelta a Venezuela",
     "La Choralis Fourmies Féminine",
     "La Flèche Wallonne Femmes",
     "La Picto–Charentaise",
@@ -13710,8 +14005,12 @@
     "MerXem Classic",
     "North Star Bicycle Festival",
     "North Star Grand Prix",
+    "Vuelta a Cuba",
     "Omloop van Borsele",
-    "Open de Suède Vårgårda",
+    [
+     "Open de Suède Vårgårda",
+     "Vårgårda WestSweden"
+    ],
     "Prova Ciclística 9 de Julho",
     "ReVolta",
     "Reading Classic",
@@ -13721,6 +14020,7 @@
     "Scorpions' Pass Time Trial",
     "Souvenir Magali Pache",
     "Ster Zeeuwsche Eilanden",
+    "Vuelta a Guatemala",
     "SwissEver GP Cham-Hagendorn",
     "Thüringen Women Cycling Challenge",
     "Tour Femenino de Venezuela",
@@ -13732,6 +14032,7 @@
     "Tour de Snowy",
     "Tour du Grand Montréal",
     "Tour of Adygeya",
+    "Tour of Korea",
     "Tour of Arava",
     "Tour of Britain Women",
     "Tour of Eftalia Hotels & Velo Alanya",
@@ -13743,6 +14044,7 @@
     "Vuelta Femenina a Guatemala",
     "Vuelta a Burgos Feminas",
     "Vuelta a Colombia Femenina",
+    "Tour of Indonesia",
     "Vuelta a El Salvador",
     "Vuelta a Extremadura Femenina",
     "White Spot / Delta Road Race",
@@ -13753,6 +14055,7 @@
     "Women's Tour of Scotland",
     "À travers les Hauts-de-France",
     "Cholet Pays de Loire Dames",
+    "Tour de Singkarak",
     "Classique Dunkerque",
     "Grand Prix de Cannes",
     "Grand Prix de Saint-Raphaël",
@@ -13764,6 +14067,7 @@
     "Paris–Caen",
     "Paris–Évreux",
     "Route de France",
+    "Tour of Egypt",
     "Tour d'Indre-et-Loire",
     "Tour de Martinique",
     "Tour de l'Ouest",
@@ -13775,6 +14079,10 @@
     "Circuit des Frontières",
     "GP Briek Schotte",
     "GP Stad Vilvoorde",
+    [
+     "Tour du Maroc",
+     "Tour of Morocco"
+    ],
     "Grote Prijs Beeckman-De Caluwé",
     "Grote Prijs Rik Van Looy",
     "Gullegem Koerse",
@@ -13786,6 +14094,7 @@
     "Omloop van Oost-Vlaanderen",
     "Omloop van de Westhoek",
     "Ronde van West-Vlaanderen",
+    "Tour of Southland",
     "Schelde–Dender–Leie",
     "Textielprijs Vichte",
     "Tielt–Antwerpen–Tielt",
@@ -13796,6 +14105,7 @@
     "Coppa d'Oro",
     "GP Montelupo",
     "Giro del Trentino Alto Adige-Südtirol",
+    "Melbourne to Warrnambool",
     "Giro dell'Emilia Internazionale Donne Elite",
     "Giro della Provincia di Siracusa",
     "Gran Premio Bruno Beghelli Internazionale Donne Elite",
@@ -13807,6 +14117,7 @@
     "Trofeo Alfredo Binda-Comune di Cittiglio",
     "Trofeo Baracchi",
     "Volta a la Comunitat Valenciana Fèmines",
+    "Grafton to Inverell",
     "Vuelta a Cantabria",
     "Vuelta a Zamora",
     "Driedaagse van Axel",
@@ -13818,6 +14129,7 @@
     "Colorado Classic",
     "Harlem Skyscraper Classic",
     "Joe Martin Stage Race",
+    "Tour of Tasmania",
     "Manhattan Beach Grand Prix",
     "Montréal–Boston Tour",
     "Philadelphia Cycling Classic",
@@ -13829,6 +14141,7 @@
     "Tour of the Battenkill",
     "Tour of the Gila",
     "Tucson Bicycle Classic",
+    "Bay Classic",
     "Tulsa Tough",
     "Valley of the Sun Stage Race",
     "Tour du Pays de Vaud",
@@ -13840,6 +14153,7 @@
     "Muscat Classic",
     "Tour de Kumano",
     "Tour of Thailand",
+    "Giro del Capo",
     "Trofeo Calvià",
     "Trofeo Serra Tramuntana",
     "Grand Prix Antalya",
@@ -13850,6 +14164,7 @@
     "International Tour of Rhodes",
     "Istrian Spring Trophy",
     "Popolarissima",
+    "Flandrien 0.0 Classic",
     "Youngster Coast Challenge",
     "Cholet Agglo Tour",
     "Grand Prix Apollon Temple",

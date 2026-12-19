@@ -556,9 +556,11 @@
     "Assassin",
     "Vagabond",
     "Hero",
+    "Heavy Knight",
     "Astrologer",
     "Prophet",
     "Confessor",
+    "Idus Knight",
     "Samurai",
     "Prisoner",
     "Wretch"
@@ -2797,28 +2799,98 @@
    ],
    "text": "Name a job in Final Fantasy XIV (as of the Dawntrail expansion)",
    "answers": [
-    "Paladin",
-    "Warrior",
-    "Dark Knight",
-    "Gunbreaker",
-    "White Mage",
-    "Scholar",
-    "Astrologian",
-    "Sage",
-    "Monk",
-    "Dragoon",
-    "Ninja",
-    "Samurai",
-    "Reaper",
-    "Viper",
-    "Bard",
-    "Machinist",
-    "Dancer",
-    "Black Mage",
-    "Summoner",
-    "Red Mage",
-    "Pictomancer",
-    "Blue Mage"
+    [
+     "Paladin",
+     "PLD"
+    ],
+    [
+     "Warrior",
+     "WAR"
+    ],
+    [
+     "Dark Knight",
+     "DRK"
+    ],
+    [
+     "Gunbreaker",
+     "GNB"
+    ],
+    [
+     "White Mage",
+     "WHM"
+    ],
+    [
+     "Scholar",
+     "SCH"
+    ],
+    [
+     "Astrologian",
+     "AST"
+    ],
+    [
+     "Sage",
+     "SGE"
+    ],
+    [
+     "Monk",
+     "MNK"
+    ],
+    [
+     "Beastmaster",
+     "BST"
+    ],
+    [
+     "Dragoon",
+     "DRG"
+    ],
+    [
+     "Ninja",
+     "NIN"
+    ],
+    [
+     "Samurai",
+     "SAM"
+    ],
+    [
+     "Reaper",
+     "RPR"
+    ],
+    [
+     "Viper",
+     "VPR"
+    ],
+    [
+     "Bard",
+     "BRD"
+    ],
+    [
+     "Machinist",
+     "MCH"
+    ],
+    [
+     "Dancer",
+     "DNC"
+    ],
+    [
+     "Black Mage",
+     "BLM"
+    ],
+    [
+     "Summoner",
+     "SMN"
+    ],
+    [
+     "Red Mage",
+     "RDM"
+    ],
+    [
+     "Pictomancer",
+     "PCT"
+    ],
+    [
+     "Blue Mage",
+     "BLU"
+    ]
    ]
   },
   {
@@ -4173,7 +4245,8 @@
     ],
     [
      "Super Mario Strikers",
-     "Mario Strikers"
+     "Mario Strikers",
+     "Mario Smash Football"
     ]
    ]
   },
@@ -4201,9 +4274,15 @@
      "Bowser Junior",
      "Shadow Mario"
     ],
-    "Piranha Plant",
+    [
+     "Piranha Plant",
+     "Piranha"
+    ],
     "Bullet Bill",
-    "Boo",
+    [
+     "Boo",
+     "Ghost"
+    ],
     "King Boo",
     "Shy Guy",
     "Lakitu",
@@ -4212,7 +4291,10 @@
      "Hammer Brother"
     ],
     "Thwomp",
-    "Chain Chomp",
+    [
+     "Chain Chomp",
+     "Chomp"
+    ],
     [
      "Blooper",
      "Bloober"
@@ -4241,7 +4323,10 @@
      "Bobomb"
     ],
     "Rex",
-    "Monty Mole",
+    [
+     "Monty Mole",
+     "Mole"
+    ],
     "Big Boo",
     "Pokey",
     "Bully",
@@ -4281,7 +4366,10 @@
      "Lemmy Koopa",
      "Lemmy"
     ],
-    "Angry Sun",
+    [
+     "Angry Sun",
+     "The Sun"
+    ],
     [
      "Ludwig von Koopa",
      "Ludwig"
@@ -4340,7 +4428,10 @@
     "Urchin",
     "Unagi",
     "Maw-Ray",
-    "Koopalings",
+    [
+     "Koopalings",
+     "Koopa Kids"
+    ],
     [
      "Big Bertha",
      "Boss Bass"
@@ -4850,6 +4941,7 @@
     "Bill Blaster",
     "Bill Blaster Turret",
     "Birdfish",
+    "Foreman Spike",
     "Birdy",
     "Bitefrost",
     "Bittacuda",
@@ -4934,6 +5026,7 @@
     "Caged Ghost",
     "Calorite",
     "Capnap",
+    "Rabbid Kong",
     "Capnap R",
     "Carroboscis",
     "Cat Banzai Bill",
@@ -5017,6 +5110,7 @@
     "Dark Heavy Cursya",
     "Dark Jawbus",
     "Dark Koopa",
+    "Cursa",
     "Dark Koopatrol",
     "Dark Longator",
     "Dark Magiblot",
@@ -5100,6 +5194,7 @@
     "Fawful Guy",
     "Fawfulcopter",
     "Fiery Note Piranha",
+    "Hellen Gravely",
     "Fighter Fly",
     "Fink Flower",
     "Fire Bar",
@@ -5183,6 +5278,7 @@
     "2-Fold Goomba",
     "5-Fold Paragoomba",
     "Aqua Goomba",
+    "Captain Syrup",
     "Big Goomba",
     "Bone Goomba",
     "Dark Goomba",
@@ -5616,6 +5712,7 @@
     "Sentry Garage",
     "Sergeant Guy Cannon",
     "Serpont",
+    "Chef Torte",
     "Shadow",
     "Shady Koopa",
     "Shady Paratroopa",
@@ -5950,7 +6047,10 @@
      "Lightforged Draenei",
      "Lightforged"
     ],
-    "Nightborne",
+    [
+     "Nightborne",
+     "Nightborne Elf"
+    ],
     [
      "Highmountain Tauren",
      "Highmountain"
@@ -5975,7 +6075,10 @@
     ],
     "Vulpera",
     "Mechagnome",
-    "Earthen",
+    [
+     "Earthen",
+     "Earthen Dwarf"
+    ],
     "Haranir"
    ]
   },

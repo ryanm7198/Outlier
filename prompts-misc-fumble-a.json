@@ -11144,11 +11144,14 @@
     [
      "Glasses",
      "spectacles",
-     "specs"
+     "specs",
+     "Eyeglasses",
+     "Glasses lenses"
     ],
     [
      "Pint glass",
-     "pint glasses"
+     "pint glasses",
+     "Pint"
     ],
     [
      "Champagne flute",
@@ -11157,27 +11160,34 @@
     ],
     [
      "Windscreen",
-     "windshield"
+     "windshield",
+     "Car windscreen",
+     "Car windshield"
     ],
     [
      "Wine bottle",
-     "wine bottles"
+     "wine bottles",
+     "Bottle of wine"
     ],
     [
      "Beer bottle",
-     "beer bottles"
+     "beer bottles",
+     "Bottle of beer"
     ],
     [
      "Milk bottle",
-     "milk bottles"
+     "milk bottles",
+     "Bottle of milk"
     ],
     [
      "Marbles",
-     "marble"
+     "marble",
+     "Glass marbles"
     ],
     [
      "Greenhouse",
-     "greenhouses"
+     "greenhouses",
+     "Greenhouse window"
     ],
     [
      "Conservatory",
@@ -11189,7 +11199,8 @@
     ],
     [
      "Snow globe",
-     "snow globes"
+     "snow globes",
+     "Snow dome"
     ],
     [
      "Hourglass",
@@ -11246,7 +11257,8 @@
     ],
     [
      "Cafetiere",
-     "French press"
+     "French press",
+     "Coffee press"
     ],
     [
      "Coffee pot",
@@ -11262,8 +11274,10 @@
     "Champagne bottle",
     "Vodka bottle",
     "Water glass",
-    "Pint",
-    "Half pint glass",
+    [
+     "Half pint glass",
+     "Half-pint"
+    ],
     "Wine carafe",
     "Margarita glass",
     "Champagne saucer",
@@ -11334,7 +11348,8 @@
     ],
     [
      "Glass straw",
-     "straws"
+     "straws",
+     "Drinking straw"
     ],
     [
      "Ashtray",
@@ -11411,7 +11426,8 @@
     [
      "Hob",
      "glass hob",
-     "ceramic hob"
+     "ceramic hob",
+     "Induction hob"
     ],
     [
      "Kettle",
@@ -11421,7 +11437,9 @@
      "Phone screen",
      "screen",
      "iPhone screen",
-     "smartphone screen"
+     "smartphone screen",
+     "Mobile phone screen",
+     "Mobile screen"
     ],
     [
      "Watch face",
@@ -11433,7 +11451,8 @@
     ],
     [
      "Computer monitor",
-     "monitor"
+     "monitor",
+     "Computer screen"
     ],
     [
      "Picture frame",
@@ -11453,13 +11472,15 @@
      "Skylight",
      "skylights",
      "roof window",
-     "velux window"
+     "velux window",
+     "Rooflight"
     ],
     "Glass roof",
     [
      "Shop window",
      "shop windows",
-     "shop front"
+     "shop front",
+     "Window display"
     ],
     [
      "Display case",
@@ -11468,7 +11489,8 @@
     "Bus shelter",
     [
      "Phone box",
-     "telephone box"
+     "telephone box",
+     "Telephone kiosk"
     ],
     "Revolving door",
     [
@@ -11479,7 +11501,10 @@
     ],
     "The Shard",
     "Crystal Palace",
-    "Gherkin",
+    [
+     "Gherkin",
+     "30 St Mary Axe"
+    ],
     "Louvre pyramid",
     "Glass bridge",
     "Glass floor",
@@ -11499,12 +11524,15 @@
     ],
     [
      "Solar panel",
-     "solar panels"
+     "solar panels",
+     "Solar cell"
     ],
     [
      "Headlights",
-     "headlight"
+     "headlight",
+     "Car headlight"
     ],
+    "Pitcher",
     [
      "Car window",
      "car windows"
@@ -11513,19 +11541,33 @@
      "Wing mirror",
      "wing mirrors"
     ],
+    "Glass ball",
     [
      "Rear-view mirror",
      "rear view mirror"
     ],
+    "Glass box",
     "Sunroof",
     "Sunglasses",
+    [
+     "Whiteboard",
+     "Glass whiteboard"
+    ],
     [
      "Contact lens",
      "contact lenses",
      "contacts"
     ],
-    "Binoculars",
+    [
+     "Binoculars",
+     "Binocular lenses"
+    ],
+    [
+     "Wall",
+     "Glass wall"
+    ],
     "Projector lens",
+    "House window",
     [
      "Prism",
      "prisms"
@@ -11534,23 +11576,30 @@
      "Thermometer",
      "glass thermometer"
     ],
+    "Kitchen window",
     "Barometer",
+    "Church window",
     [
      "Pipette",
      "pipettes"
     ],
     [
      "Petri dish",
-     "petri dishes"
+     "petri dishes",
+     "Agar dish"
     ],
+    "Bathroom window",
     "Burette",
+    "Gravy boat",
     "Funnel",
     "Bell jar",
+    "Cider glass",
     [
      "Perfume bottle",
      "perfume bottles",
      "perfume"
     ],
+    "Guinness glass",
     [
      "Nail varnish bottle",
      "nail polish bottle"
@@ -11559,39 +11608,56 @@
      "Medicine bottle",
      "medicine bottles"
     ],
+    "Juice glass",
     "Pill bottle",
+    "Red wine glass",
     [
      "Vial",
-     "vials"
+     "vials",
+     "Medicine vial"
     ],
     "Ampoule",
+    "White wine glass",
     [
      "Baby bottle",
-     "baby's bottle"
+     "baby's bottle",
+     "Feeding bottle"
     ],
+    "Prosecco glass",
     [
      "Ketchup bottle",
      "glass ketchup bottle"
     ],
     "Sauce bottle",
     [
+     "Collins glass",
+     "Tom Collins glass"
+    ],
+    [
      "Coke bottle",
      "Coca-Cola bottle",
      "glass Coke bottle"
     ],
     "Milk jug",
+    "Tulip glass",
     [
      "Oil bottle",
      "oil and vinegar bottles"
     ],
+    "Absinthe glass",
     [
      "Salt shaker",
      "salt and pepper shakers"
     ],
     "Sugar bowl",
+    "Schooner",
     [
      "Spice jar",
      "spice jars"
+    ],
+    [
+     "Yard of ale",
+     "Yard glass"
     ],
     [
      "Kilner jar",
@@ -11603,9 +11669,15 @@
      "sweet jars"
     ],
     [
+     "Beer mug",
+     "Beer stein",
+     "Stein"
+    ],
+    [
      "Cookie jar",
      "biscuit jar"
     ],
+    "Rum bottle",
     [
      "Storage jar",
      "storage jars"
@@ -11615,20 +11687,26 @@
      "jar candle",
      "Yankee candle"
     ],
+    "Tequila bottle",
     "Message in a bottle",
+    "Prosecco bottle",
     "Ship in a bottle",
     "Lava lamp",
+    "Irn-Bru bottle",
     [
      "Neon sign",
      "neon lights",
      "neon"
     ],
+    "Pop bottle",
     [
      "Fluorescent tube",
      "strip light"
     ],
     "Fairy lights",
+    "Squash bottle",
     "Christmas lights",
+    "Marmite jar",
     [
      "Glass beads",
      "beads"
@@ -11638,38 +11716,54 @@
      "diamante",
      "fake diamonds"
     ],
+    "Mustard jar",
     "Glass jewellery",
     "Glass earrings",
+    "Pickled onion jar",
     [
      "Sea glass",
-     "beach glass"
+     "beach glass",
+     "Mermaid's tears"
     ],
+    "Pasta sauce jar",
     [
      "Glass eye",
-     "glass eyes"
+     "glass eyes",
+     "Artificial eye"
     ],
     [
      "Glass animals",
      "glass figurines",
      "figurines"
     ],
+    "Peanut butter jar",
     "Murano glass",
+    "Marmalade jar",
     [
      "Crystal",
      "cut glass",
-     "crystal glasses"
+     "crystal glasses",
+     "Lead crystal"
     ],
     "Waterford Crystal",
+    "Chutney jar",
     "Glass sculpture",
+    "Candle",
     "Glass art",
     [
      "Mosaic",
-     "mosaics"
+     "mosaics",
+     "Mosaic tile"
+    ],
+    [
+     "Reed diffuser",
+     "Diffuser"
     ],
     [
      "Tiles",
      "glass tiles"
     ],
+    "Plant pot",
     [
      "Glass blocks",
      "glass bricks"
@@ -11679,9 +11773,18 @@
      "fireplace glass",
      "wood burner door"
     ],
+    [
+     "Screen protector",
+     "Phone screen protector"
+    ],
     "Glass partition",
+    "Speedometer",
     "Cold frame",
     "Terrarium",
+    [
+     "Car roof",
+     "Panoramic roof"
+    ],
     [
      "Glass wind chime",
      "wind chimes"
@@ -11690,17 +11793,21 @@
      "Water bottle",
      "glass water bottle"
     ],
+    "Triple glazing",
     "Measuring cylinder",
+    "Summerhouse",
     "Hip flask",
     [
      "Disco ball",
      "mirror ball"
     ],
+    "Building",
     [
      "Trophy",
      "glass trophy",
      "glass award"
     ],
+    "Office",
     [
      "Fishbowl",
      "fish bowl",
@@ -11708,12 +11815,15 @@
     ],
     [
      "Fuse",
-     "glass fuse"
+     "glass fuse",
+     "Plug fuse"
     ],
+    "Shop",
     [
      "Valve",
      "vacuum tube"
     ],
+    "Airport",
     [
      "Television tube",
      "cathode ray tube"
@@ -11722,9 +11832,14 @@
      "Glass coaster",
      "coasters"
     ],
+    "Church",
     [
      "Chopping board",
      "glass chopping board"
+    ],
+    [
+     "Palm House",
+     "Kew Gardens"
     ],
     [
      "Glass plate",
@@ -11736,8 +11851,16 @@
      "cups"
     ],
     [
+     "The Walkie-Talkie",
+     "Walkie Talkie building"
+    ],
+    [
      "Glass mug",
      "mugs"
+    ],
+    [
+     "Cheesegrater",
+     "Leadenhall Building"
     ],
     [
      "Glass pan lid",
@@ -11749,69 +11872,116 @@
      "Glass cake stand",
      "cake stand"
     ],
+    "Apple Store",
     [
      "Glass dome",
      "cloche"
     ],
+    "Burj Khalifa",
     "Glass harmonica",
     "Glass knob",
+    "Empire State Building",
     [
      "Rear windscreen",
      "back window"
     ],
     [
      "Porthole",
-     "portholes"
+     "portholes",
+     "Ship's window"
+    ],
+    [
+     "London Eye",
+     "London Eye pods"
     ],
     "Diving mask",
+    "Bulletproof glass",
     [
      "Hand mirror",
      "compact mirror",
      "compact"
     ],
     "Make-up mirror",
+    "Safety glass",
     "Bathroom mirror",
+    "Frosted glass",
     [
      "Wardrobe mirror",
      "full-length mirror"
     ],
     "Butter dish",
+    [
+     "Toughened glass",
+     "Tempered glass"
+    ],
     "Cake dome",
+    "Juice bottle",
     "Cheese dome",
     "Candy dish",
+    "Dish",
     "Punch bowl",
+    "Door",
     "Fruit juice bottle",
     "Vinegar bottle",
+    "Table",
     "Olive oil bottle",
+    "Shelf",
     "Pepper mill",
     "Coffee table",
+    "Stairs",
     "Dining table",
     "Side table",
+    "Roof",
     "Desk",
+    "Floor",
     "Table top",
     "TV stand",
+    "Lift",
     "Bathroom shelf",
+    "Slipper",
     "Bathroom scales",
     [
      "Bathroom sink",
      "glass sink"
     ],
+    "Shoe",
     "Front door panel",
+    "Ball",
     "French doors",
     "Double glazing",
+    "Eye",
     "Bay window",
+    [
+     "Thermos flask",
+     "Thermos",
+     "Vacuum flask"
+    ],
     "Sash window",
-    "Car windscreen",
     "Bus window",
+    [
+     "Lemon squeezer",
+     "Juicer"
+    ],
     "Train window",
+    "Egg cup",
     "Plane window",
     "Aeroplane window",
+    "Cat's eye",
     "Helicopter window",
-    "Car headlight",
+    [
+     "Swarovski crystal",
+     "Swarovski",
+     "Swarovski swan"
+    ],
     "Indicator lens",
     "Brake light",
+    "Test tube rack",
     "Torch lens",
     "Lamp",
+    [
+     "Perfume sample",
+     "Perfume tester"
+    ],
     "Table lamp",
     "Light",
     "Light fitting",
@@ -11831,164 +12001,328 @@
     "Microscope lens",
     "Telescope",
     "Periscope",
-    "Binocular lenses",
     "Kaleidoscope",
     "Goggles",
     "Welding mask",
-    "Phone",
-    "Smartphone",
+    [
+     "Phone",
+     "Smartphone"
+    ],
+    [
+     "Chihuly sculpture",
+     "Chihuly"
+    ],
     "iPhone",
+    "Caithness Glass",
     "iPad",
+    "Edinburgh Crystal",
     "Tablet screen",
-    "Computer screen",
+    "Dartington Crystal",
     "Laptop screen",
-    "Television",
-    "TV",
+    "Lalique",
+    [
+     "TV",
+     "Television"
+    ],
     "Games console screen",
+    "Bristol Blue Glass",
     "Smartwatch",
+    "Venetian glass",
     "Watch",
+    "Baccarat",
     "Alarm clock",
+    "Float glass",
     "Scanner",
+    "Fishing float",
     "Photocopier",
+    "Witch ball",
     "Reptile tank",
     "Ant farm",
-    "Greenhouse window",
+    "Demijohn",
     "Flower vase",
+    "Carboy",
     "Bud vase",
+    "Retort",
     "Glass swan",
+    "Desiccator",
     "Necklace",
+    "Separating funnel",
     "Bracelet",
+    "Dewar flask",
     "Ring",
     "Earrings",
+    "Capillary tube",
     "Pendant",
+    "Geissler tube",
     "Brooch",
+    "Leyden jar",
     "Buttons",
+    [
+     "Plasma ball",
+     "Plasma globe"
+    ],
     "Christmas decoration",
+    "Storm lantern",
     "Christmas tree ornament",
+    "Gas lamp",
     "Angel ornament",
     "Icicle decoration",
+    "Sextant",
     "Suncatcher",
+    "Spyglass",
     [
      "Stained glass lamp",
      "tiffany lamp"
     ],
+    "Opera glasses",
     "Glass painting",
+    "Lorgnette",
     "Trophy cabinet",
+    "Loupe",
     "Museum case",
+    "Photographic plate",
     "Jewellery box",
     "Cabinet door",
+    "Magic lantern slide",
     "Wardrobe door",
+    "Rose window",
     "Kitchen cabinet",
+    "Vanity mirror",
     "Wine cabinet",
+    "Infinity mirror",
     "Bookcase doors",
+    "Magic mirror",
     "Office wall",
+    "Hall of mirrors",
     "Conference room",
-    "Pyramid",
+    [
+     "Pyramid",
+     "Glass pyramid"
+    ],
+    [
+     "Glass coffin",
+     "Snow White's coffin"
+    ],
     "Glass house",
+    "The Great Glass Elevator",
     "Glass ceiling",
+    "Genie's bottle",
     "Atrium",
-    "Balcony",
+    "Potion bottle",
+    [
+     "Balcony",
+     "Glass balcony"
+    ],
+    "Poison bottle",
     "Balustrade",
-    "Staircase",
+    "Scent bottle",
+    [
+     "Staircase",
+     "Glass staircase"
+    ],
     "Bridge",
+    "Atomiser",
     "Observation deck",
+    [
+     "Evil eye",
+     "Nazar"
+    ],
     "Squash court",
+    "Trade beads",
     "Ice hockey screen",
+    "Rolling pin",
     [
      "Bank screen",
      "security screen"
     ],
+    "Knickerbocker glory glass",
     "Prison window",
+    "Ice cream dish",
     "Two-way mirror",
     "Car mirror",
+    "Jelly mould",
     "Shaving mirror",
+    "Finger bowl",
     "Dressing table mirror",
+    "Cocktail shaker",
     "Dentist's mirror",
+    "Mixing glass",
     "Disco light",
-    "Snow dome",
+    "Ice bucket",
     "Laboratory flask",
+    "Candelabra",
     "Round-bottom flask",
     "Boiling tube",
+    "Epergne",
     "Boiling flask",
+    "Rummer",
     "Volumetric flask",
-    "Glass rod",
-    "Stirring rod",
+    "Quaich",
+    [
+     "Glass rod",
+     "Stirring rod"
+    ],
+    "Lucozade bottle",
     "Condenser",
+    "Codd bottle",
     "Gas jar",
+    [
+     "Soda siphon",
+     "Siphon"
+    ],
     "Syringe",
+    "Ginger beer bottle",
     "Dropper",
     "Cover slip",
+    [
+     "Worcester sauce bottle",
+     "Worcestershire sauce bottle",
+     "Lea & Perrins bottle"
+    ],
     "Hydrometer",
+    "Vanilla extract bottle",
     "Galileo thermometer",
+    "Tabasco bottle",
     "Mercury thermometer",
+    "Balsamic vinegar bottle",
     "Spirit level",
-    "Medicine vial",
+    "HP Sauce bottle",
     "Aftershave bottle",
+    "Insulin vial",
     "Foundation bottle",
     "Nail file",
+    "Vaccine vial",
     "Make-up jar",
+    "Eye bath",
     "Face cream jar",
+    [
+     "Cupping glasses",
+     "Cupping cups"
+    ],
     "Soap dispenser",
+    "Nintendo Switch screen",
     "Soap dish",
+    "Cash machine screen",
     "Toothbrush holder",
+    [
+     "Basketball backboard",
+     "Backboard"
+    ],
     "Bong",
     "Pipe",
+    "Shop counter",
     [
      "Shisha",
      "hookah"
     ],
+    "Deli counter",
     "Vape tank",
+    "Vivarium",
     "Ink bottle",
+    "Aquarium tunnel",
     "Inkwell",
+    "Observation hive",
     "Pen",
+    [
+     "Glass-bottomed boat",
+     "Glass bottom boat"
+    ],
     "Dip pen",
     [
      "Lightning conductor insulator",
      "insulator"
     ],
-    "Plug fuse",
-    "Fibreglass",
+    "Train door",
+    [
+     "Fibreglass",
+     "Glass fibre"
+    ],
+    "Tram window",
     "Glass wool",
-    "Glass fibre",
+    "Boat window",
     "Broken glass",
+    "Caravan window",
     "Shattered window",
+    "Shed window",
     "Windscreen of a bus",
+    "Dormer window",
     "Chess set",
     "Chess pieces",
+    "Loft window",
     "Chess board",
+    "Pavement light",
     "Musical glasses",
+    [
+     "Reichstag dome",
+     "Reichstag"
+    ],
     "Wine chiller",
-    "Drinking straw",
+    [
+     "Crystal Maze dome",
+     "Crystal Dome"
+    ],
     "Cocktail stirrer",
+    [
+     "British Museum roof",
+     "Great Court roof"
+    ],
     "Swizzle stick",
+    [
+     "The Sage Gateshead",
+     "The Sage",
+     "The Glasshouse Gateshead"
+    ],
     "Worktop saver",
     "Serving platter",
+    "One World Trade Center",
     "Salad plate",
+    "Grand Canyon Skywalk",
     "Cake plate",
+    "Zhangjiajie glass bridge",
     "Doorknob",
+    "Portland Vase",
     "Door handle",
+    "Lycurgus Cup",
     "Drawer knob",
+    "Roman glass",
     "Lift doors",
     "Kilner bottle",
+    "Trinket dish",
     "Cider bottle",
+    "Crack pipe",
     "Lager bottle",
+    "Molotov cocktail",
     "Beer glass",
-    "Half-pint",
+    "Glass jaw",
     "Lemonade bottle",
+    "Heart of Glass",
     "Sauce jar",
+    "Glass harp",
     "Baby food jar",
     "Mayonnaise jar",
+    "Glass flowers",
     "Nutella jar",
+    "Glass bird",
     "Olive jar",
+    "Glass fruit",
     "Communion cup",
+    "Banana split dish",
     "Lantern panel",
+    "Marble run",
     "Lens of a projector",
+    "Popemobile",
     "Diving helmet window",
     "Submarine window",
+    "Spinnaker Tower floor",
     "Cockpit window",
+    "Blackpool Tower floor",
     "Obsidian",
-    "Artificial eye",
+    [
+     "Willis Tower Skydeck",
+     "Skydeck"
+    ],
     "Fire glass",
+    "City Hall",
     "Oven",
     "Microwave",
     "Washing machine door",
@@ -12002,8 +12336,7 @@
     "Toilet window",
     "Porch",
     "Orangery",
-    "Sunroom",
-    "Mosaic tile"
+    "Sunroom"
    ]
   },
   {
