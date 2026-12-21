@@ -1538,7 +1538,10 @@
      "Pyramids of Giza",
      "Giza",
      "Pyramid of Cheops",
-     "pyramids"
+     "pyramids",
+     "Khufu's Pyramid",
+     "Giza Plateau",
+     "Egyptian pyramids"
     ],
     [
      "Great Sphinx",
@@ -1548,9 +1551,15 @@
     "Valley of the Kings",
     [
      "Karnak",
-     "Karnak Temple"
+     "Karnak Temple",
+     "Temple of Karnak"
     ],
-    "Abu Simbel",
+    [
+     "Abu Simbel",
+     "Abu Simbel temples",
+     "Temple of Ramesses II",
+     "Great Temple of Abu Simbel"
+    ],
     [
      "Luxor Temple",
      "Luxor"
@@ -1567,47 +1576,79 @@
     ],
     [
      "Pyramid of Khafre",
-     "Pyramid of Chephren"
+     "Pyramid of Chephren",
+     "Khafre"
     ],
     [
      "Pyramid of Menkaure",
-     "Pyramid of Mycerinus"
+     "Pyramid of Mycerinus",
+     "Menkaure"
     ],
     [
      "Philae",
-     "Philae Temple"
+     "Philae Temple",
+     "Philae temple complex",
+     "Philae Island"
     ],
     "Bent Pyramid",
-    "Red Pyramid",
+    [
+     "Red Pyramid",
+     "North Pyramid"
+    ],
     "Dahshur",
     "Valley of the Queens",
     [
      "Deir el-Bahari",
      "Temple of Hatshepsut",
      "Hatshepsut's Temple",
-     "Deir el Bahri"
+     "Deir el Bahri",
+     "Mortuary Temple of Hatshepsut"
     ],
     [
      "Edfu",
      "Temple of Edfu",
      "Temple of Horus at Edfu",
-     "temple of horus"
+     "temple of horus",
+     "Edfu Temple"
     ],
-    "Kom Ombo",
+    [
+     "Kom Ombo",
+     "Temple of Kom Ombo"
+    ],
     [
      "Dendera",
-     "Temple of Hathor"
+     "Temple of Hathor",
+     "Temple of Dendera",
+     "dendera temple complex",
+     "Temple of Hathor at Dendera",
+     "Denderah"
     ],
-    "Abydos",
-    "Memphis",
-    "Thebes",
+    [
+     "Abydos",
+     "Abydos, Egypt"
+    ],
+    [
+     "Memphis",
+     "Memphis, Egypt"
+    ],
+    [
+     "Thebes",
+     "Thebes, Egypt"
+    ],
     [
      "Amarna",
      "Tell el-Amarna",
      "Akhetaten"
     ],
-    "Medinet Habu",
-    "Ramesseum",
+    [
+     "Medinet Habu",
+     "Temple of Ramesses III",
+     "Mortuary Temple of Ramesses III"
+    ],
+    [
+     "Ramesseum",
+     "Mortuary Temple of Ramesses II"
+    ],
     "Alexandria",
     "Aswan",
     "Temple of Debod",
@@ -1635,12 +1676,21 @@
     "Lisht",
     "Hawara",
     "Beni Hasan",
-    "Siwa Oasis",
+    [
+     "Siwa Oasis",
+     "Siwa"
+    ],
     "Library of Alexandria",
-    "Unfinished Obelisk",
+    [
+     "Unfinished Obelisk",
+     "Obelisk"
+    ],
     "Abusir",
     "Zawyet el-Aryan",
-    "Tombs of the Nobles",
+    [
+     "Tombs of the Nobles",
+     "Valley of the Nobles"
+    ],
     [
      "Deir el-Medina",
      "Deir el Medina"
@@ -1648,41 +1698,73 @@
     [
      "Esna",
      "Temple of Esna",
-     "Temple of Khnum"
+     "Temple of Khnum",
+     "Esna Temple"
     ],
-    "Tomb of Tutankhamun",
-    "Temple of Kom Ombo",
     [
-     "Temple of Dendera",
-     "dendera temple complex"
+     "Tomb of Tutankhamun",
+     "KV62",
+     "Tutankhamun's tomb",
+     "King Tut's tomb",
+     "Tutankhamen's tomb",
+     "Tutankhamun"
     ],
     "Temple of Abydos",
     "Temple of Seti I",
     "Temple of Isis",
-    "Mortuary Temple of Hatshepsut",
-    "Avenue of Sphinxes",
-    "Black Pyramid",
+    [
+     "Avenue of Sphinxes",
+     "Sphinx Avenue"
+    ],
+    [
+     "Black Pyramid",
+     "Pyramid of Amenemhat III"
+    ],
     "Pyramid of Unas",
     "Pyramid of Teti",
-    "Pyramid of Meidum",
+    [
+     "Pyramid of Meidum",
+     "Collapsed Pyramid"
+    ],
     [
      "Serapeum of Saqqara",
      "serapeum"
     ],
     "Mastaba of Ti",
-    "Tomb of Nefertari",
-    "KV62",
-    "Kalabsha",
-    "Amada",
-    "Wadi es-Sebua",
+    [
+     "Tomb of Nefertari",
+     "Nefertari's tomb",
+     "QV66"
+    ],
+    [
+     "Kalabsha",
+     "Temple of Kalabsha"
+    ],
+    [
+     "Amada",
+     "Temple of Amada"
+    ],
+    [
+     "Wadi es-Sebua",
+     "Temples of Wadi es-Sebua"
+    ],
     "Qasr Ibrim",
     "Temple of Dakka",
     "Bubastis",
-    "Sais",
+    [
+     "Sais",
+     "Sais, Egypt"
+    ],
     "Naucratis",
-    "Avaris",
+    [
+     "Avaris",
+     "Tell el-Dab'a"
+    ],
     "Pi-Ramesses",
-    "Faiyum",
+    [
+     "Faiyum",
+     "Fayoum"
+    ],
     "Crocodilopolis",
     "Oxyrhynchus",
     "Karanis",
@@ -1763,7 +1845,10 @@
     "Speos Artemidos",
     "Tuna el-Gebel",
     "Qubbet el-Hawa",
-    "Beit el-Wali",
+    [
+     "Beit el-Wali",
+     "Temple of Beit el-Wali"
+    ],
     "Buhen",
     "Mendes",
     "Buto",
@@ -1814,6 +1899,7 @@
      "Pyramid of Amenemhat II"
     ],
     "Pyramid of Pepi I",
+    "Cleopatra's Needle",
     [
      "Pyramid of Merenre",
      "Pyramid of Merenre I"
@@ -1863,12 +1949,15 @@
     ],
     [
      "Akoris",
-     "Akoris"
+     "Akoris",
+     "Akoris, Egypt"
     ],
     [
      "Armant",
-     "Armant"
+     "Armant",
+     "Armant, Egypt"
     ],
+    "Rosetta Stone",
     "Ballana",
     "Bawit",
     "Behbeit El Hagar",
@@ -1883,7 +1972,8 @@
     "Bir Kiseiba",
     [
      "Canopus",
-     "Canopus"
+     "Canopus",
+     "Canopus, Egypt"
     ],
     "Cave of Beasts",
     "Cave of Swimmers",
@@ -1905,6 +1995,11 @@
     "Gebel Adda",
     "Gebel Ramlah",
     "Gebelein",
+    [
+     "Luxor Obelisk",
+     "Paris Obelisk",
+     "Obelisk of Luxor"
+    ],
     "Gurob",
     "Harageh",
     "Helwan",
@@ -1929,6 +2024,10 @@
     "Medinet Madi",
     "Minshat Abu Omar",
     "Mons Smaragdus",
+    [
+     "Pyramid of Hawara",
+     "Pyramid of Amenemhat III at Hawara"
+    ],
     "Mostagedda",
     "Myos Hormos",
     "Nabta Playa",
@@ -1950,6 +2049,10 @@
     "Sharuna",
     "Soknopaiou Nesos",
     "Tahpanhes",
+    [
+     "Queens' Pyramids",
+     "Pyramids of Queens"
+    ],
     "Taposiris Magna",
     "Tarkhan",
     "Tell el-Balamun",
@@ -1983,11 +2086,13 @@
     [
      "El Badari",
      "El Badari",
-     "Badari"
+     "Badari",
+     "El Badari, Egypt"
     ],
     [
      "El Amrah",
-     "El Amrah"
+     "El Amrah",
+     "El-Amrah, Egypt"
     ],
     "Fustat",
     "Kharga Oasis",
@@ -2017,12 +2122,20 @@
     "Mortuary temple of Thutmose III",
     "Mortuary Temple of Amenhotep III",
     "Temple of Aksha",
+    [
+     "Merneptah Stele",
+     "Israel Stele"
+    ],
     "Temple of Amenhotep IV",
     "Temple of Derr",
     "Temple of Ellesyia",
     "Temple of Ezbet Rushdi",
     "Temple of Gerf Hussein",
     "Temple of Maharraqa",
+    [
+     "Famine Stela",
+     "Famine Stele"
+    ],
     [
      "Temple of Montu",
      "Precinct of Montu"
@@ -2034,7 +2147,15 @@
      "Temple of Amun-Re",
      "Temple of Amun"
     ],
-    "Aten",
+    [
+     "Aten",
+     "Lost Golden City",
+     "Golden City"
+    ],
+    [
+     "Dream Stele",
+     "Dream Stela"
+    ],
     [
      "Royal Tomb of Akhenaten",
      "Royal Tomb",
@@ -2057,6 +2178,7 @@
      "KV6",
      "Tomb of Ramesses IX"
     ],
+    "Lateran Obelisk",
     [
      "KV8",
      "Tomb of Merneptah"
@@ -2079,6 +2201,7 @@
      "Tomb of Tausret and Setnakhte",
      "Tomb of Twosret"
     ],
+    "Vatican Obelisk",
     [
      "KV15",
      "Tomb of Seti II"
@@ -2101,6 +2224,7 @@
      "Tomb of Thutmose I"
     ],
     "KV21",
+    "Flaminio Obelisk",
     [
      "KV35",
      "Tomb of Amenhotep II"
@@ -2117,6 +2241,10 @@
      "Tomb of Thutmose IV"
     ],
     [
+     "White Chapel",
+     "White Chapel of Senusret I"
+    ],
+    [
      "KV46",
      "Tomb of Yuya and Thuya",
      "Tomb of Yuya and Tjuyu"
@@ -2128,6 +2256,10 @@
     "KV48",
     "KV54",
     "KV60",
+    [
+     "Red Chapel",
+     "Chapelle Rouge"
+    ],
     "KV63",
     "KV64",
     [
@@ -2142,6 +2274,7 @@
     ],
     "WV25",
     "QV42",
+    "Trajan's Kiosk",
     [
      "Tomb of Kha and Merit",
      "TT8",
@@ -2152,12 +2285,17 @@
     "Tomb of Hetepheres I",
     "Tomb of Meresankh III",
     "Tomb of Horemheb in Saqqara",
+    "Nilometer",
     "Tomb of Perneb",
     "Tomb of Akhethetep",
     "Tomb of Antony and Cleopatra",
     "Tomb of Two Brothers",
     "Tomb of Iti and Neferu",
     "Fraser Tombs",
+    [
+     "Sphinx Temple",
+     "Temple of the Sphinx"
+    ],
     "Mastaba of Khafraankh",
     "Tomb of Sarenput II",
     "Tomb of Ptahmes",
@@ -2165,83 +2303,89 @@
      "TT71",
      "Tomb of Senenmut"
     ],
-    "Abadiyeh, Egypt",
+    "Abadiyeh",
     "Aboccis",
+    "Pyramid of Amenemhat I",
     "Abu Ballas",
     "Abu Madi",
-    "Abydos, Egypt",
     "Agilkia Island",
-    "Akoris, Egypt",
     "Anthylla",
-    "Armant, Egypt",
     "Berenice pet cemetery",
     "Bigeh",
-    "Canopus, Egypt",
+    "Pyramid of Senusret III",
     "Cave of Archers",
     "Central Field, Giza",
     "Contra Latopolis",
     "Deir el-Atrash",
-    "El Badari, Egypt",
-    "El Matareya, Cairo",
-    "El-Amrah, Egypt",
+    "El Matareya",
+    "Osiris Shaft",
     "El-Gabal el-Ahmar",
     "Gabal El Haridi",
     "Giza pyramid complex",
     "Gynaecopolis",
     "Heracleopolis Parva",
-    "Hu, Egypt",
+    "Hu",
+    [
+     "Khufu Ship",
+     "Solar boat",
+     "Solar barque"
+    ],
     "Kharabet Ihrit",
     "Kom K and Kom W",
     "Magharet el Kantara",
     "Manqabad",
-    "Memphis, Egypt",
     "Metelis",
     "New Amada",
+    [
+     "Statue of Ramesses II",
+     "Colossus of Ramesses II",
+     "Ozymandias",
+     "Younger Memnon"
+    ],
     "New Wadi es-Sebua",
     "North Sinai Archaeological Sites Zone",
-    "Philae Island",
     "Pi-Sekhemkheperre",
     "QV30",
     "Qasr el Banat, Faiyum Governorate",
     "Qasr el Banat, Red Sea Governorate",
+    "Tomb of Petosiris",
     "Qasrawet",
     "Saft el-Hinna",
-    "Sais, Egypt",
     "Samannud",
     "Shellal",
     "Shunhur",
     "Sumenu",
+    "Babylon Fortress",
     "Tarrana",
     "Tel Habuwa",
     "Tell Nebesha",
-    "Tell el-Dab'a",
     "Tell el-Kuʿ",
     "Tell el-Maschuta",
     "Tell el-Murra",
-    "Thebes, Egypt",
+    "Philae Obelisk",
     "Tinnis",
-    "Tura, Egypt",
+    "Tura",
     "Wadi Hamra",
     "Wardian Tombs",
     "Deir el-Roumi",
+    "Abydos King List",
     "Jebel Dosha",
     "Mortuary Temple of Mentuhotep III",
     "Mortuary temple of Thutmose I",
-    "Philae temple complex",
     "Ras el-Soda Temple",
     "Sanctuary of Arsinoe Aphrodite at Cape Zephyrion",
-    "Temple of Amada",
-    "Temple of Beit el-Wali",
-    "Temple of Hathor at Dendera",
-    "Temple of Kalabsha",
-    "Temples of Wadi es-Sebua",
     "El Qurn",
+    "Sacred Lake",
     "KV26",
     "KV27",
     "KV28",
     "KV29",
     "KV30",
     "KV31",
+    [
+     "Small Temple of Abu Simbel",
+     "Temple of Nefertari"
+    ],
     "KV32",
     "KV33",
     "KV37",

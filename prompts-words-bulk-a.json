@@ -399,7 +399,10 @@
     "Livid",
     "Mad",
     "Cross",
-    "Fuming",
+    [
+     "Fuming",
+     "Fumin"
+    ],
     [
      "Raging",
      "ragin",
@@ -431,14 +434,17 @@
     "So angry",
     "Extremely angry",
     "Angrier",
+    "Upset",
     "Anger",
     "Absolutely fuming",
     "Absolutely livid",
     "Absolutely furious",
+    "Agitated",
     "Absolutely raging",
     "Raging mad",
     "Mad as hell",
     "Going mental",
+    "Screaming",
     [
      "Going mad",
      "gone mad",
@@ -452,6 +458,12 @@
      "go apeshit"
     ],
     "Going bananas",
+    [
+     "Crazy",
+     "Gone crazy",
+     "Going crazy",
+     "Go crazy"
+    ],
     "Going off",
     [
      "Going off the deep end",
@@ -463,6 +475,10 @@
      "went nuts"
     ],
     "Going berserk",
+    [
+     "Not happy",
+     "Unhappy"
+    ],
     "Going postal",
     "Going through the roof",
     "Going up the wall",
@@ -470,6 +486,13 @@
      "Going nuclear",
      "gone nuclear",
      "nuclear"
+    ],
+    [
+     "Spitting the dummy",
+     "Spit the dummy",
+     "Spat the dummy",
+     "Spitting your dummy out",
+     "Throwing your dummy out"
     ],
     [
      "Doing your nut",
@@ -494,6 +517,12 @@
      "having a fit"
     ],
     [
+     "Fucked off",
+     "Effed off",
+     "Fecked off",
+     "F'd off"
+    ],
+    [
      "Having a hissy fit",
      "hissy fit"
     ],
@@ -503,6 +532,11 @@
     ],
     "Having a paddy",
     "Having a strop",
+    [
+     "Erupting",
+     "Erupt",
+     "Erupted"
+    ],
     [
      "Seeing the red mist",
      "red mist"
@@ -514,6 +548,7 @@
      "blood is boiling",
      "boiling over"
     ],
+    "Swearing",
     "Boiling point",
     "Boiling with rage",
     [
@@ -524,6 +559,10 @@
      "Flying off the handle",
      "fly off the handle",
      "flew off the handle"
+    ],
+    [
+     "Blazing",
+     "Blazing mad"
     ],
     [
      "Flying into a rage",
@@ -547,13 +586,20 @@
     ],
     "Losing your temper",
     "Losing your rag",
-    "Losing it",
+    [
+     "Losing it",
+     "Losing my mind"
+    ],
     [
      "Losing your cool",
      "lose your cool",
      "lost my cool"
     ],
-    "Losing your head",
+    [
+     "Losing your head",
+     "Lose the head",
+     "Lost the head"
+    ],
     [
      "Losing your shit",
      "lose your shit",
@@ -620,24 +666,44 @@
      "cob on"
     ],
     [
+     "Fizzing",
+     "Fizzin"
+    ],
+    [
      "Getting your knickers in a twist",
      "knickers in a twist"
     ],
     "Got out of the wrong side of bed",
     "Red in the face",
+    [
+     "Beeling",
+     "Bealing",
+     "Beelin"
+    ],
     "Red with rage",
     [
      "Radge",
      "radgie",
      "having a radge"
     ],
+    [
+     "Tamping",
+     "Tampin"
+    ],
     "Full of rage",
     "Filled with rage",
+    [
+     "Crashing out",
+     "Crash out",
+     "Crashed out"
+    ],
     "Pure raging",
     "Crabbit",
     "Right pissed off",
+    "Pressed",
     "Steamed up",
     "Steaming mad",
+    "Road rage",
     "Fists clenched",
     [
      "Frothing",
@@ -647,22 +713,39 @@
      "Aggro",
      "full of aggro"
     ],
+    "Roid rage",
     [
      "Shouty",
      "shouting"
     ],
     "Throwing a strop",
+    [
+     "Rage quit",
+     "Rage quitting"
+    ],
     "Throw a benny",
     [
      "Throwing a wobbler",
      "throw a wobbler",
      "wobbler"
     ],
+    [
+     "Like a red rag to a bull",
+     "Red rag to a bull"
+    ],
     "Narked",
     "Miffed",
     "Peeved",
+    [
+     "Going tonto",
+     "Gone tonto"
+    ],
     "Irked",
     "Piqued",
+    [
+     "Going haywire",
+     "Gone haywire"
+    ],
     [
      "Steaming",
      "steamed"
@@ -672,26 +755,46 @@
      "spitting"
     ],
     "Hopping mad",
+    [
+     "Going bonkers",
+     "Gone bonkers"
+    ],
     "Apoplectic",
     [
      "Riled",
      "riled up"
     ],
+    [
+     "Going batshit",
+     "Batshit",
+     "Gone batshit"
+    ],
     "Wound up",
     "Het up",
+    "Breathing fire",
     "Worked up",
     "Up in arms",
     "Hot under the collar",
+    [
+     "At my wits' end",
+     "At your wits' end",
+     "Wits' end"
+    ],
     "On the warpath",
     [
      "Ballistic",
      "gone ballistic"
     ],
     [
+     "Rubbed up the wrong way",
+     "Rubbed the wrong way"
+    ],
+    [
      "Berserk",
      "gone berserk"
     ],
     "Fit to be tied",
+    "Bothered",
     [
      "Seeing red",
      "see red"
@@ -705,6 +808,7 @@
      "Foaming at the mouth",
      "foaming"
     ],
+    "Touchy",
     [
      "Blow a fuse",
      "blown a fuse",
@@ -715,6 +819,7 @@
      "blew my top",
      "blown your top"
     ],
+    "Snippy",
     [
      "Blow a gasket",
      "blown a gasket"
@@ -725,6 +830,7 @@
      "lost my rag",
      "lost your rag"
     ],
+    "Argumentative",
     [
      "Lose it",
      "lost it"
@@ -735,6 +841,10 @@
      "flipped out"
     ],
     [
+     "Unimpressed",
+     "Not impressed"
+    ],
+    [
      "Going spare",
      "gone spare",
      "spare"
@@ -742,6 +852,10 @@
     [
      "Go off on one",
      "gone off on one"
+    ],
+    [
+     "Not amused",
+     "Unamused"
     ],
     [
      "Kick off",
@@ -757,60 +871,116 @@
      "lost my temper"
     ],
     [
+     "Bloody furious",
+     "Bloody livid",
+     "Bloody angry",
+     "Bloody fuming"
+    ],
+    [
      "Stroppy",
      "in a strop",
      "strop"
     ],
     "Ratty",
+    "Fuming mad",
     "Shirty",
     [
      "Arsey",
      "arsy"
     ],
     "Narky",
+    [
+     "Ranting",
+     "Ranting and raving",
+     "Rant"
+    ],
     "Tetchy",
     [
      "Huffy",
      "in a huff",
      "huff"
     ],
+    "Effing and blinding",
     "Grumpy",
     "Mardy",
+    [
+     "Hulking out",
+     "Hulk smash"
+    ],
     "Grouchy",
     "Cranky",
     "Crabby",
+    [
+     "Boiling my piss",
+     "Boils my piss",
+     "Piss boiling"
+    ],
     "Testy",
     "Snappy",
+    [
+     "Got the monk on",
+     "Got a monk on",
+     "Monk on"
+    ],
     "Irritable",
     "Bad-tempered",
+    [
+     "Got a face on",
+     "Face on"
+    ],
     "Ill-tempered",
     "Short-tempered",
     "Crotchety",
-    "Vexed",
+    "Having a benny",
+    [
+     "Vexed",
+     "Vex"
+    ],
     "Exasperated",
+    "Naffed off",
     "Aggravated",
     "Indignant",
     "Resentful",
+    "Sick and tired",
     "Bitter",
     "Offended",
+    [
+     "Spewing",
+     "Spewin"
+    ],
     "Provoked",
     "Disgruntled",
+    "Murderous",
     "Displeased",
     "Put out",
     "Nettled",
+    [
+     "Got my goat",
+     "Got your goat",
+     "Getting my goat"
+    ],
     "Galled",
     "Sore",
+    [
+     "Grinding my gears",
+     "Grinds my gears"
+    ],
     [
      "Wrathful",
      "wrath"
     ],
     "Irascible",
     "Choleric",
+    [
+     "Fed up to the back teeth",
+     "Sick to the back teeth"
+    ],
     "Splenetic",
     [
      "Ireful",
      "ire"
     ],
+    "Bitchy",
     "Incandescent",
     "Heated",
     "Fiery",
@@ -856,67 +1026,117 @@
      "driven up the wall"
     ],
     "Ropeable",
+    "Pig sick",
     [
      "Fury",
      "in a fury"
     ],
     "Affronted",
     [
+     "In a bate",
+     "In a bait",
+     "Bate"
+    ],
+    [
      "Antagonised",
      "antagonized"
     ],
     "Pissy",
+    "Malding",
     "Waxy",
     "Spitting chips",
+    "Tilted",
     "Butthurt",
     "Wroth",
+    [
+     "Aerated",
+     "Aeriated"
+    ],
     "Mad as a hornet",
     "Mad as a wet hen",
+    "Spitting nails",
     "Mad as a cut snake",
     "Hopping",
+    "Spitting tacks",
     [
      "Having a moody",
      "moody"
     ],
     "Cheesed",
+    "Carnaptious",
     "In a lather",
     "In a stew",
     "In high dudgeon",
+    "Crosspatch",
     [
      "Getting your dander up",
      "dander up"
     ],
     "Red-faced",
+    [
+     "Girny",
+     "Girning"
+    ],
     "Rageful",
     "Crabbed",
+    "Maungy",
     "Cantankerous",
-    "Thrawn",
+    [
+     "Thrawn",
+     "Thran"
+    ],
+    [
+     "Losing the bap",
+     "Lose the bap",
+     "Lost the bap"
+    ],
     "Scunnered",
     "PO'd",
+    [
+     "Taking a flaky",
+     "Take a flaky",
+     "Having a flaky"
+    ],
     "Hacked",
     "Hot and bothered",
+    [
+     "Having a hairy canary",
+     "Hairy canary"
+    ],
     "Aggrieved",
     "Angered",
+    "Up to ninety",
     "Acrimonious",
     "Antagonistic",
+    "Fulminating",
     [
      "Aggressive",
      "aggressive mood",
      "aggy"
     ],
     "Belligerent",
+    [
+     "Taking umbrage",
+     "Umbrage"
+    ],
     "Bellicose",
     "Combative",
+    "Rancorous",
     "Confrontational",
     "Hostile",
+    "Homicidal",
     "Hateful",
     "Vicious",
+    "Truculent",
     "Ferocious",
     "Fierce",
+    "Pugnacious",
     "Frenzied",
     "Maniacal",
+    "Quarrelsome",
     "Rabid",
     "Feral",
+    "Snappish",
     [
      "Storming",
      "stormy"
@@ -925,60 +1145,122 @@
      "Smouldering",
      "smoldering"
     ],
+    [
+     "Black mood",
+     "In a black mood"
+    ],
     "Aflame",
     "Fired up",
+    "Hissing",
     "Tempestuous",
     "Thunderous",
+    "Ranty",
     "Volcanic",
     "Volatile",
+    "Shitty",
     "Outrage",
     "Embittered",
+    [
+     "Smoking",
+     "Smokin"
+    ],
     "Sour",
     [
      "Sulky",
      "sulking"
     ],
+    [
+     "Burning with rage",
+     "Burning"
+    ],
     "Sullen",
     "Surly",
+    [
+     "Burned up",
+     "Burnt up"
+    ],
     "Curmudgeonly",
     "Dyspeptic",
+    "Incandescent with rage",
     "Bilious",
     "Liverish",
+    [
+     "Raising Cain",
+     "Raise Cain"
+    ],
     "Snarky",
     "Snarling",
+    [
+     "Raising hell",
+     "Raise hell"
+    ],
     "Growling",
     "Scowling",
+    "Reading the riot act",
     "Glowering",
     "Grumbling",
+    [
+     "Popping off",
+     "Pop off"
+    ],
     "Vitriolic",
     "Venomous",
+    "Popping a vein",
     "Vengeful",
     "Virulent",
     "Waspish",
+    [
+     "Gnashing your teeth",
+     "Gnashing teeth"
+    ],
     "Prickly",
     "Peevish",
+    [
+     "Having a cow",
+     "Have a cow"
+    ],
     "Petulant",
     "Querulous",
+    "Chewing nails",
     "Quick-tempered",
     "Hot-tempered",
+    [
+     "At the end of my rope",
+     "End of my rope"
+    ],
     "Hot-headed",
     "Hot-blooded",
+    "Mad as a bull",
     "Fractious",
     "Cussed",
+    "Riotous",
     "Chippy",
     "Uptight",
+    "Turbulent",
     "Rankled",
     "Rattled",
+    "Fashed",
     "Ruffled",
     "Discontented",
+    [
+     "Shouting the odds",
+     "Shout the odds"
+    ],
     "Dissatisfied",
     "Ornery",
+    "Turning the air blue",
     "Out of sorts",
     "Perturbed",
+    "Blood's up",
     "Roused",
     "Ticked",
+    [
+     "Got a bee in your bonnet",
+     "Bee in your bonnet"
+    ],
     "Vehement",
     "Wigged out",
+    "Mardy arse",
     "Off the handle",
     "Chafed",
     "Het",
@@ -2959,39 +3241,61 @@
     "Set-to",
     "Dust-up",
     "Fisticuffs",
+    "Discussion",
     "Arguing",
     "Fighting",
     "Screaming match",
+    [
+     "Boxing match",
+     "Boxing",
+     "Box"
+    ],
     "Slagging match",
     "Slap fight",
+    "Thumb war",
     "Throwdown",
-    "Pagga",
+    [
+     "Pagga",
+     "Pagger",
+     "Paggering"
+    ],
     "Bar-room brawl",
+    [
+     "Arm wrestle",
+     "Arm wrestling",
+     "Arm wrestling match"
+    ],
     [
      "Street fight",
      "street brawl"
     ],
     "Gang fight",
     "Gunfight",
+    "Royal rumble",
     "Sword fight",
     "Knife fight",
+    "Rap battle",
     "Water fight",
     "Bitch fight",
     "Cage fight",
+    "Contest",
     [
      "Bare-knuckle fight",
      "bare knuckle boxing"
     ],
     "Prize fight",
     "Playground fight",
+    "Punching",
     [
      "Play fight",
      "play fighting"
     ],
     "Straightener",
+    "Trouble",
     "Custard pie fight",
     "Running battle",
     "Pitched battle",
+    "Fight club",
     "Shoot-out",
     "Stand-off",
     "Stand-up row",
@@ -3032,40 +3336,65 @@
     "Feuding",
     "Hand-to-hand combat",
     "Hair pulling",
+    "Swedge",
     "Head-to-head",
     [
      "Locking horns",
      "lock horns"
     ],
+    "Bad blood",
     "Mass brawl",
     "Mud-slinging",
+    [
+     "Butting heads",
+     "Butt heads"
+    ],
     "At odds",
     [
      "At loggerheads",
      "loggerheads"
     ],
+    "Bone to pick",
     "At each other's throats",
     "At daggers drawn",
+    "Bone of contention",
     [
      "Pushing and shoving",
      "shoving match",
      "pushing match"
     ],
     "Rough stuff",
+    [
+     "Going at it",
+     "Go at it",
+     "Going at it hammer and tongs",
+     "Hammer and tongs"
+    ],
     "Scrapping",
     "Scuffling",
+    "Misunderstanding",
     "Slugging match",
     "Squabbling",
+    "Smackdown",
     "Swearing match",
     "Tit for tat",
+    [
+     "Shit fight",
+     "Shite fight"
+    ],
     "Toe-to-toe",
     [
      "Verbal altercation",
      "verbal dispute",
      "verbal fight"
     ],
+    "Quibble",
     "Verbal sparring",
     "Wrangling",
+    [
+     "Cockfight",
+     "Cock fight"
+    ],
     "Wrestling",
     [
      "World War Three",
@@ -3073,50 +3402,87 @@
      "WW3"
     ],
     [
+     "Bullfight",
+     "Bull fight"
+    ],
+    [
      "Bundle",
      "pile on"
     ],
     "Having words",
+    "Civil war",
     [
      "Having it out",
      "have it out"
     ],
     "Having a go",
+    "Mayhem",
     "Having a barney",
     "Full-on fight",
+    [
+     "Beat down",
+     "Beatdown"
+    ],
     "Fighting talk",
     "Cut and thrust",
+    "Mix-up",
     "Drunken brawl",
     "Fight to the death",
+    "Digging match",
     "Egg fight",
+    [
+     "Throwing hands",
+     "Throw hands"
+    ],
     "Cake fight",
     "Cushion fight",
+    [
+     "Dukes up",
+     "Put up your dukes",
+     "Dukes"
+    ],
     [
      "War of words",
      "War of the words"
     ],
     "Argy",
+    "Fight night",
     "Battle of words",
     "Dispute",
+    "Mob fight",
     "Disagreement",
     [
      "Falling-out",
      "fall out",
-     "falling out"
+     "falling out",
+     "Fallout"
     ],
+    "Rift",
     "Clash",
     "Ruck",
+    "Bother",
     "Rumble",
     "Scrimmage",
-    "Kerfuffle",
+    "Rampage",
+    [
+     "Kerfuffle",
+     "Carfuffle",
+     "Curfuffle"
+    ],
     "Fracas",
+    [
+     "Nerf war",
+     "Nerf fight"
+    ],
     "Altercation",
     "Skirmish",
+    "Tickle fight",
     [
      "Melee",
      "mêlée"
     ],
     "Tussle",
+    "Swordplay",
     [
      "Handbags",
      "handbags at dawn"
@@ -3126,21 +3492,28 @@
      "fistfight"
     ],
     [
+     "Death match",
+     "Deathmatch"
+    ],
+    [
      "Catfight",
      "cat fight"
     ],
     "Slanging match",
+    "Trading insults",
     "Shouting match",
     [
      "Heated exchange",
      "heated debate"
     ],
+    "Raised voices",
     [
      "Words",
      "had words",
      "cross words"
     ],
     "Feud",
+    "Not seeing eye to eye",
     [
      "Bicker",
      "bickering",
@@ -3168,52 +3541,89 @@
     ],
     "Rumpus",
     "Ruckus",
+    "Bull and cow",
     "Fray",
     "Aggro",
+    "Read and write",
     "Bovver",
+    "Barney Rubble",
     "Beef",
     "Tear-up",
+    [
+     "Flyting",
+     "Flyte"
+    ],
     [
      "Kick-off",
      "kicked off"
     ],
     "Domestic",
+    [
+     "Tulzie",
+     "Tuilzie"
+    ],
     "Rammy",
+    "Collieshangie",
     [
      "Square-go",
      "square go"
     ],
     "Stramash",
-    "Donnybrook",
+    [
+     "Broigus",
+     "Broyges"
+    ],
+    [
+     "Donnybrook",
+     "Donny"
+    ],
     "Brouhaha",
+    "Logomachy",
     [
      "Hoo-ha",
      "hoo-hah"
     ],
+    "Controversy",
     "Contretemps",
     "Affray",
+    "Dissent",
     "Riot",
     "Duel",
+    "Schism",
     "Combat",
+    "Tumult",
     "Bout",
     [
      "Spar",
      "sparring",
      "sparring match"
     ],
+    [
+     "Full and frank discussion",
+     "Full and frank exchange of views"
+    ],
     "Conflict",
     "Strife",
+    "Passage of arms",
     "Discord",
+    "Clan war",
     "Tangle",
     "Scrape",
+    "Clash of heads",
     "Shindy",
     [
      "Bar fight",
      "pub brawl"
     ],
+    "Blue",
     "Food fight",
+    [
+     "Mill",
+     "Milling"
+    ],
     "Pillow fight",
     "Snowball fight",
+    "Engagement",
     [
      "Wrestle",
      "wrestling match"
@@ -3222,54 +3632,85 @@
      "Knock-down drag-out",
      "knockdown"
     ],
+    "Argumentation",
     [
      "Rough and tumble",
      "rough-and-tumble"
     ],
+    "Contestation",
     [
      "Roughhouse",
      "rough-house"
     ],
     "Vendetta",
+    [
+     "Haggle",
+     "Haggling"
+    ],
     "War",
     "Turf war",
+    "Upheaval",
     "Grudge match",
+    "Breach of the peace",
     [
      "Square up",
      "squaring up"
     ],
     "To-do",
+    "Conflagration",
     "Battle royal",
     "Stoush",
+    "Opposition",
     "Difference of opinion",
+    "Close combat",
     "Biffo",
     "Contention",
+    "Tourney",
     "Disputation",
     "Dissension",
+    "Crusade",
     "Disturbance",
     "Commotion",
+    "Campaign",
     "Flare-up",
+    "Barracking",
     "Friction",
     [
      "Grapple",
      "grappling"
     ],
     [
+     "Bandying words",
+     "Bandy words"
+    ],
+    [
      "Hostilities",
      "hostility"
     ],
     "Hurly-burly",
+    "Bashing",
     "Imbroglio",
+    "Kicking",
     [
      "Joust",
      "jousting"
     ],
     "Onslaught",
+    [
+     "Slapping match",
+     "Slapping"
+    ],
     "Attack",
     "Assault",
+    "Slap",
     "Polemic",
+    [
+     "Duking it out",
+     "Duke it out"
+    ],
     "Shemozzle",
     "Slugfest",
+    "Variance",
     [
      "Stooshie",
      "stushie",
@@ -3277,6 +3718,7 @@
      "stishie"
     ],
     "Warfare",
+    "Rowdydow",
     "Embroilment",
     "Scrum",
     "Brush",

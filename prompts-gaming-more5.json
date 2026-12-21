@@ -1336,7 +1336,9 @@
     [
      "Wooden Planks",
      "Planks",
-     "Wood Planks"
+     "Wood Planks",
+     "Wooden Plank",
+     "Plank"
     ],
     [
      "Logs",
@@ -1365,7 +1367,10 @@
     "Loom",
     "Oak Log",
     "Oak Planks",
-    "Dried Kelp Block",
+    [
+     "Dried Kelp Block",
+     "Kelp Block"
+    ],
     "Bamboo",
     [
      "Sapling",
@@ -1373,21 +1378,41 @@
     ],
     [
      "Wooden Pickaxe",
-     "Wooden Tools"
+     "Wooden Tools",
+     "Pickaxe"
     ],
-    "Wooden Axe",
-    "Wooden Sword",
-    "Wooden Shovel",
-    "Wooden Hoe",
+    [
+     "Wooden Axe",
+     "Axe"
+    ],
+    [
+     "Wooden Sword",
+     "Sword"
+    ],
+    [
+     "Wooden Shovel",
+     "Shovel"
+    ],
+    [
+     "Wooden Hoe",
+     "Hoe"
+    ],
     "Boat",
     "Bow",
     "Fishing Rod",
     "Ladder",
-    "Crafting Table",
+    [
+     "Crafting Table",
+     "Workbench",
+     "Crafting Bench"
+    ],
     "Chest",
     "Barrel",
     "Bookshelf",
-    "Note Block",
+    [
+     "Note Block",
+     "Noteblock"
+    ],
     "Jukebox",
     "Scaffolding",
     "Dead Bush",
@@ -1418,13 +1443,19 @@
      "Pressure Plate"
     ],
     "Trapdoor",
-    "Daylight Detector",
+    [
+     "Daylight Detector",
+     "Daylight Sensor"
+    ],
     "Azalea",
     [
      "Wooden Spear",
      "Spear"
     ],
-    "Chest Boat",
+    [
+     "Chest Boat",
+     "Boat with Chest"
+    ],
     "Cartography Table",
     "Fletching Table",
     "Smithing Table",
@@ -1456,7 +1487,10 @@
      "Shelf",
      "Wooden Shelf"
     ],
-    "Mangrove Propagule",
+    [
+     "Mangrove Propagule",
+     "Propagule"
+    ],
     "Oak Wood",
     "Oak Sapling",
     "Oak Boat",
@@ -1575,80 +1609,139 @@
     "Cherry Stairs",
     "Cherry Door",
     "Cherry Fence",
+    [
+     "Bamboo Raft with Chest",
+     "Bamboo Chest Raft",
+     "Chest Raft"
+    ],
     "Cherry Fence Gate",
     "Cherry Trapdoor",
     "Cherry Button",
+    "Bamboo Shelf",
     "Cherry Pressure Plate",
     "Cherry Sign",
     "Cherry Hanging Sign",
+    [
+     "Block of Stripped Bamboo",
+     "Stripped Bamboo Block"
+    ],
     "Stripped Cherry Log",
     "Pale Oak Log",
+    "Flowering Azalea",
     "Pale Oak Wood",
     "Pale Oak Planks",
     "Pale Oak Sapling",
+    [
+     "Oak Boat with Chest",
+     "Oak Chest Boat"
+    ],
     "Pale Oak Boat",
     "Pale Oak Slab",
+    "Oak Shelf",
     "Pale Oak Stairs",
     "Pale Oak Door",
     "Pale Oak Fence",
+    "Stripped Oak Wood",
     "Pale Oak Fence Gate",
     "Pale Oak Trapdoor",
     "Pale Oak Button",
+    [
+     "Spruce Boat with Chest",
+     "Spruce Chest Boat"
+    ],
     "Pale Oak Pressure Plate",
     "Pale Oak Sign",
+    "Spruce Shelf",
     "Pale Oak Hanging Sign",
     "Stripped Pale Oak Log",
     "Bamboo Planks",
+    "Stripped Spruce Wood",
     "Bamboo Slab",
     "Bamboo Stairs",
     "Bamboo Door",
+    [
+     "Birch Boat with Chest",
+     "Birch Chest Boat"
+    ],
     "Bamboo Fence",
     "Bamboo Fence Gate",
+    "Birch Shelf",
     "Bamboo Trapdoor",
     "Bamboo Button",
     "Bamboo Pressure Plate",
+    "Stripped Birch Wood",
     "Bamboo Sign",
     "Bamboo Hanging Sign",
     "Poplar Log",
+    [
+     "Jungle Boat with Chest",
+     "Jungle Chest Boat"
+    ],
     "Poplar Wood",
     "Poplar Planks",
+    "Jungle Shelf",
     "Poplar Sapling",
     "Poplar Boat",
     "Poplar Slab",
+    "Stripped Jungle Wood",
     "Poplar Stairs",
     "Poplar Door",
+    [
+     "Acacia Boat with Chest",
+     "Acacia Chest Boat"
+    ],
     "Poplar Fence",
     "Poplar Fence Gate",
     "Poplar Trapdoor",
+    "Acacia Shelf",
     "Poplar Button",
     "Poplar Pressure Plate",
     "Poplar Sign",
+    "Stripped Acacia Wood",
     "Poplar Hanging Sign",
     "Stripped Poplar Log",
+    [
+     "Dark Oak Boat with Chest",
+     "Dark Oak Chest Boat"
+    ],
     [
      "Bamboo Raft",
      "Raft"
     ],
     "White Wool",
     "White Carpet",
+    "Dark Oak Shelf",
     "White Banner",
     "Orange Wool",
     "Orange Carpet",
+    "Stripped Dark Oak Wood",
     "Orange Banner",
     "Magenta Wool",
+    [
+     "Mangrove Boat with Chest",
+     "Mangrove Chest Boat"
+    ],
     "Magenta Carpet",
     "Magenta Banner",
     "Light Blue Wool",
+    "Mangrove Shelf",
     "Light Blue Carpet",
     "Light Blue Banner",
     "Yellow Wool",
+    "Stripped Mangrove Wood",
     "Yellow Carpet",
     "Yellow Banner",
+    [
+     "Cherry Boat with Chest",
+     "Cherry Chest Boat"
+    ],
     "Lime Wool",
     "Lime Carpet",
     "Lime Banner",
+    "Cherry Shelf",
     "Pink Wool",
     "Pink Carpet",
+    "Stripped Cherry Wood",
     "Pink Banner",
     [
      "Grey Wool",
@@ -1657,6 +1750,10 @@
     [
      "Grey Carpet",
      "Gray Carpet"
+    ],
+    [
+     "Pale Oak Boat with Chest",
+     "Pale Oak Chest Boat"
     ],
     [
      "Grey Banner",
@@ -1670,19 +1767,27 @@
      "Light Grey Carpet",
      "Light Gray Carpet"
     ],
+    "Pale Oak Shelf",
     [
      "Light Grey Banner",
      "Light Gray Banner"
     ],
     "Cyan Wool",
+    "Stripped Pale Oak Wood",
     "Cyan Carpet",
     "Cyan Banner",
     "Purple Wool",
+    [
+     "Poplar Boat with Chest",
+     "Poplar Chest Boat"
+    ],
     "Purple Carpet",
     "Purple Banner",
     "Blue Wool",
+    "Poplar Shelf",
     "Blue Carpet",
     "Blue Banner",
+    "Stripped Poplar Wood",
     "Brown Wool",
     "Brown Carpet",
     "Brown Banner",
@@ -2192,12 +2297,16 @@
     [
      "Super Mario Bros.",
      "Super Mario Bros",
-     "Super Mario Brothers"
+     "Super Mario Brothers",
+     "Super Mario",
+     "Super Mario Bros 1"
     ],
     [
      "Super Mario Bros. 3",
      "Super Mario Bros 3",
-     "Mario 3"
+     "Mario 3",
+     "SMB3",
+     "Super Mario Brothers 3"
     ],
     [
      "The Legend of Zelda",
@@ -2209,17 +2318,21 @@
     [
      "Super Mario Bros. 2",
      "Super Mario Bros 2",
-     "Mario 2"
+     "Mario 2",
+     "Super Mario Brothers 2"
     ],
     [
      "Teenage Mutant Ninja Turtles",
-     "TMNT"
+     "TMNT",
+     "Turtles",
+     "Teenage Mutant Hero Turtles"
     ],
     [
      "Punch-Out!!",
      "Punch Out",
      "Mike Tyson's Punch-Out!!",
-     "Mike Tysons Punch Out"
+     "Mike Tysons Punch Out",
+     "Mike Tyson"
     ],
     [
      "Dr. Mario",
@@ -2258,7 +2371,10 @@
      "Dragon Warrior IV",
      "Dragon Warrior 4"
     ],
-    "World Class Track Meet"
+    [
+     "World Class Track Meet",
+     "Stadium Events"
+    ]
    ]
   },
   {
@@ -2346,7 +2462,9 @@
      "Pokémon Sapphire",
      "Pokemon Ruby",
      "Pokemon Sapphire",
-     "Ruby and Sapphire"
+     "Ruby and Sapphire",
+     "Ruby",
+     "Sapphire"
     ],
     [
      "Pokémon FireRed and LeafGreen",
@@ -2360,16 +2478,20 @@
     ],
     [
      "Pokémon Emerald",
-     "Pokemon Emerald"
+     "Pokemon Emerald",
+     "Emerald"
     ],
     [
      "Mario Kart: Super Circuit",
      "Super Circuit",
-     "Mario Kart Super Circuit"
+     "Mario Kart Super Circuit",
+     "Mario Kart Advance",
+     "Mario Kart"
     ],
     [
      "Super Mario World: Super Mario Advance 2",
-     "Super Mario Advance 2"
+     "Super Mario Advance 2",
+     "Super Mario World"
     ],
     [
      "Super Mario Advance",
@@ -2379,42 +2501,55 @@
     [
      "Super Mario Advance 4: Super Mario Bros. 3",
      "Super Mario Advance 4",
-     "Super Mario Bros. 3 Advance"
+     "Super Mario Bros. 3 Advance",
+     "Super Mario Bros 3"
     ],
     "Namco Museum",
     [
      "Pac-Man Collection",
-     "Pacman Collection"
+     "Pacman Collection",
+     "Pac-Man"
     ],
     [
      "Yoshi's Island: Super Mario Advance 3",
      "Super Mario Advance 3",
-     "Yoshi's Island Advance"
+     "Yoshi's Island Advance",
+     "Yoshi's Island"
     ],
     [
      "The Legend of Zelda: A Link to the Past",
      "A Link to the Past",
-     "Link to the Past"
+     "Link to the Past",
+     "Zelda",
+     "Legend of Zelda"
     ],
     [
      "Pokémon Mystery Dungeon: Red Rescue Team",
      "Red Rescue Team",
-     "Pokemon Mystery Dungeon Red Rescue Team"
+     "Pokemon Mystery Dungeon Red Rescue Team",
+     "Pokemon Mystery Dungeon"
     ],
     [
      "Classic NES Series: Super Mario Bros.",
-     "Classic NES Series Super Mario Bros"
+     "Classic NES Series Super Mario Bros",
+     "Super Mario Bros",
+     "NES Classics Super Mario Bros"
     ],
-    "Wario Land 4",
+    [
+     "Wario Land 4",
+     "Wario Land"
+    ],
     [
      "Mario & Luigi: Superstar Saga",
      "Mario and Luigi Superstar Saga",
-     "Superstar Saga"
+     "Superstar Saga",
+     "Mario and Luigi"
     ],
     [
      "Kirby: Nightmare in Dream Land",
      "Kirby Nightmare in Dream Land",
-     "Nightmare in Dream Land"
+     "Nightmare in Dream Land",
+     "Kirby"
     ]
    ]
   },
@@ -5332,22 +5467,48 @@
    ],
    "text": "Name a campaign mission in Call of Duty: Black Ops (2010)",
    "answers": [
-    "Operation 40",
+    [
+     "Operation 40",
+     "Bay of Pigs",
+     "Cuba"
+    ],
     "Vorkuta",
     [
      "U.S.D.D.",
-     "USSR"
+     "USSR",
+     "USDD",
+     "Pentagon"
     ],
     "Executive Order",
-    "Numbers",
-    "WMD",
-    "Project Nova",
+    [
+     "Numbers",
+     "Kowloon"
+    ],
+    [
+     "WMD",
+     "W.M.D."
+    ],
+    [
+     "Project Nova",
+     "Nova",
+     "Nova 6"
+    ],
     "Victor Charlie",
     "Crash Site",
     "Payback",
-    "SOG",
-    "The Defector",
-    "Rebirth",
+    [
+     "SOG",
+     "S.O.G.",
+     "Khe Sanh"
+    ],
+    [
+     "The Defector",
+     "Hue City"
+    ],
+    [
+     "Rebirth",
+     "Rebirth Island"
+    ],
     "Redemption",
     "Revelations"
    ]
@@ -7895,50 +8056,134 @@
    "answers": [
     [
      "Warthog",
-     "Hog"
+     "Hog",
+     "Rocket Hog",
+     "Troop Hog",
+     "Transport Hog",
+     "Rocket Warthog"
     ],
     [
      "Scorpion",
-     "Scorpion Tank"
+     "Scorpion Tank",
+     "Tank"
     ],
-    "Mongoose",
+    [
+     "Mongoose",
+     "Quad bike",
+     "Quad"
+    ],
     "Ghost",
-    "Banshee",
+    [
+     "Banshee",
+     "Space Banshee"
+    ],
     "Spectre",
     "Shadow",
-    "Wraith",
-    "Pelican",
-    "Phantom",
+    [
+     "Wraith",
+     "Mortar Tank",
+     "Anti-Air Wraith"
+    ],
+    [
+     "Pelican",
+     "Pelican Dropship"
+    ],
+    [
+     "Phantom",
+     "Phantom Dropship"
+    ],
     "Hornet",
     "Falcon",
+    [
+     "Broadsword",
+     "F-41 Broadsword"
+    ],
     "Elephant",
-    "Mantis",
+    [
+     "Mantis",
+     "Mech"
+    ],
     "Scarab",
-    "Spirit",
-    "Prowler",
+    "Phaeton",
+    [
+     "Spirit",
+     "Spirit Dropship"
+    ],
+    [
+     "Prowler",
+     "Brute Prowler"
+    ],
+    "Forklift",
     [
      "Chopper",
      "Brute Chopper"
     ],
     "Revenant",
+    [
+     "Drop Pod",
+     "ODST Pod",
+     "Orbital Drop Pod"
+    ],
     "Razorback",
     "Rhino",
     "Wasp",
     "Locust",
-    "Shade",
+    "Condor",
+    [
+     "Shade",
+     "Shade Turret"
+    ],
+    "Cyclops",
+    "Hawk",
     "Gungoose",
+    "Sparrowhawk",
+    "Gremlin",
     [
      "Warthog Gauss",
      "Gauss Hog"
     ],
+    "Colossus",
+    "Vampire",
     "Sabre",
+    "Nightingale",
+    "Kodiak",
     "Longsword",
+    "Jackrabbit",
+    "Blisterback",
+    "Marauder",
     "Vulture",
+    "Reaver",
+    "Skitterer",
     "Cobra",
+    "Harvester",
+    "Skiff",
     "Grizzly",
+    "Spade",
+    "Cart",
     "Wolverine",
+    "Super Scarab",
+    [
+     "Bumblebee",
+     "Lifeboat"
+    ],
     "Kestrel",
+    [
+     "Tram",
+     "Train"
+    ],
+    [
+     "Truck",
+     "Pickup Truck"
+    ],
+    [
+     "Car",
+     "Civilian Car"
+    ],
     "Lich",
+    [
+     "Gravity Throne",
+     "Hover Throne"
+    ],
     "Seraph",
     "Mammoth"
    ]
@@ -9605,13 +9850,19 @@
      "Biohazard"
     ],
     "Street Fighter",
-    "Monster Hunter",
+    [
+     "Monster Hunter",
+     "Monster Hunter Wilds"
+    ],
     [
      "Mega Man",
      "Megaman",
      "Rockman"
     ],
-    "Devil May Cry",
+    [
+     "Devil May Cry",
+     "DMC"
+    ],
     [
      "Ace Attorney",
      "Phoenix Wright"
@@ -9649,17 +9900,34 @@
     "Strider",
     [
      "Marvel vs. Capcom",
-     "Marvel vs Capcom"
+     "Marvel vs Capcom",
+     "MvC"
     ],
     "Lost Planet",
     "Viewtiful Joe",
-    "Sengoku Basara",
-    "Darkstalkers",
+    [
+     "Sengoku Basara",
+     "Devil Kings"
+    ],
+    [
+     "Darkstalkers",
+     "Vampire Savior"
+    ],
     "Power Stone",
-    "Commando",
-    "1942",
+    [
+     "Commando",
+     "Wolf of the Battlefield"
+    ],
+    [
+     "1942",
+     "19XX",
+     "1944"
+    ],
     "Bionic Commando",
-    "Forgotten Worlds",
+    [
+     "Forgotten Worlds",
+     "Lost Worlds"
+    ],
     "Exoprimal",
     "Pragmata",
     [
@@ -9667,30 +9935,50 @@
      "Capcom vs SNK"
     ],
     "Auto Modellista",
+    "Killer7",
     "Gargoyle's Quest",
     [
      "Disney's DuckTales",
      "DuckTales"
     ],
-    "Rival Schools",
+    [
+     "Rival Schools",
+     "Project Justice"
+    ],
     "Dino Crisis",
     "Steel Battalion",
-    "Mega Man Zero",
-    "Mega Man Legends",
+    "Zack & Wiki",
+    [
+     "Mega Man Zero",
+     "Megaman Zero"
+    ],
+    [
+     "Mega Man Legends",
+     "Megaman Legends"
+    ],
     "Mega Man Star Force",
     "Mega Man ZX",
     "Street Fighter EX",
+    [
+     "Street Fighter II",
+     "Street Fighter 2"
+    ],
     "Okamiden",
     "God Hand",
     "Maximo",
     "Dark Void",
     "Super Puzzle Fighter II Turbo",
     "Pocket Fighter",
+    "Street Fighter X Tekken",
     "Cadillacs and Dinosaurs",
     "The King of Dragons",
     "Knights of the Round",
     "Saturday Night Slam Masters",
     "Star Gladiator",
+    [
+     "Pang",
+     "Buster Bros"
+    ],
     "Red Earth",
     "Cyberbots",
     "Armored Warriors",
@@ -9702,37 +9990,108 @@
     "P.N.03",
     "Gotcha Force",
     "Under the Skin",
+    "Super Ghouls 'n Ghosts",
     "Kunitsu-Gami: Path of the Goddess",
+    [
+     "Warriors of Fate",
+     "Dynasty Wars"
+    ],
+    "Alien vs. Predator",
     "The Great Ace Attorney",
+    [
+     "U.N. Squadron",
+     "UN Squadron",
+     "Area 88"
+    ],
     "Ace Attorney Investigations",
+    "Carrier Air Wing",
     "Professor Layton vs. Phoenix Wright: Ace Attorney",
+    "Three Wonders",
     "Sweet Home",
+    "Magic Sword",
     "Mighty Final Fight",
+    "Battle Circuit",
     "1943",
+    "Eco Fighters",
+    "Varth",
     "Gun.Smoke",
+    "The Speed Rumbler",
     "Mercs",
+    [
+     "Pirate Ship Higemaru",
+     "Higemaru"
+    ],
     "SonSon",
+    "Willow",
     "Vulgus",
+    [
+     "Little Nemo: The Dream Master",
+     "Little Nemo"
+    ],
     "Exed Exes",
+    "Crimson Tears",
     "Section Z",
+    [
+     "Clock Tower 3",
+     "Clock Tower"
+    ],
+    "We Love Golf!",
     "Black Tiger",
+    "Smurfs' Village",
     "Legendary Wings",
+    "Flock!",
     "Trojan",
+    "Age of Booty",
     "Side Arms",
+    [
+     "Dungeons & Dragons: Shadow over Mystara",
+     "Shadow over Mystara"
+    ],
     "Demon's Crest",
+    "X-Men vs. Street Fighter",
     "X-Men: Children of the Atom",
+    "Marvel Super Heroes vs. Street Fighter",
+    "X-Men: Mutant Apocalypse",
     "Marvel Super Heroes",
+    "Resident Evil Outbreak",
     "Tatsunoko vs. Capcom",
+    "Mega Man & Bass",
     "Chip 'n Dale Rescue Rangers",
+    [
+     "The Misadventures of Tron Bonne",
+     "Tron Bonne"
+    ],
     "Darkwing Duck",
+    [
+     "Street Fighter III",
+     "Street Fighter 3"
+    ],
     "TaleSpin",
+    [
+     "Capcom Fighting Evolution",
+     "Capcom Fighting Jam"
+    ],
     "Goof Troop",
+    "Rocketmen",
+    "Black Command",
     "The Magical Quest",
+    [
+     "E.X. Troopers",
+     "EX Troopers"
+    ],
     "Disney's Aladdin",
+    "Tiger Road",
     "Bonkers",
+    "Last Duel",
     "Mickey Mousecapade",
+    "Quiz & Dragons",
     "The Punisher",
+    "Harvey Birdman: Attorney at Law",
     "Dungeons & Dragons: Tower of Doom",
+    [
+     "The Nightmare Before Christmas: Oogie's Revenge",
+     "Oogie's Revenge"
+    ],
     "Gaist Crusher",
     "Spyborgs",
     "Glass Rose",
@@ -11601,6 +11960,7 @@
     "Belial",
     "Leah",
     "Inarius",
+    "Barbarian",
     [
      "Zoltun Kulle",
      "Kulle"
@@ -11608,6 +11968,7 @@
     "Imperius",
     "Izual",
     "Griswold",
+    "Necromancer",
     "Auriel",
     "Adria",
     "Akarat",
@@ -11615,6 +11976,7 @@
      "Lorath Nahr",
      "Lorath"
     ],
+    "Sorceress",
     "Hephasto",
     "Neyrelle",
     [
@@ -11622,7 +11984,12 @@
      "Archbishop Lazarus"
     ],
     "Donan",
-    "Treasure Goblin",
+    "Paladin",
+    [
+     "Treasure Goblin",
+     "Goblin",
+     "Loot Goblin"
+    ],
     [
      "Gharbad",
      "Gharbad the Weak"
@@ -11639,7 +12006,10 @@
     ],
     "Kashya",
     "Charsi",
-    "Kormac",
+    [
+     "Kormac",
+     "Templar"
+    ],
     "Valla",
     "Akara",
     "Zayl",
@@ -11647,52 +12017,68 @@
     "Warriv",
     "Natalya",
     "Itherael",
-    "The Cow King",
+    [
+     "The Cow King",
+     "Hell Bovine King"
+    ],
     [
      "Prince Aidan",
      "Aidan",
      "The Dark Wanderer"
     ],
+    "Demon Hunter",
     [
      "Prince Albrecht",
      "Albrecht"
     ],
     "Tal Rasha",
     "Marius",
+    "Amazon",
     "The Countess",
     "Blood Raven",
     "Astaroth",
+    "Druid",
     "Elias",
     "Maghda",
     "Ogden",
+    "Assassin",
     "Pepin",
     "Gillian",
     "Farnham",
+    "Wizard",
     "Lachdanan",
     "Hratli",
     "Ormus",
+    "Monk",
     "Alkor",
     "Asheara",
     "Meshif",
+    "Witch Doctor",
     "Elzix",
     "Atma",
     "Fara",
+    "Crusader",
     "Lysander",
     "Drognan",
     "Greiz",
+    "Sorcerer",
     "Jerhyn",
     "Kaelan",
     "Geglash",
     "Halbu",
+    "Rogue",
     "Jamella",
     "Malah",
     "Qual-Kehk",
+    "Warrior",
     "Larzuk",
     "Anya",
     "Nihlathak",
+    "Spiritborn",
     "Hadriel",
     "Flavie",
     "Bishibosh",
+    "Warlock",
     "Corpsefire",
     "The Smith",
     "Radament",
@@ -11713,76 +12099,121 @@
     ],
     "Stormtree",
     "Ismail Vilehand",
+    "Blood Knight",
     "Geleb Flamefinger",
+    "Tempest",
     "Toorc Icefist",
     "Bremm Sparkfist",
+    "Bul-Kathos",
     "Wyand Voidbringer",
+    "Uldyssian",
     "Maffer Dragonhand",
+    "Trag'Oul",
     "Grand Vizier of Chaos",
     "Lord De Seis",
+    "Greed",
     "Infector of Souls",
+    "Vidian",
     [
      "Shenk the Overseer",
      "Shenk"
     ],
+    "Xul",
     [
      "Eldritch the Rectifier",
      "Eldritch"
     ],
     "Thresh Socket",
+    "Li-Ming",
     "Pindleskin",
+    "Johanna",
     "Talic",
     "Madawc",
+    "Sonya",
     "Korlic",
+    "Nazeebo",
     [
      "Lister the Tormentor",
      "Lister"
     ],
+    "Kharazim",
     "Treehead Woodfist",
     [
      "Zhar the Mad",
      "Zhar"
     ],
+    "Cassia",
     "Snotspill",
+    "Vasily",
     "Warlord of Blood",
+    "Horazon",
     "Black Jade",
     "Red Vex",
+    "Bartuc",
     "Na-Krul",
+    "Abd al-Hazir",
     "Ghom",
+    "Jacob Staalek",
     [
      "Siegebreaker Assault Beast",
      "Siegebreaker"
     ],
     "Cydaea",
+    "Shanar",
     "Rakanoth",
+    [
+     "Squirt the Peddler",
+     "Squirt"
+    ],
     "Iskatu",
+    "Karyna",
     [
      "Queen Araneae",
      "Araneae"
     ],
     "Urzael",
     [
+     "Emperor Hakan II",
+     "Hakan"
+    ],
+    [
      "Captain Rumford",
      "Rumford"
     ],
-    "Lyndon",
-    "Eirena",
+    "Chancellor Eamon",
+    [
+     "Lyndon",
+     "Scoundrel"
+    ],
+    "Rakkis",
+    [
+     "Eirena",
+     "Enchantress"
+    ],
     [
      "Myriam Jahzia",
      "Myriam"
     ],
+    "Timue",
     "Prava",
+    "Vhenard",
     "Ashava",
+    "Taissa",
     "Avarice",
     "Wandering Death",
+    "Galvanic Saint",
     "Varshan",
+    "Harbinger of Hatred",
     "Grigoire",
+    "Urivar",
     "Beast in the Ice",
     [
      "Lord Zir",
      "Zir"
     ],
+    "Achilios",
     "Echo of Lilith",
+    "Serenthia",
     "Skarn",
     "Mira Eamon",
     "Humbart Wessel",
@@ -11802,7 +12233,10 @@
      "Human",
      "Humans"
     ],
-    "Asari",
+    [
+     "Asari",
+     "Ardat-Yakshi"
+    ],
     "Turian",
     "Salarian",
     "Krogan",
@@ -11810,14 +12244,21 @@
     "Geth",
     "Volus",
     "Batarian",
+    "Husk",
     "Elcor",
+    "Thorian",
     "Hanar",
     "Drell",
+    [
+     "Pyjak",
+     "Space Monkey"
+    ],
     "Vorcha",
     [
      "Reaper",
      "Reapers"
     ],
+    "Banshee",
     [
      "Collector",
      "Collectors"
@@ -11827,16 +12268,38 @@
      "Protheans"
     ],
     "Rachni",
+    "Klixen",
+    "Jardaan",
     "Yahg",
+    "Adhi",
+    "Eiroch",
+    "Challyrion",
     [
      "Keepers",
      "Keeper"
     ],
+    "Inusannon",
+    "Densorin",
     "Leviathan",
+    "Harvester",
+    [
+     "Shifty Looking Cow",
+     "Space Cow"
+    ],
     "Raloi",
+    "Kakliosaur",
+    "Virtual Aliens",
+    "Brute",
     "Angara",
+    "Cannibal",
+    "Marauder",
     "Varren",
+    "Praetorian",
+    "Adjutant",
+    "Scion",
     "Kett",
+    "Zha'til",
+    "Architect",
     "Remnant",
     "Thresher Maw"
    ]
@@ -11970,27 +12433,74 @@
    "answers": [
     "Skyrim",
     "Tamriel",
-    "Morrowind",
-    "Cyrodiil",
+    [
+     "Morrowind",
+     "Resdayn"
+    ],
+    [
+     "Cyrodiil",
+     "Imperial Province"
+    ],
     "High Rock",
     "Hammerfell",
     "Elsweyr",
     "Valenwood",
+    "Shivering Isles",
     "Vvardenfell",
-    "Black Marsh",
+    "High Isle",
+    [
+     "Black Marsh",
+     "Argonia"
+    ],
     [
      "Summerset Isle",
-     "Summerset"
+     "Summerset",
+     "Alinor"
     ],
+    "Auridon",
     "Nirn",
     "Solstheim",
     "Orsinium",
+    "Galen",
+    "Amenos",
     "Akavir",
+    [
+     "The Systres",
+     "Systres Archipelago"
+    ],
+    "Khenarthi's Roost",
+    "Betnikh",
+    [
+     "Bleakrock Isle",
+     "Bleakrock"
+    ],
     "Atmora",
+    [
+     "Isle of Balfiera",
+     "Balfiera"
+    ],
+    "Aldmeris",
+    "Lyg",
     "Artaeum",
+    "Solstice",
+    "Cathnoquey",
+    "Esroniet",
+    "Yneslea",
     "Stros M'Kai",
+    "Stirk",
+    "Herne",
+    "Eyevea",
+    "Tsaesci",
     "Yokuda",
+    "Tang Mo",
+    "Kamal",
+    "Ka Po' Tun",
+    "Bal Foyen",
     "Roscrea",
+    "Blackbone Isle",
+    "Olenveld",
+    "Vounoura",
+    "Glenumbra Banks",
     "Pyandonea",
     "Thras"
    ]
@@ -13501,17 +14011,22 @@
    ],
    "text": "Name a demon or Burning Legion commander in Warcraft lore",
    "answers": [
-    "Sargeras",
+    [
+     "Sargeras",
+     "The Dark Titan"
+    ],
     "Archimonde",
     [
      "Kil'jaeden",
-     "Kiljaeden"
+     "Kiljaeden",
+     "The Deceiver"
     ],
     "Mannoroth",
     "Magtheridon",
     [
      "Doomlord Kazzak",
-     "Kazzak"
+     "Kazzak",
+     "Supreme Lord Kazzak"
     ],
     [
      "Gul'dan",
@@ -13519,7 +14034,8 @@
     ],
     [
      "Illidan Stormrage",
-     "Illidan"
+     "Illidan",
+     "The Betrayer"
     ],
     "Tichondrius",
     "Balnazzar",
@@ -13549,17 +14065,25 @@
     "Mephistroth",
     "Anetheron",
     "Kaz'rogal",
-    "Xavius",
+    [
+     "Xavius",
+     "Nightmare Lord"
+    ],
     [
      "Highlord Kruul",
      "Kruul"
     ],
-    "Hakkar the Houndmaster",
+    "Wild Imp",
+    [
+     "Hakkar the Houndmaster",
+     "Houndmaster"
+    ],
     "Supremus",
     [
      "Mother Shahraz",
      "Shahraz"
     ],
+    "Demonic Tyrant",
     [
      "Prince Malchezaar",
      "Malchezaar"
@@ -13572,11 +14096,13 @@
      "Grand Warlock Alythess",
      "Alythess"
     ],
+    "Voidlord",
     "Kathra'natir",
     [
      "Lord Banehollow",
      "Banehollow"
     ],
+    "Wyrmtongue",
     [
      "Lord Hel'nurath",
      "Hel'nurath"
@@ -13586,26 +14112,34 @@
      "Fel Lord Zakuun",
      "Zakuun"
     ],
+    "Inquisitor",
     [
      "Tyrant Velhari",
      "Velhari"
     ],
     "Kin'garoth",
     "Admiral Svirax",
+    "Dreadsteed",
     [
      "Imonar the Soulhunter",
      "Imonar"
     ],
     "F'harg",
+    "Doom Lord",
     "Shatug",
     [
      "Portal Keeper Hasabel",
      "Hasabel"
     ],
     "Noura",
+    "Beholder",
     "Asara",
     "Diima",
     "Thu'raya",
+    [
+     "Taragaman the Hungerer",
+     "Taragaman"
+    ],
     [
      "Mistress Sassz'ine",
      "Sassz'ine"
@@ -13623,46 +14157,113 @@
      "Argus"
     ],
     "Aggramar",
+    "Darkglare",
     "Kil'rek",
+    "Vilefiend",
     "Dalvengyr",
-    "Doomwalker",
+    "Dreadstalker",
+    "Overfiend",
+    [
+     "Doomwalker",
+     "Doom Walker"
+    ],
+    "Jailer",
     "Infernal",
+    "Felsteed",
     "Doomguard",
+    "Imp Mother",
     "Felguard",
+    "Ur'zul",
     "Imp",
+    "Ered'ruin",
     [
      "Succubus",
-     "Sayaad"
+     "Sayaad",
+     "Succubi",
+     "Incubus"
     ],
-    "Felhound",
+    "Aranasi",
+    [
+     "Felhound",
+     "Felhunter"
+    ],
+    "Bilescourge",
+    "Tothrezim",
     [
      "Dreadlord",
      "Nathrezim"
     ],
+    "Grell",
     [
      "Pit Lord",
-     "Annihilan"
+     "Annihilan",
+     "Pitlord"
     ],
+    "Fel Spider",
     [
      "Eredar",
      "Man'ari"
     ],
+    "Daemon",
     "Mo'arg",
+    [
+     "Omor the Unscarred",
+     "Omor"
+    ],
     "Gan'arg",
+    [
+     "Sathrovarr",
+     "Sathrovarr the Corruptor"
+    ],
     "Terrorguard",
+    "Bazzalan",
     "Observer",
+    "Immol'thar",
+    [
+     "Rakeesh",
+     "High General Rakeesh"
+    ],
     "Felbat",
+    [
+     "Razelikh the Defiler",
+     "Razelikh"
+    ],
     "Fel Imp",
+    [
+     "Dalliah the Doomsayer",
+     "Dalliah"
+    ],
     "Fel Lord",
-    "Supreme Lord Kazzak",
+    [
+     "Wrath-Scryer Soccothrates",
+     "Soccothrates"
+    ],
     "Talgath",
+    [
+     "Viz'aduum the Watcher",
+     "Viz'aduum"
+    ],
     "Teron'gor",
+    "Krosus",
     "Gorgonnash",
+    "Garothi Worldbreaker",
     "Fallen Avatar",
+    "Xhul'horac",
+    [
+     "Shadow of Leotheras",
+     "Leotheras"
+    ],
     "Pit Lord Vilemus",
+    "Agatha",
     "Matron Folnuna",
+    "Zmodlor",
     "Mistress Alluradel",
+    [
+     "Alzzin the Wildshaper",
+     "Alzzin"
+    ],
     "Inquisitor Meto",
+    "Gorelac",
     "Occularus",
     "Sotanathor",
     "Chief Engineer Ishkar",

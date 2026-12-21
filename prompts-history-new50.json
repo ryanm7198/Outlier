@@ -3409,21 +3409,32 @@
    "answers": [
     [
      "British Empire",
-     "British"
+     "British",
+     "Britain",
+     "UK",
+     "Great Britain"
     ],
     [
      "Ottoman Empire",
      "Ottoman",
-     "Ottomans"
+     "Ottomans",
+     "Turkish Empire",
+     "Turkish",
+     "Ottoman Turks"
     ],
     [
      "Mongol Empire",
      "Mongol",
-     "Mongols"
+     "Mongols",
+     "Genghis Khan's empire",
+     "Mongolian Empire",
+     "Mongolian"
     ],
     [
      "Holy Roman Empire",
-     "HRE"
+     "HRE",
+     "First Reich",
+     "Holy Roman"
     ],
     [
      "Byzantine Empire",
@@ -3433,23 +3444,31 @@
     ],
     [
      "Spanish Empire",
-     "Spanish"
+     "Spanish",
+     "Spain"
     ],
     [
      "Russian Empire",
      "Russian",
-     "Tsarist Russia"
+     "Tsarist Russia",
+     "Russia"
     ],
     [
      "French Empire",
      "French colonial empire",
      "First French Empire",
-     "Napoleonic Empire"
+     "Napoleonic Empire",
+     "French",
+     "France",
+     "Napoleon's Empire",
+     "Napoleonic"
     ],
     [
      "Austro-Hungarian Empire",
      "Austria-Hungary",
-     "Austro-Hungary"
+     "Austro-Hungary",
+     "Austro-Hungarian",
+     "Dual Monarchy"
     ],
     [
      "Aztec Empire",
@@ -3471,32 +3490,53 @@
     ],
     [
      "Portuguese Empire",
-     "Portuguese"
+     "Portuguese",
+     "Portugal"
     ],
     [
      "German Empire",
      "Second Reich",
-     "Kaiserreich"
+     "Kaiserreich",
+     "German",
+     "Germany",
+     "Prussian Empire",
+     "German colonial empire"
     ],
     [
      "Empire of Japan",
      "Japanese Empire",
-     "Imperial Japan"
+     "Imperial Japan",
+     "Japanese",
+     "Japan"
     ],
     [
      "Third Reich",
      "Nazi Germany",
-     "Greater German Reich"
+     "Greater German Reich",
+     "Nazi Empire",
+     "Nazi",
+     "Nazis"
     ],
     [
      "Dutch Empire",
-     "Dutch colonial empire"
+     "Dutch colonial empire",
+     "Dutch",
+     "Netherlands"
     ],
-    "Austrian Empire",
+    [
+     "Austrian Empire",
+     "Austrian",
+     "Austria"
+    ],
     [
      "Carolingian Empire",
      "Frankish Empire",
-     "Charlemagne's Empire"
+     "Charlemagne's Empire",
+     "Carolingian",
+     "Carolingians",
+     "Frankish",
+     "Franks",
+     "Francia"
     ],
     [
      "Mali Empire",
@@ -3508,12 +3548,17 @@
     ],
     [
      "Ghana Empire",
-     "Wagadou"
+     "Wagadou",
+     "Ghana",
+     "Wagadu"
     ],
     [
      "Qing dynasty",
      "Qing Empire",
-     "Qing"
+     "Qing",
+     "Manchu Empire",
+     "Manchu",
+     "Great Qing"
     ],
     [
      "Ming dynasty",
@@ -3555,11 +3600,13 @@
     [
      "Soviet Union",
      "Soviet Empire",
-     "USSR"
+     "USSR",
+     "Soviet"
     ],
     [
      "American Empire",
-     "American colonial empire"
+     "American colonial empire",
+     "American"
     ],
     [
      "Chinese Empire",
@@ -3572,7 +3619,9 @@
     ],
     [
      "Persian Empire",
-     "Persia"
+     "Persia",
+     "Persian",
+     "Persians"
     ],
     [
      "Iranian Empire",
@@ -3583,11 +3632,15 @@
     [
      "Venetian Empire",
      "Republic of Venice",
-     "Stato da Màr"
+     "Stato da Màr",
+     "Venetian",
+     "Venice"
     ],
     [
      "Genoese Empire",
-     "Republic of Genoa"
+     "Republic of Genoa",
+     "Genoese",
+     "Genoa"
     ],
     [
      "Polish–Lithuanian Commonwealth",
@@ -3604,11 +3657,15 @@
     [
      "Norwegian Empire",
      "Kingdom of Norway",
-     "Hereditary Kingdom of Norway"
+     "Hereditary Kingdom of Norway",
+     "Norwegian",
+     "Norway"
     ],
     [
      "Georgian Empire",
-     "Kingdom of Georgia"
+     "Kingdom of Georgia",
+     "Georgian",
+     "Georgia"
     ],
     [
      "Great Moravia",
@@ -3624,7 +3681,9 @@
     "Iberian Union",
     [
      "British Raj",
-     "Indian Empire"
+     "Indian Empire",
+     "British India",
+     "Raj"
     ],
     [
      "Moscow Tsardom",
@@ -3718,7 +3777,9 @@
     "Wattasid dynasty",
     [
      "Alaouite dynasty",
-     "Alawi dynasty"
+     "Alawi dynasty",
+     "Sherifian Empire",
+     "Moroccan Empire"
     ],
     [
      "Rasulid dynasty",
@@ -3851,6 +3912,14 @@
     "Joseon",
     "Shun dynasty",
     "Southern Ming",
+    [
+     "Caliphate",
+     "Arab Empire",
+     "Islamic Empire",
+     "Muslim Empire",
+     "Islamic Caliphate",
+     "Arab Caliphate"
+    ],
     "Taiping Heavenly Kingdom",
     "Tây Sơn dynasty",
     "Đại Việt",
@@ -3868,7 +3937,11 @@
      "Sukhothai"
     ],
     "Thonburi Kingdom",
-    "Rattanakosin Kingdom",
+    [
+     "Rattanakosin Kingdom",
+     "Siam",
+     "Siamese Empire"
+    ],
     "Lan Na",
     "Singhasari",
     [
@@ -3885,7 +3958,10 @@
      "Johor Empire"
     ],
     "Kong Empire",
-    "Gaza Empire",
+    [
+     "Gaza Empire",
+     "Gaza"
+    ],
     [
      "Akwamu",
      "Akwamu Empire"
@@ -3944,7 +4020,10 @@
     [
      "Ethiopian Empire",
      "Abyssinia",
-     "Abyssinian Empire"
+     "Abyssinian Empire",
+     "Ethiopian",
+     "Ethiopia",
+     "Solomonic dynasty"
     ],
     [
      "Zulu Empire",
@@ -3963,11 +4042,14 @@
     [
      "Kanem-Bornu Empire",
      "Kanem Empire",
-     "Bornu Empire"
+     "Bornu Empire",
+     "Kanem",
+     "Bornu"
     ],
     [
      "Vijayanagara Empire",
-     "Vijayanagara"
+     "Vijayanagara",
+     "Vijayanagar"
     ],
     [
      "Maratha Empire",
@@ -3982,7 +4064,8 @@
     [
      "Chola Empire",
      "Chola dynasty",
-     "Cholas"
+     "Cholas",
+     "Chola"
     ],
     [
      "Gupta Empire",
@@ -3990,11 +4073,15 @@
     ],
     [
      "Empire of Brazil",
-     "Brazilian Empire"
+     "Brazilian Empire",
+     "Brazil",
+     "Brazilian"
     ],
     [
      "Mexican Empire",
-     "First Mexican Empire"
+     "First Mexican Empire",
+     "Mexican",
+     "Mexico"
     ],
     "Second Mexican Empire",
     [
@@ -4004,21 +4091,32 @@
     [
      "North Sea Empire",
      "Cnut's Empire",
-     "Anglo-Scandinavian Empire"
+     "Anglo-Scandinavian Empire",
+     "Canute's Empire"
     ],
-    "Swedish Empire",
+    [
+     "Swedish Empire",
+     "Swedish",
+     "Sweden"
+    ],
     [
      "Danish colonial empire",
-     "Danish Empire"
+     "Danish Empire",
+     "Danish",
+     "Denmark"
     ],
     [
      "Belgian colonial empire",
      "Belgian Empire",
-     "Congo Free State"
+     "Congo Free State",
+     "Belgian",
+     "Belgium"
     ],
     [
      "Italian Empire",
-     "Italian colonial empire"
+     "Italian colonial empire",
+     "Italian",
+     "Italy"
     ],
     "Latin Empire",
     [
@@ -4027,12 +4125,31 @@
     ],
     [
      "Bulgarian Empire",
-     "First Bulgarian Empire"
+     "First Bulgarian Empire",
+     "Bulgarian",
+     "Bulgaria",
+     "Bulgars"
     ],
     "Second Bulgarian Empire",
-    "Serbian Empire",
-    "Second French Empire",
-    "Korean Empire",
+    [
+     "Serbian Empire",
+     "Serbian",
+     "Serbia"
+    ],
+    [
+     "English colonial empire",
+     "English Empire",
+     "English overseas possessions"
+    ],
+    [
+     "Second French Empire",
+     "Second Empire"
+    ],
+    [
+     "Korean Empire",
+     "Korean",
+     "Korea"
+    ],
     [
      "Majapahit",
      "Majapahit Empire"
@@ -4040,6 +4157,10 @@
     [
      "Srivijaya",
      "Srivijaya Empire"
+    ],
+    [
+     "Empire of Thessalonica",
+     "Thessalonica"
     ],
     [
      "Ghaznavid Empire",
@@ -4054,15 +4175,23 @@
      "Sasanian Empire",
      "Sassanid Empire",
      "Sassanian",
-     "Sassanids"
+     "Sassanids",
+     "Sasanian",
+     "Sassanian Empire",
+     "Neo-Persian Empire"
     ],
     [
      "Göktürk Khaganate",
      "Gokturk",
      "Turkic Khaganate"
     ],
+    "Nanzhao",
     "Uyghur Khaganate",
-    "Tibetan Empire",
+    [
+     "Tibetan Empire",
+     "Tibetan",
+     "Tibet"
+    ],
     [
      "Aksumite Empire",
      "Aksum",
@@ -4073,24 +4202,42 @@
      "Oyo"
     ],
     [
+     "Kwararafa",
+     "Kwararafa Confederacy"
+    ],
+    [
      "Sokoto Caliphate",
      "Sokoto"
     ],
-    "Toucouleur Empire",
+    [
+     "Toucouleur Empire",
+     "Tukulor Empire"
+    ],
     "Wassoulou Empire",
     [
      "Mutapa",
      "Monomotapa",
      "Kingdom of Mutapa"
     ],
+    "Aro Confederacy",
     [
      "Tiwanaku",
      "Tiwanaku Empire"
     ],
-    "Wari Empire",
+    [
+     "Wari Empire",
+     "Wari",
+     "Huari"
+    ],
     [
      "Chimú Empire",
-     "Chimor"
+     "Chimor",
+     "Chimu"
+    ],
+    [
+     "Comanche Empire",
+     "Comancheria",
+     "Comanche"
     ],
     [
      "Toltec Empire",
@@ -4098,7 +4245,15 @@
     ],
     "Ilkhanate",
     "Chagatai Khanate",
-    "Durrani Empire",
+    [
+     "Durrani Empire",
+     "Durrani",
+     "Afghan Empire"
+    ],
+    [
+     "Khanate of Khiva",
+     "Khiva"
+    ],
     [
      "Afsharid Empire",
      "Afsharid"
@@ -4111,12 +4266,18 @@
     [
      "Mamluk Sultanate",
      "Mamluks",
-     "Mamluk"
+     "Mamluk",
+     "Mameluke",
+     "Mamelukes"
     ],
     [
      "Ayyubid Empire",
      "Ayyubid dynasty",
      "Ayyubids"
+    ],
+    [
+     "Khanate of Kokand",
+     "Kokand"
     ],
     [
      "Almohad Caliphate",
@@ -4126,37 +4287,62 @@
      "Almoravid Empire",
      "Almoravids"
     ],
-    "Central African Empire",
-    "Manchukuo",
+    [
+     "Central African Empire",
+     "Bokassa's Empire"
+    ],
+    [
+     "Manchukuo",
+     "Manchuria"
+    ],
+    [
+     "Khanate of Sibir",
+     "Sibir Khanate"
+    ],
     [
      "Haitian Empire",
-     "Empire of Haiti"
+     "Empire of Haiti",
+     "Haiti",
+     "Haitian"
     ],
     [
      "Empire of Vietnam",
-     "Đại Nam"
+     "Đại Nam",
+     "Vietnam",
+     "Vietnamese Empire"
     ],
     [
      "Kingdom of Great Zimbabwe",
      "Great Zimbabwe"
     ],
     "Pala Empire",
+    "Astrakhan Khanate",
     [
      "Rashtrakuta Empire",
      "Rashtrakuta"
     ],
     [
      "Harsha's Empire",
-     "Pushyabhuti"
+     "Pushyabhuti",
+     "Vardhana dynasty",
+     "Vardhana Empire"
     ],
     [
      "Habsburg Empire",
-     "Habsburg Monarchy"
+     "Habsburg Monarchy",
+     "Habsburg",
+     "Hapsburg",
+     "Habsburgs",
+     "Hapsburg Empire"
     ],
     [
      "Song dynasty",
      "Song Empire",
      "Song"
+    ],
+    [
+     "Turgesh Khaganate",
+     "Turgesh"
     ],
     [
      "Sui dynasty",
@@ -4176,6 +4362,10 @@
      "Western Xia",
      "Xi Xia"
     ],
+    [
+     "Kyrgyz Khaganate",
+     "Yenisei Kyrgyz"
+    ],
     "Northern Wei",
     [
      "Hephthalite Empire",
@@ -4187,6 +4377,10 @@
      "Avars"
     ],
     [
+     "Hotak dynasty",
+     "Hotak Empire"
+    ],
+    [
      "Khazar Khaganate",
      "Khazars"
     ],
@@ -4194,8 +4388,13 @@
      "Rouran Khaganate",
      "Rouran"
     ],
-    "Empire of Nicaea",
+    [
+     "Empire of Nicaea",
+     "Nicaea",
+     "Nicaean Empire"
+    ],
     "Caliphate of Cordoba",
+    "Zagwe dynasty",
     [
      "Samanid Empire",
      "Samanids"
@@ -4212,10 +4411,15 @@
      "Qara Khitai",
      "Western Liao"
     ],
+    "Tuyuhun",
     "Sultanate of Rum",
     "Northern Yuan",
     "Aq Qoyunlu",
     "Bengal Sultanate",
+    [
+     "Sultanate of Zanzibar",
+     "Zanzibar"
+    ],
     "Bahmani Sultanate",
     [
      "Hoysala Empire",
@@ -4228,6 +4432,10 @@
     [
      "Kakatiya dynasty",
      "Kakatiya"
+    ],
+    [
+     "Eastern Ganga dynasty",
+     "Eastern Gangas"
     ],
     [
      "Pandya dynasty",
@@ -4243,34 +4451,63 @@
     ],
     [
      "Toungoo Empire",
-     "Taungoo Empire"
+     "Taungoo Empire",
+     "Toungoo",
+     "Second Burmese Empire"
+    ],
+    [
+     "Sultanate of Sulu",
+     "Sulu"
     ],
     [
      "Konbaung dynasty",
-     "Konbaung Empire"
+     "Konbaung Empire",
+     "Burmese Empire",
+     "Third Burmese Empire",
+     "Alaungpaya dynasty"
     ],
     [
      "Pagan Empire",
-     "Bagan"
+     "Bagan",
+     "First Burmese Empire"
     ],
     [
      "Ayutthaya Kingdom",
      "Ayutthaya"
     ],
     "Champa",
+    "Demak Sultanate",
     "Lan Xang",
     [
      "Kingdom of Kongo",
-     "Kongo Empire"
+     "Kongo Empire",
+     "Kongo"
     ],
-    "Luba Empire",
-    "Lunda Empire",
+    [
+     "Luba Empire",
+     "Luba"
+    ],
+    "Kaarta",
+    [
+     "Lunda Empire",
+     "Lunda"
+    ],
     [
      "Rozvi Empire",
-     "Rozwi Empire"
+     "Rozwi Empire",
+     "Rozvi"
     ],
-    "Jolof Empire",
+    [
+     "Jolof Empire",
+     "Jolof",
+     "Wolof Empire"
+    ],
     "Kaabu Empire",
+    [
+     "Cumania",
+     "Cumans",
+     "Kipchaks"
+    ],
     "Bamana Empire",
     "Massina Empire",
     "Wadai Empire",
@@ -4278,10 +4515,19 @@
      "Kingdom of Dahomey",
      "Dahomey"
     ],
+    "Alchon Huns",
     "Ajuran Sultanate",
     "Adal Sultanate",
     "Kilwa Sultanate",
-    "Omani Empire",
+    [
+     "Omani Empire",
+     "Oman",
+     "Omani"
+    ],
+    [
+     "Chaulukya dynasty",
+     "Solanki dynasty"
+    ],
     "Funj Sultanate",
     [
      "Mahdist State",
@@ -4292,7 +4538,10 @@
      "Tarascan Empire",
      "Purepecha Empire"
     ],
-    "Zand dynasty",
+    [
+     "Zand dynasty",
+     "Zand"
+    ],
     [
      "Marinid Sultanate",
      "Marinids"
@@ -4303,14 +4552,18 @@
     ],
     "Dzungar Khanate",
     "Kazakh Khanate",
-    "Mataram Sultanate",
+    [
+     "Mataram Sultanate",
+     "Mataram"
+    ],
     [
      "Malacca Sultanate",
      "Sultanate of Malacca"
     ],
     [
      "Bruneian Empire",
-     "Brunei Empire"
+     "Brunei Empire",
+     "Brunei"
     ],
     "Tu'i Tonga Empire"
    ]

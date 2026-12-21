@@ -6708,19 +6708,25 @@
     [
      "Pharaoh",
      "king",
-     "ruler"
+     "ruler",
+     "Emperor",
+     "Monarch"
     ],
     "Queen",
     [
      "Scribe",
-     "scribes"
+     "scribes",
+     "Scholar"
     ],
     [
      "Farmer",
      "farmers",
      "tenant farmer",
      "farm worker",
-     "agricultural worker"
+     "agricultural worker",
+     "Peasant",
+     "Peasant farmer",
+     "Field worker"
     ],
     [
      "Priest",
@@ -6732,7 +6738,8 @@
      "embalmers",
      "chief embalmer",
      "mummy maker",
-     "mummifier"
+     "mummifier",
+     "Mummy wrapper"
     ],
     [
      "Slave",
@@ -6742,7 +6749,10 @@
     [
      "Soldier",
      "soldiers",
-     "army"
+     "army",
+     "Warrior",
+     "Infantryman",
+     "Mercenary"
     ],
     [
      "Pyramid builder",
@@ -6766,7 +6776,8 @@
     [
      "Vizier",
      "chief minister",
-     "prime minister"
+     "prime minister",
+     "Grand Vizier"
     ],
     [
      "Baker",
@@ -6784,7 +6795,9 @@
     ],
     [
      "Hunter",
-     "hunters"
+     "hunters",
+     "Crocodile hunter",
+     "Trapper"
     ],
     [
      "Merchant",
@@ -6827,7 +6840,9 @@
      "jewellers",
      "jeweler",
      "goldsmith",
-     "goldsmiths"
+     "goldsmiths",
+     "Jewellery maker",
+     "Silversmith"
     ],
     [
      "Weaver",
@@ -6837,7 +6852,8 @@
      "Doctor",
      "doctors",
      "physician",
-     "medical practitioner"
+     "medical practitioner",
+     "Healer"
     ],
     [
      "Dentist"
@@ -6853,7 +6869,9 @@
      "Nobleman",
      "noblemen",
      "noble",
-     "nobles"
+     "nobles",
+     "Noblewoman",
+     "Lord"
     ],
     [
      "General",
@@ -6870,16 +6888,20 @@
      "administrator",
      "administrators",
      "bureaucrat",
-     "civil servant"
+     "civil servant",
+     "Government official"
     ],
     [
      "Overseer",
      "foreman",
-     "supervisor"
+     "supervisor",
+     "Taskmaster",
+     "Slave driver"
     ],
     [
      "Tax collector",
-     "tax collectors"
+     "tax collectors",
+     "Taxman"
     ],
     [
      "Treasurer",
@@ -6890,14 +6912,23 @@
      "governors",
      "nomarch"
     ],
+    "Butcher",
     [
      "Architect",
-     "architects"
+     "architects",
+     "Pyramid designer"
     ],
     [
      "Stonemason",
      "mason",
-     "masons"
+     "masons",
+     "Stoneworker",
+     "Stone worker"
+    ],
+    [
+     "Beekeeper",
+     "Bee keeper",
+     "Honey collector"
     ],
     [
      "Wood carver",
@@ -6910,29 +6941,45 @@
     ],
     [
      "Miner",
-     "miners"
+     "miners",
+     "Gold miner"
     ],
+    "Hairdresser",
     [
      "Shipbuilder",
      "shipbuilders",
-     "boat builder"
+     "boat builder",
+     "Boatbuilder"
     ],
     [
      "Boatman",
      "boatmen",
      "sailor",
-     "sailors"
+     "sailors",
+     "Oarsman",
+     "Rower",
+     "Boat captain"
     ],
     [
      "Herder",
      "herders",
      "herdsman",
      "shepherd",
-     "goatherd"
+     "goatherd",
+     "Cowherd",
+     "Cattle herder",
+     "Swineherd",
+     "Goat herder"
+    ],
+    [
+     "Perfumer",
+     "Perfume maker"
     ],
     [
      "Musician",
-     "musicians"
+     "musicians",
+     "Flute player",
+     "Drummer"
     ],
     [
      "Singer",
@@ -6943,17 +6990,30 @@
      "dancers"
     ],
     [
+     "Tailor",
+     "Seamstress",
+     "Clothes maker"
+    ],
+    [
      "Servant",
      "servants",
-     "domestic servant"
+     "domestic servant",
+     "Maid",
+     "Handmaiden"
     ],
     [
      "Cook",
-     "cooks"
+     "cooks",
+     "Chef",
+     "Kitchen worker"
     ],
     [
      "Cleaner",
      "cleaners"
+    ],
+    [
+     "Papyrus maker",
+     "Paper maker"
     ],
     [
      "Gardener",
@@ -6968,10 +7028,12 @@
      "Wig maker",
      "wig makers"
     ],
+    "Rope maker",
     [
      "Astronomer",
      "astronomers",
-     "astrologer"
+     "astrologer",
+     "Stargazer"
     ],
     [
      "Mathematician",
@@ -6981,6 +7043,10 @@
      "Writer",
      "writers",
      "record keeper"
+    ],
+    [
+     "Basket maker",
+     "Basket weaver"
     ],
     [
      "Exorcist",
@@ -6999,6 +7065,11 @@
      "nanny"
     ],
     [
+     "Winemaker",
+     "Vintner",
+     "Wine maker"
+    ],
+    [
      "Nurse",
      "wet nurse",
      "nursemaid"
@@ -7013,9 +7084,16 @@
      "medjay"
     ],
     [
+     "God",
+     "Living god"
+    ],
+    [
      "Metal worker",
      "metalworker",
-     "coppersmith"
+     "coppersmith",
+     "Blacksmith",
+     "Smith",
+     "Bronze worker"
     ],
     [
      "Advisor",
@@ -7026,6 +7104,7 @@
      "tomb robbers",
      "grave robber"
     ],
+    "Spy",
     [
      "Apprentice",
      "apprentices"
@@ -7058,85 +7137,184 @@
     ],
     "Princess",
     "Prince",
+    [
+     "Tanner",
+     "Leather worker"
+    ],
     "Great Royal Wife",
+    [
+     "Glassmaker",
+     "Glass blower"
+    ],
     [
      "God's Wife of Amun",
      "God's Wife"
     ],
+    [
+     "Quarryman",
+     "Quarry worker",
+     "Stone cutter"
+    ],
     "Regent",
+    "Acrobat",
     "Lector priest",
+    "Harpist",
     "High Priest of Amun",
+    "Water carrier",
     "High Priest of Ptah",
+    [
+     "Miller",
+     "Grain grinder"
+    ],
     "Oracle",
+    "Grape picker",
     "Prophet",
-    "Judge",
+    "Ploughman",
+    [
+     "Judge",
+     "Magistrate"
+    ],
+    "Granary keeper",
     "Mayor",
+    [
+     "Coffin maker",
+     "Sarcophagus maker"
+    ],
     [
      "Royal steward",
      "Steward",
      "Chief steward"
     ],
+    [
+     "Make-up artist",
+     "Cosmetician",
+     "Beautician"
+    ],
     "Chamberlain",
+    [
+     "Doorkeeper",
+     "Gatekeeper"
+    ],
     [
      "Butler",
      "Cupbearer",
      "Royal butler"
     ],
+    "Food taster",
     "Fan bearer",
+    "Chariot maker",
     "Sandal bearer",
+    [
+     "Armourer",
+     "Weapon maker"
+    ],
+    "Sem priest",
     "Courtier",
+    "Wab priest",
     [
      "Bodyguard",
      "Royal guard",
      "Guard",
      "Guards"
     ],
-    "Charioteer",
+    [
+     "Chantress",
+     "Temple singer"
+    ],
+    [
+     "Charioteer",
+     "Chariot driver"
+    ],
+    "Dream interpreter",
     [
      "Archer",
      "Bowman"
     ],
+    "Accountant",
     "Admiral",
+    [
+     "Vet",
+     "Veterinarian"
+    ],
     [
      "Captain",
      "Ship's captain"
     ],
     [
+     "Undertaker",
+     "Funeral director"
+    ],
+    [
      "Viceroy of Kush",
      "King's Son of Kush"
     ],
+    [
+     "Canal digger",
+     "Irrigation worker"
+    ],
     "Overseer of the treasury",
+    "Queen mother",
     "Overseer of works",
+    "Consort",
     [
      "Surveyor",
      "Rope stretcher",
      "Land surveyor"
     ],
+    "Divine Adoratrice",
     "Engineer",
+    "Housewife",
     [
      "Manicurist",
      "Royal manicurist",
      "Manicurists"
     ],
+    "Goose herder",
     "Porter",
+    [
+     "Linen maker",
+     "Spinner"
+    ],
     "Ferryman",
+    [
+     "Commander",
+     "Army commander",
+     "Military commander"
+    ],
     "Navigator",
+    [
+     "Wrestler",
+     "Athlete"
+    ],
+    [
+     "Thief",
+     "Robber"
+    ],
     [
      "Explorer",
      "Expedition leader"
     ],
+    "Snake charmer",
     [
      "Translator",
      "Interpreter"
+    ],
+    [
+     "Hieroglyph carver",
+     "Hieroglyphic writer"
     ],
     [
      "Diplomat",
      "Ambassador",
      "Envoy"
     ],
+    "Prostitute",
     "Librarian",
+    "Reed cutter",
     "Archivist",
+    "Donkey driver",
     "Poet",
+    "Mat maker",
     [
      "Tutor",
      "Royal tutor"
