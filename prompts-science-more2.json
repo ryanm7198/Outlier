@@ -4150,34 +4150,51 @@
      "Mean",
      "average",
      "arithmetic mean",
-     "avg"
+     "avg",
+     "Mean average",
+     "x bar"
     ],
     [
      "Median",
      "middle value",
-     "middle number"
+     "middle number",
+     "Median average",
+     "Middle",
+     "Mid point",
+     "Second quartile",
+     "Q2"
     ],
     [
      "Mode",
-     "modal"
+     "modal",
+     "Modal average",
+     "Mode average",
+     "Most common value",
+     "Most frequent value",
+     "Most common",
+     "Modal value"
     ],
     [
      "Range",
-     "statistical range"
+     "statistical range",
+     "Max minus min"
     ],
     [
      "Standard deviation",
      "sd",
      "std dev",
      "stdev",
-     "sigma"
+     "sigma",
+     "Standard dev",
+     "Deviation"
     ],
     "Variance",
     [
      "Interquartile range",
      "iqr",
      "midspread",
-     "middle fifty"
+     "middle fifty",
+     "Interquartile"
     ],
     [
      "Quartile",
@@ -4187,7 +4204,8 @@
     "Harmonic mean",
     [
      "Weighted mean",
-     "weighted average"
+     "weighted average",
+     "Weighted arithmetic mean"
     ],
     [
      "Midrange",
@@ -4195,12 +4213,15 @@
     ],
     [
      "Percentile",
-     "percentiles"
+     "percentiles",
+     "95th percentile",
+     "90th percentile"
     ],
     [
      "Skewness",
      "skew",
-     "Pearson's skewness"
+     "Pearson's skewness",
+     "Coefficient of skewness"
     ],
     "Kurtosis",
     [
@@ -4210,7 +4231,9 @@
     [
      "Mean absolute deviation",
      "mad",
-     "average absolute deviation"
+     "average absolute deviation",
+     "Mean deviation",
+     "Average deviation"
     ],
     [
      "Standard error",
@@ -4220,63 +4243,154 @@
     "Decile",
     [
      "Moving average",
-     "rolling average"
+     "rolling average",
+     "Moving mean",
+     "Running average",
+     "Running mean",
+     "Simple moving average"
     ],
     [
      "Z-score",
      "z score",
-     "standard score"
+     "standard score",
+     "Z value"
     ],
     "Covariance",
-    "Minimum",
-    "Maximum",
-    "Total",
-    "Sum",
-    "Count",
+    [
+     "Minimum",
+     "Smallest value",
+     "Min",
+     "Lowest value",
+     "Lowest",
+     "Lower bound"
+    ],
+    [
+     "Maximum",
+     "Largest value",
+     "Sample maximum",
+     "Max",
+     "Highest value",
+     "Highest",
+     "Upper bound"
+    ],
+    [
+     "Sum",
+     "Total",
+     "Sum total",
+     "Aggregate"
+    ],
+    [
+     "Count",
+     "Tally",
+     "Number of values"
+    ],
     "Frequency",
     "Relative frequency",
     "Cumulative frequency",
-    "Proportion",
+    [
+     "Proportion",
+     "Fraction"
+    ],
     "Percentage",
     "Ratio",
     "Rate",
-    "Trimmed mean",
+    [
+     "Trimmed mean",
+     "Truncated mean"
+    ],
     "Winsorised mean",
-    "Truncated mean",
     "Interdecile range",
-    "Semi-interquartile range",
-    "Quartile deviation",
+    [
+     "Semi-interquartile range",
+     "Quartile deviation"
+    ],
     "Median absolute deviation",
-    "Coefficient of variation",
-    "Relative standard deviation",
-    "Root mean square",
-    "RMS",
-    "Quadratic mean",
+    [
+     "Coefficient of variation",
+     "Relative standard deviation",
+     "CV"
+    ],
+    [
+     "Root mean square",
+     "RMS",
+     "Quadratic mean"
+    ],
     "Contraharmonic mean",
     "Mid-hinge",
     "Trimean",
     "Five-number summary",
     "Moments",
-    "Pearson correlation coefficient",
-    "Spearman's rank",
-    "Kendall's tau",
-    "R-squared",
-    "Coefficient of determination",
+    [
+     "Pearson correlation coefficient",
+     "Product-moment correlation coefficient",
+     "PMCC",
+     "Pearson",
+     "Pearson's r",
+     "r",
+     "r value"
+    ],
+    [
+     "Spearman's rank",
+     "Spearman",
+     "Spearman's rho",
+     "rho",
+     "Spearman's rank correlation coefficient"
+    ],
+    [
+     "Kendall's tau",
+     "Kendall",
+     "tau",
+     "Kendall rank correlation"
+    ],
+    [
+     "R-squared",
+     "Coefficient of determination",
+     "r2"
+    ],
     "Confidence interval",
+    "Birth rate",
     "Margin of error",
-    "P-value",
-    "T-statistic",
-    "Chi-squared",
-    "F-statistic",
+    [
+     "P-value",
+     "P"
+    ],
+    [
+     "T-statistic",
+     "T value",
+     "T score",
+     "T test"
+    ],
+    [
+     "Chi-squared",
+     "Chi square",
+     "Chi-squared test"
+    ],
+    [
+     "F-statistic",
+     "F value",
+     "F test",
+     "ANOVA"
+    ],
     "Odds ratio",
-    "Relative risk",
-    "Expected value",
+    "Life expectancy",
+    [
+     "Relative risk",
+     "Risk ratio"
+    ],
+    [
+     "Expected value",
+     "Expectation"
+    ],
     "Modal class",
     "Population mean",
     "Sample mean",
     "Exponential moving average",
+    [
+     "Percentage change",
+     "Percent change",
+     "Percentage difference"
+    ],
     "Index number",
-    "Mean deviation",
     [
      "Lower quartile",
      "Q1",
@@ -4285,7 +4399,8 @@
     [
      "Upper quartile",
      "Q3",
-     "third quartile"
+     "third quartile",
+     "Upper"
     ],
     [
      "Mean squared error",
@@ -4295,12 +4410,21 @@
      "Root mean square error",
      "RMSE"
     ],
+    [
+     "Running total",
+     "Cumulative total"
+    ],
     "Sum of squares",
     "Gini coefficient",
-    "Index of dispersion",
+    [
+     "Index of dispersion",
+     "Variance-to-mean ratio",
+     "Fano factor"
+    ],
     "Quintile",
     "Tercile",
     "Logarithmic mean",
+    "Probability",
     [
      "Power mean",
      "generalised mean",
@@ -4314,27 +4438,36 @@
      "Mean absolute error",
      "MAE"
     ],
+    "Accuracy",
     [
      "Effect size",
-     "Cohen's d"
+     "Cohen's d",
+     "Hedges' g"
     ],
     "Regression coefficient",
     [
      "Line of best fit",
-     "regression line"
+     "regression line",
+     "Trend line",
+     "Trendline",
+     "Trend",
+     "Least squares"
     ],
     "Weighted median",
     "Geometric standard deviation",
+    "Batting average",
     "Hazard ratio",
     "Likelihood ratio",
     "Number needed to treat",
     [
      "Sample size",
-     "n"
+     "n",
+     "Population size"
     ],
-    "Largest value",
-    "Smallest value",
-    "Spread",
+    [
+     "Spread",
+     "Dispersion"
+    ],
     "Geometric median",
     "Medoid",
     "Centroid",
@@ -4345,81 +4478,163 @@
     "Cubic mean",
     "Interquartile mean",
     "Root mean square deviation",
+    "Growth rate",
     [
      "Mean square",
      "mean squared"
     ],
+    "Odds",
     "Central moment",
+    "Mean difference",
     "Raw moment",
+    "Adjusted R-squared",
     [
      "Standardised moment",
      "standardized moment"
     ],
+    "Residual sum of squares",
     "L-moment",
-    "Cumulant",
-    "Excess kurtosis",
-    "Entropy",
     [
-     "Variance-to-mean ratio",
-     "Fano factor"
+     "Shannon index",
+     "Shannon diversity index"
     ],
+    "Cumulant",
+    [
+     "Simpson's index",
+     "Simpson's diversity index"
+    ],
+    "Excess kurtosis",
+    "Theil index",
+    "Entropy",
     "Quartile coefficient of dispersion",
+    "Cronbach's alpha",
     [
      "Gini mean difference",
      "mean absolute difference",
      "relative mean absolute difference"
     ],
+    "Studentized range",
     "Percentile rank",
+    "Kolmogorov-Smirnov statistic",
     [
      "Quantile",
      "quantiles"
     ],
+    "Durbin-Watson statistic",
     "Goodman and Kruskal's lambda",
+    "Eta squared",
     "Somers' D",
+    [
+     "Variance inflation factor",
+     "VIF"
+    ],
     "Phi coefficient",
+    "Case fatality rate",
     "Cramér's V",
+    "Attack rate",
     "Point-biserial correlation coefficient",
+    "Rate ratio",
     "Intraclass correlation",
+    "Stanine",
     "Partial correlation",
     "Autocorrelation",
+    "Log-likelihood",
     "Distance correlation",
+    "Deviance",
     "Concordance correlation coefficient",
+    "Youden's J",
     "Correlation ratio",
+    "Brier score",
     "Cohen's kappa",
+    "F1 score",
     "Akaike information criterion",
+    "Precision",
     "Bayesian information criterion",
+    "Recall",
     "Likelihood",
+    "Positive predictive value",
     "U statistic",
+    "Negative predictive value",
     [
      "Z-statistic",
      "Z-test"
     ],
+    [
+     "Area under the curve",
+     "AUC"
+    ],
     "Test statistic",
+    "Survival rate",
     "Order statistic",
-    "Sample maximum",
     "Degrees of freedom",
+    "Crest factor",
     "Signal-to-noise ratio",
-    "Incidence rate",
+    "Kendall's W",
+    [
+     "Incidence rate",
+     "Incidence"
+    ],
+    [
+     "Kruskal-Wallis H",
+     "H statistic"
+    ],
     "Prevalence",
-    "Mortality rate",
+    "Yule's Q",
+    [
+     "Mortality rate",
+     "Death rate"
+    ],
+    [
+     "Goodman and Kruskal's gamma",
+     "Gamma"
+    ],
     "Absolute risk",
+    "Midsummary",
     "Absolute risk reduction",
+    "Hodges-Lehmann estimator",
     "Relative risk reduction",
-    "Risk difference",
+    [
+     "Per capita",
+     "GDP per capita"
+    ],
+    [
+     "Risk difference",
+     "Excess risk"
+    ],
+    [
+     "Consumer price index",
+     "CPI"
+    ],
     "Sensitivity",
+    [
+     "Retail price index",
+     "RPI"
+    ],
     "Specificity",
     "Credible interval",
+    [
+     "Net promoter score",
+     "NPS"
+    ],
     "Prediction interval",
-    "Slope",
+    "Unemployment rate",
+    [
+     "Slope",
+     "Gradient"
+    ],
+    "Bias",
     "Intercept",
     [
-     "Product-moment correlation coefficient",
-     "PMCC"
+     "Grade point average",
+     "GPA"
     ],
-    "Herfindahl index",
+    [
+     "Herfindahl index",
+     "Herfindahl-Hirschman index",
+     "HHI"
+    ],
     "Population variance",
     "Population standard deviation",
-    "Weighted arithmetic mean",
     "Multiple correlation",
     "Fisher information",
     "Mahalanobis distance"
