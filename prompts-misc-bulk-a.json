@@ -1011,12 +1011,14 @@
      "Coats",
      "coat",
      "anorak",
-     "cagoule"
+     "cagoule",
+     "jackets and coats"
     ],
     [
      "Shoes",
      "shoe",
-     "pile of shoes"
+     "pile of shoes",
+     "Shoes everywhere"
     ],
     [
      "Keys",
@@ -1032,7 +1034,8 @@
      "mat",
      "welcome mat",
      "outdoor mat",
-     "Welcome sign"
+     "foot mat",
+     "coir mat"
     ],
     [
      "Coat hooks",
@@ -1065,7 +1068,8 @@
     [
      "Hallway unit",
      "hall tree",
-     "hallway storage unit"
+     "hallway storage unit",
+     "hallway furniture"
     ],
     [
      "Mirror",
@@ -1087,7 +1091,8 @@
      "Junk mail",
      "leaflets",
      "flyers",
-     "pizza leaflets"
+     "pizza leaflets",
+     "charity leaflets"
     ],
     [
      "Letterbox",
@@ -1157,7 +1162,8 @@
     ],
     [
      "Radiator",
-     "rad"
+     "rad",
+     "heater"
     ],
     [
      "Radiator cover",
@@ -1167,8 +1173,7 @@
     [
      "Front door",
      "door",
-     "doors",
-     "Internal door"
+     "doors"
     ],
     [
      "Doorbell",
@@ -1179,7 +1184,9 @@
     [
      "Ring doorbell",
      "video doorbell",
-     "Ring camera"
+     "Ring camera",
+     "doorbell camera",
+     "Ring"
     ],
     [
      "Door knocker",
@@ -1207,7 +1214,11 @@
      "understairs cupboard",
      "cupboard under stairs",
      "under the stairs cupboard",
-     "cupboard"
+     "cupboard",
+     "glory hole",
+     "spence",
+     "cubby hole",
+     "hallway cupboard"
     ],
     [
      "Bench",
@@ -1244,7 +1255,10 @@
      "prints",
      "picture frames",
      "artwork",
-     "Canvas print"
+     "Canvas print",
+     "art",
+     "photo wall",
+     "gallery wall"
     ],
     [
      "Photos",
@@ -1266,11 +1280,18 @@
      "Pushchair",
      "buggy",
      "pram",
-     "stroller"
+     "stroller",
+     "baby buggy",
+     "double buggy"
     ],
     [
      "Scooter",
      "kids' scooter"
+    ],
+    [
+     "People",
+     "person",
+     "family"
     ],
     [
      "Dog lead",
@@ -1285,12 +1306,15 @@
     ],
     [
      "Slippers",
-     "slipper"
+     "slipper",
+     "baffies"
     ],
     [
      "Trainers",
      "trainer",
-     "sneakers"
+     "sneakers",
+     "gym shoes",
+     "sandshoes"
     ],
     [
      "Boots",
@@ -1302,11 +1326,13 @@
      "Wellies",
      "wellington boots",
      "wellingtons",
-     "welly"
+     "welly",
+     "welly boots"
     ],
     [
      "Football boots",
-     "football boot"
+     "football boot",
+     "footy boots"
     ],
     [
      "Hats",
@@ -1342,13 +1368,16 @@
     ],
     [
      "Handbag",
-     "handbags",
-     "purse"
+     "handbags"
     ],
     [
      "Backpack",
      "rucksack",
      "backpacks"
+    ],
+    [
+     "Visitors",
+     "guests"
     ],
     [
      "School bag",
@@ -1384,7 +1413,8 @@
      "letter rack",
      "post rack",
      "mail organiser",
-     "Letter opener"
+     "letter holder",
+     "letter tray"
     ],
     [
      "Shelf",
@@ -1410,10 +1440,12 @@
     ],
     [
      "Torch",
-     "flashlight"
+     "flashlight",
+     "Torches"
     ],
     [
-     "Calendar"
+     "Calendar",
+     "wall calendar"
     ],
     [
      "Noticeboard",
@@ -1478,7 +1510,8 @@
      "Draught excluder",
      "draft excluder",
      "door draught excluder",
-     "draught snake"
+     "draught snake",
+     "Door snake"
     ],
     [
      "Porch",
@@ -1497,7 +1530,10 @@
      "Hoover",
      "vacuum cleaner",
      "vacuum",
-     "Henry hoover"
+     "Henry hoover",
+     "Dyson",
+     "cordless vacuum",
+     "Henry"
     ],
     [
      "Ironing board"
@@ -1554,7 +1590,11 @@
      "Downstairs toilet",
      "downstairs loo",
      "downstairs WC",
-     "downstairs cloakroom"
+     "downstairs cloakroom",
+     "Understairs toilet",
+     "toilet",
+     "loo",
+     "WC"
     ],
     "Cloakroom",
     "Hairbrush",
@@ -1573,12 +1613,22 @@
      "Loose change",
      "coins",
      "spare change",
-     "change"
+     "change",
+     "money",
+     "cash",
+     "small change"
     ],
+    "Purse",
     "Wallet",
     "Spare keys",
     "Bike helmet",
     "Helmet",
+    [
+     "Internal door",
+     "inner door",
+     "living room door",
+     "kitchen door"
+    ],
     "Skateboard",
     "Roller skates",
     "Ice skates",
@@ -1586,13 +1636,26 @@
      "Golf clubs",
      "golf bag"
     ],
+    "Welcome sign",
     "Tennis racket",
     "Football",
     "Ball",
+    [
+     "Children",
+     "kids"
+    ],
     "Cricket bat",
-    "Toys",
+    [
+     "Toys",
+     "kids' toys"
+    ],
     "Car seat",
     "Baby carrier",
+    [
+     "Postman",
+     "postie",
+     "postwoman"
+    ],
     "Highchair",
     "Rain cover",
     [
@@ -1604,6 +1667,11 @@
      "Hi-vis jacket",
      "hi vis"
     ],
+    [
+     "Delivery driver",
+     "delivery man",
+     "Amazon driver"
+    ],
     "Parka",
     "Puffer jacket",
     "Fleece",
@@ -1611,25 +1679,49 @@
      "Jumper",
      "hoodie"
     ],
+    [
+     "Burglar",
+     "intruder"
+    ],
     "Blazer",
     "School shoes",
     "School coat",
     "Sandals",
+    [
+     "Path",
+     "garden path"
+    ],
     "Flip-flops",
     [
      "Sliders",
      "slides"
     ],
-    "High heels",
+    [
+     "High heels",
+     "heels"
+    ],
     "Snow boots",
+    [
+     "Driveway",
+     "drive"
+    ],
     "Work boots",
     "Shoehorn",
     "Shoe polish",
     "Shoe brush",
+    [
+     "Gate",
+     "front gate",
+     "garden gate"
+    ],
     "Shoe box",
     "Shoe tidy",
     "Boot scraper",
     "Boot tray",
+    [
+     "Garden gnome",
+     "gnome"
+    ],
     "Boot jack",
     [
      "Laces",
@@ -1637,12 +1729,22 @@
     ],
     "Insoles",
     "Flat cap",
+    [
+     "Yale lock",
+     "latch",
+     "night latch"
+    ],
     "Sun hat",
     "Ear muffs",
     "Snood",
     [
      "Face masks",
      "masks"
+    ],
+    [
+     "Sofa",
+     "settee",
+     "couch"
     ],
     "Sunglasses",
     [
@@ -1651,6 +1753,10 @@
     ],
     "Work bag",
     "Laptop bag",
+    [
+     "Television",
+     "TV"
+    ],
     "Briefcase",
     [
      "Suitcase",
@@ -1660,12 +1766,23 @@
     "Shopping trolley",
     [
      "Walking frame",
-     "zimmer frame"
+     "zimmer frame",
+     "walker"
+    ],
+    [
+     "Headphones",
+     "earphones",
+     "AirPods"
     ],
     "Wheelchair",
     "Mobility scooter",
     "Crutches",
     "Stairlift",
+    [
+     "Shopping",
+     "groceries",
+     "food shop"
+    ],
     [
      "Stair gate",
      "baby gate"
@@ -1673,6 +1790,12 @@
     "Newel post",
     "Spindles",
     "Stair rods",
+    [
+     "Cardboard boxes",
+     "Amazon box",
+     "boxes",
+     "cardboard"
+    ],
     "Landing",
     "Floor",
     "Floorboards",
@@ -1682,6 +1805,7 @@
      "laminate floor",
      "laminate"
     ],
+    "Crocs",
     [
      "Tiles",
      "floor tiles",
@@ -1693,13 +1817,22 @@
      "parquet"
     ],
     "Underlay",
+    [
+     "Doc Martens",
+     "Dr Martens",
+     "Docs",
+     "DMs"
+    ],
     "Ceiling",
     "Walls",
     "Coving",
     [
      "Wall panelling",
-     "panelling"
+     "panelling",
+     "wainscoting",
+     "wood panelling"
     ],
+    "Running shoes",
     "Architrave",
     "Door frame",
     "Doorstep",
@@ -1708,12 +1841,17 @@
      "threshold strip"
     ],
     [
+     "Socks",
+     "odd sock"
+    ],
+    [
      "Door handle",
      "doorknob"
     ],
     [
      "Door lock",
-     "lock"
+     "lock",
+     "mortice lock"
     ],
     [
      "Deadbolt",
@@ -1723,13 +1861,16 @@
      "Door chain",
      "security chain"
     ],
+    "Winter coat",
     "Door stop",
     [
      "Peephole",
-     "spyhole"
+     "spyhole",
+     "door viewer"
     ],
     "Stained glass",
     "Window",
+    "Dressing gown",
     "Fanlight",
     "Glass panel",
     [
@@ -1737,6 +1878,7 @@
      "curtain"
     ],
     "Blinds",
+    "Scissors",
     [
      "House number",
      "door number"
@@ -1750,6 +1892,7 @@
      "outside light"
     ],
     "Hanging basket",
+    "Pumpkin",
     "Plant pot",
     [
      "Door wreath",
@@ -1757,6 +1900,11 @@
     ],
     "Christmas tree",
     "Christmas decorations",
+    [
+     "Presents",
+     "gifts",
+     "Christmas presents"
+    ],
     "Christmas cards",
     "Balloons",
     [
@@ -1774,7 +1922,10 @@
      "Key rings",
      "keyring"
     ],
-    "Lanyard",
+    [
+     "Lanyard",
+     "work lanyard"
+    ],
     [
      "Milk bottles",
      "milk"
@@ -1815,231 +1966,753 @@
      "Router",
      "wifi router",
      "wi-fi box",
-     "broadband router"
+     "broadband router",
+     "broadband box",
+     "Wi-Fi",
+     "internet router"
     ],
+    "Letter opener",
+    "Husband",
     "Extension lead",
+    "Wife",
+    "Trick or treaters",
+    "Carol singers",
     [
      "Socket",
      "plug socket"
     ],
-    "Smart speaker",
+    [
+     "Salesman",
+     "door-to-door salesman",
+     "cold caller"
+    ],
+    "Jehovah's Witnesses",
+    [
+     "Smart speaker",
+     "Alexa",
+     "Amazon Echo",
+     "Google Home",
+     "Echo Dot"
+    ],
+    "Milkman",
+    "Neighbour",
+    "Window cleaner",
     "Barometer",
+    [
+     "Canvasser",
+     "politician"
+    ],
+    "Police officer",
+    "Boot room",
     "Thermometer",
+    [
+     "Lobby",
+     "foyer",
+     "entrance hall"
+    ],
+    [
+     "Corridor",
+     "passage",
+     "passageway"
+    ],
     "Carbon monoxide alarm",
+    "Doorway",
+    "Entrance",
+    "Garden",
     "Fire extinguisher",
+    "Front step",
+    [
+     "Canopy",
+     "door canopy"
+    ],
+    "Railings",
     "Water meter",
+    [
+     "Ramp",
+     "wheelchair ramp"
+    ],
+    "Grab rail",
+    "Keyhole",
     "Stopcock",
+    "Hinges",
+    "Letterbox brush",
     "Boiler",
+    "Door closer",
+    "Smart lock",
+    "Fly screen",
     "Electric heater",
+    "Glass door",
+    [
+     "Cellar door",
+     "basement door"
+    ],
+    "Living room",
     "Chandelier",
+    "Kitchen",
+    "Garage door",
     [
      "Wall lights",
      "wall light"
     ],
+    [
+     "Damp",
+     "mould"
+    ],
+    "Paint",
+    "Draught",
     "Floor lamp",
+    [
+     "Smell of cooking",
+     "smell"
+    ],
+    "Ceiling rose",
+    "Cornice",
     "Spotlights",
+    "Skylight",
+    "Alcove",
     "Night light",
+    [
+     "Woodchip",
+     "Anaglypta"
+    ],
+    "Exposed brick",
+    "Artex",
     [
      "Light bulb",
      "light bulbs"
     ],
+    "Beams",
+    "Dimmer switch",
+    [
+     "Motion sensor",
+     "sensor light"
+    ],
     "Fairy lights",
+    "Lantern",
+    "Neon sign",
     "Wedding photo",
+    [
+     "Candlestick",
+     "candle holder"
+    ],
+    "Fire door",
+    "Fire exit sign",
     "School photo",
+    [
+     "Window sill",
+     "windowsill"
+    ],
+    "Net curtains",
+    "Shutters",
     "Posters",
+    [
+     "Carpet bar",
+     "carpet grippers",
+     "door bar"
+    ],
+    "Boot brush",
     "Mural",
+    "Globe",
+    "Map",
+    "Suit of armour",
     "Wall stickers",
     [
+     "Antlers",
+     "stag's head",
+     "deer head"
+    ],
+    "Taxidermy",
+    [
+     "Statue",
+     "sculpture",
+     "bust"
+    ],
+    [
      "Sign",
-     "signs"
+     "signs",
+     "nameplate"
+    ],
+    [
+     "Buddha",
+     "buddha statue"
+    ],
+    "Dreamcatcher",
+    [
+     "Holy water",
+     "holy water font"
     ],
     [
      "Family planner",
      "family calendar"
     ],
     [
+     "Sacred Heart picture",
+     "Sacred Heart"
+    ],
+    "St Brigid's cross",
+    [
      "Sticky notes",
      "post-it notes"
     ],
+    "Mezuzah",
+    "Bible",
+    "Certificates",
     [
      "To-do list",
      "shopping list"
     ],
+    "Medals",
+    "Football scarf",
+    "Flag",
     "School letters",
+    "Bunting",
+    [
+     "Live Laugh Love sign",
+     "Live Laugh Love",
+     "quote sign"
+    ],
     "Homework",
+    "Postcards",
+    "Tapestry",
+    "Cushions",
     "Lunchbox",
+    [
+     "Blanket",
+     "throw"
+    ],
+    "Bean bag",
+    "Armchair",
     "Musical instrument",
+    [
+     "Ottoman",
+     "blanket box"
+    ],
+    "Trunk",
     [
      "Sideboard",
      "cabinet"
     ],
+    "Crates",
+    "Pigeonholes",
+    "Lockers",
     [
      "Chest of drawers",
      "drawers"
     ],
+    "Safe",
+    "Piano",
+    "Guitar",
     "Bureau",
+    "Violin",
+    "Fireplace",
     [
      "Bookcase",
      "bookshelf"
     ],
     [
+     "Logs",
+     "log basket",
+     "firewood"
+    ],
+    [
+     "Coal bucket",
+     "coal scuttle"
+    ],
+    [
+     "Fish tank",
+     "aquarium"
+    ],
+    [
      "Coat hangers",
      "hanger"
     ],
+    "Bird cage",
+    "Rabbit hutch",
+    "Dog crate",
     [
      "Pew",
      "settle"
     ],
+    "Dog food",
+    "Cat food",
     "Pouffe",
+    "Cat toys",
+    "Scratching post",
+    "Hamster",
     [
      "Storage box",
      "storage boxes"
     ],
+    "Mouse trap",
+    "Flies",
+    "Ants",
     "Tray",
+    "Woodlice",
+    "Slug",
+    "Moths",
     "Bowl",
+    "Fan",
+    "Dehumidifier",
     "Dish",
+    "Air conditioning",
+    "Washing machine",
+    "Tumble dryer",
     [
      "Ornaments",
      "ornament"
     ],
+    "Freezer",
+    "Fridge",
+    "Iron",
     "Horseshoe",
+    "Bucket",
+    "Cleaning products",
     [
      "Crucifix",
      "cross"
     ],
+    "Sewing machine",
+    "Radio",
+    "Speaker",
     [
      "Candle",
      "candles"
     ],
+    "Laptop",
+    "Batteries",
+    "Power bank",
     [
      "Reed diffuser",
      "diffuser"
     ],
     [
+     "ID card",
+     "work pass"
+    ],
+    "Passport",
+    [
      "Air freshener",
      "plug-in air freshener"
     ],
+    "Driving licence",
+    "Bank cards",
+    "Receipts",
     "Incense",
+    "Cheque book",
+    "Parking ticket",
+    "Blue badge",
     "Artificial flowers",
+    "Council tax bill",
+    [
+     "Gas bill",
+     "electricity bill"
+    ],
     "Yucca",
-    "Cobwebs",
+    [
+     "Business cards",
+     "taxi cards"
+    ],
+    "Vouchers",
+    "Tickets",
+    [
+     "Cobwebs",
+     "spider web"
+    ],
+    "Invitations",
+    "Stamps",
+    "Envelopes",
     [
      "Spider",
      "spiders"
     ],
+    [
+     "Local magazine",
+     "parish magazine"
+    ],
+    [
+     "No cold callers sign",
+     "no junk mail sticker"
+    ],
     "Dust",
+    "Beware of the dog sign",
+    "Neighbourhood Watch sticker",
+    "Lip balm",
     [
      "Mud",
      "muddy footprints"
     ],
+    "Deodorant",
+    "Aftershave",
+    [
+     "Mints",
+     "chewing gum"
+    ],
     "Leaves",
+    [
+     "Hair bobbles",
+     "hair tie"
+    ],
+    "Hair clips",
+    [
+     "Make-up",
+     "make-up bag"
+    ],
     "Sand",
+    "Safety pins",
+    "Jewellery",
     "Dog hair",
+    "Watch",
+    "Inhaler",
+    "Medicine",
     [
      "Dog towel",
      "towel"
     ],
+    "Plasters",
+    "First aid kit",
+    "Vape",
     "Dog harness",
+    "Cigarettes",
+    "Lighter",
     "Dog coat",
+    "Ashtray",
+    "Matches",
+    [
+     "Travel mug",
+     "coffee cup",
+     "reusable coffee cup"
+    ],
     "Dog collar",
-    "Dog treats",
+    "Flask",
+    [
+     "Cup of tea",
+     "mug"
+    ],
+    "Sweets",
+    [
+     "Dog treats",
+     "dog biscuits"
+    ],
+    "Fruit bowl",
+    [
+     "Takeaway",
+     "pizza"
+    ],
     "Dog toys",
+    "Eggs",
+    [
+     "Wine",
+     "wine rack"
+    ],
+    "Beer",
     "Dog bowl",
+    "Veg box",
+    "Rugby ball",
+    "Basketball",
     "Tennis ball",
+    "Hockey stick",
+    "Fishing rod",
     "Cat flap",
+    "Skis",
+    "Snowboard",
+    "Sledge",
     "Cat carrier",
+    [
+     "Dumbbells",
+     "weights"
+    ],
+    "Treadmill",
+    "Exercise bike",
     "Cat litter",
+    [
+     "Camping gear",
+     "tent"
+    ],
+    "Picnic blanket",
     "Pet gate",
+    "Cool box",
+    "Deckchairs",
+    "Beach bag",
     [
      "Recycling",
-     "recycling box"
+     "recycling box",
+     "recycling bin",
+     "recycling bag"
     ],
+    "Bucket and spade",
+    "Frisbee",
+    "Kite",
     [
      "Bin",
      "bins",
-     "wastepaper basket"
+     "wastepaper basket",
+     "wheelie bin"
     ],
+    "Space hopper",
+    "Ride-on car",
+    "Toy box",
     [
      "Bin bags",
-     "rubbish"
+     "rubbish",
+     "bin liners"
     ],
+    "Toy cars",
+    "Teddy bear",
     [
      "Broom",
      "brush"
     ],
+    "Moses basket",
+    "Baby bouncer",
+    [
+     "Nappy bag",
+     "changing bag"
+    ],
     "Mop",
+    "Nappies",
+    "Baby shoes",
+    "Dummy",
     "Dustpan and brush",
+    "Loafers",
+    "Brogues",
     "Carpet sweeper",
+    "Converse",
+    [
+     "Ugg boots",
+     "Uggs"
+    ],
+    [
+     "Plimsolls",
+     "pumps",
+     "gutties"
+    ],
     "Lint roller",
+    "Ballet shoes",
+    "Clogs",
+    "Moccasins",
     "Fabric protector spray",
+    "Chelsea boots",
+    "Ankle boots",
     "De-icer",
+    "Riding boots",
+    "Rugby boots",
+    [
+     "Steel toe caps",
+     "safety boots"
+    ],
     "Ice scraper",
+    [
+     "Overshoes",
+     "shoe covers"
+    ],
+    [
+     "Odd shoe",
+     "lost shoe"
+    ],
+    [
+     "Muddy boots",
+     "muddy shoes",
+     "muddy wellies"
+    ],
     "Snow shovel",
+    "Hard hat",
+    "Bowler hat",
     "Toolbox",
-    "Torches",
+    "Top hat",
+    "Bucket hat",
+    "Balaclava",
     [
      "Stepladder",
      "ladder"
     ],
+    "Headband",
+    "Hair straighteners",
+    "Poncho",
     "Loft hatch",
+    [
+     "Barbour",
+     "wax jacket",
+     "Barbour jacket"
+    ],
+    [
+     "Duffle coat",
+     "duffel coat"
+    ],
     "Airing cupboard",
+    [
+     "Dryrobe",
+     "dry robe"
+    ],
+    "Bomber jacket",
+    "Ski jacket",
     [
      "Hidden storage",
      "storage cupboard"
     ],
+    "School uniform",
+    "School tie",
+    "Tie",
     [
      "Sliding wardrobe",
      "wardrobe"
     ],
+    "Belt",
+    "Cardigan",
+    [
+     "Waterproof trousers",
+     "waterproofs"
+    ],
     [
      "Laundry",
-     "washing"
+     "washing",
+     "clothes"
     ],
+    "Fur coat",
+    "Shopping basket",
     "Laundry basket",
+    "Bum bag",
+    "Clutch bag",
+    [
+     "Holdall",
+     "duffel bag"
+    ],
     "Clothes airer",
+    "Hospital bag",
+    "Walking poles",
+    "Tools",
     "Swimming bag",
+    "Screwdriver",
+    "Hammer",
     "Yoga mat",
+    "Drill",
+    "Paint tins",
+    "WD-40",
     "Surfboard",
+    "Tape",
+    "Tape measure",
+    "String",
     "Scooter helmet",
+    "Nails",
+    [
+     "Grit",
+     "salt"
+    ],
     [
      "Tricycle",
      "trike"
     ],
+    "Snow",
+    "Rain",
+    [
+     "Wet footprints",
+     "puddle"
+    ],
     "Balance bike",
+    [
+     "Paw prints",
+     "muddy paw prints"
+    ],
+    "Dirt",
+    [
+     "Clutter",
+     "mess"
+    ],
     "Electric scooter",
+    "Halloween decorations",
+    "Advent calendar",
     "Bike lock",
+    "Christmas stockings",
+    "Mistletoe",
+    "Holly",
     "Bike pump",
+    "Christmas lights",
+    "Party bags",
+    "Birthday banner",
     [
      "Car park permit",
      "parking permit"
     ],
+    "Poppy",
+    "Potpourri",
     [
      "Season ticket",
      "bus pass",
      "train pass"
     ],
+    [
+     "Dried flowers",
+     "pampas grass"
+    ],
+    "Cactus",
+    "Spider plant",
     "Sun cream",
+    "Fern",
+    "Orchid",
+    "Cheese plant",
     "Insect repellent",
+    "Bonsai tree",
+    "Peace lily",
+    "Watering can",
     "Perfume",
-    "Shoes everywhere",
+    "Bay tree",
+    "Secateurs",
     [
      "Children's drawings",
      "kids' artwork"
     ],
+    "Gardening gloves",
+    [
+     "Food waste bin",
+     "compost bin",
+     "food caddy"
+    ],
+    "Lawnmower",
     "Trophies",
+    "Hosepipe",
+    "Barbecue",
+    [
+     "Money box",
+     "coin jar"
+    ],
     [
      "Musical clock",
      "cuckoo clock"
     ],
+    "Sword",
+    "Shotgun cabinet",
     "Archway",
-    "Understairs toilet",
+    [
+     "Dinner gong",
+     "gong"
+    ],
+    "Fax machine",
+    "Hat box",
     "Porter's chair",
+    "Clothes brush",
+    "Library card",
+    [
+     "Visitor book",
+     "guest book",
+     "signing-in book"
+    ],
     "Full-length mirror",
+    "Reception desk",
+    "Medicine cabinet",
     [
      "Charity bag",
      "charity bags"
     ],
+    "Wi-Fi password",
+    "Ghost",
+    [
+     "Bike rack",
+     "bike stand",
+     "bike hooks"
+    ],
     "Baseball bat",
+    "Sewing kit",
+    "Ball launcher",
+    "Muzzle",
     "Lift",
     "Tiled porch",
     "Polling card",
@@ -2049,9 +2722,11 @@
     ],
     "Dog whistle",
     "Trolley",
-    "Door snake",
     "Rug gripper",
-    "Gilet",
+    [
+     "Gilet",
+     "body warmer"
+    ],
     "Trench coat",
     "Overcoat",
     "Denim jacket",

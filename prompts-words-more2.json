@@ -2790,11 +2790,24 @@
     "Ode",
     "Elegy",
     "Ballad",
-    "Epic",
-    "Lyric",
+    [
+     "Epic",
+     "Epic poem",
+     "Epic poetry"
+    ],
+    [
+     "Lyric",
+     "Lyric poem",
+     "Lyrical poem",
+     "Lyric poetry"
+    ],
     "Villanelle",
     "Sestina",
-    "Free verse",
+    [
+     "Free verse",
+     "Vers libre",
+     "Open form"
+    ],
     "Acrostic",
     "Couplet",
     "Clerihew",
@@ -2806,10 +2819,16 @@
     "Blank verse",
     [
      "Narrative poem",
-     "Narrative"
+     "Narrative",
+     "Narrative verse",
+     "Narrative poetry"
     ],
     "Dramatic monologue",
-    "Pastoral",
+    [
+     "Pastoral",
+     "Pastoral poem",
+     "Pastoral poetry"
+    ],
     "Epitaph",
     "Nursery rhyme",
     "Rondeau",
@@ -2823,31 +2842,40 @@
     "Lullaby",
     "Chant",
     "Visual poetry",
-    "Performance poetry",
+    [
+     "Performance poetry",
+     "Performance poem"
+    ],
     "Song",
     "Alphabet poem",
     "Hokku",
     [
-     "Epic poem",
-     "Epic poetry"
-    ],
-    [
      "Romantic poem",
      "Romantic poetry"
     ],
-    "Funny poem",
+    [
+     "Funny poem",
+     "Comic poem",
+     "Humorous poem"
+    ],
     "Sad poem",
-    "Prose poetry",
+    "Rap",
+    [
+     "Prose poem",
+     "Prose poetry"
+    ],
     "Slam poetry",
     "Eclogue",
     "Lament",
     "Hymn",
-    "Prose poem",
     "Doggerel",
     "Epithalamium",
     "Ballade",
     "Terza rima",
-    "Rubaiyat",
+    [
+     "Rubaiyat",
+     "Rubai"
+    ],
     "Quatrain",
     "Tercet",
     "Haibun",
@@ -2901,6 +2929,7 @@
     "Sedoka",
     "Katauta",
     "Choka",
+    "Fable",
     "Tetractys",
     [
      "Fibonacci poem",
@@ -2909,12 +2938,17 @@
     "Nonet",
     "Etheree",
     "Lanturne",
+    "Prayer",
     "Mesostic",
     "Abecedarian",
     "Double dactyl",
-    "Pindaric ode",
+    [
+     "Pindaric ode",
+     "Pindaric"
+    ],
     "Horatian ode",
     "Aubade",
+    "Eulogy",
     "Serenade",
     "Alcaic",
     [
@@ -2927,6 +2961,10 @@
      "Lai"
     ],
     "Monologue",
+    [
+     "Sea shanty",
+     "Shanty"
+    ],
     "Dialogue poem",
     "Georgic",
     "Bucolic",
@@ -2935,6 +2973,7 @@
      "Ekphrastic poem",
      "Ekphrasis"
     ],
+    "Jingle",
     "Found poem",
     [
      "Blackout poem",
@@ -2950,6 +2989,7 @@
      "Nonsense poem"
     ],
     "Light verse",
+    "Tongue twister",
     "Ottava rima",
     [
      "Rhyme royal",
@@ -2962,18 +3002,26 @@
      "Octave",
      "Octet"
     ],
+    "Ditty",
     "Glosa",
     "Canzone",
-    "Rubai",
     "Qasida",
     "Englyn",
     "Cywydd",
+    [
+     "Alliterative verse",
+     "Alliterative poem"
+    ],
     "Awdl",
     "Tanaga",
     "Landay",
     "Luc bat",
     "Sijo",
     "Dirge",
+    [
+     "Blues poem",
+     "Blues poetry"
+    ],
     "Threnody",
     [
      "Keen",
@@ -2983,20 +3031,25 @@
     "Encomium",
     [
      "Verse satire",
-     "Satire"
+     "Satire",
+     "Satirical verse",
+     "Satirical poem"
     ],
     "Burlesque",
+    "Saga",
     "Parody",
     "Palinode",
     "Carol",
     "Verse drama",
     "Golden shovel",
+    "Iambic pentameter",
     "Duplex",
     "Tritina",
     "Quatern",
     "Rictameter",
     "Lune",
     "Elegiac couplet",
+    "Anthem",
     [
      "Ballad stanza",
      "Common metre"
@@ -3009,6 +3062,7 @@
     "War poem",
     "Nature poem",
     "Pastoral elegy",
+    "Children's poetry",
     "Persona poem",
     [
      "Confessional poem",
@@ -3018,7 +3072,9 @@
     "Metaphysical poem",
     [
      "Epistle",
-     "Verse letter"
+     "Verse letter",
+     "Epistolary poem",
+     "Verse epistle"
     ],
     [
      "Palindrome poem",
@@ -3039,14 +3095,6 @@
      "Religious poem",
      "Religious poetry"
     ],
-    [
-     "Satirical verse",
-     "Satirical poem"
-    ],
-    [
-     "Epistolary poem",
-     "Verse epistle"
-    ],
     "Incantation",
     [
      "Praise poem",
@@ -3066,147 +3114,215 @@
     ],
     "Doha",
     "Huitain",
+    [
+     "Burns stanza",
+     "Standard Habbie",
+     "Burns verse"
+    ],
     "Décima",
+    "Jazz poetry",
     "Dodoitsu",
+    "Beat poetry",
     "Imayo",
     [
      "Masnavi",
      "Mathnawi",
      "Mathnavi"
     ],
+    "Lampoon",
     "Monostich",
+    "Paean",
     "Paradelle",
+    "Litany",
     "Quintilla",
+    "Dithyramb",
     "Quintain",
     "Septet",
+    "Fabliau",
     "Rhupunt",
+    "Pastourelle",
     [
      "Skeltonic verse",
      "Skeltonics",
      "Tumbling verse"
     ],
+    "Blason",
     "Stornello",
+    "Alba",
     "Strambotto",
     "Waka",
+    "Tenson",
     "Zappai",
+    "Sirventes",
     "Seguidilla",
+    "Planh",
     "Sestain",
+    "Reverdie",
     "Bref double",
     "Bob and wheel",
+    "Frottola",
     [
      "Chanso",
      "Canso"
     ],
+    "Corrido",
     [
      "Chueh-chü",
      "Jueju"
     ],
+    "Copla",
     "Epode",
+    "Villancico",
     "Anacreontic",
     "Galliambic",
+    "Zejel",
     [
      "Hendecasyllable",
      "Hendecasyllabic"
     ],
+    "Pasquinade",
     [
      "Sapphic ode",
      "Aeolic ode",
      "Sapphic stanza"
     ],
+    "Allegory",
     [
      "Onegin stanza",
      "Pushkin sonnet"
     ],
+    [
+     "Romance",
+     "Chivalric romance"
+    ],
     "Fourteener",
     "Poulter's measure",
+    "Dream vision",
     "Heroic verse",
+    "Complaint",
     "Caudate sonnet",
+    "Country house poem",
     [
      "Shayari",
      "Shairi"
     ],
+    [
+     "Didactic poem",
+     "Didactic poetry"
+    ],
     "Muwashshah",
     "Zajal",
+    "Philosophical poem",
     "Shloka",
+    [
+     "Skaldic verse",
+     "Skaldic poetry"
+    ],
     "Renshi",
+    "Edda",
     "Kanshi",
+    "Nazm",
     "Flyting",
     "Verse paragraph",
+    "Marsiya",
     "Children's poem",
+    "Naat",
     [
      "Counting rhyme",
      "Counting-out rhyme"
     ],
+    "Hamd",
     "Folk song",
+    "Bhajan",
     "Folk ballad",
     "Free-form poem",
+    "Fu",
     "Formal verse",
+    "Shi",
     "Syllabic verse",
-    [
-     "Lyric poem",
-     "Lyrical poem",
-     "Lyric poetry"
-    ],
-    [
-     "Narrative verse",
-     "Narrative poetry"
-    ],
+    "Ci",
     "Dramatic verse",
-    [
-     "Pastoral poem",
-     "Pastoral poetry"
-    ],
+    "Sicilian octave",
     "Light poetry",
     "Dub poetry",
+    "Sonnetina",
     "Bouts-rimés",
+    "Telestich",
     "Leonine verse",
+    "Lipogram",
     [
      "Hudibrastic",
      "Hudibrastic verse"
     ],
-    "Pindaric",
+    "Cut-up",
     "Pastiche",
     "Valentine",
+    "Flarf",
     "Wedding poem",
+    "Kwansaba",
     "Funeral poem",
+    "Clogyrnach",
     "Birthday poem",
+    "Toddaid",
     "Christmas poem",
     "Autobiographical poem",
+    "Than-bauk",
     [
      "Biographical poem",
      "Bio poem"
     ],
+    "Greeting card verse",
     "Animal poem",
+    "Work song",
     "Oríkì",
+    "Protest song",
     [
      "Ecopoetry",
      "Ecopoem"
     ],
     "Verbless poetry",
+    "Haiga",
     [
      "Rhyming poem",
      "Rhyming verse",
      "Rhyme"
     ],
+    [
+     "Bush ballad",
+     "Bush poetry"
+    ],
     "Short poem",
+    "Broadside ballad",
     "Folk poetry",
+    "Border ballad",
     "Rhymed prose",
     "Speculative poetry",
+    "Murder ballad",
     "Christian poetry",
+    "Micropoetry",
     "Buddhist poetry",
+    "Playground rhyme",
     "Wisdom poetry",
+    "Skipping rhyme",
     "Death poem",
     "Gatha",
+    "Cowboy poetry",
     "Gogyōshi",
+    "Digital poetry",
     "Haikai",
+    "Toast",
     "Kural",
+    "Long poem",
     "Monorhyme",
     "Qijue",
+    "Charm",
     "Quatorzain",
+    "Mantra",
     "Riding rhyme",
+    "Cyhydedd",
     "Shadorma",
+    "Trench poem",
     "Tail rhyme",
-    "Vers libre",
     "Dialogue sonnet",
     "French alexandrine",
     "Distich",
@@ -3537,9 +3653,16 @@
     [
      "Latin",
      "Roman alphabet",
-     "Roman"
+     "Roman",
+     "Latin alphabet",
+     "Latin script",
+     "Roman script",
+     "Roman letters"
     ],
-    "Cyrillic",
+    [
+     "Cyrillic",
+     "Cyrillic alphabet"
+    ],
     "Greek",
     "Arabic",
     "Hebrew",
@@ -3547,14 +3670,16 @@
     [
      "Hangul",
      "Korean alphabet",
-     "Hangeul"
+     "Hangeul",
+     "Korean"
     ],
     "Hiragana",
     "Katakana",
     "Kanji",
     [
      "Chinese characters",
-     "Hanzi"
+     "Hanzi",
+     "Chinese"
     ],
     "Thai",
     "Armenian",
@@ -3568,30 +3693,58 @@
     [
      "Hieroglyphs",
      "Egyptian hieroglyphs",
-     "Hieroglyphics"
+     "Hieroglyphics",
+     "Egyptian"
     ],
-    "Cuneiform",
+    [
+     "Cuneiform",
+     "Sumerian",
+     "Babylonian",
+     "Akkadian"
+    ],
     [
      "Runes",
-     "Runic"
+     "Runic",
+     "Viking runes",
+     "Norse runes"
     ],
-    "Ogham",
-    "Linear B",
+    [
+     "Ogham",
+     "Celtic tree alphabet"
+    ],
+    [
+     "Linear B",
+     "Mycenaean"
+    ],
     "Tamil",
     "Bengali",
     "Gurmukhi",
     [
      "Ge'ez",
-     "Ethiopic"
+     "Ethiopic",
+     "Amharic"
     ],
-    "Tifinagh",
-    "Khmer",
+    [
+     "Tifinagh",
+     "Berber"
+    ],
+    [
+     "Khmer",
+     "Cambodian"
+    ],
     "Burmese",
     [
      "Sinhala",
      "Sinhalese"
     ],
-    "Lao",
+    [
+     "Japanese",
+     "Japanese alphabet"
+    ],
+    [
+     "Lao",
+     "Laotian"
+    ],
     "Tibetan",
     "Mongolian",
     "Malayalam",
@@ -3604,6 +3757,11 @@
     "Cree syllabics",
     "Inuktitut",
     "Glagolitic",
+    [
+     "Alphabet",
+     "English alphabet",
+     "English"
+    ],
     "Coptic",
     "Phoenician",
     "Aramaic",
@@ -3612,7 +3770,10 @@
      "Maya glyphs",
      "Mayan"
     ],
-    "Linear A",
+    [
+     "Linear A",
+     "Minoan"
+    ],
     [
      "Shorthand"
     ],
@@ -3641,7 +3802,11 @@
      "Odia",
      "Oriya"
     ],
-    "Thaana",
+    [
+     "Thaana",
+     "Dhivehi",
+     "Maldivian"
+    ],
     "Javanese",
     "Balinese",
     "Sundanese",
@@ -3669,11 +3834,20 @@
     "Gothic",
     "Brahmi",
     "Kharosthi",
+    "Emoji",
     "Siddham",
     "Grantha",
     "Sharada",
     "Tamil Brahmi",
-    "Meitei Mayek",
+    [
+     "Meitei Mayek",
+     "Manipuri",
+     "Meitei"
+    ],
+    [
+     "Cursive",
+     "Joined-up writing"
+    ],
     "Lepcha",
     "Limbu",
     [
@@ -3682,11 +3856,19 @@
     ],
     "Cham",
     "Ahom",
-    "Ol Chiki",
+    [
+     "Russian alphabet",
+     "Russian"
+    ],
+    [
+     "Ol Chiki",
+     "Santali"
+    ],
     "Manchu",
     "Tangut",
     "Khitan",
     "Jurchen",
+    "Ancient Greek",
     "Nushu",
     "Yi",
     [
@@ -3696,16 +3878,25 @@
     "Pollard",
     "Pahawh Hmong",
     "Vai",
+    "Calligraphy",
     "Bamum",
-    "Mende Kikakui",
+    [
+     "Mende Kikakui",
+     "Kikakui"
+    ],
     "Adlam",
     "Osmanya",
     "Meroitic",
+    "Syllabary",
     "Proto-Sinaitic",
     "Paleo-Hebrew",
     "Samaritan",
     "Mandaic",
     "Nabataean",
+    [
+     "Pictograms",
+     "Pictographs"
+    ],
     "Avestan",
     "Pahlavi",
     "Sogdian",
@@ -3714,6 +3905,7 @@
      "Uyghur"
     ],
     "Ugaritic",
+    "Hindi",
     "Old Persian cuneiform",
     "Cypriot syllabary",
     "Rongorongo",
@@ -3722,6 +3914,7 @@
      "Aztec",
      "Aztec script"
     ],
+    "Sanskrit",
     "Mixtec",
     "Zapotec",
     [
@@ -3730,6 +3923,7 @@
     ],
     "Deseret",
     "Shavian",
+    "Punjabi",
     "Kufic",
     "Naskh",
     "Nastaliq",
@@ -3739,23 +3933,32 @@
      "Blackletter"
     ],
     "Uncial",
+    "Italic",
     "Carolingian minuscule",
     "Copperplate",
     "Seal script",
     "Clerical script",
     "Moon type",
+    "Ukrainian",
     [
      "Phonetic alphabet",
      "IPA",
      "International Phonetic Alphabet"
     ],
-    "Tengwar",
+    [
+     "Tengwar",
+     "Elvish"
+    ],
     "Cirth",
     [
      "Klingon",
      "pIqaD"
     ],
-    "Aurebesh",
+    [
+     "Aurebesh",
+     "Star Wars alphabet"
+    ],
+    "Yiddish",
     [
      "Persian",
      "Persian alphabet"
@@ -3790,81 +3993,156 @@
     "Anatolian hieroglyphs",
     "Sawndip",
     "Khitan large script",
+    "Abjad",
     "Khitan small script",
+    "Abugida",
     "Afaka",
+    [
+     "Logograms",
+     "Logographic"
+    ],
     "Cypro-Minoan",
     "Geba",
-    "Kikakui",
+    "Ideograms",
     "Kpelle",
+    "Blissymbols",
     "Loma",
     "Nwagu Aneke",
+    "SignWriting",
     "Eskayan",
+    "Nsibidi",
     "Celtiberian",
     "Quốc Âm Tân Tự",
+    "Shahmukhi",
     "Ancient North Arabian",
+    "Ajami",
     "Manichaean",
+    "Perso-Arabic",
     "Parthian",
     "Avoiuli",
+    [
+     "Musnad",
+     "Ancient South Arabian",
+     "South Arabian"
+    ],
     "Borama",
+    "Linear Elamite",
     "Carian",
     "Caucasian Albanian",
+    "Byblos syllabary",
     "Elbasan",
+    "Libyco-Berber",
     "Garay",
-    "Hanifi",
+    [
+     "Hanifi",
+     "Rohingya",
+     "Hanifi Rohingya"
+    ],
+    "Sylheti Nagri",
     "Hurûf-ı munfasıla",
+    [
+     "Warang Citi",
+     "Ho"
+    ],
     "Kaddare",
+    "Pau Cin Hau",
     "Lycian",
     "Lydian",
+    "Gunjala Gondi",
     "Medefaidrin",
+    "Dogra",
     "Mundari Bani",
     "Mru",
+    [
+     "Newa",
+     "Prachalit"
+    ],
     "Nyiakeng Puachue Hmong",
+    "Hatran",
     "Oduduwa",
     "Ol Onal",
+    "Elymaic",
     "Sorang Sompeng",
+    "Chorasmian",
     "Tai Lue",
+    "Old Sogdian",
     "Tangsa",
     "Todhri",
+    "Hentaigana",
     "Tolong Siki",
+    "Man'yogana",
     "Toto",
-    "Vah",
+    [
+     "Vah",
+     "Bassa Vah"
+    ],
+    "Furigana",
     "Vellara",
+    "Jyutping",
     "Wancho",
     "Yezidi",
+    "Wade-Giles",
     "Zaghawa",
+    "Secretary hand",
     "Zoulai",
+    "Vinca symbols",
     "Duployan Shorthand",
     "Visible Speech",
+    "Blackfoot syllabics",
     "ʼPhags-pa",
+    "Carrier syllabics",
     "Bhaiksuki",
     "Buhid",
+    "Sitelen pona",
     "Chakma",
+    "Kryptonian",
     "Goykanadi",
     "Hanuno’o",
+    "Hylian",
     "Kawi",
+    [
+     "Theban alphabet",
+     "Theban"
+    ],
     "Khema",
+    "Enochian",
     "Khojki",
     "Khudabadi",
+    "Gallifreyan",
     "Kulitan",
+    "Bulgarian",
     "Lai Tay",
     "Lampung",
+    "Serbian",
     "Mahajani",
+    "Dhives Akuru",
     "Makasar",
     "Marchen",
+    "Marathi",
     "Multani",
+    "Nepali",
     "Nandinagari",
+    "Pashto",
     "New Tai Lue",
     "Ranjana",
+    "Kurdish",
     "Rejang",
+    "Spencerian",
     "Saurashtra",
     "Sirmauri",
+    "Palmer Method",
     "Soyombo",
+    "Proto-cuneiform",
     "Tagbanwa",
     "Tai Viet",
+    "Tironian notes",
     "Tigalari",
+    "Proto-Canaanite",
     "Tocharian",
+    "Semi-cursive script",
     "Vatteluttu",
     "Zanabazar Square",
+    "Cursive script",
     "Dham",
     "Kurukh Banna",
     "Mandombe",

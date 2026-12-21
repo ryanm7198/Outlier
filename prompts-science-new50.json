@@ -29490,8 +29490,14 @@
    ],
    "text": "Name a type of weather or weather phenomenon (like drizzle or a heatwave)",
    "answers": [
-    "Rain",
-    "Snow",
+    [
+     "Rain",
+     "Raining"
+    ],
+    [
+     "Snow",
+     "snowing"
+    ],
     [
      "Thunderstorm",
      "Thunder",
@@ -29503,21 +29509,41 @@
      "Hailstorm",
      "Hailstones"
     ],
-    "Fog",
-    "Sleet",
-    "Wind",
+    [
+     "Fog",
+     "fog patches",
+     "patchy fog",
+     "thick fog"
+    ],
+    [
+     "Sleet",
+     "Rain and snow mixed",
+     "slushy snow"
+    ],
+    [
+     "Wind",
+     "high winds"
+    ],
     [
      "Sunshine",
      "Sun",
-     "Sunny"
+     "Sunny",
+     "sun shining",
+     "sunlight"
     ],
     [
      "Tornado",
      "Twister"
     ],
     "Hurricane",
-    "Drizzle",
-    "Frost",
+    [
+     "Drizzle",
+     "drizzling"
+    ],
+    [
+     "Frost",
+     "Jack Frost"
+    ],
     "Mist",
     [
      "Heatwave",
@@ -29541,7 +29567,11 @@
     ],
     [
      "Gale",
-     "Gales"
+     "Gales",
+     "blowing a gale",
+     "blowing a hoolie",
+     "hoolie",
+     "hooley"
     ],
     "Typhoon",
     "Cyclone",
@@ -29549,18 +29579,19 @@
     [
      "Showers",
      "Shower",
-     "Rain shower"
+     "Rain shower",
+     "showery"
     ],
     [
-     "Ice",
-     "Black ice"
+     "Ice"
     ],
     "Smog",
     "Haze",
     "Dew",
     [
      "Sandstorm",
-     "Dust storm"
+     "Dust storm",
+     "Duststorm"
     ],
     [
      "Hoar frost",
@@ -29568,17 +29599,29 @@
     ],
     "Freezing rain",
     "Downpour",
-    "Squall",
+    [
+     "Squall",
+     "squally"
+    ],
     "Breeze",
     "Whiteout",
     "Snowstorm",
     "Ice storm",
     "Waterspout",
-    "Heat haze",
+    [
+     "Heat haze",
+     "heat shimmer"
+    ],
     "Indian summer",
     "Thaw",
-    "Humidity",
-    "Cold snap",
+    [
+     "Humidity",
+     "high humidity"
+    ],
+    [
+     "Cold snap",
+     "cold spell"
+    ],
     "Mizzle",
     "Graupel",
     "Rime",
@@ -29587,28 +29630,42 @@
      "Sunshower"
     ],
     "Microburst",
-    "Hot",
     [
+     "Hot",
      "Hot weather",
      "hot sun",
      "boiling hot",
      "scorching"
     ],
-    "Warm",
-    "Mild",
+    [
+     "Warm",
+     "warm weather"
+    ],
+    [
+     "Mild",
+     "mild weather"
+    ],
     "Cool",
-    "Cold",
-    "Cold weather",
-    "Freezing",
-    "Wet",
-    "Wet weather",
-    "Dry",
-    "Dry weather",
+    [
+     "Cold",
+     "Cold weather"
+    ],
+    [
+     "Freezing",
+     "freezing cold"
+    ],
+    [
+     "Wet",
+     "Wet weather"
+    ],
+    [
+     "Dry",
+     "Dry weather"
+    ],
     "Humid",
     "Heat",
     "Extreme heat",
     "Rainy",
-    "Raining",
     "Snowy",
     "Windy",
     "Stormy",
@@ -29628,16 +29685,23 @@
     ],
     "Bright",
     "Clear",
-    "Clear sky",
+    [
+     "Clear sky",
+     "Clear skies"
+    ],
     [
      "Dark clouds",
      "black clouds",
      "rain clouds",
      "rain cloud",
-     "storm clouds"
+     "storm clouds",
+     "Storm cloud"
     ],
-    "Storm cloud",
     "Cloud cover",
+    [
+     "Roasting",
+     "roasting hot"
+    ],
     "Low cloud",
     "Lightning strike",
     "Thunder and lightning",
@@ -29734,17 +29798,29 @@
     "Unsettled",
     "Settled",
     "Baltic",
+    [
+     "Boiling",
+     "boiling weather"
+    ],
     "Cirrus uncinus",
-    "Cirrus cloud",
+    [
+     "Cirrus",
+     "Cirrus cloud"
+    ],
     "Cumulus congestus",
     "Cumulus humilis",
     "Cumulus mediocris",
+    [
+     "Baking",
+     "baking hot"
+    ],
     "Cumulus fractus",
     "Stratus fractus",
     "Pyrocumulus",
     "Arcus cloud",
     "Cap cloud",
     "Contrail",
+    "Sweltering",
     [
      "Fallstreak hole",
      "hole-punch cloud"
@@ -29753,44 +29829,71 @@
     "Horseshoe cloud",
     "Nimbus",
     "Overshooting top",
+    "Scorcher",
     "Altocumulus castellanus",
     "Altocumulus lenticularis",
     "Cirrus spissatus",
     "Cirrus fibratus",
     "Cumulonimbus calvus",
     "Cumulonimbus capillatus",
+    [
+     "Blazing sun",
+     "blazing",
+     "blazing sunshine"
+    ],
     "Cumulonimbus incus",
     "Stratocumulus castellanus",
-    "Polar stratospheric clouds",
+    [
+     "Nacreous clouds",
+     "Mother-of-pearl clouds",
+     "Polar stratospheric clouds"
+    ],
     "Kona storm",
-    "Southerly",
-    "Northerly",
-    "Easterly",
-    "Westerly",
+    [
+     "Southerly",
+     "southerly wind"
+    ],
+    "Close",
+    [
+     "Northerly",
+     "northerly winds"
+    ],
+    [
+     "Easterly",
+     "easterly wind"
+    ],
+    [
+     "Westerly",
+     "westerly wind"
+    ],
     "Polar easterlies",
     "Horse latitudes",
     "Geostrophic wind",
+    "Damp",
     "Gradient wind",
     "Valley breeze",
     "Nor'wester",
     "Sudestada",
     "Gust front",
+    "Dull",
     "Outflow boundary",
     "Polar front",
     "Space weather",
     "Geomagnetic storm",
     "Explosive cyclogenesis",
-    "Sun dogs",
+    "Gloomy",
+    [
+     "Sundog",
+     "Sun dog",
+     "Parhelion",
+     "Sun dogs"
+    ],
     "Derecho",
     "Haboob",
     "Polar vortex",
     "Jet stream",
     "Fogbow",
-    [
-     "Sundog",
-     "Sun dog",
-     "Parhelion"
-    ],
+    "Misty",
     "Halo",
     "Ball lightning",
     "Sheet lightning",
@@ -29799,6 +29902,7 @@
      "Forked lightning"
     ],
     "Thundersnow",
+    "Frosty",
     "Dust devil",
     "Willy-willy",
     "Diamond dust",
@@ -29807,23 +29911,36 @@
      "Temperature inversion",
      "Inversion"
     ],
-    "Chinook",
+    [
+     "Chinook",
+     "Chinook wind"
+    ],
+    "Icy",
     [
      "Föhn",
-     "Foehn"
+     "Foehn",
+     "Foehn wind"
     ],
     "Mistral",
     "Sirocco",
     "Bora",
     "Harmattan",
+    [
+     "Bitter",
+     "bitterly cold"
+    ],
     "Khamsin",
-    "Zonda",
+    [
+     "Zonda",
+     "Zonda wind"
+    ],
     "Brickfielder",
     "Haar",
     [
      "Sea fret",
      "Fret"
     ],
+    "Crisp",
     "Helm wind",
     "Scotch mist",
     [
@@ -29836,18 +29953,24 @@
      "Bomb cyclone",
      "Weather bomb"
     ],
+    "Fresh",
     [
      "St Elmo's fire",
      "St. Elmo's fire"
     ],
     [
      "Noctilucent clouds",
-     "Noctilucent cloud"
+     "Noctilucent cloud",
+     "Polar mesospheric clouds"
     ],
     "Mammatus clouds",
     "Virga",
     "Heat burst",
-    "Overcast",
+    "Miserable",
+    [
+     "Overcast",
+     "cloudy sky"
+    ],
     [
      "Gusts",
      "Gust",
@@ -29856,33 +29979,52 @@
     "Gale-force winds",
     "Strong winds",
     "Light rain",
+    "Murky",
     "Heavy rain",
     "Torrential rain",
     "Persistent rain",
-    "Sunny spells",
+    [
+     "Sunny spells",
+     "sunny periods"
+    ],
     "Sunny intervals",
     "Bright spells",
+    "Tropical",
     "Ground frost",
     "Air frost",
     [
      "Snow flurries",
      "Flurry",
-     "Flurries"
+     "Flurries",
+     "Snow flurry"
     ],
     "Snowfall",
     "Sleet showers",
+    [
+     "Pissing down",
+     "pissing it down",
+     "pishing down",
+     "pissing"
+    ],
     "Wintry showers",
     "Thundershower",
     "Electrical storm",
     "Lightning storm",
     "Dry lightning",
     "Heat lightning",
+    [
+     "Chucking it down",
+     "chucking down"
+    ],
     "Cloud-to-ground lightning",
     "Thunderclap",
     "Rainstorm",
     "Windstorm",
-    "Duststorm",
     "Firestorm",
+    [
+     "Tipping it down",
+     "tipping down"
+    ],
     [
      "Fire tornado",
      "Firenado"
@@ -29891,40 +30033,56 @@
     "Tropical depression",
     "Super typhoon",
     "Medicane",
-    "Storm surge",
+    [
+     "Storm surge",
+     "tidal surge"
+    ],
+    [
+     "Hammering down",
+     "hammering it down"
+    ],
     "Flash flood",
     "Cloudburst",
     "Deluge",
     "Monsoon rains",
     "Mackerel sky",
+    [
+     "Lashing",
+     "lashing down",
+     "lashing it down"
+    ],
     "Red sky",
     "Fair weather",
-    "Clear skies",
     "Cold front",
     "Warm front",
     "Occluded front",
+    "Heavy showers",
     [
      "High pressure",
      "Anticyclone"
     ],
     [
      "Low pressure",
-     "Depression"
+     "Depression",
+     "cyclonic"
     ],
     "Ridge of high pressure",
     "Trough",
     "Weather front",
     "Blocking high",
+    "Scattered showers",
     "Beast from the East",
     "Spanish plume",
     "Polar air",
     "Arctic blast",
     "Cold wave",
+    "Cold wind",
     "Freeze",
     "Hard frost",
     "Wind chill",
     "Heat dome",
     "Hot spell",
+    "Black ice",
     "Dry spell",
     "Wet spell",
     "Freezing fog",
@@ -29966,7 +30124,12 @@
      "Fire rainbow",
      "Circumhorizontal arc"
     ],
-    "Crepuscular rays",
+    [
+     "Crepuscular rays",
+     "god rays",
+     "sun rays",
+     "sunbeams"
+    ],
     [
      "Aurora",
      "Northern lights",
@@ -29977,182 +30140,306 @@
      "Aurora australis"
     ],
     "Iridescent clouds",
-    [
-     "Nacreous clouds",
-     "Mother-of-pearl clouds"
-    ],
     "Lenticular clouds",
+    "Changeable",
     "Shelf cloud",
     "Roll cloud",
+    "Smirr",
     "Wall cloud",
     "Funnel cloud",
+    "Taps aff",
     "Morning Glory cloud",
     "Cumulonimbus",
-    "Cumulus",
+    [
+     "Cumulus",
+     "Cumulus cloud"
+    ],
+    "Stoating",
     "Stratus",
-    "Cirrus",
-    "Nimbostratus",
-    "Altostratus",
+    [
+     "Nimbostratus",
+     "Nimbostratus cloud"
+    ],
+    "Snell",
+    [
+     "Altostratus",
+     "Altostratus cloud"
+    ],
     "Altocumulus",
     "Cirrostratus",
+    "Thunderplump",
     "Cirrocumulus",
     "Stratocumulus",
+    "Drookit",
     "Asperitas",
-    "Kelvin-Helmholtz clouds",
+    [
+     "Kelvin-Helmholtz clouds",
+     "Kelvin-Helmholtz"
+    ],
+    "Drizzly",
     "Pileus",
     "Landspout",
     "Gustnado",
+    "Slushy",
     "Steam devil",
     "Snow devil",
+    "Soggy",
     "Whirlwind",
     "Downburst",
     "Wind shear",
+    "Sticky",
     "Turbulence",
     "Muggy",
+    "Stifling",
     "Sultry",
     "Balmy",
+    "Oppressive",
     "Calm",
     "Doldrums",
     "Trade winds",
+    "Clammy",
     "Westerlies",
     "Easterlies",
+    "Airless",
     "Sea breeze",
     "Land breeze",
     "Katabatic wind",
+    "Toasty",
     "Anabatic wind",
-    "Foehn wind",
     "Santa Ana winds",
+    "Sizzling",
     "Berg wind",
     "Bise",
-    "Levante",
+    "Arctic",
+    [
+     "Levante",
+     "Levant"
+    ],
     "Tramontane",
     "Meltemi",
+    [
+     "Subzero",
+     "sub-zero"
+    ],
     "Simoom",
     "Shamal",
+    [
+     "Brass monkeys",
+     "brass monkey weather"
+    ],
     "Pampero",
     "Williwaw",
     "Southerly buster",
+    [
+     "Teeming",
+     "teeming down"
+    ],
     "Roaring Forties",
     "Squall line",
+    [
+     "Siling",
+     "siling down"
+    ],
     "Hurricane-force winds",
     "El Nino",
+    [
+     "Hoying it down",
+     "hoying down"
+    ],
     "La Nina",
     "Precipitation",
     "White Christmas",
+    "Persisting it down",
     "Dreich",
     [
      "Spitting",
      "Spitting with rain"
     ],
     [
-     "Pouring",
-     "Pouring down"
+     "Raining stair rods",
+     "stair rods"
     ],
-    "Bucketing down",
-    "Raining cats and dogs",
+    [
+     "Pouring",
+     "Pouring down",
+     "pouring rain"
+    ],
+    [
+     "Bucketing down",
+     "bucketing"
+    ],
+    [
+     "Raining cats and dogs",
+     "cats and dogs"
+    ],
+    [
+     "Nice weather for ducks",
+     "weather for ducks"
+    ],
     "Blustery",
     "Nippy",
+    "Snizzle",
     "Chilly",
     "Parky",
     "Abrolhos squall",
+    "Zephyr",
     "Amihan",
     "Australian monsoon",
+    "Crosswind",
     "Backdoor cold front",
     "Barguzin wind",
+    [
+     "Updraught",
+     "updraft"
+    ],
     "Bayamo",
     "Black nor'easter",
     "Black storm",
+    [
+     "Thermal",
+     "thermals"
+    ],
     "Brisote",
     "Buran",
+    "Patchy rain",
     "Cape Doctor",
     "Cers",
-    "Chinook wind",
     "Cierzo",
+    "Isolated showers",
     "Cordonazo wind",
     "Coromuel",
+    "Outbreaks of rain",
     "Crivăț",
     "Diablo wind",
+    "Thundery showers",
     "Elephanta",
     "Etesian",
     "Euroclydon",
+    "Blustery showers",
     "Fremantle Doctor",
     "Gilavar",
+    "Verglas",
     "Gregale",
     "Halny",
     "Karakkaze",
+    "Fog bank",
     "Khazri",
     "Košava",
+    "Brume",
     "Leste",
-    "Levant",
     "Libeccio",
+    "Bluebird day",
     "Llevantades",
     "Lodos",
     "Loo",
+    "Four seasons in one day",
     "Maestro",
     "Maloja Wind",
+    "Wedge tornado",
     "Marin",
     "Marinada",
     "Minuano",
+    "Rope tornado",
     "Nor'west arch",
     "Nortada",
+    "Dank",
     "Norte",
     "November gale",
+    "Nithering",
     "Oroshi",
     "Ostro",
     "Papagayo Jet",
+    "Evaporation",
     "Pembrokeshire Dangler",
     "Piteraq",
+    "Convection",
     "Ponente",
     "Puelche",
     "Saharan air layer",
+    "Sunburst",
     "Sharqi",
     "Solano",
+    [
+     "Drying wind",
+     "good drying day"
+    ],
     "Somali Jet",
     "Southeast Australian foehn",
+    [
+     "Lightning bolt",
+     "thunderbolt",
+     "bolt of lightning"
+    ],
     "Souther",
     "Suetes",
     "Sukhovey",
+    [
+     "Dusting of snow",
+     "dusting"
+    ],
     "Sundowner winds",
     "Tehuantepecer",
+    "Powder snow",
     "Tropical Easterly Jet",
     "Vendavel",
     "Warm Braw",
+    [
+     "Pyrocumulonimbus",
+     "fire cloud"
+    ],
     "Washoe Zephyr",
     "Western disturbance",
-    "Zonda wind",
+    "Cloud inversion",
     "Accessory cloud",
     "Actinoform cloud",
+    "Mountain breeze",
     "Altocumulus floccus",
     "Altocumulus stratiformis",
     "Altocumulus undulatus cloud",
-    "Altostratus cloud",
+    "Inclement",
     "Camanchaca",
     "Cirrocumulus castellanus",
+    "Perishing",
     "Cirrocumulus stratiformis",
     "Cirrus radiatus",
     "Condensation cloud",
+    "Bleak",
     "Cumulus castellanus cloud",
-    "Cumulus cloud",
     "Föhn cloud",
+    [
+     "Biting wind",
+     "bitter wind"
+    ],
     "Marine stratocumulus",
     "Moazagotl",
-    "Nimbostratus cloud",
-    "Polar mesospheric clouds",
     "Scud",
+    "Big Freeze",
     "Sea of clouds",
     "Stratus nebulosus",
+    [
+     "Great Storm of 1987",
+     "Great Storm"
+    ],
     "Wave cloud",
     "Air-mass thunderstorm",
+    "Rain bomb",
     "Aleutian Low",
     "Asian Dust",
     "Bow echo",
+    "Alpenglow",
     "Cryoseism",
     "El Niño–Southern Oscillation",
+    "Anticrepuscular rays",
     "European windstorm",
     "Extreme weather",
     "Freezing drizzle",
+    [
+     "Clag",
+     "claggy"
+    ],
     "Genoa low",
     "Hypercane",
+    "Fog drip",
     "Ice jam",
     "Megadrought",
     "Perfect storm",
@@ -30167,11 +30454,9 @@
     "Dewbow",
     "East Asian rainy season",
     "Orographic precipitation",
-    "Rain and snow mixed",
     "Rain dust",
     "Rimed snow",
     "Serein",
-    "Snow flurry",
     "Spindrift"
    ]
   },

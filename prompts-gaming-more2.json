@@ -2185,18 +2185,35 @@
     "Mace",
     "Snowball",
     "Egg",
+    [
+     "Arrow",
+     "Tipped Arrow",
+     "Spectral Arrow"
+    ],
     "Fire Charge",
-    "Splash Potion",
+    [
+     "Splash Potion",
+     "Potion"
+    ],
     "Lingering Potion",
     "Wind Charge",
-    "End Crystal",
+    [
+     "End Crystal",
+     "Ender Crystal"
+    ],
     [
      "Flint and Steel",
      "Flint & Steel"
     ],
     [
      "Lava Bucket",
-     "Lava"
+     "Lava",
+     "Bucket of Lava"
+    ],
+    [
+     "Firework Rocket",
+     "Fireworks",
+     "Firework"
     ],
     "Anvil",
     [
@@ -2207,7 +2224,16 @@
      "Cobweb",
      "Web"
     ],
-    "Spear"
+    [
+     "Spear",
+     "Wooden Spear",
+     "Stone Spear",
+     "Iron Spear",
+     "Golden Spear",
+     "Diamond Spear",
+     "Netherite Spear",
+     "Copper Spear"
+    ]
    ]
   },
   {
@@ -2217,7 +2243,11 @@
    ],
    "text": "Name a crop or farmable plant in Minecraft",
    "answers": [
-    "Wheat",
+    [
+     "Wheat",
+     "Wheat Seeds",
+     "Seeds"
+    ],
     [
      "Carrots",
      "Carrot"
@@ -2232,7 +2262,8 @@
     ],
     [
      "Melon",
-     "Melons"
+     "Melons",
+     "Watermelon"
     ],
     [
      "Pumpkin",
@@ -2244,33 +2275,100 @@
     ],
     [
      "Cocoa Beans",
-     "Cocoa"
+     "Cocoa",
+     "Cocoa Pod"
+    ],
+    [
+     "Vines",
+     "Vine"
     ],
     "Nether Wart",
     [
      "Sweet Berries",
-     "Sweet Berry Bush"
+     "Sweet Berry Bush",
+     "Berries"
+    ],
+    [
+     "Trees",
+     "Saplings",
+     "Sapling"
     ],
     "Cactus",
     "Bamboo",
-    "Kelp",
+    [
+     "Flowers",
+     "Flower"
+    ],
+    [
+     "Kelp",
+     "Dried Kelp"
+    ],
     [
      "Mushrooms",
-     "Mushroom"
+     "Mushroom",
+     "Huge Mushroom",
+     "Giant Mushroom"
     ],
     "Red Mushroom",
+    "Weeping Vines",
+    "Twisting Vines",
     "Brown Mushroom",
+    "Seagrass",
+    [
+     "Lily Pads",
+     "Lily Pad"
+    ],
+    [
+     "Moss",
+     "Moss Block"
+    ],
     "Torchflower",
+    [
+     "Dripleaf",
+     "Big Dripleaf",
+     "Small Dripleaf"
+    ],
+    "Azalea",
+    [
+     "Sunflowers",
+     "Sunflower"
+    ],
     [
      "Pitcher Plant",
      "Pitcher Crop"
     ],
     [
+     "Rose Bush",
+     "Roses"
+    ],
+    [
+     "Peony",
+     "Peonies"
+    ],
+    "Lilac",
+    [
      "Sea Pickle",
      "Sea Pickles"
     ],
+    "Wither Rose",
+    [
+     "Dandelions",
+     "Dandelion"
+    ],
     "Glow Berries",
+    [
+     "Poppies",
+     "Poppy"
+    ],
+    "Fern",
+    [
+     "Tall Grass",
+     "Grass"
+    ],
     "Crimson Fungus",
+    "Pink Petals",
+    "Wildflowers",
+    "Firefly Bush",
     "Warped Fungus",
     [
      "Chorus Fruit",
@@ -2389,51 +2487,168 @@
    ],
    "text": "Name a Fortnite game mode or spin-off experience (including ones since removed)",
    "answers": [
-    "Battle Royale",
-    "Save the World",
-    "Zero Build",
+    [
+     "Battle Royale",
+     "BR"
+    ],
+    [
+     "Save the World",
+     "STW"
+    ],
+    [
+     "Zero Build",
+     "No Build"
+    ],
+    [
+     "Duos",
+     "Duo"
+    ],
     "Party Royale",
-    "Squads",
-    "Solo",
-    "Creative",
-    "Reload",
+    [
+     "Squads",
+     "Squad"
+    ],
+    [
+     "Solo",
+     "Solos"
+    ],
+    [
+     "Creative",
+     "Creative Mode"
+    ],
+    [
+     "Reload",
+     "Fortnite Reload"
+    ],
+    [
+     "Trios",
+     "Trio"
+    ],
     [
      "Fortnite OG",
      "OG"
     ],
     [
+     "50v50",
+     "50 vs 50"
+    ],
+    "One Shot",
+    [
      "LEGO Fortnite",
      "Lego"
     ],
     [
-     "Odyssey",
-     "LEGO Odyssey"
+     "Infinity Gauntlet",
+     "Thanos"
     ],
-    "Brick Life",
+    [
+     "Odyssey",
+     "LEGO Odyssey",
+     "LEGO Fortnite Odyssey"
+    ],
+    "The Floor Is Lava",
+    [
+     "Impostors",
+     "Imposters"
+    ],
+    [
+     "Brick Life",
+     "LEGO Fortnite Brick Life"
+    ],
+    [
+     "Boxfights",
+     "Boxfight",
+     "Arena Boxfights"
+    ],
     "Team Rumble",
+    "Zone Wars",
+    "Prop Hunt",
     [
      "Expeditions",
      "LEGO Expeditions"
     ],
-    "Arena",
-    "Rocket Racing",
+    [
+     "Red vs Blue",
+     "Crazy Red vs Blue"
+    ],
+    "Steal the Brainrot",
+    [
+     "Arena",
+     "Fortnite Arenas"
+    ],
+    [
+     "Rocket Racing",
+     "Fortnite Rocket Racing"
+    ],
     "Playground",
+    "Teams of 20",
+    "Solid Gold",
+    "High Explosives",
+    "Sniper Shootout",
     [
      "Fortnite Festival",
      "Festival"
     ],
-    "Ballistic",
-    "Ranked",
+    "Food Fight",
+    "Getaway",
+    [
+     "Endgame",
+     "Avengers Endgame"
+    ],
+    "Air Royale",
+    [
+     "Ballistic",
+     "Fortnite Ballistic"
+    ],
+    "Horde Rush",
+    [
+     "Fortnitemares",
+     "Storm King's Revenge"
+    ],
+    "Close Encounters",
+    [
+     "Ranked",
+     "Ranked Play"
+    ],
+    "Disco Domination",
+    "Cranked",
+    "Steady Storm",
+    "Siphon",
     [
      "Blitz Royale",
      "Blitz"
     ],
+    "Unvaulted",
+    "Spy Games",
+    [
+     "Late Game Arena",
+     "Late Game"
+    ],
+    "Gun Game",
     [
      "UEFN",
      "Unreal Editor for Fortnite"
     ],
+    "Deathrun",
+    "The Pit",
+    "1v1",
+    "Galactic Siege",
     "Squid Game",
+    "Escape Vader",
+    "Droid Tycoon",
+    "LEGO Star Wars",
+    "LEGO Ninjago",
     "Main Stage",
+    [
+     "First-Person Mode",
+     "First Person"
+    ],
+    [
+     "Wick's Bounty",
+     "John Wick"
+    ],
+    "Mando's Bounty",
+    "Delulu",
     "Jam Stage",
     "Battle Stage"
    ]

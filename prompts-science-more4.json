@@ -24015,29 +24015,44 @@
    "answers": [
     [
      "Sine",
-     "Sin"
+     "Sin",
+     "sin x",
+     "sine function"
     ],
     [
      "Cosine",
-     "Cos"
+     "Cos",
+     "cos x",
+     "cosine function"
     ],
     [
      "Tangent",
-     "Tan"
+     "Tan",
+     "tan x",
+     "tangent function"
     ],
     [
      "Logarithm",
-     "Log"
+     "Log",
+     "logarithmic function",
+     "logarithmic"
     ],
-    "Exponential",
+    [
+     "Exponential",
+     "Exponential function",
+     "exponent",
+     "e to the x"
+    ],
     [
      "Square root",
-     "Sqrt"
+     "Sqrt",
+     "root"
     ],
     "Factorial",
     [
      "Absolute value",
-     "Modulus"
+     "Modulus",
+     "abs"
     ],
     "Floor",
     [
@@ -24059,13 +24074,27 @@
      "Cotan"
     ],
     "Exp",
-    "Square",
-    "Cube",
-    "Inverse function",
+    [
+     "Square",
+     "squared",
+     "squaring",
+     "x squared"
+    ],
+    [
+     "Cube",
+     "cubed",
+     "cubing"
+    ],
+    [
+     "Inverse function",
+     "inverse"
+    ],
     [
      "Trigonometric function",
      "trig function",
-     "Goniometric function"
+     "Goniometric function",
+     "trig",
+     "trigonometric"
     ],
     [
      "Hyperbolic sine",
@@ -24083,19 +24112,25 @@
      "Arcsine",
      "Arcsin",
      "Inverse sine",
-     "Antisine"
+     "Antisine",
+     "sin-1",
+     "asin"
     ],
     [
      "Arccosine",
      "Arccos",
      "Inverse cosine",
-     "Anticosine"
+     "Anticosine",
+     "cos-1",
+     "acos"
     ],
     [
      "Arctangent",
      "Arctan",
      "Inverse tangent",
-     "Antitangent"
+     "Antitangent",
+     "tan-1",
+     "atan"
     ],
     [
      "Step function",
@@ -24103,7 +24138,8 @@
     ],
     [
      "Sigmoid",
-     "Sigmoid function"
+     "Sigmoid function",
+     "S curve"
     ],
     [
      "Gamma function",
@@ -24111,13 +24147,18 @@
     ],
     [
      "Zeta function",
-     "Riemann zeta function"
+     "Riemann zeta function",
+     "zeta"
     ],
     [
      "Quadratic",
      "Quadratic function"
     ],
-    "Linear",
+    [
+     "Linear",
+     "Linear function",
+     "straight line"
+    ],
     [
      "Cubic",
      "Cubic function"
@@ -24133,33 +24174,56 @@
      "Napierian logarithm",
      "Hyperbolic logarithm"
     ],
-    "Identity function",
-    "Constant function",
+    [
+     "Identity function",
+     "identity"
+    ],
+    [
+     "Constant function",
+     "constant"
+    ],
     [
      "Sign function",
-     "Signum"
+     "Signum",
+     "sgn",
+     "sign"
     ],
     [
      "Dirac delta function",
-     "Delta function"
+     "Delta function",
+     "Dirac delta",
+     "delta"
     ],
     [
      "Error function",
      "erf"
     ],
-    "Bessel function",
+    [
+     "Bessel function",
+     "Bessel"
+    ],
     [
      "Euler's totient function",
-     "Totient"
+     "Totient",
+     "phi function",
+     "Euler's phi function"
     ],
     "Logistic function",
     [
      "Reciprocal",
-     "Multiplicative inverse"
+     "Multiplicative inverse",
+     "1 over x",
+     "reciprocal function"
     ],
     "Cube root",
-    "Power function",
-    "Rational function",
+    [
+     "Power function",
+     "power"
+    ],
+    [
+     "Rational function",
+     "rational"
+    ],
     "Sawtooth wave",
     "Square wave",
     [
@@ -24182,12 +24246,29 @@
     [
      "Inverse hyperbolic sine",
      "arsinh",
-     "Area hyperbolic sine"
+     "Area hyperbolic sine",
+     "arcsinh",
+     "asinh",
+     "sinh-1"
     ],
-    "Sech",
-    "Cosech",
-    "Coth",
-    "Heaviside step function",
+    [
+     "Sech",
+     "hyperbolic secant"
+    ],
+    [
+     "Cosech",
+     "hyperbolic cosecant",
+     "csch"
+    ],
+    [
+     "Coth",
+     "hyperbolic cotangent"
+    ],
+    [
+     "Heaviside step function",
+     "Unit step function",
+     "Heaviside"
+    ],
     [
      "Rectangular function",
      "Boxcar function"
@@ -24196,13 +24277,25 @@
      "Triangle function",
      "Triangular function"
     ],
-    "Sinc function",
-    "Beta function",
-    "Linear function",
+    [
+     "Sinc function",
+     "sinc"
+    ],
+    [
+     "Beta function",
+     "beta"
+    ],
     "Floor function",
     "Digamma function",
-    "Lambert W function",
-    "Airy function",
+    [
+     "Lambert W function",
+     "product log",
+     "Lambert W"
+    ],
+    [
+     "Airy function",
+     "Airy"
+    ],
     "Hypergeometric function",
     "Elliptic function",
     "Weierstrass function",
@@ -24213,43 +24306,120 @@
     "Möbius function",
     "Divisor function",
     "Prime-counting function",
-    "Partition function",
+    [
+     "Partition function",
+     "partition"
+    ],
     "Liouville function",
     "Von Mangoldt function",
     "Indicator function",
-    "Probability density function",
-    "Cumulative distribution function",
-    "Moment-generating function",
+    [
+     "Probability density function",
+     "PDF"
+    ],
+    [
+     "Cumulative distribution function",
+     "CDF"
+    ],
+    [
+     "Moment-generating function",
+     "MGF"
+    ],
     "Generating function",
-    "Softmax",
-    "ReLU",
-    "Hash function",
+    [
+     "Softmax",
+     "Softmax function"
+    ],
+    [
+     "ReLU",
+     "rectified linear unit"
+    ],
+    [
+     "Hash function",
+     "hash"
+    ],
     [
      "Busy beaver function",
-     "Radó function"
+     "Radó function",
+     "busy beaver"
     ],
-    "Periodic function",
-    "Even function",
-    "Odd function",
-    "Injective function",
+    [
+     "Periodic function",
+     "periodic"
+    ],
+    [
+     "Even function",
+     "even"
+    ],
+    [
+     "Odd function",
+     "odd"
+    ],
+    [
+     "Injective function",
+     "one-to-one function",
+     "injection"
+    ],
     [
      "Surjective function",
-     "Onto function"
+     "Onto function",
+     "surjection"
     ],
-    "Bijective function",
-    "Composite function",
-    "Piecewise function",
-    "Harmonic function",
+    [
+     "Bijective function",
+     "Bijection"
+    ],
+    [
+     "Composite function",
+     "composition"
+    ],
+    [
+     "Piecewise function",
+     "piecewise"
+    ],
+    [
+     "Harmonic function",
+     "harmonic"
+    ],
+    [
+     "Addition",
+     "add",
+     "plus",
+     "adding",
+     "sum"
+    ],
     "Holomorphic function",
-    "Continuous function",
+    [
+     "Continuous function",
+     "continuous"
+    ],
     "Convex function",
     "Concave function",
     "Monotonic function",
-    "Fractional part",
-    "Round function",
-    "Max function",
-    "Min function",
-    "Mod function",
+    [
+     "Fractional part",
+     "frac"
+    ],
+    [
+     "Round function",
+     "rounding",
+     "round"
+    ],
+    [
+     "Max function",
+     "maximum",
+     "max"
+    ],
+    [
+     "Min function",
+     "minimum",
+     "min"
+    ],
+    [
+     "Mod function",
+     "modulo",
+     "mod"
+    ],
     "Successor function",
     "Kronecker delta",
     "Legendre polynomials",
@@ -24277,12 +24447,27 @@
      "bell curve"
     ],
     [
+     "Multiplication",
+     "multiply",
+     "times",
+     "multiplying",
+     "product"
+    ],
+    [
      "Inverse hyperbolic cosine",
-     "Area hyperbolic cosine"
+     "Area hyperbolic cosine",
+     "arcosh",
+     "arccosh",
+     "acosh",
+     "cosh-1"
     ],
     [
      "Inverse hyperbolic tangent",
-     "Area hyperbolic tangent"
+     "Area hyperbolic tangent",
+     "artanh",
+     "arctanh",
+     "atanh",
+     "tanh-1"
     ],
     "Polygamma function",
     "Dirichlet eta function",
@@ -24307,19 +24492,26 @@
     "Dawson function",
     "Faddeeva function",
     "Owen's T function",
+    [
+     "Subtraction",
+     "subtract",
+     "minus",
+     "take away"
+    ],
     "Voigt function",
     "Bump function",
     "Smoothstep",
     "Ramp function",
-    "Unit step function",
     "Integer part",
     "Nearest integer function",
     "Truncation function",
     "Triangle wave",
     "Pulse wave",
     "Logistic map",
-    "Exponential function",
-    "Hyperbolic function",
+    [
+     "Hyperbolic function",
+     "hyperbolic"
+    ],
     [
      "Inverse trigonometric function",
      "Antitrigonometric function",
@@ -24338,10 +24530,18 @@
     "Likelihood function",
     "Loss function",
     "Cost function",
+    [
+     "Division",
+     "divide",
+     "dividing"
+    ],
     "Activation function",
     "Leaky ReLU",
     "Softplus",
-    "Swish",
+    [
+     "Swish",
+     "Swish function"
+    ],
     "GELU",
     "Objective function",
     "Utility function",
@@ -24376,7 +24576,10 @@
     "Vector-valued function",
     "Real function",
     "Complex function",
-    "Recursive function",
+    [
+     "Recursive function",
+     "recursive"
+    ],
     "Primitive recursive function",
     "Computable function",
     "Lambda function",
@@ -24454,7 +24657,10 @@
     "Hardy Z function",
     "Siegel theta function",
     "Lambert series",
-    "Theta function",
+    [
+     "Theta function",
+     "theta"
+    ],
     "Sigma function",
     "Elliptic integral",
     "Complete elliptic integral",
@@ -24493,6 +24699,11 @@
      "Bernstein polynomials",
      "Bernstein polynomial"
     ],
+    [
+     "Mean",
+     "average",
+     "arithmetic mean"
+    ],
     "Lagrange polynomial",
     "Newton polynomial",
     "Taylor polynomial",
@@ -24501,7 +24712,10 @@
     "Morlet wavelet",
     "Mexican hat wavelet",
     "Kernel function",
-    "Radial basis function",
+    [
+     "Radial basis function",
+     "RBF"
+    ],
     "Gaussian kernel",
     "Window function",
     "Hann window",
@@ -24530,6 +24744,7 @@
      "Hacovercosine",
      "Hacoversed cosine"
     ],
+    "Median",
     "Prime omega function",
     "Trigonometric integral",
     "Inverse tangent integral",
@@ -24552,6 +24767,7 @@
     "Set-valued function",
     "Choice function",
     "Homomorphism",
+    "Mode",
     "Subadditive function",
     "Locally constant function",
     "Homeomorphism",
@@ -24574,6 +24790,11 @@
     "Isomorphism",
     "Symmetric function",
     "Generalized function",
+    [
+     "Integral",
+     "integration",
+     "integrate"
+    ],
     "Random function",
     "Multivariate function",
     "Abel polynomials",
@@ -24588,7 +24809,10 @@
     "Burchnall–Chaundy polynomial",
     "Celine's polynomial",
     "Cyclotomic polynomial",
-    "Dickman–de Bruijn function",
+    [
+     "Dickman–de Bruijn function",
+     "Dickman function"
+    ],
     "Euler polynomial",
     "Gaussian polynomial",
     "Hall polynomial",
@@ -24596,6 +24820,12 @@
     "Jackson integral",
     "Kazhdan–Lusztig polynomial",
     "Kostka polynomial",
+    [
+     "Derivative",
+     "differentiation",
+     "differential",
+     "differentiate"
+    ],
     "Kostka–Foulkes polynomial",
     "Lamé polynomial",
     "Lommel polynomial",
@@ -24618,12 +24848,15 @@
     "Euler integral",
     "Aliquot sum",
     [
+     "Percentage",
+     "percent"
+    ],
+    [
      "Antilogarithm",
      "General antilogarithm"
     ],
     "Arithmetic derivative",
     "Automorphism",
-    "Bijection",
     "Cohavercosine",
     "Cohaversine",
     "Cologarithm",
@@ -24643,6 +24876,7 @@
     "Permutation",
     "Projection",
     "Quantile function",
+    "Fourier transform",
     "Remainder",
     "Spin-weighted spherical harmonics",
     "Trigamma function",
@@ -24664,11 +24898,11 @@
     "Conical function",
     "Crenel function",
     "Debye function",
-    "Dickman function",
     "Einstein function",
     "Fabius function",
     "Ferrers function",
     "Goodwin–Staton integral",
+    "Standard deviation",
     "Griewank function",
     "Hadamard's gamma function",
     "Hahn–Exton q-Bessel function",
@@ -24691,6 +24925,12 @@
     "Ruler function",
     "Sievert integral",
     "Strömgren integral",
+    [
+     "Highest common factor",
+     "HCF",
+     "greatest common divisor",
+     "GCD"
+    ],
     "Sudan function",
     "Tau function",
     "Walsh function",
@@ -24717,6 +24957,11 @@
     "Cauchy-continuous function",
     "Class function",
     "Closed convex function",
+    [
+     "Lowest common multiple",
+     "LCM",
+     "least common multiple"
+    ],
     "Coarse function",
     "Coercive function",
     "Comparison function",
@@ -24738,6 +24983,11 @@
     "Nowhere continuous function",
     "Pfaffian function",
     "Piecewise linear function",
+    [
+     "Sine wave",
+     "sinusoid",
+     "sinusoidal function"
+    ],
     "Polyconvex function",
     "Positive-definite function",
     "Positive-real function",
@@ -24809,54 +25059,70 @@
     "Prime zeta function",
     "Ramanujan tau function",
     "Riemann–Siegel theta function",
+    "Variance",
     "Ruelle zeta function",
     "Selberg zeta function",
     "Shimizu L-function",
     "Shintani zeta function",
     "Standard L-function",
     "Witten zeta function",
+    "Range",
     "Z function",
     "Alternating multilinear map",
     "Anderson function",
     "Bell-shaped function",
     "Chromatic symmetric function",
+    "Laplace transform",
     "Crystal Ball function",
     "Discontinuous linear map",
     "Earthquake map",
     "Equiareal map",
     "Faxén integral",
+    "Convolution",
     "Inclusion map",
     "Iterated function",
     "Jónsson function",
     "Laver function",
     "Monogenic function",
     "Motivic zeta function",
+    "Determinant",
     "Onsager–Machlup function",
     "Pairing function",
     "Parent function",
     "Parity function",
     "Partial function",
+    "Trace",
     "Primitive recursive set function",
     "Propositional function",
     "Pseudogamma function",
     "Rayleigh dissipation function",
     "Ridge function",
     "Rosenbrock function",
+    [
+     "Dot product",
+     "scalar product"
+    ],
     "Self-concordant function",
     "Semilinear map",
     "Shekel function",
-    "Softmax function",
     "Superfunction",
-    "Swish function",
     [
      "Generalized hypergeometric function",
      "General hypergeometric function"
+    ],
+    [
+     "Cross product",
+     "vector product"
     ],
     "Fox–Wright function",
     "Horn function",
     "Kampé de Fériet function",
     "MacRobert E function",
     "Affine q-Krawtchouk polynomials",
+    [
+     "Norm",
+     "vector norm"
+    ],
     [
      "Al-Salam–Chihara polynomials",
      "Al Salam–Chihara polynomial"
@@ -24866,27 +25132,46 @@
     "Big q-Laguerre polynomials",
     "Continuous big q-Hermite polynomials",
     "Continuous dual Hahn polynomials",
+    [
+     "Negation",
+     "negative"
+    ],
     "Continuous dual q-Hahn polynomials",
     "Continuous Hahn polynomials",
     "Continuous q-Hahn polynomials",
     "Continuous q-Hermite polynomials",
     "Continuous q-Jacobi polynomials",
+    [
+     "Doubling",
+     "double"
+    ],
     "Continuous q-Laguerre polynomials",
     "Continuous q-Legendre polynomials",
     "Cunningham function",
     "Discrete q-Hermite polynomials",
     "Dual Hahn polynomials",
+    [
+     "Halving",
+     "half"
+    ],
     "Dual q-Hahn polynomials",
     "Dual q-Krawtchouk polynomials",
     "Little q-Jacobi polynomials",
     "Little q-Laguerre polynomials",
     "Q-Bessel polynomials",
     "Q-Hahn polynomials",
+    [
+     "Binomial coefficient",
+     "choose function",
+     "nCr",
+     "combination"
+    ],
     "Q-Krawtchouk polynomials",
     "Q-Laguerre polynomials",
     "Q-Meixner polynomials",
     "Q-Meixner–Pollaczek polynomials",
     "Q-Racah polynomials",
+    "Normal distribution",
     "Quantum q-Krawtchouk polynomials",
     "Romanovski polynomials",
     "Toronto function",
@@ -24896,11 +25181,16 @@
      "Bender–Dunne polynomial"
     ],
     "Big q-Legendre polynomials",
+    [
+     "Distance function",
+     "metric"
+    ],
     "Biorthogonal polynomial",
     "Brenke–Chihara polynomials",
     "Chihara–Ismail polynomials",
     "Discrete Chebyshev polynomials",
     "Geronimus polynomials",
+    "Cis",
     [
      "Gottlieb polynomials",
      "Gottlieb polynomial"
@@ -24915,6 +25205,7 @@
      "Koornwinder polynomials",
      "Koornwinder polynomial"
     ],
+    "Partial derivative",
     [
      "Kravchuk polynomials",
      "Kravchuk polynomial"
@@ -24927,6 +25218,7 @@
     "Pseudo Jacobi polynomials",
     "Pseudo-Zernike polynomials",
     "Q-Konhauser polynomials",
+    "Gradient",
     [
      "Racah polynomials",
      "Racah polynomial"
@@ -24935,6 +25227,7 @@
     "Sieved Jacobi polynomials",
     "Sieved orthogonal polynomials",
     "Sieved Pollaczek polynomials",
+    "Divergence",
     "Sieved ultraspherical polynomials",
     "Sobolev orthogonal polynomials",
     [
@@ -24946,12 +25239,14 @@
      "Tricomi–Carlitz polynomials",
      "Tricomi–Carlitz polynomial"
     ],
+    "Curl",
     "Actuarial polynomials",
     "Additive polynomial",
     "Alexander polynomial",
     "All one polynomial",
     "Alternating polynomial",
     "Angelescu polynomials",
+    "Laplacian",
     "Annihilating polynomial",
     "Bernstein–Sato polynomial",
     [
@@ -24960,22 +25255,30 @@
     ],
     "Bollobás–Riordan polynomial",
     "Boole polynomials",
+    "Geometric mean",
     "Bracket polynomial",
     "Brahmagupta polynomials",
     "Caloric polynomial",
     "Characteristic polynomial",
     "Complex quadratic polynomial",
     "Denisyuk polynomials",
+    "Harmonic mean",
     "Dickson polynomial",
     "Difference polynomials",
     "Division polynomials",
     "Ehrhart polynomial",
     "Enumerator polynomial",
+    "Predecessor function",
     "Equally spaced polynomial",
     "Eventually stable polynomial",
     "Exponential polynomial",
     "Faber polynomials",
     "Fibonacci polynomials",
+    [
+     "Random number function",
+     "random",
+     "rand"
+    ],
     [
      "Gould polynomials",
      "Gould polynomial"
@@ -24985,22 +25288,26 @@
     "Height function",
     "Heine–Stieltjes polynomials",
     "HOMFLY polynomial",
+    "Z-transform",
     "Humbert polynomials",
     "Hurwitz polynomial",
     "Integer-valued polynomial",
     "Invariant polynomial",
     "Irreducible polynomial",
+    "Hilbert transform",
     "Jones polynomial",
     "Källén function",
     "Kauffman polynomial",
     "Knot polynomial",
     "Laurent polynomial",
+    "Mellin transform",
     "Linearised polynomial",
     "Littlewood polynomial",
     "LLT polynomial",
     "Matching polynomial",
     "Matrix polynomial",
     "Minimal polynomial",
+    "Fourier series",
     "Monic polynomial",
     [
      "Mott polynomials",
@@ -25009,38 +25316,45 @@
     "Multilinear polynomial",
     "Narayana polynomials",
     "Narumi polynomials",
+    "Taylor series",
     "Order polynomial",
     "Padovan polynomials",
     "Permutation polynomial",
     "Peters polynomials",
     "Pidduck polynomials",
+    "Power series",
     "Pincherle polynomials",
     "Primitive polynomial",
     "Q-difference polynomial",
     "Quasi-polynomial",
     "Radical polynomial",
     "Rainville polynomials",
+    "Decreasing function",
     "Reciprocal polynomial",
     "Secondary polynomials",
     "Separable polynomial",
     "Shapiro polynomials",
     "Sister Celine's polynomials",
+    "Increasing function",
     "Sparse polynomial",
     "Square-free polynomial",
     "Stable polynomial",
     "Stanley symmetric function",
     "Stirling polynomials",
     "Swinnerton-Dyer polynomial",
+    "Quadratic form",
     "Symmetric polynomial",
     "Touchard polynomials",
     "Trigonometric polynomial",
     "Tutte polynomial",
     "Vandermonde polynomial",
+    "Correlation",
     "Wilkinson's polynomial",
     "Zolotarev polynomials",
     "Easing function",
     "Generalised logistic function",
     "Gompertz function",
+    "Covariance",
     "Smooth transition function",
     "Von Bertalanffy function",
     "Antihyperbolic function",
@@ -25056,81 +25370,102 @@
      "Inverse hyperbolic secant",
      "Area hyperbolic secant"
     ],
+    "Entropy function",
     "Inverse coexsecant",
     "Inverse cohavercosine",
     "Inverse cohaversine",
     "Inverse covercosine",
     "Inverse coversine",
+    "Digit sum",
     "Inverse excosecant",
     "Inverse exsecant",
     "Inverse hacovercosine",
     "Inverse hacoversine",
     "Inverse havercosine",
+    "Signed distance function",
     "Inverse haversine",
     "Inverse vercosine",
     "Inverse versine",
     "Complex logarithm",
     "Discrete logarithm",
     "Gaussian logarithm",
+    "Catenary",
     "Generic logarithm",
     "P-adic logarithm",
     "Half-exponential function",
     "P-adic exponential function",
     "Stretched exponential function",
+    "Parabola",
     "Completely multiplicative function",
     "Dedekind psi function",
     "Jordan's totient function",
     "Unit function",
     "Hyperfunction",
     "Multiscale Green's function",
+    "Reflection",
     "Singularity function",
     "Distortion function",
     "Empirical characteristic function",
     "Fragmentation function",
     "Hazard function",
+    "Rotation",
     "Marcum Q-function",
     "Probability generating function",
     "Gauss lemniscate function",
     "Schwarz triangle function",
     "Weber modular function",
+    "Translation",
     "Elementary recursive function",
     "General recursive function",
     "Primitive recursive functional",
     "Logarithmically concave function",
     "Minkowski functional",
     "Schur-convex function",
+    [
+     "Complex conjugate",
+     "conjugate"
+    ],
     "Factorial moment generating function",
     "Kempner function",
     "Nørlund–Rice integral",
     "Parking function",
     "Spt function",
+    [
+     "Argument",
+     "arg"
+    ],
     "Algebroid function",
     "E-function",
     "Harmonic map",
     "Lacunary function",
     "Nash function",
+    "Real part",
     "Schwarz function",
     "Siegel G-function",
     "Univalent function",
     "Flat function",
     "Morse–Bott function",
     "Non-analytic smooth function",
+    "Imaginary part",
     "Dual wavelet",
     "Gabor wavelet",
     "Legendre wavelet",
     "Mathieu wavelet",
     "Meyer wavelet",
+    "Cardinality",
     "Modified Morlet wavelet",
     "Non-separable wavelet",
     "Poisson wavelet",
     "Refinable function",
     "Spline wavelet",
     "Balanced Boolean function",
+    "Union",
     "Bent function",
     "Boolean function",
     "Boolean-valued function",
     "Evasive Boolean function",
     "Majority function",
+    "Intersection",
     "Read-once function",
     "Symmetric Boolean function",
     "Unate function",
@@ -25218,28 +25553,105 @@
    ],
    "text": "Name a number on a standard dartboard (1 to 20, or the bull as 25 or 50, answer in digits)",
    "answers": [
-    "20",
-    "1",
-    "18",
-    "19",
-    "17",
-    "50",
-    "3",
-    "5",
-    "7",
-    "16",
-    "25",
-    "2",
-    "4",
-    "6",
-    "8",
-    "9",
-    "10",
-    "11",
-    "12",
-    "13",
-    "14",
-    "15"
+    [
+     "20",
+     "twenty"
+    ],
+    [
+     "1",
+     "one"
+    ],
+    [
+     "18",
+     "eighteen"
+    ],
+    [
+     "19",
+     "nineteen"
+    ],
+    [
+     "17",
+     "seventeen"
+    ],
+    [
+     "50",
+     "fifty",
+     "bull",
+     "bullseye",
+     "bull's eye",
+     "inner bull",
+     "inner bullseye",
+     "double bull",
+     "red bull"
+    ],
+    [
+     "3",
+     "three"
+    ],
+    [
+     "5",
+     "five"
+    ],
+    [
+     "7",
+     "seven"
+    ],
+    [
+     "16",
+     "sixteen"
+    ],
+    [
+     "25",
+     "twenty five",
+     "outer bull",
+     "outer bullseye",
+     "single bull",
+     "green bull"
+    ],
+    [
+     "2",
+     "two"
+    ],
+    [
+     "4",
+     "four"
+    ],
+    [
+     "6",
+     "six"
+    ],
+    [
+     "8",
+     "eight"
+    ],
+    [
+     "9",
+     "nine"
+    ],
+    [
+     "10",
+     "ten"
+    ],
+    [
+     "11",
+     "eleven"
+    ],
+    [
+     "12",
+     "twelve"
+    ],
+    [
+     "13",
+     "thirteen"
+    ],
+    [
+     "14",
+     "fourteen"
+    ],
+    [
+     "15",
+     "fifteen"
+    ]
    ]
   },
   {
@@ -37047,14 +37459,26 @@
    "answers": [
     "Quartz",
     "Diamond",
-    "Calcite",
+    [
+     "Calcite",
+     "calcium carbonate"
+    ],
     [
      "Pyrite",
      "Fool's gold",
-     "iron pyrite"
+     "iron pyrite",
+     "iron sulphide"
     ],
-    "Graphite",
-    "Talc",
+    [
+     "Graphite",
+     "pencil lead",
+     "black lead",
+     "plumbago"
+    ],
+    [
+     "Talc",
+     "talcum"
+    ],
     "Gypsum",
     [
      "Halite",
@@ -37063,40 +37487,82 @@
     "Mica",
     [
      "Feldspar",
-     "Orthoclase"
+     "felspar"
     ],
-    "Fluorite",
+    [
+     "Fluorite",
+     "Fluorspar",
+     "blue john",
+     "Derbyshire Blue John"
+    ],
     "Malachite",
-    "Garnet",
+    [
+     "Garnet",
+     "red garnet"
+    ],
     [
      "Hematite",
-     "Haematite"
+     "Haematite",
+     "iron ore"
     ],
-    "Magnetite",
+    [
+     "Magnetite",
+     "lodestone"
+    ],
     "Apatite",
     "Corundum",
-    "Galena",
+    [
+     "Galena",
+     "lead ore",
+     "lead sulphide"
+    ],
     [
      "Barite",
-     "Baryte"
+     "Baryte",
+     "barytes"
     ],
     "Olivine",
     [
      "Sulphur",
-     "Sulfur"
+     "Sulfur",
+     "Native sulphur"
     ],
-    "Cinnabar",
-    "Salt",
-    "Gold",
-    "Silver",
-    "Copper",
+    [
+     "Cinnabar",
+     "mercury sulphide",
+     "vermilion"
+    ],
+    [
+     "Salt",
+     "table salt",
+     "sodium chloride",
+     "sea salt"
+    ],
+    [
+     "Gold",
+     "Native gold"
+    ],
+    [
+     "Silver",
+     "Native silver"
+    ],
+    [
+     "Copper",
+     "Native copper"
+    ],
     "Clay",
     "Lapis lazuli",
     "Obsidian",
     "Rose quartz",
     "Citrine",
-    "Smoky quartz",
-    "Tiger's eye",
+    [
+     "Smoky quartz",
+     "cairngorm"
+    ],
+    [
+     "Tiger's eye",
+     "tiger eye"
+    ],
     "Onyx",
     "Bloodstone",
     "Peridot",
@@ -37105,15 +37571,24 @@
     "Azurite",
     [
      "Kaolinite",
-     "Kaolin"
+     "Kaolin",
+     "china clay"
     ],
     "Topaz",
     "Beryl",
     "Tourmaline",
     "Zircon",
     "Chalcopyrite",
-    "Sphalerite",
-    "Cassiterite",
+    [
+     "Sphalerite",
+     "blende",
+     "zinc blende"
+    ],
+    [
+     "Cassiterite",
+     "tinstone",
+     "tin ore"
+    ],
     "Rutile",
     "Serpentine",
     "Hornblende",
@@ -37130,7 +37605,8 @@
     "Wolframite",
     [
      "Uraninite",
-     "Pitchblende"
+     "Pitchblende",
+     "uranium ore"
     ],
     "Borax",
     "Zeolite",
@@ -37143,7 +37619,8 @@
     "Vermiculite",
     [
      "Asbestos",
-     "Chrysotile"
+     "Chrysotile",
+     "white asbestos"
     ],
     "Anhydrite",
     "Aragonite",
@@ -37163,7 +37640,10 @@
     "Epidote",
     "Kunzite",
     "Platinum",
-    "Bismuth",
+    [
+     "Bismuth",
+     "Native bismuth"
+    ],
     "Sylvite",
     "Carnallite",
     "Kernite",
@@ -37171,7 +37651,10 @@
     "Colemanite",
     "Trona",
     "Natron",
-    "Epsomite",
+    [
+     "Epsomite",
+     "Epsom salt"
+    ],
     [
      "Celestine",
      "celestite"
@@ -37218,8 +37701,7 @@
     "Cobaltite",
     "Proustite",
     [
-     "Argentite",
-     "acanthite"
+     "Argentite"
     ],
     "Calaverite",
     "Sylvanite",
@@ -37249,7 +37731,10 @@
     "Wollastonite",
     "Tremolite",
     "Actinolite",
-    "Crocidolite",
+    [
+     "Crocidolite",
+     "blue asbestos"
+    ],
     "Chlorite",
     "Lepidolite",
     "Phlogopite",
@@ -37259,7 +37744,10 @@
     "Bentonite",
     "Meerschaum",
     "Pyrophyllite",
-    "Soapstone",
+    [
+     "Soapstone",
+     "steatite"
+    ],
     "Almandine",
     "Pyrope",
     "Spessartine",
@@ -37294,8 +37782,15 @@
     "Sugilite",
     "Charoite",
     "Elbaite",
-    "Schorl",
-    "Rubellite",
+    [
+     "Schorl",
+     "black tourmaline"
+    ],
+    [
+     "Rubellite",
+     "pink tourmaline",
+     "red tourmaline"
+    ],
     "Moissanite",
     "Lonsdaleite",
     "Bridgmanite",
@@ -37309,7 +37804,10 @@
     "Sardonyx",
     "Chrysoprase",
     "Aventurine",
-    "Rock crystal",
+    [
+     "Rock crystal",
+     "clear quartz"
+    ],
     "Ametrine",
     "Desert rose",
     "Selenite",
@@ -37325,10 +37823,9 @@
     "Hydroxyapatite",
     "Cryolite",
     [
-     "Fluorspar",
-     "blue john"
+     "Nitratine",
+     "Chile saltpetre"
     ],
-    "Nitratine",
     [
      "Saltpetre",
      "niter",
@@ -37339,7 +37836,10 @@
     "Alunite",
     "Jarosite",
     "Chalcanthite",
-    "Bauxite",
+    [
+     "Bauxite",
+     "aluminium ore"
+    ],
     "Gibbsite",
     "Boehmite",
     "Diaspore",
@@ -37385,7 +37885,10 @@
     "Stilpnomelane",
     "Antigorite",
     "Lizardite",
-    "Amosite",
+    [
+     "Amosite",
+     "brown asbestos"
+    ],
     "Riebeckite",
     "Glaucophane",
     "Arfvedsonite",
@@ -37414,19 +37917,36 @@
     "Schreibersite",
     "Cohenite",
     "Osbornite",
-    "Carbonado",
+    [
+     "Carbonado",
+     "black diamond"
+    ],
     "Chaoite",
-    "Native iron",
-    "Native copper",
-    "Native silver",
-    "Native gold",
-    "Native mercury",
-    "Native palladium",
-    "Ice",
-    "Native sulphur",
-    "Native bismuth",
-    "Native arsenic",
-    "Native antimony",
+    [
+     "Iron",
+     "Native iron"
+    ],
+    [
+     "Mercury",
+     "Native mercury",
+     "quicksilver"
+    ],
+    [
+     "Palladium",
+     "Native palladium"
+    ],
+    [
+     "Ice",
+     "water ice"
+    ],
+    [
+     "Arsenic",
+     "Native arsenic"
+    ],
+    [
+     "Antimony",
+     "Native antimony"
+    ],
     "Electrum",
     "Amalgam",
     "Iridosmine",
@@ -37494,8 +38014,14 @@
     "Tetradymite",
     "Joseite",
     "Tellurobismuthite",
-    "Native tellurium",
-    "Native selenium",
+    [
+     "Tellurium",
+     "Native tellurium"
+    ],
+    [
+     "Selenium",
+     "Native selenium"
+    ],
     "Tellurite",
     "Paratellurite",
     "Bismite",
@@ -37680,6 +38206,7 @@
     "Humite",
     "Chondrodite",
     "Clinohumite",
+    "Calcium",
     "Monticellite",
     "Tephroite",
     "Lawsonite",
@@ -37728,6 +38255,7 @@
     "Psilomelane",
     "Romanechite",
     "Birnessite",
+    "Zinc",
     "Todorokite",
     "Gahnite",
     "Hercynite",
@@ -37746,7 +38274,10 @@
     "Baddeleyite",
     "Pyrochlore",
     "Microlite",
-    "Samarskite",
+    [
+     "Samarskite",
+     "Samarskite-(Y)"
+    ],
     "Euxenite",
     "Fergusonite",
     "Betafite",
@@ -37775,11 +38306,16 @@
     "Datolite",
     "Tincalconite",
     "Inyoite",
+    "Magnesium",
     "Meyerhofferite",
     "Sassolite",
     "Ixiolite",
     "Yttrogummite",
-    "Alum-(K)",
+    [
+     "Alum-(K)",
+     "alum",
+     "potassium alum"
+    ],
     "Aspedamite",
     "Auricupride",
     "Aurostibite",
@@ -37819,11 +38355,14 @@
     "Hemusite",
     "Hsianghualite",
     "Hydrokenoelsmoreite",
-    "Håleniusite-(La)",
+    [
+     "Håleniusite-(La)",
+     "Håleniusite"
+    ],
     "Indite",
-    "Iron",
     "Joegoldsteinite",
     "Jolliffeite",
+    "Potassium",
     "Kadyrelite",
     "Kalininite",
     "Kangite",
@@ -37872,6 +38411,7 @@
     "Achalaite",
     "Acuminite",
     "Admontite",
+    "Tin",
     "Afwillite",
     "Aguilarite",
     "Ahlfeldite",
@@ -37896,7 +38436,10 @@
     "Andyrobertsite",
     "Annite",
     "Anthonyite",
-    "Anzaite-(Ce)",
+    [
+     "Anzaite-(Ce)",
+     "Anzaite"
+    ],
     "Apachite",
     "Aplowite",
     "Arakiite",
@@ -37920,6 +38463,7 @@
     "Belloite",
     "Beraunite",
     "Bergenite",
+    "Lead",
     "Berryite",
     "Bieberite",
     "Biehlite",
@@ -37968,13 +38512,17 @@
     "Cobaltoblödite",
     "Coconinoite",
     "Cookeite",
+    "Nickel",
     "Cuspidine",
     "Cymrite",
     "Davisite",
     "Delindeite",
     "Diallage",
     "Dmitryivanovite",
-    "Dollaseite-(Ce)",
+    [
+     "Dollaseite-(Ce)",
+     "Dollaseite"
+    ],
     "Dypingite",
     "Edenite",
     "Edoylerite",
@@ -38015,6 +38563,7 @@
     "Grațianite",
     "Greifensteinite",
     "Grossmanite",
+    "Flint",
     "Guettardite",
     "Gunningite",
     "Hagendorfite",
@@ -38038,7 +38587,10 @@
     "Jadarite",
     "Jagoite",
     "Jinshajiangite",
-    "Joaquinite-(Ce)",
+    [
+     "Joaquinite-(Ce)",
+     "Joaquinite"
+    ],
     "Jonesite",
     "Jordanite",
     "Juansilvaite",
@@ -38063,11 +38615,18 @@
     "Kidwellite",
     "Kinoite",
     "Kogarkoite",
+    [
+     "Aluminium",
+     "native aluminium"
+    ],
     "Kolbeckite",
     "Kosmochlor",
     "Kovdorskite",
     "Kröhnkite",
-    "Kukharenkoite-(Ce)",
+    [
+     "Kukharenkoite-(Ce)",
+     "Kukharenkoite"
+    ],
     "Kushiroite",
     "Kyawthuite",
     "Köttigite",
@@ -38111,6 +38670,7 @@
     "Mohrite",
     "Nabalamprophyllite",
     "Nacrite",
+    "Sodium",
     "Nahcolite",
     "Nelenite",
     "Nesquehonite",
@@ -38124,7 +38684,10 @@
     "Papagoite",
     "Paragonite",
     "Pararealgar",
-    "Parisite-(Ce)",
+    [
+     "Parisite-(Ce)",
+     "Parisite"
+    ],
     "Parthéite",
     "Pascoite",
     "Patrónite",
@@ -38190,8 +38753,10 @@
     "Sursassite",
     "Sussexite",
     "Switzerite",
-    "Synchysite",
-    "Synchysite-(Ce)",
+    [
+     "Synchysite",
+     "Synchysite-(Ce)"
+    ],
     "Syngenite",
     "Szomolnokite",
     "Tacharanite",
@@ -38199,7 +38764,10 @@
     "Tazieffite",
     "Teruggite",
     "Tetrataenite",
-    "Thomasclarkite-(Y)",
+    [
+     "Thomasclarkite-(Y)",
+     "Thomasclarkite"
+    ],
     "Thomsenolite",
     "Thortveitite",
     "Tilleyite",
@@ -38258,8 +38826,15 @@
     "Zincobotryogen",
     "Zippeite",
     "Adelite",
-    "Aeschynite-(Ce)",
+    [
+     "Aeschynite-(Ce)",
+     "Aeschynite"
+    ],
     "Aeschynite-(Nd)",
+    [
+     "Orthoclase",
+     "orthoclase feldspar"
+    ],
     "Aeschynite-(Y)",
     "Agrinierite",
     "Aldermanite",
@@ -38273,6 +38848,7 @@
     "Arsenoclasite",
     "Athabascaite",
     "Austinite",
+    "Phosphorus",
     "Avogadrite",
     "Banalsite",
     "Barrerite",
@@ -38286,6 +38862,7 @@
     "Brassite",
     "Brownmillerite",
     "Bursaite",
+    "Iodine",
     "Cabriite",
     "Calciborite",
     "Calumetite",
@@ -38299,6 +38876,7 @@
     "Chiastolite",
     "Chlorocalcite",
     "Colimaite",
+    "Fluoride",
     "Cornetite",
     "Cupalite",
     "Derriksite",
@@ -38312,6 +38890,7 @@
     "Eveite",
     "Evenkite",
     "Fangite",
+    "Chloride",
     "Fermiite",
     "Ferrierite",
     "Ferrogedrite",
@@ -38326,6 +38905,7 @@
     "Glaucochroite",
     "Gottlobite",
     "Groutite",
+    "Manganese",
     "Guilleminite",
     "Guyanaite",
     "Gwihabaite",
@@ -38339,12 +38919,16 @@
     "Hydroterskite",
     "Idrialite",
     "Itelmenite",
+    "Chromium",
     "Janggunite",
     "Jarosewichite",
     "Jerrygibbsite",
     "Jimthompsonite",
     "Junitoite",
-    "Kainosite-(Y)",
+    [
+     "Kainosite-(Y)",
+     "Kainosite"
+    ],
     "Kainotropite",
     "Karlite",
     "Khinite",
@@ -38352,8 +38936,12 @@
     "Kostovite",
     "Kremersite",
     "Krieselite",
+    "Cobalt",
     "Lanthanite",
-    "Laplandite-(Ce)",
+    [
+     "Laplandite-(Ce)",
+     "Laplandite"
+    ],
     "Lautite",
     "Lecontite",
     "Leucophanite",
@@ -38365,6 +38953,7 @@
     "Macdonaldite",
     "Macphersonite",
     "Madocite",
+    "Titanium",
     "Maneckiite",
     "Mansfieldite",
     "Maricite",
@@ -38378,6 +38967,7 @@
     "Montroydite",
     "Moolooite",
     "Mullite",
+    "Osmium",
     "Mundite",
     "Nabesite",
     "Nadorite",
@@ -38391,6 +38981,7 @@
     "Nyerereite",
     "Népouite",
     "Oenite",
+    "Iridium",
     "Olmiite",
     "Oosterboschite",
     "Otwayite",
@@ -38404,6 +38995,7 @@
     "Polycrase",
     "Putnisite",
     "Ramsdellite",
+    "Rhodium",
     "Rapidcreekite",
     "Reinerite",
     "Rhomboclase",
@@ -38414,10 +39006,10 @@
     "Rynersonite",
     "Sabatierite",
     "Salzburgite",
-    "Samarskite-(Y)",
     "Sanbornite",
     "Santite",
     "Schoepite",
+    "Ruthenium",
     "Scottyite",
     "Scrutinyite",
     "Seamanite",
@@ -38431,6 +39023,7 @@
     "Shattuckite",
     "Shortite",
     "Sinoite",
+    "Tungsten",
     "Soddyite",
     "Spertiniite",
     "Stannoidite",
@@ -38444,6 +39037,7 @@
     "Temagamite",
     "Thermonatrite",
     "Titanoholtite",
+    "Silicon",
     "Tlalocite",
     "Tobermorite",
     "Tongbaite",
@@ -38457,6 +39051,7 @@
     "Vuagnatite",
     "Vulcanite",
     "Wadsleyite",
+    "Molybdenum",
     "Wakabayashilite",
     "Warwickite",
     "Weeksite",
@@ -38470,8 +39065,12 @@
     "Zorite",
     "Zykaite",
     "Abelsonite",
+    "Cadmium",
     "Abramovite",
-    "Adamsite-(Y)",
+    [
+     "Adamsite-(Y)",
+     "Adamsite"
+    ],
     "Aenigmatite",
     "Agrellite",
     "Aheylite",
@@ -38483,6 +39082,7 @@
     "Amesite",
     "Anorthoclase",
     "Artroeite",
+    "Indium",
     "Aubertite",
     "Babefphite",
     "Babingtonite",
@@ -38496,12 +39096,19 @@
     "Chaidamuite",
     "Christelite",
     "Collinsite",
+    [
+     "Silica",
+     "silicon dioxide"
+    ],
     "Copiapite",
     "Coyoteite",
     "Cuprosklodowskite",
     "Cuprozheshengite",
     "Demesmaekerite",
-    "Donnayite-(Y)",
+    [
+     "Donnayite-(Y)",
+     "Donnayite"
+    ],
     "Dorrite",
     "Earlandite",
     "Emmonsite",
@@ -38509,6 +39116,7 @@
     "Fingerite",
     "Fluckite",
     "Frankamenite",
+    "Chert",
     "Franklinphilite",
     "Gabrielite",
     "Geigerite",
@@ -38522,6 +39130,7 @@
     "Huemulite",
     "Inesite",
     "Jennite",
+    "Acanthite",
     "Joanneumite",
     "Johannite",
     "Jôkokuite",
@@ -38532,9 +39141,13 @@
     "Lahnsteinite",
     "Lulzacite",
     "Lópezite",
-    "Mckelveyite-(Y)",
+    [
+     "Mckelveyite-(Y)",
+     "Mckelveyite"
+    ],
     "Meisserite",
     "Meridianiite",
+    "Satin spar",
     "Messelite",
     "Metarauchite",
     "Metavivianite",
@@ -38548,6 +39161,7 @@
     "Paravauxite",
     "Parsonsite",
     "Picropharmacolite",
+    "Moss agate",
     "Pyroxmangite",
     "Quenstedtite",
     "Raygrantite",
@@ -38561,6 +39175,7 @@
     "Serandite",
     "Siderotil",
     "Sinkankasite",
+    "Blue lace agate",
     "Steinmetzite",
     "Stercorite",
     "Strunzite",
@@ -38574,6 +39189,7 @@
     "Vandenbrandeite",
     "Vauxite",
     "Warikahnite",
+    "Snowflake obsidian",
     "Weilite",
     "Weloganite",
     "Xanthoxenite",
@@ -38587,6 +39203,7 @@
     "Abswurmbachite",
     "Aminoffite",
     "Archerite",
+    "Red jasper",
     "Ashburtonite",
     "Ashoverite",
     "Auerlite",
@@ -38600,6 +39217,7 @@
     "Carletonite",
     "Chatkalite",
     "Chrysothallite",
+    "Imperial topaz",
     "Coccinite",
     "Crookesite",
     "Cuprostibite",
@@ -38608,11 +39226,15 @@
     "Ekanite",
     "Eskebornite",
     "Ewingite",
-    "Fluorapophyllite-(K)",
+    [
+     "Fluorapophyllite-(K)",
+     "Fluorapophyllite"
+    ],
     "Gehlenite",
     "Gonnardite",
     "Gugiaite",
     "Hafnon",
+    "Blue topaz",
     "Hardystonite",
     "Hiärneite",
     "Imogolite",
@@ -38626,6 +39248,7 @@
     "Maucherite",
     "Mawsonite",
     "Meionite",
+    "White opal",
     "Melilite",
     "Metazeunerite",
     "Mooihoekite",
@@ -38639,6 +39262,7 @@
     "Rosenbergite",
     "Routhierite",
     "Schiavinatoite",
+    "Tiger iron",
     "Sincosite",
     "Steacyite",
     "Sweetite",
@@ -38652,12 +39276,16 @@
     "Weddellite",
     "Wiluite",
     "Xiangjiangite",
+    "Spectrolite",
     "Zavaritskite",
     "Zhangpeishanite",
     "Zinclipscombite",
     "Åkermanite",
     "Abellaite",
-    "Abenakiite-(Ce)",
+    [
+     "Abenakiite-(Ce)",
+     "Abenakiite"
+    ],
     "Abhurite",
     "Aerinite",
     "Aerugite",
@@ -38666,21 +39294,21 @@
     "Alarsite",
     "Aleksite",
     "Allendeite",
+    "Nuummite",
     "Alluaivite",
     "Amakinite",
     "Andersonite",
     "Andrianovite",
     "Antarcticite",
-    "Antimony",
     "Aphthitalite",
     "Aqualite",
     "Aradite",
     "Arctite",
-    "Arsenic",
     "Bararite",
     "Benstonite",
     "Berborite",
     "Berlinite",
+    "Lemon quartz",
     "Beudantite",
     "Bluebellite",
     "Bystrite",
@@ -38694,6 +39322,7 @@
     "Clarkeite",
     "Cleusonite",
     "Combeite",
+    "Banded agate",
     "Corkite",
     "Cronstedtite",
     "Dargaite",
@@ -38707,12 +39336,16 @@
     "Eucryptite",
     "Feklichevite",
     "Fengchengite",
+    "Crazy lace agate",
     "Ferrokentbrooksite",
     "Fluor-buergerite",
     "Fluor-liddicoatite",
     "Fluor-uvite",
     "Fougèrite",
-    "Gagarinite-(Ce)",
+    [
+     "Gagarinite-(Ce)",
+     "Gagarinite"
+    ],
     "Georgbarsanovite",
     "Godovikovite",
     "Golyshevite",
@@ -38720,6 +39353,7 @@
     "Gratonite",
     "Greenwoodite",
     "Gurimite",
+    "Dendritic agate",
     "Hidalgoite",
     "Hydrotalcite",
     "Ikranite",
@@ -38733,6 +39367,7 @@
     "Kosnarite",
     "Labyrinthite",
     "Leifite",
+    "Ocean jasper",
     "Loveringite",
     "Lucchesiite",
     "Lévyne",
@@ -38746,6 +39381,7 @@
     "Motukoreaite",
     "Nabimusaite",
     "Olgite",
+    "Picture jasper",
     "Oneillite",
     "Osarizawaite",
     "Perhamite",
@@ -38759,6 +39395,7 @@
     "Sabelliite",
     "Sabieite",
     "Satterlyite",
+    "Botswana agate",
     "Segnitite",
     "Shandite",
     "Shigaite",
@@ -38767,15 +39404,18 @@
     "Stibarsen",
     "Stichtite",
     "Stillwaterite",
-    "Stillwellite-(Ce)",
+    [
+     "Stillwellite-(Ce)",
+     "Stillwellite"
+    ],
     "Stracherite",
     "Sturmanite",
     "Susannite",
     "Svanbergite",
+    "Blue quartz",
     "Takedaite",
     "Taranakite",
     "Taseqite",
-    "Tellurium",
     "Tistarite",
     "Tusionite",
     "Ungemachite",
@@ -38786,6 +39426,7 @@
     "Waylandite",
     "Wiklundite",
     "Woodhouseite",
+    "Phosphate",
     "Ximengite",
     "Yoshiokaite",
     "Zadovite",
@@ -38799,6 +39440,7 @@
     "Alforsite",
     "Algodonite",
     "Aliettite",
+    "Potash",
     "Allargentum",
     "Almarudite",
     "Atheneite",
@@ -38846,7 +39488,10 @@
     "Quintinite",
     "Qusongite",
     "Rambergite",
-    "Reederite-(Y)",
+    [
+     "Reederite-(Y)",
+     "Reederite"
+    ],
     "Sacrofanite",
     "Stibiopalladinite",
     "Stützite",
@@ -50759,46 +51404,54 @@
    "answers": [
     [
      "Dog",
-     "Laika",
-     "Belka",
-     "Strelka"
+     "Dogs"
     ],
     [
      "Monkey",
-     "Albert",
-     "Able",
-     "Baker",
-     "Miss Baker",
-     "Gordo",
-     "Monkeys"
+     "Monkeys",
+     "primate"
     ],
     [
      "Chimpanzee",
      "Chimp",
-     "Ham",
-     "Enos"
+     "ape",
+     "great ape"
     ],
     [
-     "Cat",
-     "Félicette"
+     "Cat"
     ],
     [
      "Mouse",
-     "Mice"
+     "Mice",
+     "lab mouse",
+     "white mouse",
+     "black mouse",
+     "rodent"
     ],
-    "Belka and Strelka",
-    "Ham the chimp",
+    [
+     "Belka and Strelka",
+     "Belka",
+     "Strelka"
+    ],
+    [
+     "Ham the chimp",
+     "Ham"
+    ],
     "Albert II",
-    "Dogs",
     "Rabbit",
     [
      "Rat",
-     "Rats"
+     "Rats",
+     "albino rat",
+     "white rat",
+     "lab rat"
     ],
     "Tortoise",
     [
      "Fruit fly",
-     "Fruit flies"
+     "Fruit flies",
+     "wine fly",
+     "drosophila"
     ],
     "Jellyfish",
     [
@@ -50812,6 +51465,13 @@
     "Newt",
     "Monarch butterfly",
     "Scorpion",
+    [
+     "Human",
+     "people",
+     "person",
+     "man",
+     "astronaut"
+    ],
     [
      "Tadpoles",
      "Tadpole"
@@ -50832,11 +51492,18 @@
      "Worm",
      "Roundworms",
      "Caenorhabditis elegans",
-     "C. elegans"
+     "C. elegans",
+     "Worms"
     ],
     [
      "Tardigrade",
      "Water bear"
+    ],
+    [
+     "Laika",
+     "Laika the dog",
+     "Muttnik",
+     "Kudryavka"
     ],
     "Silkworm",
     [
@@ -50884,9 +51551,11 @@
      "anita",
      "arabella"
     ],
-    "Worms",
     "Moth",
-    "Killifish",
+    [
+     "Killifish",
+     "Japanese killifish"
+    ],
     "Carp",
     "Goldfish",
     "Swordtail",
@@ -50896,6 +51565,10 @@
     "Planarian",
     "Octopus",
     "Chicken",
+    [
+     "Félicette",
+     "Felicette the cat"
+    ],
     "Chicken embryos",
     "Japanese quail",
     "Hamster",
@@ -50906,10 +51579,20 @@
     ],
     "Squirrel monkey",
     "Pig-tailed macaque",
-    "Able and Baker",
+    [
+     "Able and Baker",
+     "Able",
+     "Baker",
+     "Miss Baker",
+     "Miss Able"
+    ],
     "Turtle",
     "Toad",
     "Axolotl",
+    [
+     "Enos",
+     "Enos the chimp"
+    ],
     "Tree frog",
     "Mosquito",
     "Stick insect",
@@ -50918,15 +51601,21 @@
     "Fly",
     "Honeybee",
     "Fire ant",
-    "Daphnia",
+    [
+     "Daphnia",
+     "water flea"
+    ],
     "Copepod",
     "Sea monkeys",
+    "Gordo",
     "Krill",
     "Starfish",
     "Iberian ribbed newt",
     "Lizard",
-    "Bacteria",
-    "Albert I",
+    [
+     "Albert I",
+     "Albert"
+    ],
     "Yorick",
     "Zvezdochka",
     "Chernushka",
@@ -50935,8 +51624,14 @@
     "Pchyolka and Mushka",
     "Marfusha",
     "Miss Sam",
-    "Sam the monkey",
-    "Hector the rat",
+    [
+     "Sam the monkey",
+     "Sam"
+    ],
+    [
+     "Hector the rat",
+     "Hector"
+    ],
     "Bion monkeys",
     "Madagascar hissing cockroach",
     "Flour beetle",
@@ -50945,66 +51640,127 @@
      "Golden silk orb-weaver"
     ],
     [
+     "Fe, Fi, Fo, Fum and Phooey",
+     "Phooey"
+    ],
+    [
      "Cross spider",
      "European garden spider"
     ],
+    "Sally, Amy and Moe",
     [
      "Crab-eating macaque",
      "Cynomolgus monkey",
      "Cynomolgus macaque"
     ],
+    [
+     "Gladys and Esmeralda",
+     "Gladys",
+     "Esmeralda"
+    ],
     "Macaque",
+    [
+     "Nadezhda",
+     "Nadezhda the cockroach"
+    ],
     [
      "Horsfield's tortoise",
      "Steppe tortoise",
      "Russian tortoise"
     ],
     "Harvester ant",
+    [
+     "Painted lady",
+     "painted lady butterfly"
+    ],
     "Carpenter bee",
+    [
+     "Gypsy moth",
+     "spongy moth"
+    ],
     "Bumblebee",
+    [
+     "Orb spider",
+     "orb-weaver spider",
+     "orb weaver"
+    ],
     "Bullfrog",
+    "Garden spider",
     "Japanese tree frog",
     "Pocket mouse",
+    "Desert beetle",
     "Hawaiian bobtail squid",
+    "Parasitic wasp",
     [
      "Rotifer",
      "Rotifers"
     ],
+    "Pavement ant",
     "Mongolian gerbil",
+    [
+     "Flat rock scorpion",
+     "rock scorpion"
+    ],
     "Albert III",
     "Albert IV",
+    "Earthworm",
     "Albert V",
+    "ZIB",
     "Albert VI",
+    "Ryzhik",
     "Patricia and Mike",
+    "Smelaya",
     "Patricia",
+    "Neputevyy",
     "Mike",
     "Goliath",
+    [
+     "Otvazhnaya",
+     "Kusachka"
+    ],
     [
      "Bonny",
      "Bonnie"
     ],
+    "Palma",
     "Abrek",
+    "Chizhik",
     "Snezhinka",
+    "Linda",
     "Mishka",
     "Lisa",
+    "Rita",
     "Dymka",
+    "Knopka",
     "Kozyavka",
+    "Bulba",
     "Malyshka",
+    "Modnitsa",
     "Damka",
     "Krasavka",
+    "Pushok",
     "Pchyolka",
+    "Belyanka",
     "Mushka",
+    "Pestraya",
     "Lisichka",
+    "Malyok",
     "Albina",
     "Veterok",
+    "Neva",
     "Ugolyok",
+    "Kometa",
     "Dezik",
+    "Shutka",
     "Tsygan",
-    "Bobik",
+    "Zhulba",
     "Sultan",
+    "Zhemchuzhnaya",
     "Multik",
     "Lapik",
+    "Ryzhaya",
     "Krosh",
+    "Dzhoyna",
     "Ivasha",
     "Dryoma",
     "Yerosha",
