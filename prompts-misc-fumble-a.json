@@ -8328,7 +8328,9 @@
     [
      "Chair",
      "chairs",
-     "wooden chair"
+     "wooden chair",
+     "dining chair",
+     "kitchen chair"
     ],
     [
      "Door",
@@ -8382,7 +8384,8 @@
      "Lolly stick",
      "lolly sticks",
      "lollipop stick",
-     "ice lolly stick"
+     "ice lolly stick",
+     "popsicle stick"
     ],
     [
      "Cricket bat",
@@ -8529,7 +8532,9 @@
      "Barrel",
      "barrels",
      "cask",
-     "wine barrel"
+     "wine barrel",
+     "whisky barrel",
+     "whisky cask"
     ],
     [
      "Bucket",
@@ -8638,6 +8643,7 @@
     "Castanets",
     "Maracas",
     "Didgeridoo",
+    "Furniture",
     [
      "Woodblock",
      "wood block"
@@ -8757,7 +8763,8 @@
     ],
     [
      "Kennel",
-     "dog kennel"
+     "dog kennel",
+     "dog house"
     ],
     [
      "Rabbit hutch",
@@ -9151,6 +9158,7 @@
     ],
     "Chipboard",
     "Hardboard",
+    "HMS Victory",
     [
      "Ruler",
      "wooden ruler",
@@ -9242,7 +9250,8 @@
     "Hull",
     [
      "Fort",
-     "stockade"
+     "stockade",
+     "palisade"
     ],
     [
      "Lookout tower",
@@ -9296,6 +9305,7 @@
      "Ice cream spoon",
      "wooden ice cream spoon"
     ],
+    "Side table",
     [
      "Wooden fork",
      "wooden cutlery",
@@ -9401,8 +9411,14 @@
     "Pool table",
     "Table legs",
     "Chair legs",
-    "Armchair frame",
-    "Sofa frame",
+    [
+     "Armchair frame",
+     "armchair"
+    ],
+    [
+     "Sofa frame",
+     "sofa"
+    ],
     "Bunk beds",
     "Four-poster bed",
     "High chair",
@@ -9413,6 +9429,7 @@
     "Footrest",
     "Magazine rack",
     "CD rack",
+    "Bird feeder",
     "Towel rail",
     "Key holder",
     "Photo frame",
@@ -9499,60 +9516,91 @@
     "Toilet seat",
     "Front door",
     "Barn door",
+    "Mary Rose",
     "Saloon doors",
     "Garage door",
     "Windows",
     "Window sill",
     "Porch",
+    [
+     "Round Table",
+     "Winchester Round Table"
+    ],
     "Veranda",
     "Conservatory frame",
     "Greenhouse frame",
     "Trellis",
+    [
+     "Poohsticks",
+     "Pooh sticks"
+    ],
     "Arbour",
     "Arch",
     "Garden gate",
     "Picket fence",
     "Compost bin",
+    "Playpen",
     "Wood shed",
     "Water butt",
     "Dovecote",
     "Duck house",
+    "Bureau",
     "Pig sty",
     "Cat tree",
     "Scratching post",
     "Bird cage perch",
     "Chalet",
+    [
+     "TV stand",
+     "TV cabinet"
+    ],
     "Wendy house",
     "Playhouse",
     "Tudor house",
     "Scaffold boards",
+    "Nest of tables",
     "Walkway",
     "Lock gates",
     "Railway carriage",
     "Chariot",
     "Rickshaw",
+    "Console table",
     "Sleigh",
     "Horse jump",
     "Stable door",
     "Horse box",
+    "Scrubbing brush",
     "Wheel",
     "Barge pole",
     "Punt",
     "Yacht",
+    [
+     "Duck decoy",
+     "decoy"
+    ],
     "Viking ship",
     "Rudder",
     "Ship's wheel",
     "Figurehead",
     "Plank on a pirate ship",
-    "Coracle frame",
+    "Window box",
+    [
+     "Coracle frame",
+     "coracle"
+    ],
     "Canoe paddle",
     "Bat",
     "Softball bat",
+    "Sandpit",
     "Cricket bails",
     "Croquet set",
     "Tennis racquet",
     "Squash racket",
     "Badminton racket",
+    [
+     "Mikado",
+     "pick-up sticks"
+    ],
     [
      "Hurling stick",
      "hurley"
@@ -9560,113 +9608,172 @@
     "Shinty stick",
     "Polo mallet",
     "Javelin",
+    "Spurtle",
     "Caber",
     "Boomerang",
     "Gym bench",
     "Juggling club",
     "Bowling ball",
+    "Quaich",
     "Boules",
     "Kubb set",
     "Quoits",
     "Darts",
+    "Lambeg drum",
     "Dartboard cabinet",
     "Archery bow",
     "Crossbow",
     "Slingshot",
     "Rifle stock",
+    [
+     "Love spoon",
+     "Welsh love spoon"
+    ],
     "Gun stock",
     "Shield",
     "Nunchucks",
     "Quarterstaff",
+    "Shillelagh",
     "Kendo sword",
     "Wooden sword",
     "Battleaxe handle",
     "Siege tower",
+    [
+     "Morris sticks",
+     "Morris dancing sticks"
+    ],
     "Drawbridge",
     "Pillory",
     "Cricket pavilion",
     "Bandstand",
     "Puppet theatre",
+    [
+     "Lychgate",
+     "lych gate"
+    ],
     "Toy car",
     "Toy boat",
     "Toys",
     "Wooden train set",
+    "Balance bike",
     "Wooden horse",
     "Wooden duck",
     "Ventriloquist's dummy",
     "Dolls",
     "Russian doll",
+    "Cabin bed",
     "Alphabet blocks",
     "Shape sorter",
     "Noughts and crosses board",
     "Backgammon board",
+    "Writing desk",
     "Scrabble tiles",
     "Scrabble rack",
     "Monopoly house",
     "Mah-jong case",
     "Solitaire board",
+    "Display cabinet",
     "Mancala",
     "Dice",
     "Carrom board",
     "Ouija board",
+    "Model ship",
     "Snooker table frame",
     "Bagatelle",
     "Spinning wheel",
     "Loom",
     "Knitting needles",
+    "Matchstick model",
     "Crochet hook",
-    "Bobbin",
+    [
+     "Bobbin",
+     "lace bobbin"
+    ],
     "Cotton reel",
     "Darning mushroom",
+    [
+     "Wicker basket",
+     "basket"
+    ],
     "Embroidery hoop",
     "Artist's mannequin",
     "Paint palette",
     "Printing press",
+    [
+     "Picnic hamper",
+     "hamper"
+    ],
     "Set square",
     "T-square",
     "Metre stick",
     "Yardstick",
     "Saw handle",
+    [
+     "Butter pats",
+     "butter paddles",
+     "Scotch hands"
+    ],
     "Screwdriver handle",
     "Chisel handle",
     "Paintbrush handle",
     "Wedge",
+    "Shuttle",
     "Vice",
     "Clamp",
     "Rake handle",
     "Dibber",
     "Trug",
+    "Woodhenge",
     "Garden cane",
     "Plant label",
     "Bee house",
     "Bug hotel",
+    "Seahenge",
     "House sign",
     "Plaque",
     "Coat of arms",
     "Figurine",
     "Tiki",
+    "Shepherd's hut",
     "Bust",
     "Icon",
     "Lectern",
     "Communion rail",
+    [
+     "Garden office",
+     "garden room"
+    ],
     "Confessional",
     "Prayer beads",
     "Incense holder",
     "Lamp stand",
     "Lantern",
+    [
+     "Cladding",
+     "timber cladding"
+    ],
     "Christmas tree",
     "Christmas decoration",
     "Christmas pyramid",
     "Yule log",
+    [
+     "Wood store",
+     "log store"
+    ],
     "Bonfire",
     "Pyre",
     "Charcoal",
     "Cork",
+    [
+     "Wood shavings",
+     "shavings"
+    ],
     "Bark",
     "Pulp",
     "Veneer",
     "OSB",
     "Balsa wood model",
+    "Blackboard",
     "Model aeroplane",
     [
      "Spitfire propeller",
@@ -9674,37 +9781,51 @@
     ],
     "Pit props",
     "Clock case",
+    "Choir stalls",
     "Barometer case",
     "Speaker cabinet",
     "Radio case",
     "Radiogram",
     "Record player case",
+    "Rood screen",
     "Dashboard",
     "Steering wheel",
     "Bus stop",
     "Platform",
+    "Hammerbeam roof",
     "Ramp",
     "Skate ramp",
     "Duckboards",
     "Doorstop",
     "Door wedge",
+    "Spoon rest",
     "Draining board",
     "Plate rack",
     "Washboard",
     "Laundry tongs",
+    "Toast rack",
     "Ironing board",
     "Bath rack",
     "Bath mat",
     "Sauna bench",
     "Back brush",
+    [
+     "Ladle",
+     "wooden ladle"
+    ],
     "Nail brush",
     "Foot massager",
     "Massage table",
     "Shoehorn",
+    [
+     "Tongs",
+     "wooden tongs"
+    ],
     "Boot jack",
     "Bellows",
     "Snuffbox",
     "Humidor",
+    "Trencher",
     "Cigar",
     "Pipe rack",
     "Gavel block",
@@ -9728,7 +9849,10 @@
     "Tent peg",
     "Shipping crate",
     "Packing crate",
-    "Cardboard",
+    [
+     "Cardboard",
+     "cardboard box"
+    ],
     "Rack"
    ]
   },

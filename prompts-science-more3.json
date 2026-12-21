@@ -819,8 +819,14 @@
     "Am star",
     "Herbig Ae/Be star",
     "FU Orionis star",
-    "RR Lyrae variable",
-    "Delta Scuti variable",
+    [
+     "RR Lyrae variable",
+     "RR Lyrae"
+    ],
+    [
+     "Delta Scuti variable",
+     "Delta Scuti"
+    ],
     "Long-period variable",
     "Semiregular variable",
     [
@@ -835,7 +841,10 @@
     "Millisecond pulsar",
     "Strange star",
     "Boson star",
-    "Thorne-Żytkow object",
+    [
+     "Thorne-Żytkow object",
+     "TZO"
+    ],
     "Planetary nebula nucleus",
     "Helium star",
     "Barium star",
@@ -905,6 +914,10 @@
     "Thick-disc star",
     "Thin-disc star",
     "Bulge star",
+    [
+     "Massive star",
+     "High-mass star"
+    ],
     "Pre-main-sequence star",
     "Young stellar object",
     "Class 0 protostar",
@@ -995,6 +1008,7 @@
     "High-velocity star",
     "Dipper star",
     "Heartbeat star",
+    "Degenerate star",
     "Circumpolar star",
     "Radio star",
     "Lead star",
@@ -1015,6 +1029,7 @@
     "Supergiant X-ray binary",
     "Intermediate-mass X-ray binary",
     "Symbiotic X-ray binary",
+    "Collapsed star",
     "Supergiant fast X-ray transient",
     "Be/X-ray binary",
     "Ultracompact X-ray binary",
@@ -1032,6 +1047,7 @@
     "S Doradus variable",
     "DY Persei variable",
     "Lambda Eridani variable",
+    "Companion star",
     "DQ Herculis star",
     "AM Herculis star",
     "SU Ursae Majoris star",
@@ -1053,6 +1069,7 @@
      "Type Ibc supernova"
     ],
     "Type II-P supernova",
+    "Low-mass star",
     "Type IIn supernova",
     "Type IIb supernova",
     "Core-collapse supernova",
@@ -1070,6 +1087,7 @@
     "Magnetic star",
     "Emission-line star",
     "Super-AGB star",
+    "Stellar remnant",
     "Red giant branch star",
     "Early-type star",
     "Late-type star",
@@ -47364,7 +47382,8 @@
     "Woolly monkey",
     [
      "Night monkey",
-     "Owl monkey"
+     "Owl monkey",
+     "Douroucouli"
     ],
     "Sifaka",
     "Indri",
@@ -47376,7 +47395,10 @@
     "Snub-nosed monkey",
     "Golden lion tamarin",
     "Pygmy marmoset",
-    "Hamadryas baboon",
+    [
+     "Hamadryas baboon",
+     "Sacred baboon"
+    ],
     "Patas monkey",
     "Diana monkey",
     [
@@ -47506,7 +47528,10 @@
     "Pileated gibbon",
     "Agile gibbon",
     "Kloss's gibbon",
-    "Silvery gibbon",
+    [
+     "Silvery gibbon",
+     "Javan gibbon"
+    ],
     "Skywalker hoolock gibbon",
     "Cross River gorilla",
     [
@@ -47638,13 +47663,21 @@
      "Australopithecus",
      "Lucy"
     ],
-    "Homo erectus",
+    [
+     "Homo erectus",
+     "Java man",
+     "Peking man"
+    ],
     "Homo habilis",
     [
      "Homo floresiensis",
-     "hobbit"
+     "hobbit",
+     "Flores man"
     ],
-    "Homo heidelbergensis",
+    [
+     "Homo heidelbergensis",
+     "Heidelberg man"
+    ],
     "Homo naledi",
     "Homo antecessor",
     "Homo ergaster",
@@ -47672,6 +47705,10 @@
     "Archaeoindris",
     "Palaeopropithecus",
     "Mesopithecus",
+    [
+     "Cro-Magnon",
+     "Cro-Magnon man"
+    ],
     "Aegyptopithecus",
     "Nyanzapithecus",
     "Pierolapithecus",
@@ -47849,6 +47886,7 @@
     "Uta Hick's bearded saki",
     "White-nosed saki",
     "Burnished saki",
+    "Eastern chimpanzee",
     "Cazuza's saki",
     "Equatorial saki",
     "Hairy saki",
@@ -47890,6 +47928,7 @@
     "Lomami red colobus",
     "Lang's red colobus",
     "Miss Waldron's red colobus",
+    "Western chimpanzee",
     "Niger Delta red colobus",
     "Oustalet's red colobus",
     "Pennant's colobus",
@@ -47952,6 +47991,7 @@
     "East Javan langur",
     "Gee's golden langur",
     "Germain's langur",
+    "Central chimpanzee",
     "Hatinh langur",
     "Indochinese black langur",
     "Indochinese grey langur",
@@ -48000,6 +48040,7 @@
     ],
     "Simmons' mouse lemur",
     "Coquerel's giant mouse lemur",
+    "Nigeria-Cameroon chimpanzee",
     "Northern giant mouse lemur",
     "Amber Mountain fork-marked lemur",
     "Masoala fork-marked lemur",
