@@ -4,12 +4,15 @@
 Checks JSON shape, unique ids across all files, valid tags, a minimum number of answers,
 that no spelling (name or alias) inside one question points at two different answers, and that
 "rhymes with" questions only hold single words (hyphens are fine, spaces are not) and none of their "wrong" words.
+Questions newer than proofs/older-ids.txt must also pass prompt_proof.py; NEW_PROMPTS.md explains how.
 """
 import glob
 import json
 import os
 import sys
 
+import prompt_proof
+import server
 from server import ERAS, MIN_ANSWERS, ONE_WORD, norm
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -99,6 +102,16 @@ def main():
                         problems.append(f"{name} {pid}: empty alias on '{a[0]}'")
                     elif keys.setdefault(k, a[0]) != a[0]:
                         problems.append(f"{name} {pid}: alias '{alias}' of '{a[0]}' also matches '{keys[k]}'")
+    let_off = prompt_proof.older()
+    new = [(os.path.basename(path), p) for path in targets if path in loaded for p in loaded[path]["prompts"]
+           if p.get("id") not in let_off and p.get("text") and isinstance(p.get("answers"), list)]
+    if new:
+        server.load_prompts()
+        for name, p in new:
+            wrong, notes = prompt_proof.check(p)
+            problems += [f"{name} {p['id']}: {w}" for w in wrong]
+            for n in notes:
+                print(f"note  {name} {p['id']}: {n}")
     for line in problems:
         print("ERROR", line)
     print(f"{total} questions checked, {len(problems)} errors")
