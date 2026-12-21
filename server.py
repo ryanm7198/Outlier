@@ -104,6 +104,7 @@ ONE_THING = re.compile(r"\b(song|single|track|album|b-side) (by|on|from)\b|'s '|
 ONE_NAME = re.compile(r"^Name an? (?:[A-Z][\w.'&-]*\s)+(single|song|album|film|track|character)s?\b")   # "Name a Stevie Wonder single"
 TEAMS_FROM = datetime.date(2026, 11, 26)   # dailies from this day on keep to one prompt per club or national team
 STREAM_FROM = datetime.date(2026, 11, 13)   # dailies from this day on use the endless mix below (earlier days keep their prompts)
+TOPICS_FROM = datetime.date(2026, 12, 24)   # dailies from this day on also keep to one prompt per game series, artist or event
 NOREPEAT_FROM = datetime.date(2026, 12, 3)   # dailies from this day on never reuse a question until the category has used them all
 # How big a share each top-level category gets in an Everything game: mostly general knowledge, with a sprinkle of
 # the specialist ones. Sport covers football and the NBA too, so it is one share however many questions it has.
@@ -1803,7 +1804,7 @@ def pick_daily(cat, day):
         if i not in todays:
             todays.append(i)
     if day >= TEAMS_FROM:
-        return tuple(one_per_team(todays, n))
+        return tuple(one_per_team(todays, n, topics_of if day >= TOPICS_FROM else None))
     return tuple(todays[:n])
 
 
@@ -1832,7 +1833,7 @@ def pick_unused(cat, day, ids, stream, rng, n):
         if i.split("--")[0] not in bases:
             todays.append(i)
             bases.add(i.split("--")[0])
-    return tuple(one_per_team(todays, n) if day >= TEAMS_FROM else todays[:n])
+    return tuple(one_per_team(todays, n, topics_of if day >= TOPICS_FROM else None) if day >= TEAMS_FROM else todays[:n])
 
 
 def pick_balanced(cat, tags, ids, seen, n):
@@ -1856,7 +1857,7 @@ def pick_balanced(cat, tags, ids, seen, n):
     def fits(i):
         k = kind_of(i)
         return (i.split("--")[0] not in bases and not (k and kinds.get(k, 0) >= KIND_CAP)
-                and not (teams_of(i) & clubs))
+                and not (topics_of(i) & clubs))
 
     while len(picked) < n and any(order):
         # The filter furthest below its fair share goes next; the random nudge lets bigger ones win ties more often.
@@ -1869,7 +1870,7 @@ def pick_balanced(cat, tags, ids, seen, n):
             i = b.pop(0)
             picked.append(i)
             bases.add(i.split("--")[0])
-            clubs.update(teams_of(i))
+            clubs.update(topics_of(i))
             if kind_of(i):
                 kinds[kind_of(i)] = kinds.get(kind_of(i), 0) + 1
             taken[k] += 1
@@ -1879,25 +1880,27 @@ def pick_balanced(cat, tags, ids, seen, n):
         for i in spare:
             if len(picked) >= n:
                 break
-            if i not in picked and i.split("--")[0] not in bases and not (strict and teams_of(i) & clubs):
+            if i not in picked and i.split("--")[0] not in bases and not (strict and topics_of(i) & clubs):
                 picked.append(i)
                 bases.add(i.split("--")[0])
-                clubs.update(teams_of(i))
+                clubs.update(topics_of(i))
     random.shuffle(picked)
     return picked
 
 
-def one_per_team(ids, n):
-    """The first n of ids, skipping any prompt about a club or national team already in; skipped ones fill any gap."""
+def one_per_team(ids, n, key=None):
+    """The first n of ids, skipping any prompt about a club or national team (or, with key=topics_of, a series,
+    artist or event) already in; skipped ones fill any gap."""
+    key = key or teams_of
     out, clubs, later = [], set(), []
     for i in ids:
         if len(out) >= n:
             break
-        if teams_of(i) & clubs:
+        if key(i) & clubs:
             later.append(i)
             continue
         out.append(i)
-        clubs.update(teams_of(i))
+        clubs.update(key(i))
     return out + later[:n - len(out)]
 
 
@@ -1936,11 +1939,99 @@ NBA_TEAMS = [(k.lower().replace(" ", "-"), _T(k)) for k in (
     "Raptors", "Hawks", "Kings", "Magic", "Pacers", "Timberwolves", "Pelicans", "Grizzlies", "Hornets", "Wizards")]
 
 
+# The same idea outside football: three Pokémon questions, or a Taylor Swift song and a Taylor Swift album, in one
+# game feel like a repeat. A game takes one prompt per game series, film or TV franchise, artist or sporting event.
+# Gaming's own series filters (Pokémon, Minecraft, WoW...) count as a topic each; its mixed filters (Nintendo,
+# RPGs, other games) are split by the series named in the question.
+TAG_TOPICS = {"pokemon": "pokemon", "minecraft": "minecraft", "cod": "cod", "resi": "resi",
+              "wow-retail": "warcraft", "wow-classic": "warcraft"}
+TOPICS = {
+    "gaming": [(k.split("|")[0].lower(), re.compile(r"\b(?:" + k + r")")) for k in (
+        r"Mario|Luigi|Bowser|Peach|Yoshi|Donkey Kong|Wario", r"Zelda|Hyrule|Ocarina|Link's", r"Sonic", r"Halo\b",
+        r"Fallout", r"Elder Scrolls|Skyrim|Oblivion|Morrowind|Tamriel", r"Grand Theft Auto|GTA", r"Final Fantasy",
+        r"Sims\b", r"Fortnite", r"Smash Bros", r"Star Wars", r"Overwatch", r"Dota", r"League of Legends",
+        r"Rainbow Six", r"PUBG", r"Kingdom Hearts", r"Mass Effect", r"Witcher", r"FIFA|EA Sports FC|EA FC",
+        r"Kirby", r"Metroid", r"Animal Crossing", r"Assassin's Creed", r"Rocket League", r"Apex Legends",
+        r"LEGO|Lego", r"Crash Bandicoot", r"Spyro", r"Tekken", r"Street Fighter", r"Mortal Kombat", r"Red Dead",
+        r"Rockstar", r"Splatoon", r"Fire Emblem", r"Xenoblade", r"Persona\b", r"Dragon Quest", r"Dark Souls|Elden Ring",
+        r"Diablo", r"StarCraft", r"Hearthstone", r"Valorant", r"Counter-Strike", r"Destiny\b", r"Borderlands",
+        r"Tomb Raider", r"Metal Gear", r"Silent Hill", r"Five Nights at Freddy's|FNAF", r"Among Us", r"Roblox",
+        r"Tetris", r"Pac-Man", r"Gran Turismo", r"Forza", r"Need for Speed", r"Battlefield", r"Gears of War",
+        r"God of War", r"Uncharted", r"The Last of Us", r"Hollow Knight", r"Stardew", r"Terraria", r"Warcraft")],
+    "film": [(k.split("|")[0].lower(), re.compile(r"\b(?:" + k + r")\b")) for k in (
+        r"Star Wars|Jedi|Skywalker", r"Harry Potter|Hogwarts|Fantastic Beasts", r"Marvel|MCU|Avengers|X-Men|Spider-Man",
+        r"James Bond|Bond film|007", r"Doctor Who|Dalek|TARDIS", r"Friends", r"Family Guy", r"Simpsons", r"The Office",
+        r"Parks and Recreation", r"Blackadder", r"Strictly", r"Bake Off", r"Disney", r"Pixar|Toy Story",
+        r"Lord of the Rings|Hobbit|Middle-earth|Tolkien", r"Ghibli", r"Oscar|Oscars|Academy Award|Best Picture",
+        r"Only Fools", r"EastEnders", r"Coronation Street", r"Game of Thrones", r"Breaking Bad", r"Stranger Things",
+        r"Fast & Furious|Fast and Furious", r"Jurassic", r"Batman|Gotham|DC", r"Shrek", r"Inbetweeners",
+        r"Downton Abbey", r"Gavin & Stacey|Gavin and Stacey", r"Peep Show", r"Red Dwarf", r"Dad's Army",
+        r"Fawlty Towers", r"Mrs Brown", r"Line of Duty", r"Peaky Blinders", r"Love Island", r"Big Brother",
+        r"I'm a Celebrity", r"X Factor", r"Britain's Got Talent", r"Dragons' Den", r"Apprentice", r"Taskmaster",
+        r"Adventure Time", r"Avatar", r"Naruto", r"Bob's Burgers", r"Powerpuff", r"Scooby", r"SpongeBob",
+        r"Tarantino", r"Spielberg", r"Nolan", r"Hitchcock", r"Hugh Jackman", r"Johnny Depp", r"Keanu Reeves",
+        r"Tom Cruise", r"Tom Hanks", r"Harrison Ford", r"Leonardo DiCaprio", r"Clint Eastwood", r"Denzel",
+        r"Will Smith", r"Jim Carrey", r"Adam Sandler", r"Eddie Murphy", r"Al Pacino", r"De Niro", r"Meryl Streep",
+        r"Guardians of the Galaxy", r"Mission: Impossible", r"Indiana Jones", r"Die Hard", r"Rocky", r"Alien",
+        r"Terminator", r"Transformers", r"Pirates of the Caribbean", r"Twilight", r"Hunger Games", r"Matrix")],
+    "music": [(k.split("|")[0].lower(), re.compile(r"\b(?:" + k + r")(?![\w-])")) for k in (
+        r"Taylor Swift", r"Beatles", r"Beyoncé|Destiny's Child", r"Drake", r"Green Day", r"Dizzee Rascal",
+        r"Fleetwood Mac", r"Arctic Monkeys", r"Kendrick Lamar", r"U2", r"Stormzy", r"Bob Marley|Wailers",
+        r"Madness", r"Kanye West|Kanye", r"Madonna", r"Shaggy", r"Michael Jackson", r"Janet Jackson", r"Jackson 5",
+        r"Nirvana", r"Bob Dylan", r"Elton John", r"Queen", r"Daft Punk", r"Metallica", r"Megadeth", r"Lady Gaga",
+        r"Eminem", r"Kano", r"Billie Eilish", r"Black Sabbath", r"Ozzy", r"Blink-182", r"Sean Paul", r"Pink Floyd",
+        r"Prince", r"Radiohead", r"Jay-Z", r"Skepta", r"Shania Twain", r"J Hus", r"Professor Green", r"Tinie Tempah",
+        r"N-Dubz", r"Amy Winehouse", r"Rolling Stones", r"Def Leppard", r"Rihanna", r"Ed Sheeran", r"The Weeknd",
+        r"One Direction", r"Oasis", r"Blur", r"Pulp", r"Take That", r"Robbie Williams", r"Spice Girls",
+        r"David Bowie|Bowie", r"Coldplay", r"Elvis", r"Stevie Wonder", r"Led Zeppelin", r"The Clash", r"Kate Bush",
+        r"Duran Duran", r"Prodigy", r"Ramones", r"Johnny Cash", r"Dolly Parton", r"Westlife", r"Wiley", r"Giggs",
+        r"Little Simz", r"Mozart", r"ABBA|Abba", r"Kylie", r"Spandau Ballet", r"Krept and Konan", r"Biffy Clyro",
+        r"Hendrix", r"The Doors", r"Deep Purple", r"Beach Boys", r"Rick Astley", r"Kaiser Chiefs", r"No Doubt",
+        r"Jimmy Cliff", r"Marvin Gaye", r"Ariana Grande", r"Dua Lipa", r"Adele", r"Harry Styles", r"Justin Bieber",
+        r"Katy Perry", r"Britney", r"Whitney Houston", r"Mariah Carey", r"Celine Dion", r"Bruce Springsteen",
+        r"AC/DC", r"Guns N' Roses", r"Iron Maiden", r"Foo Fighters", r"Red Hot Chili Peppers", r"Linkin Park",
+        r"Muse", r"Kasabian", r"Stone Roses", r"Smiths", r"Morrissey", r"New Order|Joy Division", r"Depeche Mode",
+        r"Pet Shop Boys", r"Erasure", r"Sugababes", r"Girls Aloud", r"Little Mix", r"Busted|McFly", r"Stereophonics",
+        r"Manic Street Preachers", r"Kings of Leon", r"Killers", r"Gorillaz", r"Lana Del Rey", r"Olivia Rodrigo",
+        r"Sabrina Carpenter", r"Chappell Roan", r"Glastonbury", r"Eurovision", r"Mercury Prize", r"Brit Award|Brits",
+        r"Grammy", r"Christmas number one", r"Billboard Hot 100", r"Sondheim", r"Lloyd Webber", r"Grease",
+        r"Mamma Mia", r"Hamilton", r"Wicked", r"Les Mis")],
+    "sport": [(k.split("|")[0].lower(), re.compile(r"\b(?:" + k + r")\b")) for k in (
+        r"WrestleMania", r"Royal Rumble", r"SummerSlam", r"Survivor Series", r"Money in the Bank", r"Wimbledon",
+        r"Ryder Cup", r"Crucible|World Snooker Championship", r"Rugby World Cup", r"Six Nations", r"British & Irish Lions",
+        r"Cricket World Cup", r"T20 World Cup", r"Ashes", r"Super Bowl", r"Open Championship", r"Masters",
+        r"US Open", r"Tour de France", r"Grand National", r"Boat Race", r"Monaco", r"Silverstone|British Grand Prix",
+        r"Ferrari", r"McLaren", r"Red Bull", r"Mercedes", r"Williams", r"Hamilton", r"Schumacher", r"Senna",
+        r"Verstappen", r"Alonso", r"Pereira", r"McGregor", r"Usman", r"Pimblett", r"Pacquiao", r"Mayweather",
+        r"Tyson", r"Ali\b|Muhammad Ali", r"Benn", r"Federer", r"Nadal", r"Djokovic", r"Murray", r"Serena",
+        r"Tiger Woods", r"O'Sullivan", r"Commonwealth Games", r"Winter Olympics")],
+    "darts": [(k.split("|")[0].lower(), re.compile(r"\b(?:" + k + r")\b")) for k in (
+        r"World Championship|World Darts Championship|Lakeside|Worlds", r"Check out", r"World Matchplay",
+        r"Grand Slam", r"UK Open", r"Premier League", r"World Grand Prix", r"World Cup of Darts", r"World Series",
+        r"European Tour|European Championship", r"Masters", r"Order of Merit|Tour Card|Q-School",
+        r"nine-dart", r"Players Championship")],
+}
+# Any category: a game shouldn't have two "beginning with" letter questions, or two "rhymes with" ones.
+ANY_TOPICS = [("letter", re.compile(r"\b(?:beginning|begins|starting|starts) with\b", re.I)),
+              ("rhyme", re.compile(r"\brhymes? with\b", re.I))]
+
+
 @functools.lru_cache(maxsize=None)
 def teams_of(pid):
     p = PROMPTS[pid]
     table = FOOTBALL_TEAMS if p["cat"] == "football" else NBA_TEAMS if p["cat"] == "nba" else ()
     return frozenset(key for key, rx in table if rx.search(p["text"]))
+
+
+@functools.lru_cache(maxsize=None)
+def topics_of(pid):
+    """Clubs and national teams (football, NBA), plus the game series, franchise, artist or event a prompt is
+    about. Two prompts sharing any of these are kept apart in a game."""
+    p = PROMPTS[pid]
+    keys = set(teams_of(pid))
+    keys.update(TAG_TOPICS[t] for t in p["tags"] if t in TAG_TOPICS)
+    keys.update(key for key, rx in TOPICS.get(p["cat"], []) + ANY_TOPICS if rx.search(p["text"]))
+    return frozenset(p["cat"] + ":" + k for k in keys)
 
 
 def kind_of(pid):
@@ -2625,8 +2716,8 @@ def next_question(room):
     choices = [k for k in range(len(groups)) if fresh[k]]
     k = min(choices, key=lambda k: (played[k] + random.random()) / weights[k])
     # Not a team this game has already had (round 1 starts the game, so only the rounds since count)
-    recent = set().union(*(teams_of(i) for i in room["used"][-(room["round"]):] if i in PROMPTS)) if room["round"] else set()
-    room["prompt"] = random.choice([i for i in fresh[k] if not teams_of(i) & recent] or fresh[k])
+    recent = set().union(*(topics_of(i) for i in room["used"][-(room["round"]):] if i in PROMPTS)) if room["round"] else set()
+    room["prompt"] = random.choice([i for i in fresh[k] if not topics_of(i) & recent] or fresh[k])
     room["used"].append(room["prompt"])
     mark_seen(room, room["prompt"])
     room["round"] += 1
