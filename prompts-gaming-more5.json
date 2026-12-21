@@ -1781,6 +1781,7 @@
     "Minecart",
     "Iron Bars",
     "Compass",
+    "Shield",
     "Iron Shovel",
     "Iron Hoe",
     "Iron Leggings",
@@ -1788,17 +1789,21 @@
     "Iron Spear",
     "Cauldron",
     "Rail",
-    "Powered Rail",
     "Detector Rail",
     "Activator Rail",
     "Iron Trapdoor",
-    "Chain",
+    "Iron Nugget",
+    [
+     "Chain",
+     "Iron Chain"
+    ],
     [
      "Flint and Steel",
      "Flint & Steel"
     ],
     "Tripwire Hook",
     "Blast Furnace",
+    "Crafter",
     "Smithing Table",
     "Stonecutter",
     "Piston",
@@ -1847,7 +1852,10 @@
    "text": "Name a mob you can tame, saddle or ride in Minecraft (as of 2026)",
    "answers": [
     "Horse",
-    "Wolf",
+    [
+     "Wolf",
+     "Dog"
+    ],
     "Pig",
     "Cat",
     "Donkey",
@@ -5567,8 +5575,14 @@
     "Haven",
     "Taego",
     "Deston",
+    "Warehouse",
+    "Hangar",
     "Rondo",
+    "Ruins",
+    "Library",
     "Livik",
+    "Town",
+    "Santorini",
     "Nusa",
     "Camp Jackal"
    ]
@@ -7684,7 +7698,10 @@
      "Battle Rifle",
      "BR55"
     ],
-    "Energy Sword",
+    [
+     "Energy Sword",
+     "Sword"
+    ],
     "Needler",
     [
      "Sniper Rifle",
@@ -7716,16 +7733,25 @@
      "M6D"
     ],
     "Shotgun",
-    "Gravity Hammer",
+    [
+     "Gravity Hammer",
+     "Hammer"
+    ],
     "Plasma Rifle",
-    "Spartan Laser",
+    [
+     "Spartan Laser",
+     "Splaser"
+    ],
     "Brute Shot",
     [
      "Covenant Carbine",
      "Carbine"
     ],
     "Beam Rifle",
-    "Fuel Rod Gun",
+    [
+     "Fuel Rod Gun",
+     "Fuel Rod Cannon"
+    ],
     "Sentinel Beam",
     "Flamethrower",
     [
@@ -7751,21 +7777,31 @@
     "Disruptor",
     "Cindershot",
     "Skewer",
+    "Firebomb Grenade",
     "Shock Rifle",
     "Pulse Carbine",
+    "Plasma Caster",
     "Plasma Launcher",
     "Grenade Launcher",
     "Machine Gun Turret",
+    "Splinter Grenade",
     "Plasma Cannon",
     "Heatwave",
+    [
+     "SAW",
+     "M739 SAW"
+    ],
     "Stalker Rifle",
     "Mangler",
     "Plasma Repeater",
+    "Target Locator",
     "Energy Dagger",
     "Particle Beam Rifle",
+    "Bandit",
     "Pulse Grenade",
     "Dynamo Grenade",
     "Incendiary Grenade",
+    "Brute Plasma Rifle",
     "Missile Pod",
     "Sticky Detonator",
     "Gauss Cannon",
@@ -9199,6 +9235,11 @@
     "MotorStorm",
     "Wacky Races",
     "Wreckfest",
+    [
+     "Sonic Racing",
+     "Team Sonic Racing",
+     "Sonic Racing: CrossWorlds"
+    ],
     "Art of Rally",
     "V-Rally",
     "Wave Race",
@@ -9214,6 +9255,10 @@
     "MX vs. ATV",
     "MXGP",
     "Ride",
+    [
+     "Kirby Air Ride",
+     "Kirby Air Riders"
+    ],
     "R.C. Pro-Am",
     "Rally-X",
     "Road Fighter",
@@ -9249,17 +9294,24 @@
     "GT Advance",
     "GTR",
     "Live for Speed",
+    "Sonic Riders",
     "iRacing",
     "rFactor",
     "Le Mans",
     "Monster Jam",
+    [
+     "1080° Snowboarding",
+     "Ten Eighty Snowboarding"
+    ],
     "Monster Energy Supercross",
     "NASCAR Heat",
     "NASCAR Racing",
+    "Cool Boarders",
     "IndyCar Racing",
     "IHRA Drag Racing",
     "Screamer",
     "Sega GT",
+    "Mashed",
     "Smuggler's Run",
     "Speed Racer",
     "Tour de France",
@@ -9268,33 +9320,54 @@
      "Penny Racers"
     ],
     [
+     "TT Isle of Man",
+     "TT Isle of Man: Ride on the Edge"
+    ],
+    [
      "Crash Time",
      "Alarm for Cobra 11"
     ],
     "Riptide GP",
     "Sled Storm",
+    [
+     "SBK",
+     "Superbike World Championship"
+    ],
     "Tux Racer",
     "Richard Burns Rally",
     "Grand Prix",
     "Super Off Road",
+    "Beach Buggy Racing",
     "LittleBigPlanet Karting",
     "Test Drive Unlimited",
     "Rush Rally",
     "Dirt Track Racing",
+    "Rad Racer",
     "Rage Racer",
     "Speed Busters",
     "Automobilista",
+    "Super Cars",
     "BeamNG.drive",
     "KartRider",
     "Mickey's Speedway USA",
     "Beetle Adventure Racing",
+    [
+     "Rally Championship",
+     "Network Q RAC Rally",
+     "Mobil 1 Rally Championship"
+    ],
     "Stuntman",
     "Re-Volt",
     "Garfield Kart",
     "Super Hang-On",
+    [
+     "Dakar",
+     "Dakar Desert Rally"
+    ],
     "Virtua Racing",
     "POD",
     "Rumble Racing",
+    "Death Rally",
     "Stunt Race FX",
     "Stunt Car Racer",
     "Rollcage",
@@ -11422,7 +11495,10 @@
    "answers": [
     "Nord",
     "Khajiit",
-    "Argonian",
+    [
+     "Argonian",
+     "Saxhleel"
+    ],
     [
      "Dark Elf",
      "Dunmer"
@@ -11431,6 +11507,10 @@
     "Goblin",
     "Spriggan",
     "Hagraven",
+    [
+     "Dragon",
+     "Dovah"
+    ],
     "Riekling",
     [
      "Orc",
@@ -11445,7 +11525,10 @@
      "Bosmer"
     ],
     "Imperial",
-    "Breton",
+    [
+     "Breton",
+     "Manmer"
+    ],
     "Redguard",
     [
      "Dwemer",
@@ -11464,16 +11547,24 @@
      "Ayleid",
      "Wild Elf"
     ],
+    "Atmoran",
     "Giant",
     "Akaviri",
     "Aldmer",
     "Chimer",
+    [
+     "Reachman",
+     "Reachmen",
+     "Reachfolk"
+    ],
     "Ashlander",
     "Kothringi",
     "Yokudan",
+    "Forsworn",
     "Tsaesci",
     "Tang Mo",
     "Kamal",
+    "Dremora",
     "Aedra",
     "Sload",
     [
@@ -11486,18 +11577,28 @@
     "Ogre",
     "Harpy",
     "Frost Giant",
+    "Skaal",
     "Nereid",
     "Grummite",
+    [
+     "Left-Handed Elf",
+     "Lefthanded Elves",
+     "Yokudan Elves"
+    ],
     "Naga",
     "Lilmothiit",
     "Imga",
+    "Ehlnofey",
     "Horwalli",
     "Orma",
+    "Ka Po' Tun",
     "Yespest",
     "Senche",
     "Ohmes",
+    "Minotaur",
     "Cathay",
     "Suthay",
+    "Wood Orc",
     "Pahmar",
     "Alfiq",
     "Dagi",
@@ -12177,14 +12278,32 @@
     "Hatching of the Hippogryphs",
     "Un'Goro Madness",
     "March of the Tadpoles",
+    [
+     "Stranglethorn Fishing Extravaganza",
+     "Fishing Extravaganza",
+     "STV Fishing Extravaganza"
+    ],
     "Volunteer Guard Day",
     "Spring Balloon Festival",
+    "Kalu'ak Fishing Derby",
     "Glowcap Festival",
+    [
+     "Scourge Invasion",
+     "Zombie Invasion"
+    ],
     "Thousand Boat Bash",
+    [
+     "Gates of Ahn'Qiraj",
+     "Ahn'Qiraj War Effort",
+     "War Effort"
+    ],
     "Darkspear Dash",
     "Luminous Luminaries",
+    "Secrets of Azeroth",
     "Auction House Dance Party",
+    "Turbulent Timeways",
     "Trial of Style",
+    "Radiant Echoes",
     "Moonkin Festival",
     "Kirin Tor Tavern Crawl",
     "Wanderer's Festival"

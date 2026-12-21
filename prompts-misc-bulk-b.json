@@ -6953,7 +6953,11 @@
      "Going too fast",
      "Over the speed limit",
      "Speed",
-     "Driving too fast"
+     "Driving too fast",
+     "speeding fine",
+     "speeding ticket",
+     "caught by a speed camera",
+     "speeding in a 20mph zone"
     ],
     [
      "Drink driving",
@@ -6978,7 +6982,10 @@
      "On your phone",
      "Using a phone",
      "Talking on the phone",
-     "Holding a phone"
+     "Holding a phone",
+     "using a handheld device",
+     "using a handheld sat nav",
+     "filming while driving"
     ],
     [
      "No insurance",
@@ -7067,6 +7074,10 @@
     ],
     "Using your phone while driving",
     [
+     "Undertaking",
+     "overtaking on the left"
+    ],
+    [
      "Driving under age",
      "underage driving"
     ],
@@ -7076,11 +7087,29 @@
      "excess alcohol",
      "driving with alcohol level above limit"
     ],
+    [
+     "Not paying the ULEZ charge",
+     "ULEZ",
+     "ultra low emission zone",
+     "not paying ULEZ"
+    ],
     "Driving unfit through drink",
     "Driving unfit through drugs",
+    [
+     "Driving while tired",
+     "falling asleep at the wheel",
+     "tired driving"
+    ],
     "Being in charge of a vehicle while unfit through drugs",
     "Causing death by driving while disqualified",
     "Causing serious injury by driving while disqualified",
+    [
+     "Doing doughnuts",
+     "doughnuts",
+     "wheelspins",
+     "handbrake turns",
+     "drifting"
+    ],
     [
      "Causing death by driving uninsured",
      "causing death by driving unlicensed"
@@ -7094,12 +7123,18 @@
      "goods vehicle speed limit",
      "exceeding goods vehicle speed limits"
     ],
+    "Double parking",
     "Going below a minimum speed limit",
     "Play street offences",
     [
      "Failing to report an accident",
      "Not reporting an accident",
      "Failure to report an accident"
+    ],
+    [
+     "Cutting someone up",
+     "cutting up",
+     "cutting in"
     ],
     [
      "Middle lane hogging",
@@ -7113,6 +7148,7 @@
      "Following too closely",
      "Too close to the car in front"
     ],
+    "Brake checking",
     [
      "Illegal parking",
      "Parking illegally",
@@ -7123,7 +7159,8 @@
      "Parking on yellow lines",
      "Unauthorised parking",
      "Parking offence",
-     "double yellow lines"
+     "double yellow lines",
+     "parking on a single yellow line"
     ],
     [
      "Parking in a disabled bay",
@@ -7221,7 +7258,8 @@
      "Dog loose in the car",
      "Unrestrained pet",
      "Pet not restrained",
-     "Driving with an unrestrained dog"
+     "Driving with an unrestrained dog",
+     "dog on your lap"
     ],
     [
      "Wrong footwear",
@@ -7246,6 +7284,11 @@
      "Dangerous brakes"
     ],
     [
+     "Not paying a Clean Air Zone charge",
+     "clean air zone",
+     "CAZ"
+    ],
+    [
      "Defective steering",
      "Faulty steering"
     ],
@@ -7261,6 +7304,12 @@
      "Insecure load",
      "Unsecured load",
      "unsafe load"
+    ],
+    [
+     "Driving through a bus gate",
+     "bus gate",
+     "LTN",
+     "low traffic neighbourhood"
     ],
     [
      "Overloading",
@@ -7283,6 +7332,11 @@
      "Serious injury by dangerous driving"
     ],
     [
+     "Revving your engine",
+     "unnecessary noise",
+     "excessive noise"
+    ],
+    [
      "Causing serious injury by careless driving",
      "Serious injury by careless driving"
     ],
@@ -7297,7 +7351,9 @@
      "Refusing to blow",
      "Refusing a breathalyser",
      "Failing to provide a breath specimen",
-     "failure to provide a specimen"
+     "failure to provide a specimen",
+     "refusing a drug test",
+     "failing to co-operate with a preliminary test"
     ],
     [
      "Being drunk in charge of a vehicle",
@@ -7305,6 +7361,7 @@
      "In charge while over the limit",
      "Drunk in charge of a vehicle"
     ],
+    "Anti-social driving",
     [
      "Bad eyesight",
      "Driving with defective eyesight",
@@ -7338,6 +7395,11 @@
      "Taking without consent"
     ],
     [
+     "Dooring",
+     "opening a car door dangerously",
+     "opening your door into a cyclist"
+    ],
+    [
      "Leaving a vehicle in a dangerous position",
      "Dangerous parking",
      "Parking dangerously"
@@ -7365,9 +7427,14 @@
      "Not stopping for police"
     ],
     [
+     "Dazzling with full beam",
+     "full beam"
+    ],
+    [
      "Breaking motorway rules",
      "Motorway offences",
-     "Motorway offence"
+     "Motorway offence",
+     "contravention of special roads regulations"
     ],
     [
      "Driving on the hard shoulder",
@@ -7383,6 +7450,10 @@
      "Failing to declare a medical condition",
      "Not telling DVLA about a medical condition",
      "Failing to disclose a disability"
+    ],
+    [
+     "Cracked windscreen",
+     "chipped windscreen"
     ],
     [
      "Riding a pillion illegally",
@@ -7403,6 +7474,10 @@
      "Aggressive driving",
      "Road rage",
      "Aggressive behaviour"
+    ],
+    [
+     "Parking in an EV charging bay",
+     "parking in an electric car charging bay"
     ],
     [
      "Smoking in a car with children",
@@ -7431,12 +7506,17 @@
      "Number plate covered in dirt"
     ],
     [
+     "Parking across a dropped kerb",
+     "dropped kerb"
+    ],
+    [
      "Illegal number plate",
      "Show plates",
      "Misspaced number plate",
      "Personalised plate spacing",
      "Illegal plates",
-     "Number plate offence"
+     "Number plate offence",
+     "ghost plates"
     ],
     [
      "Obscured windscreen",
@@ -7444,7 +7524,8 @@
      "Not clearing snow and ice",
      "Not de-icing",
      "Driving with an obscured view",
-     "Peephole driving"
+     "Peephole driving",
+     "snow on your roof"
     ],
     [
      "Parking on the pavement",
@@ -7456,6 +7537,10 @@
      "Parking too close to a junction"
     ],
     [
+     "Using red diesel",
+     "red diesel"
+    ],
+    [
      "Parking facing the wrong way at night",
      "Parking on the wrong side of the road at night",
      "Parking against the traffic at night"
@@ -7463,6 +7548,10 @@
     "Failing to comply with traffic lights",
     "Failing to comply with double white lines",
     "Failing to comply with a stop sign",
+    [
+     "Doing a wheelie",
+     "wheelies"
+    ],
     [
      "False declaration to get a licence",
      "making a false declaration"
@@ -7486,7 +7575,10 @@
      "no helmet"
     ],
     "Overtaking on a pedestrian crossing",
-    "Parking on zigzag lines",
+    [
+     "Parking on zigzag lines",
+     "school zig zags"
+    ],
     [
      "Parking on red lines",
      "parking on a red route"
@@ -7496,20 +7588,37 @@
     "Parking on a verge",
     "Causing an obstruction",
     "Driving on the pavement",
+    "Dangerous overtaking",
     "Driving the wrong way down a one-way street",
     "Driving the wrong way on a motorway",
     "Reversing on a motorway",
+    [
+     "Driving in a mandatory cycle lane",
+     "driving in a cycle lane"
+    ],
     "U-turn on a motorway",
     [
      "Learner driving unsupervised",
      "learner driving alone"
     ],
+    [
+     "Entering an advanced stop line box",
+     "cycle box",
+     "bike box",
+     "advanced stop line"
+    ],
     "Learner driver on a motorway without an instructor",
     "No L plates",
     "Keeping an untaxed vehicle",
+    "Driving in a pedestrian zone",
     "Not telling the DVLA about a change of address",
     "Not paying the congestion charge",
-    "Not paying a toll",
+    [
+     "Not paying a toll",
+     "Dart Charge",
+     "not paying the Dartford Crossing charge"
+    ],
+    "Misusing hazard lights",
     [
      "Faulty lights",
      "driving without lights",
@@ -7519,6 +7628,7 @@
      "Noisy exhaust",
      "illegal exhaust"
     ],
+    "Missing mirrors",
     "Tinted windows",
     [
      "No child car seat",
@@ -7529,17 +7639,28 @@
      "child without a seatbelt"
     ],
     [
+     "Unsafe towing",
+     "dangerous towing",
+     "overloaded trailer"
+    ],
+    [
      "Watching TV while driving",
      "watching a screen"
     ],
     "Sounding the horn when stationary",
     [
      "Throwing litter from a car",
-     "littering from a car"
+     "littering from a car",
+     "throwing a cigarette out of the window"
     ],
+    "Running out of fuel on a motorway",
     "Using fog lights when it's clear",
     "Parking in a loading bay",
-    "Parking without a permit",
+    "Parking on a taxi rank",
+    [
+     "Parking without a permit",
+     "parking in a residents bay"
+    ],
     [
      "Not paying for parking",
      "overstaying in a car park"
@@ -7549,6 +7670,7 @@
      "fake number plates",
      "cloned number plates"
     ],
+    "Expired photocard licence",
     [
      "Riding an e-scooter on the road",
      "e-scooter"
@@ -7558,17 +7680,26 @@
      "tachograph offences"
     ],
     "Driving a vehicle in a dangerous condition",
+    "Not telling DVLA you've sold your car",
     [
      "Ignoring a level crossing",
      "jumping a level crossing"
     ],
     "Driving off-road without permission",
     [
+     "Using a SORN vehicle on the road",
+     "SORN"
+    ],
+    [
      "Drink cycling",
      "cycling drunk"
     ],
     "Driving on a cycle track",
     "Stopping on a clearway",
+    [
+     "Permitting no insurance",
+     "allowing someone to drive uninsured"
+    ],
     [
      "Failing to give police your name and address",
      "failing to give your details"
@@ -7578,19 +7709,24 @@
      "not showing your licence"
     ],
     "Obstructing a vehicle inspection",
+    "Refusing a blood test analysis",
     "Carrying a passenger on a bicycle",
     "Drinking alcohol supervising a learner",
+    "Exceeding passenger vehicle speed limit",
     "Failing to stop at a school crossing",
     "Broken wipers",
     "Broken speedometer",
+    "Exceeding the speed limit for the type of vehicle",
     "Broken horn",
     "Leaking fuel",
     [
      "Driving with an obscured number plate",
      "missing number plate"
     ],
+    "Causing death by careless driving when unfit through drink",
     "Failing to notify DVLA of a disability",
     "Using a vehicle without a test certificate",
+    "Causing death by careless driving when unfit through drugs",
     "Attempting to steal a car",
     [
      "Driving a goods vehicle without a licence",

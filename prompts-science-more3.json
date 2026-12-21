@@ -17896,7 +17896,8 @@
      "Cruciate ligament",
      "anterior cruciate ligament",
      "anterior cruciate ligament injury",
-     "ruptured ACL"
+     "ruptured ACL",
+     "ACL tear"
     ],
     [
      "Hamstring injury",
@@ -17905,7 +17906,10 @@
      "hammy",
      "tight hamstring"
     ],
-    "Tennis elbow",
+    [
+     "Tennis elbow",
+     "Lateral epicondylitis"
+    ],
     [
      "Shin splints",
      "sore shins"
@@ -17924,13 +17928,13 @@
     ],
     [
      "Dislocation",
-     "Dislocated shoulder"
+     "Dislocated shoulder",
+     "Shoulder dislocation",
+     "Popped shoulder"
     ],
     [
      "Achilles tendonitis",
      "Achilles tendon injury",
-     "Torn Achilles",
-     "Ruptured Achilles",
      "Achilles injury",
      "Achilles"
     ],
@@ -17950,10 +17954,15 @@
      "Runner's knee",
      "jogger's knee"
     ],
-    "Golfer's elbow",
+    [
+     "Golfer's elbow",
+     "Medial epicondylitis"
+    ],
     [
      "Groin strain",
-     "Groin injury"
+     "Groin injury",
+     "Groin pull",
+     "Pulled groin"
     ],
     [
      "Rotator cuff injury",
@@ -17971,7 +17980,8 @@
     ],
     [
      "Cartilage tear",
-     "Torn meniscus"
+     "Torn meniscus",
+     "Torn cartilage"
     ],
     "Stress fracture",
     [
@@ -17992,19 +18002,26 @@
     ],
     [
      "Sports hernia",
-     "Hernia"
+     "Hernia",
+     "Sportsman's groin"
     ],
     "Jumper's knee",
     [
      "Calf strain",
-     "Pulled calf"
+     "Pulled calf",
+     "Calf pull"
     ],
     [
      "Metatarsal fracture",
-     "Broken metatarsal"
+     "Broken metatarsal",
+     "Fractured metatarsal",
+     "Metatarsal"
     ],
     "Broken nose",
-    "Cauliflower ear",
+    [
+     "Cauliflower ear",
+     "Wrestler's ear"
+    ],
     [
      "Dead leg",
      "thigh bruise",
@@ -18018,7 +18035,8 @@
     "Back spasm",
     [
      "Ligament damage",
-     "Torn ligament"
+     "Torn ligament",
+     "Torn ligaments"
     ],
     [
      "Broken collarbone",
@@ -18026,12 +18044,21 @@
      "Clavicle fracture",
      "Broken clavicle"
     ],
-    "Broken ankle",
+    [
+     "Broken ankle",
+     "Ankle fracture",
+     "Fractured ankle"
+    ],
     [
      "Torn hamstring",
-     "Hamstring strain"
+     "Hamstring strain",
+     "Hamstring tear"
     ],
-    "Broken wrist",
+    [
+     "Broken wrist",
+     "Wrist fracture",
+     "Fractured wrist"
+    ],
     [
      "Broken finger",
      "Finger fracture",
@@ -18050,20 +18077,23 @@
      "Twisted ankle",
      "Ankle sprain",
      "inversion sprain",
-     "Rolled ankle"
+     "Rolled ankle",
+     "Turned ankle"
     ],
     [
      "Torn muscle",
      "Muscle tear",
      "Muscle pull"
     ],
-    "Groin pull",
-    "Torn cartilage",
     [
      "Torn calf",
      "Calf tear"
     ],
-    "Achilles rupture",
+    [
+     "Achilles rupture",
+     "Torn Achilles",
+     "Ruptured Achilles"
+    ],
     "ACL injury",
     "MCL injury",
     "PCL injury",
@@ -18084,11 +18114,16 @@
     "Stinger",
     "Burner",
     "Shoulder impingement",
-    "Labral tear",
+    [
+     "Labral tear",
+     "Torn labrum"
+    ],
     "SLAP tear",
     "AC joint separation",
-    "Separated shoulder",
-    "Shoulder separation",
+    [
+     "Separated shoulder",
+     "Shoulder separation"
+    ],
     "Swimmer's shoulder",
     "Thrower's elbow",
     "Little League elbow",
@@ -18112,9 +18147,9 @@
     "Carpal tunnel syndrome",
     [
      "Iliotibial band syndrome",
-     "ITBS"
+     "ITBS",
+     "IT band syndrome"
     ],
-    "IT band syndrome",
     [
      "Patellar tendonitis",
      "Patellar tendinopathy"
@@ -18122,7 +18157,6 @@
     "Osgood-Schlatter disease",
     "Sever's disease",
     "Hip pointer",
-    "Pulled groin",
     "Osteitis pubis",
     "Gilmore's groin",
     "Piriformis syndrome",
@@ -18182,11 +18216,17 @@
      "Stitch",
      "side stitch"
     ],
-    "Muscle soreness",
+    [
+     "Sore muscles",
+     "aching muscles",
+     "aches and pains",
+     "stiffness",
+     "muscle stiffness",
+     "Muscle soreness"
+    ],
     "DOMS",
     "Medial tibial stress syndrome",
     "Tibial stress fracture",
-    "Fractured metatarsal",
     [
      "Fifth metatarsal fracture",
      "Jones fracture"
@@ -18195,8 +18235,10 @@
     "High ankle sprain",
     "Torn rotator cuff",
     "Bicep tear",
-    "Pec tear",
-    "Torn pectoral",
+    [
+     "Pec tear",
+     "Torn pectoral"
+    ],
     "Quad strain",
     "Dead arm",
     "Charley horse",
@@ -18212,6 +18254,11 @@
     "Second impact syndrome",
     "Inguinal hernia",
     "Testicular injury",
+    [
+     "Cricked neck",
+     "Ricked neck",
+     "Crick in the neck"
+    ],
     "Kidney injury",
     "Ruptured spleen",
     "Collapsed lung",
@@ -18229,10 +18276,16 @@
      "Broken elbow",
      "Fractured elbow"
     ],
-    "Broken hip",
+    [
+     "Broken hip",
+     "Hip fracture"
+    ],
     "Broken back",
     "Broken neck",
-    "Fractured tibia",
+    [
+     "Fractured tibia",
+     "Tibial fracture"
+    ],
     "Fractured fibula",
     "Dislocated elbow",
     [
@@ -18260,6 +18313,10 @@
     [
      "Hip impingement",
      "FAI"
+    ],
+    [
+     "Back strain",
+     "Strained back"
     ],
     "Femoral stress fracture",
     "Osteochondritis dissecans",
@@ -18322,7 +18379,10 @@
     "Rower's rib",
     "Surfer's ear",
     "Swimmer's ear",
-    "Jogger's nipple",
+    [
+     "Jogger's nipple",
+     "Runner's nipple"
+    ],
     "Cyclist's palsy",
     "Saddle sores",
     "Snowboarder's ankle",
@@ -18346,7 +18406,6 @@
     "Bruised ribs",
     "Cracked rib",
     "Fractured vertebra",
-    "Torn ligaments",
     "Back pain",
     "Knee pain",
     "Shoulder pain",
@@ -18371,16 +18430,6 @@
      "femur fracture",
      "broken femur"
     ],
-    [
-     "Wrist fracture",
-     "Fractured wrist"
-    ],
-    [
-     "Ankle fracture",
-     "Fractured ankle"
-    ],
-    "Hip fracture",
-    "Tibial fracture",
     "Humerus fracture",
     "Maisonneuve fracture",
     "Rolando fracture",
@@ -18415,13 +18464,6 @@
     ],
     "Stress reaction",
     "Blood blister",
-    [
-     "Sore muscles",
-     "aching muscles",
-     "aches and pains",
-     "stiffness",
-     "muscle stiffness"
-    ],
     "Hyperextension",
     "Knee bursitis",
     [
@@ -40495,6 +40537,10 @@
     "22",
     "33",
     "44",
+    [
+     "0",
+     "zero"
+    ],
     "55",
     "66",
     "77",
@@ -41239,6 +41285,7 @@
     "Nine",
     "Ten",
     "Eleven",
+    "Ton-eighty",
     "Twelve",
     "Both",
     "Unity",
@@ -41274,6 +41321,7 @@
      "Octocentenary",
      "octocentennial"
     ],
+    "Four-pack",
     "Demisemiseptcentennial",
     "Quindecennial",
     "Vicennial",
@@ -41486,7 +41534,10 @@
      "Clay triangle"
     ],
     "Clamp",
-    "Boss",
+    [
+     "Boss",
+     "Bosshead"
+    ],
     [
      "Water bath",
      "Hot water bath"
@@ -41505,7 +41556,10 @@
      "Coverslip"
     ],
     "Slide",
-    "Wash bottle",
+    [
+     "Wash bottle",
+     "Squeezy bottle"
+    ],
     [
      "Pipette filler",
      "Pipette bulb"
@@ -41560,7 +41614,10 @@
     "Incubator",
     "Autoclave",
     "Colorimeter",
-    "pH meter",
+    [
+     "pH meter",
+     "pH probe"
+    ],
     "pH paper",
     "Data logger",
     "Light gate",
@@ -41628,6 +41685,7 @@
     "Heating mantle",
     "Oven",
     "Kiln",
+    "Choice chamber",
     "Chromatography paper",
     "Chromatography tank",
     "Capillary tube",
@@ -41660,6 +41718,7 @@
     "Dropping bottle",
     "Reagent bottle",
     "Specimen tube",
+    "Visking tubing",
     [
      "Eppendorf tube",
      "Microcentrifuge tube"
@@ -41693,6 +41752,7 @@
     "Petri dish lid",
     "Spreader",
     "Inoculating needle",
+    "Cork borer",
     "Biological safety cabinet",
     "Laminar flow cabinet",
     "Haemocytometer",
@@ -41762,6 +41822,10 @@
     "Bourdon gauge",
     "Bicycle pump",
     "Immersion heater",
+    [
+     "Deflagrating spoon",
+     "Combustion spoon"
+    ],
     "Joulemeter",
     "Polystyrene cup",
     [
@@ -41772,6 +41836,10 @@
     "Blue litmus paper",
     "Burette clamp",
     "Burette stand",
+    [
+     "Nichrome wire",
+     "Flame test wire"
+    ],
     "White tile",
     "Sieve",
     "Ring stand",
@@ -41785,6 +41853,7 @@
     ],
     "Lab apron",
     "Latex gloves",
+    "Hofmann voltameter",
     "Nitrile gloves",
     "Heat-resistant gloves",
     [
@@ -41796,6 +41865,7 @@
     "Timer",
     "Clock",
     "Stop clock",
+    "Kipp's apparatus",
     "Weighing boat",
     "Weighing bottle",
     "Weighing paper",
@@ -41806,6 +41876,10 @@
      "water aspirator"
     ],
     "Rotary evaporator",
+    [
+     "Molymod",
+     "Molecular model kit"
+    ],
     "First aid kit",
     "Spill kit",
     "Sharps bin",
@@ -41813,6 +41887,7 @@
     "Scissors",
     "Apron",
     "Tap",
+    "Solenoid",
     "Calculator",
     "Safety shower",
     "Scoopula",
@@ -41820,6 +41895,10 @@
     "Electromagnet",
     "Battery",
     "Wires",
+    [
+     "Metal block",
+     "Aluminium block"
+    ],
     "Circuit board",
     "Motor",
     "Solar cell",
@@ -41827,6 +41906,7 @@
     "Periodic table",
     "Telescope",
     "Hygrometer",
+    "Objective lens",
     "Anemometer",
     "Rain gauge",
     "Seismometer",
@@ -41834,6 +41914,7 @@
     "Analytical balance",
     "Gyroscope",
     "Bimetallic strip",
+    "Ticker tape",
     [
      "Electrodes",
      "electrode"
@@ -41844,6 +41925,10 @@
     "Cold finger",
     "Separatory funnel",
     "Furnace",
+    [
+     "Vacuum flask",
+     "Thermos flask"
+    ],
     "Refrigerator",
     "Freezer",
     "Gas chromatograph",
@@ -41854,6 +41939,7 @@
     "Mass spectrometer",
     "Spectrophotometer",
     "Cuvette",
+    "Dewar flask",
     "Refractometer",
     "Viscometer",
     "Vortex mixer",
@@ -41861,6 +41947,7 @@
     "Electron microscope",
     "Agar",
     "Bioreactor",
+    "Electric bell",
     "Capacitor",
     "Transformer",
     "Soldering iron",
@@ -41871,6 +41958,7 @@
     ],
     "Glass jar",
     "Glass plate",
+    "Buzzer",
     "Vial",
     [
      "Alcohol burner",
@@ -41886,6 +41974,7 @@
     "Oxygen sensor",
     "Carbon dioxide sensor",
     "Pressure sensor",
+    "Specimen jar",
     "Accelerometer",
     "Laptop",
     "Computer",
@@ -41897,6 +41986,7 @@
      "specific gravity bottle"
     ],
     "Barograph",
+    "Pond net",
     "Thermocouple",
     "Infrared thermometer",
     "Liquid crystal thermometer",
@@ -41904,6 +41994,7 @@
     "Magnesium ribbon",
     "Potentiometer",
     "Centrifuge tube",
+    "Beating tray",
     "Radiometer",
     "Transistor",
     "Filament lamp",
@@ -41914,6 +42005,10 @@
      "lux meter"
     ],
     "Stroboscope",
+    [
+     "Moth trap",
+     "Light trap"
+    ],
     "Pear-shaped flask",
     "Drying tube",
     "Compound microscope",
@@ -42162,12 +42257,17 @@
      "gas power station",
      "gas turbines"
     ],
-    "Oil",
+    [
+     "Oil",
+     "Crude oil",
+     "Petroleum"
+    ],
     [
      "Nuclear",
      "Nuclear power",
      "nuclear energy",
-     "atomic energy"
+     "atomic energy",
+     "Atomic power"
     ],
     [
      "Wind",
@@ -42175,7 +42275,8 @@
      "Wind turbines",
      "windmill",
      "wind energy",
-     "windmills"
+     "windmills",
+     "Wind farm"
     ],
     [
      "Solar",
@@ -42183,7 +42284,8 @@
      "Solar panels",
      "Photovoltaic",
      "Solar PV",
-     "solar energy"
+     "solar energy",
+     "Solar farm"
     ],
     [
      "Hydroelectric",
@@ -42191,7 +42293,8 @@
      "Hydropower",
      "Hydroelectricity",
      "hydroelectric dam",
-     "water power"
+     "water power",
+     "Dam"
     ],
     [
      "Tidal",
@@ -42215,7 +42318,10 @@
     ],
     "Biofuel",
     "Hydrogen",
-    "Peat",
+    [
+     "Peat",
+     "Turf"
+    ],
     [
      "Waste",
      "Energy from waste",
@@ -42237,9 +42343,19 @@
     ],
     "Fuel cells",
     "Fossil fuels",
-    "Renewables",
-    "Nuclear fission",
-    "Nuclear fusion",
+    [
+     "Renewables",
+     "Renewable energy",
+     "Green energy"
+    ],
+    [
+     "Nuclear fission",
+     "Fission"
+    ],
+    [
+     "Nuclear fusion",
+     "Fusion"
+    ],
     "Offshore wind",
     "Onshore wind",
     "Solar thermal",
@@ -42268,7 +42384,10 @@
     "Brown coal",
     "Shale gas",
     "Fracking",
-    "Fuel oil",
+    [
+     "Fuel oil",
+     "Heavy fuel oil"
+    ],
     "Kerosene",
     "Bagasse",
     "Straw",
@@ -42288,7 +42407,10 @@
     "Coal gas",
     "Refuse-derived fuel",
     "Sewage sludge",
-    "Chicken litter",
+    [
+     "Chicken litter",
+     "Poultry litter"
+    ],
     "Palm oil",
     "Vegetable oil",
     "Biodiesel",
@@ -42311,6 +42433,7 @@
      "CHP"
     ],
     "Diesel generator",
+    "Bioenergy",
     "Petrol generator",
     "Petrol",
     "Hand crank",
@@ -42377,6 +42500,10 @@
     "Wave farm",
     "Small hydro",
     "Pico hydro",
+    [
+     "Tyres",
+     "Tyre-derived fuel"
+    ],
     "Dynamic tidal power",
     "River",
     "Waterfall",
@@ -42396,6 +42523,7 @@
     ],
     "Energy crops",
     "Miscanthus",
+    "Coal mine methane",
     "Switchgrass",
     "Corn",
     "Maize",
@@ -42407,6 +42535,7 @@
     "Used cooking oil",
     "Wood waste",
     "Biochar",
+    "Coalbed methane",
     "Green hydrogen",
     "Methanol",
     "Ethanol",
@@ -42419,6 +42548,7 @@
     "Tritium",
     "Fast breeder reactor",
     "Pressurised water reactor",
+    "Orimulsion",
     "Molten salt reactor",
     "Radioactive decay",
     "Plutonium-238",
@@ -43028,12 +43158,14 @@
      "Reaction force",
      "Normal force",
      "Normal contact force",
-     "normal"
+     "normal",
+     "Reaction"
     ],
     [
      "Magnetic force",
      "Magnetism",
-     "magnet"
+     "magnet",
+     "Magnetic pull"
     ],
     [
      "Electrostatic force",
@@ -43068,15 +43200,18 @@
     ],
     [
      "Strong nuclear force",
-     "Strong force"
+     "Strong force",
+     "Strong interaction"
     ],
     [
      "Weak nuclear force",
-     "Weak force"
+     "Weak force",
+     "Weak interaction"
     ],
     [
      "Electromagnetic force",
-     "Electromagnetism"
+     "Electromagnetism",
+     "Electromagnetic interaction"
     ],
     [
      "Centrifugal force",
@@ -43086,7 +43221,10 @@
     "Surface tension",
     "Water resistance",
     "Contact force",
-    "Non-contact force",
+    [
+     "Non-contact force",
+     "Field force"
+    ],
     [
      "Electric force",
      "electricity"
@@ -43107,7 +43245,10 @@
     "Net force",
     "Balanced forces",
     "Unbalanced forces",
-    "Frictional force",
+    [
+     "Frictional force",
+     "Friction force"
+    ],
     "Static friction",
     "Kinetic friction",
     "Rolling resistance",
@@ -43118,8 +43259,14 @@
     "Van der Waals force",
     "Intermolecular force",
     "Hydrogen bonding",
-    "Adhesion",
-    "Cohesion",
+    [
+     "Adhesion",
+     "Adhesive force"
+    ],
+    [
+     "Cohesion",
+     "Cohesive force"
+    ],
     "Tidal force",
     "G-force",
     "Pressure",
@@ -43141,6 +43288,7 @@
     "Attraction",
     "Repulsion",
     "Electrostatic attraction",
+    "Water pressure",
     "Magnetic attraction",
     "Magnetic repulsion",
     "Aerodynamic force",
@@ -43152,7 +43300,10 @@
     "Tractive force",
     "Braking force",
     "Driving force",
-    "Muscular force",
+    [
+     "Muscular force",
+     "Muscle force"
+    ],
     "Tensile force",
     "Compressive force",
     "Stretching force",
@@ -43189,6 +43340,7 @@
     "Body force",
     "Surface force",
     "External force",
+    "Wind force",
     "Internal force",
     "Mechanical force",
     "Physical force",
@@ -43212,6 +43364,7 @@
      "Magnus force",
      "Magnus effect"
     ],
+    "Explosive force",
     "Stokes drag",
     "Air pressure",
     "Atmospheric pressure",
@@ -49038,9 +49191,9 @@
     ],
     [
      "Hérens",
-     "Hérens cattle"
+     "Hérens cattle",
+     "Eringer"
     ],
-    "Eringer",
     [
      "Bazadaise",
      "Bazadaise cattle"
@@ -49278,8 +49431,7 @@
     ],
     [
      "Dhanni",
-     "Dhanni cattle",
-     "Dhanni (cattle) cattle"
+     "Dhanni cattle"
     ],
     [
      "Lohani",
@@ -49385,8 +49537,7 @@
     ],
     [
      "Alambadi",
-     "Alambadi cattle",
-     "Alambadi (cattle) cattle"
+     "Alambadi cattle"
     ],
     [
      "Alatau",
@@ -49398,8 +49549,7 @@
     ],
     [
      "Albera",
-     "Albera cattle",
-     "Albera (cattle) cattle"
+     "Albera cattle"
     ],
     [
      "Alentejana",
@@ -49709,6 +49859,7 @@
      "Greek Shorthorn",
      "Greek Shorthorn cattle"
     ],
+    "Suffolk Dun",
     [
      "Greyman",
      "Greyman cattle"
@@ -49770,6 +49921,7 @@
      "Karan Swiss",
      "Karan Swiss cattle"
     ],
+    "Red Steppe",
     [
      "Kasaragod Dwarf",
      "Kasaragod Dwarf cattle"
@@ -49826,6 +49978,7 @@
      "Maraîchine",
      "Maraîchine cattle"
     ],
+    "Reggiana",
     [
      "Marinhoa",
      "Marinhoa cattle"
@@ -49882,6 +50035,7 @@
      "Murciana-Levantina",
      "Murciana-Levantina cattle"
     ],
+    "Rendena",
     [
      "Negra Andaluza",
      "Negra Andaluza cattle"
@@ -49938,6 +50092,7 @@
      "Preta",
      "Preta cattle"
     ],
+    "Nantaise",
     [
      "Pulikulam",
      "Pulikulam cattle"
@@ -49992,6 +50147,7 @@
      "Sanhe",
      "Sanhe cattle"
     ],
+    "Ansbach-Triesdorfer",
     [
      "Sayaguesa",
      "Sayaguesa cattle"
@@ -50051,6 +50207,10 @@
     [
      "Tudanca",
      "Tudanca cattle"
+    ],
+    [
+     "Qinchuan",
+     "Qinchuan cattle"
     ],
     [
      "Tyrol Grey",
@@ -50115,6 +50275,10 @@
      "American Breed cattle"
     ],
     [
+     "Nanyang",
+     "Nanyang cattle"
+    ],
+    [
      "Dwarf Lulu",
      "Dwarf Lulu cattle"
     ],
@@ -50131,8 +50295,8 @@
      "Droimeann cattle"
     ],
     [
-     "Tory Island Cattle",
-     "Tory Island Cattle cattle"
+     "Tory Island",
+     "Tory Island Cattle"
     ],
     [
      "Béarnaise",
@@ -50171,6 +50335,10 @@
      "Sardo Modicana cattle"
     ],
     [
+     "Luxi",
+     "Luxi cattle"
+    ],
+    [
      "Limiana",
      "Limiana cattle"
     ],
@@ -50184,13 +50352,11 @@
     ],
     [
      "Badri",
-     "Badri cattle",
-     "Badri (cattle) cattle"
+     "Badri cattle"
     ],
     [
      "Belahi",
-     "Belahi cattle",
-     "Belahi (cattle) cattle"
+     "Belahi cattle"
     ],
     [
      "Frieswal",
@@ -50218,12 +50384,15 @@
     ],
     [
      "Algarvia",
-     "Algarvia cattle",
-     "Algarvia (cattle) cattle"
+     "Algarvia cattle"
     ],
     [
      "Brava de Lide",
      "Brava de Lide cattle"
+    ],
+    [
+     "Jinnan",
+     "Jinnan cattle"
     ],
     [
      "Brava dos Açores",

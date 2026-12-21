@@ -21439,6 +21439,10 @@
     "130",
     "143",
     "156",
+    [
+     "0",
+     "zero"
+    ],
     "169",
     "182",
     "195"
@@ -25279,7 +25283,10 @@
      "centimetre ruler",
      "plastic ruler"
     ],
-    "Protractor",
+    [
+     "Protractor",
+     "Angle measurer"
+    ],
     [
      "Compass",
      "Pair of compasses",
@@ -25359,7 +25366,10 @@
     "French curve",
     "Stencil",
     "Tape measure",
-    "Trundle wheel",
+    [
+     "Trundle wheel",
+     "Measuring wheel"
+    ],
     [
      "Callipers",
      "Calipers"
@@ -25470,7 +25480,10 @@
     "Bar model",
     "Number fan",
     "Place value chart",
-    "Multiplication square",
+    [
+     "Multiplication square",
+     "Multiplication grid"
+    ],
     "Fraction strips",
     "Fraction tiles",
     "Algebra tiles",
@@ -25497,7 +25510,10 @@
     "Python",
     "Scratch",
     "Bee-Bot",
-    "Casio calculator",
+    [
+     "Casio calculator",
+     "fx-83"
+    ],
     "TI-84",
     "Basic calculator",
     "Adding machine",
@@ -25563,6 +25579,7 @@
     "Folding rule",
     "Steel rule",
     "Inch ruler",
+    "Photomath",
     [
      "Calculator app",
      "Phone calculator"
@@ -25589,6 +25606,7 @@
     "String",
     "Buttons",
     "Beads",
+    "Calculator watch",
     [
      "Coins",
      "money",
@@ -25621,6 +25639,7 @@
      "Laser distance measurer",
      "laser rangefinder"
     ],
+    "Maple",
     "Measuring rod",
     "Cubit rod",
     "Feeler gauge",
@@ -25640,6 +25659,7 @@
      "phone",
      "mobile phone"
     ],
+    "SPSS",
     "Visualiser",
     "Projector",
     "Programmable calculator",
@@ -25661,6 +25681,7 @@
      "Technical pen",
      "Rapidograph"
     ],
+    "R",
     "Ruling pen",
     "Chalk line",
     "Scale ruler",
@@ -47108,13 +47129,17 @@
     [
      "Core",
      "Barysphere",
-     "Centrosphere"
+     "Centrosphere",
+     "Earth's core"
     ],
     [
      "Crust",
      "Earth's crust"
     ],
-    "Mantle",
+    [
+     "Mantle",
+     "Earth's mantle"
+    ],
     "Inner core",
     "Outer core",
     "Troposphere",
@@ -47178,8 +47203,7 @@
     ],
     [
      "D'' layer",
-     "D double prime",
-     "D region"
+     "D double prime"
     ],
     [
      "Oceanic crust",
@@ -47192,7 +47216,9 @@
     "Soil",
     [
      "Tectonic plates",
-     "Crustal plates"
+     "Crustal plates",
+     "Plates",
+     "Lithospheric plates"
     ],
     [
      "Van Allen belts",
@@ -47252,12 +47278,14 @@
     "Inner core boundary",
     [
      "Sunlight zone",
-     "Epipelagic zone"
+     "Epipelagic zone",
+     "Photic zone"
     ],
     [
      "Twilight zone",
      "Mesopelagic zone"
     ],
+    "D region",
     [
      "Midnight zone",
      "Bathypelagic zone"
@@ -47272,6 +47300,7 @@
     "Pycnocline",
     "Mixed layer",
     "Sediment layer",
+    "Nife",
     "Permafrost",
     "Water table",
     "Aquifer",
@@ -47289,6 +47318,7 @@
     "A horizon",
     "B horizon",
     "C horizon",
+    "Benthic zone",
     "R horizon",
     "E horizon",
     "Humus",
@@ -47300,6 +47330,7 @@
     "Sublithospheric mantle",
     "Airglow layer",
     "Sodium layer",
+    "Aphotic zone",
     "Inversion layer",
     "Free atmosphere",
     "Surface layer",
@@ -49752,7 +49783,10 @@
      "RCS"
     ],
     "Cockpit",
-    "Window",
+    [
+     "Window",
+     "Porthole"
+    ],
     "Payload bay",
     [
      "Robotic arm",
@@ -49787,7 +49821,10 @@
     "Gimbal",
     "Lunar module",
     "Lander",
-    "Fins",
+    [
+     "Fins",
+     "Tail fin"
+    ],
     "Nose cone",
     [
      "Oxidiser tank",
@@ -49964,7 +50001,10 @@
     "Orion capsule",
     "Super Heavy",
     "Cupola",
-    "Hatch",
+    [
+     "Hatch",
+     "Escape hatch"
+    ],
     [
      "Retro rocket",
      "Retro-rockets"
@@ -49982,6 +50022,7 @@
     "Throat",
     "Avionics",
     "Transponder",
+    "Flight deck",
     "Inertial measurement unit",
     "Docking adapter",
     "Truss",
@@ -50015,7 +50056,10 @@
     "Vernier thrusters",
     "Attitude thrusters",
     "Cold gas thrusters",
-    "Ion thruster",
+    [
+     "Ion thruster",
+     "Ion engine"
+    ],
     "Hall thruster",
     "Solar sail",
     "Aeroshell",
@@ -50083,6 +50127,7 @@
     ],
     "Insulation foam",
     "Reinforced carbon-carbon",
+    "Mid-deck",
     "Nose cap",
     "Leading edge",
     "Hypersonic inflatable heat shield",
@@ -50100,6 +50145,7 @@
     "Magnetorquer",
     "Sun sensor",
     "Earth sensor",
+    "Stabilisers",
     "Horizon sensor",
     "Onboard computer",
     "Telemetry system",
@@ -50116,6 +50162,7 @@
     "Payload attach fitting",
     "Dispenser",
     "Deployer",
+    "Struts",
     "CubeSat dispenser",
     "Separation ring",
     "Marman clamp",
@@ -50136,6 +50183,7 @@
     "Stringers",
     "Ring frames",
     "Isogrid",
+    "Harness",
     "Monocoque",
     [
      "Composite overwrapped pressure vessel",
@@ -50156,6 +50204,7 @@
     "Androgynous docking system",
     "Grapple fixture",
     "Hatch window",
+    "Joystick",
     "Periscope",
     "Crew couch",
     "Control panel",
@@ -50172,6 +50221,7 @@
     "Mast",
     "Boom",
     "Magnetometer boom",
+    "Rutherford engine",
     "Science instruments",
     "Camera",
     "Rocker-bogie suspension",

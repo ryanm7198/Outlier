@@ -11770,9 +11770,18 @@
      "Microsoft",
      "surface"
     ],
-    "Lenovo",
-    "Acer",
-    "Asus",
+    [
+     "Lenovo",
+     "Legend"
+    ],
+    [
+     "Acer",
+     "Multitech"
+    ],
+    [
+     "Asus",
+     "ASUSTeK"
+    ],
     "Samsung",
     "Sony",
     "VAIO",
@@ -11796,7 +11805,10 @@
      "Micro-Star International"
     ],
     "Gigabyte",
-    "LG",
+    [
+     "LG",
+     "Goldstar"
+    ],
     "Huawei",
     "Medion",
     [
@@ -11855,7 +11867,11 @@
      "dixons advent"
     ],
     "Viglen",
-    "IBM",
+    [
+     "IBM",
+     "Big Blue",
+     "International Business Machines"
+    ],
     "Olivetti",
     [
      "Apricot",
@@ -11887,7 +11903,8 @@
     "Zenith",
     [
      "Digital Equipment Corporation",
-     "dec"
+     "dec",
+     "Digital"
     ],
     "Cray",
     [
@@ -11980,6 +11997,7 @@
      "tangerine"
     ],
     "Camputers",
+    "Nvidia",
     "Memotech",
     "Jupiter Cantab",
     [
@@ -12001,6 +12019,10 @@
     "Casio",
     "Canon",
     "Mitsubishi",
+    [
+     "Valve",
+     "Valve Corporation"
+    ],
     "Sanyo",
     "Yamaha",
     "Spectravideo",
@@ -12017,6 +12039,10 @@
     "Triumph-Adler",
     "Schneider",
     "Vobis",
+    [
+     "Palm",
+     "Palm Inc"
+    ],
     [
      "Be Inc.",
      "Be"
@@ -12038,6 +12064,7 @@
      "Sequent",
      "Sequent Computer Systems"
     ],
+    "JVC",
     "Convex",
     [
      "Thinking Machines",
@@ -12056,6 +12083,10 @@
     "Heathkit",
     "Ohio Scientific",
     "Mattel",
+    [
+     "Hewlett Packard Enterprise",
+     "HPE"
+    ],
     "Timex",
     "Everex",
     [
@@ -12071,6 +12102,10 @@
      "Tuxedo Computers",
      "tuxedo"
     ],
+    [
+     "Brother",
+     "Brother Industries"
+    ],
     "Star Labs",
     "Tongfang",
     [
@@ -12083,6 +12118,10 @@
     "Foxconn",
     "Chuwi",
     "Teclast",
+    [
+     "Cisco",
+     "Cisco Systems"
+    ],
     "Minisforum",
     "Beelink",
     "GEEKOM",
@@ -12092,6 +12131,7 @@
     "Supermicro",
     "Sord",
     "Exidy",
+    "Grundig",
     "Tatung",
     "Victor",
     "Columbia Data Products",
@@ -12101,6 +12141,10 @@
     "Haier",
     "Hasee",
     "Inspur",
+    [
+     "Oracle",
+     "Oracle Corporation"
+    ],
     "Getac",
     "Durabook",
     "Xerox",
@@ -12113,6 +12157,7 @@
     "Escom",
     "Maxdata",
     "Positivo",
+    "ViewSonic",
     "Action Computer Enterprise",
     "Advanced Logic Research",
     "Aftershock PC",
@@ -12143,145 +12188,254 @@
     "Elxsi",
     "Eurocom",
     "First International Computer",
+    "Handspring",
     "Foonly",
+    "Ayaneo",
     "Fortune Systems",
+    "Kyocera",
     "Four-Phase Systems",
     "GEC Computers",
+    "Pravetz",
     "Gimix",
+    [
+     "Zuse",
+     "Zuse KG"
+    ],
     "Gnat Computers",
+    "Acemagic",
     "Granville Technology",
     [
      "Grid Systems",
      "GRiD"
     ],
+    "EVGA",
     "HAL Computer Systems",
+    [
+     "VIA",
+     "VIA Technologies"
+    ],
     "Interdata",
+    "Wipro",
     [
      "Intertec",
      "Intertec Data Systems"
     ],
+    "Kontron",
     "Ithaca InterSystems",
     [
      "Kano",
      "Kano Computing"
     ],
+    "IGEL",
     "Kendall Square Research",
+    "Mouse Computer",
     "Lemote",
+    [
+     "Sapphire",
+     "Sapphire Technology"
+    ],
     [
      "Librex",
      "Librex Computer Systems"
     ],
     "Lisp Machines",
+    "Lite-On",
     "MPC Corporation",
+    "Chicony",
     "Magnuson Computer Systems",
+    "Magnavox",
     "MasPar",
+    "Philco",
     "Masscomp",
     [
      "Meiko",
      "Meiko Scientific"
     ],
+    "Raytheon",
     "Miles Gordon Technology",
+    "Remington Rand",
     "Modcomp",
+    [
+     "Harris",
+     "Harris Corporation"
+    ],
     "Monorail",
+    "Bendix",
     "Neoware",
     "North Star Computers",
+    "Friden",
     "Northgate Computer Systems",
+    [
+     "Eckert–Mauchly",
+     "Eckert-Mauchly Computer Corporation"
+    ],
     "Otrona",
+    "Engineering Research Associates",
     "Outbound Systems",
     "PolyMorphic Systems",
+    "Kenbak",
     "Puget Systems",
+    "Seattle Computer Products",
     "Q1 Corporation",
+    "Pertec",
     "RLX Technologies",
+    "CompuPro",
     "Regnecentralen",
     "Reply Corporation",
+    "Corvus Systems",
     "Ridge Computers",
+    "Computervision",
     [
      "Robotron",
      "VEB Robotron"
     ],
+    "Concurrent Computer Corporation",
     [
      "SWTPC",
      "Southwest Technical Products"
     ],
+    "nCUBE",
     "Sage Computer Technology",
     "Scientific Data Systems",
+    "Multiflow",
     "Smoke Signal Broadcasting",
+    "Solbourne",
     "Sugon",
+    "Iskra Delta",
     "Symbolics",
     [
      "Systime",
      "Systime Computers"
     ],
+    "Gradiente",
     [
      "Tadpole",
      "Tadpole Computer"
     ],
+    "Itautec",
     "Terak",
+    "Síragon",
     "Tiki Data",
+    "Kohjinsha",
     "Tyan",
     "Vector Graphic",
+    "Poqet",
     "Viatron",
+    "Xybernaut",
     "Whitechapel Computer Works",
+    "Zonbu",
     "Zeda Computers",
     "Zenith Data Systems",
+    "T-Platforms",
     [
      "Elitegroup",
      "Elitegroup Computer Systems"
     ],
+    "MCST",
     "Inventec",
+    [
+     "Dataindustrier",
+     "DIAB"
+    ],
     "International Computers and Tabulators",
+    "LanSlide Gaming PCs",
     [
      "VoodooPC",
      "Voodoo PC"
     ],
     "Biostar",
+    "Daisy Systems",
     "ASRock",
+    "Datavue",
     "Gericom",
+    "GO Corporation",
     "Goupil",
+    "IMLAC",
     "Norsk Data",
     "Luxor",
+    "Onyx Systems",
     "Altos",
+    "ROLM",
     [
      "Franklin",
      "Franklin Computer Corporation"
     ],
+    "Wicat",
     "VTech",
     "NCR",
+    "Varian Data Machines",
     "Pyramid Technology",
+    [
+     "Réalisation d'Études Électroniques",
+     "R2E"
+    ],
     "Stardent",
+    [
+     "Compagnie Internationale pour l'Informatique",
+     "CII"
+    ],
     "Ardent",
+    "Léanord",
     "Intergraph",
     "Evans & Sutherland",
+    "LogAbax",
     "Auspex",
+    "SEMS",
     "Alliant",
+    "Systemax",
     "Founder",
+    "ClearCube",
     "MiTAC",
     "BenQ",
+    "Chassis Plans",
     "AOpen",
+    "DFI",
     "Quantex",
+    "Soyo",
     "Oki",
     "Pioneer",
+    "zSpace",
     "TriGem",
+    "AG Neovo",
     "HCL",
+    "Aigo",
     "Xplore",
+    "ACube Systems",
     "Motion Computing",
     "OQO",
+    "Blue Chip Electronics",
     "HTC",
+    "CADO Systems",
     "Dolch",
+    "Cobalt Networks",
     "Bondwell",
     "Corona Data Systems",
+    "Micro Center",
     "Sirius Systems",
+    [
+     "Three Rivers Computer Corporation",
+     "PERQ"
+    ],
     "TeleVideo",
+    "Electronic Associates",
     "NComputing",
+    "Computer Research Corporation",
     "Ericsson",
     "Tandberg",
+    "Mohawk Data Sciences",
     "Psystar",
+    "Pandigital",
     "DayStar Digital",
+    "Parallan",
     "RCA",
+    "Sycor",
     "AT&T",
     "Bell & Howell",
+    "Teleram",
     "Microdata",
+    "Trilogy Systems",
     "Teradata",
+    "TRW",
     "Encore",
     "Floating Point Systems",
     "Olidata",
