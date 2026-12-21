@@ -551,15 +551,17 @@
     ],
     "Diaphragm",
     [
-     "Nose",
-     "nostrils"
+     "Nose"
     ],
     [
      "Nasal cavity",
      "nasal passage",
      "nasal passages"
     ],
-    "Mouth",
+    [
+     "Mouth",
+     "Oral cavity"
+    ],
     [
      "Pharynx",
      "throat"
@@ -591,12 +593,18 @@
      "Lobes",
      "lung lobes"
     ],
-    "Nasal hair",
-    "Nose hair",
-    "Turbinates",
-    "Nasal conchae",
-    "Septum",
-    "Nasal septum",
+    [
+     "Nasal hair",
+     "Nose hair"
+    ],
+    [
+     "Nasal conchae",
+     "Turbinates"
+    ],
+    [
+     "Nasal septum",
+     "Septum"
+    ],
     "Adenoids",
     "Tonsils",
     "Nasopharynx",
@@ -606,7 +614,13 @@
     "Thyroid cartilage",
     "Adam's apple",
     "Cricoid cartilage",
-    "Cartilage rings",
+    [
+     "Cartilage rings",
+     "Tracheal rings",
+     "Tracheal cartilage",
+     "C-shaped rings",
+     "Cartilage"
+    ],
     "Carina",
     "Primary bronchi",
     "Secondary bronchi",
@@ -627,15 +641,35 @@
     "Lower lobe",
     "Left lung",
     "Right lung",
-    "Hilum",
-    "Surfactant",
+    [
+     "Hilum",
+     "Lung hilum"
+    ],
+    [
+     "Surfactant",
+     "Pulmonary surfactant"
+    ],
     "Goblet cells",
-    "Type I pneumocytes",
-    "Type II pneumocytes",
-    "Alveolar macrophages",
+    [
+     "Type I pneumocytes",
+     "Type 1 alveolar cells",
+     "Type 1 pneumocytes"
+    ],
+    [
+     "Type II pneumocytes",
+     "Type 2 alveolar cells",
+     "Type 2 pneumocytes"
+    ],
+    [
+     "Alveolar macrophages",
+     "Dust cells"
+    ],
     "Phrenic nerve",
     "Chest",
-    "Chest wall",
+    [
+     "Chest wall",
+     "Thoracic wall"
+    ],
     [
      "Airways",
      "airway"
@@ -650,10 +684,17 @@
      "naris",
      "nares"
     ],
-    "Capillaries",
+    [
+     "Capillaries",
+     "Blood vessels"
+    ],
     "Pulmonary capillaries",
     "Alveolar capillaries",
-    "Mucus",
+    [
+     "Mucus",
+     "Snot",
+     "Phlegm"
+    ],
     "Mucous membrane",
     "Respiratory muscles",
     "Abdominal muscles",
@@ -702,66 +743,102 @@
      "sphenoidal sinus"
     ],
     [
+     "Palate",
+     "Roof of the mouth"
+    ],
+    [
      "Ethmoid sinus",
      "ethmoid sinuses",
      "ethmoidal air cells"
     ],
     "Superior nasal concha",
+    "Superior meatus",
     "Middle nasal concha",
     "Inferior nasal concha",
+    "Horizontal fissure",
     "Middle meatus",
     "Inferior meatus",
+    "Oblique fissure",
     "Nasal meatus",
     "Choanae",
+    [
+     "Apex of the lung",
+     "Lung apex"
+    ],
     "Nasal vestibule",
     "Olfactory epithelium",
+    "Cardiac notch",
     "Olfactory region",
     "Respiratory epithelium",
     "Respiratory mucosa",
+    [
+     "Trachealis muscle",
+     "Trachealis"
+    ],
     "Pseudostratified columnar epithelium",
     "Hard palate",
+    "Cricothyroid muscle",
     "Soft palate",
     "Arytenoid cartilage",
+    [
+     "Scalene muscles",
+     "Scalenes"
+    ],
     "Cricothyroid ligament",
     [
      "Vestibular folds",
      "false vocal cords"
     ],
+    "Sternocleidomastoid",
     "Rima glottidis",
     "Laryngeal inlet",
+    "Pectoralis minor",
     "Laryngeal prominence",
     "Hyoid bone",
+    "Aryepiglottic folds",
     "Segmental bronchi",
     "Lobar bronchi",
+    "Corniculate cartilage",
     [
      "Main bronchi",
      "main bronchus"
     ],
     "Right main bronchus",
+    "Cuneiform cartilage",
     "Left main bronchus",
     [
      "Club cells",
      "Clara cells"
     ],
+    "Carotid bodies",
     "Ciliated cells",
     "Basal cells",
+    "Costal pleura",
     "Pulmonary neuroendocrine cells",
     "Submucosal glands",
     "Smooth muscle",
+    [
+     "Alveolar septum",
+     "Alveolar wall"
+    ],
     "Elastic fibres",
     [
      "Respiratory centre",
      "respiratory center"
     ],
+    "Interstitium",
     "Medulla oblongata",
     "Pons",
+    "Laryngeal vestibule",
     "Chemoreceptors",
     [
      "Laryngeal nerve",
      "recurrent laryngeal nerve"
     ],
+    "Thyrohyoid membrane",
     "Vagus nerve",
     "Lung tissue",
+    "Vocal ligaments",
     "Lung parenchyma",
     "Central tendon",
     "Pharyngeal tonsil",
@@ -2153,7 +2230,10 @@
      "covid 19",
      "coronavirus",
      "covid19",
-     "SARS-CoV-2"
+     "SARS-CoV-2",
+     "Corona",
+     "Omicron",
+     "Delta variant"
     ],
     [
      "Influenza",
@@ -2168,7 +2248,8 @@
      "colds",
      "head cold",
      "man cold",
-     "sniffles"
+     "sniffles",
+     "Chest cold"
     ],
     [
      "Chickenpox",
@@ -2190,11 +2271,13 @@
     "Mumps",
     [
      "Shingles",
-     "herpes zoster"
+     "herpes zoster",
+     "Zoster"
     ],
     [
      "Polio",
-     "poliomyelitis"
+     "poliomyelitis",
+     "Infantile paralysis"
     ],
     [
      "Rubella",
@@ -2202,9 +2285,14 @@
     ],
     [
      "Ebola",
-     "Ebola haemorrhagic fever"
+     "Ebola haemorrhagic fever",
+     "Ebola virus",
+     "Ebola virus disease"
     ],
-    "Rabies",
+    [
+     "Rabies",
+     "Hydrophobia"
+    ],
     [
      "Hepatitis",
      "viral hepatitis"
@@ -2213,7 +2301,10 @@
      "Smallpox",
      "Variola"
     ],
-    "Yellow fever",
+    [
+     "Yellow fever",
+     "Yellow jack"
+    ],
     [
      "Dengue",
      "dengue fever",
@@ -2228,7 +2319,8 @@
     [
      "Bird flu",
      "avian flu",
-     "H5N1"
+     "H5N1",
+     "Avian influenza"
     ],
     [
      "Swine flu",
@@ -2242,9 +2334,14 @@
      "Stomach bug",
      "tummy bug",
      "stomach flu",
-     "gastric flu"
+     "gastric flu",
+     "Sickness bug",
+     "Tummy upset"
     ],
-    "Viral meningitis",
+    [
+     "Viral meningitis",
+     "Meningitis"
+    ],
     [
      "Roseola",
      "Exanthem subitum",
@@ -2260,7 +2357,11 @@
     ],
     [
      "Norovirus",
-     "winter vomiting bug"
+     "winter vomiting bug",
+     "Winter vomiting disease",
+     "Winter vomiting virus",
+     "Norwalk virus",
+     "Vomiting bug"
     ],
     "Rotavirus",
     [
@@ -2291,7 +2392,8 @@
     ],
     [
      "Lassa fever",
-     "Lassa"
+     "Lassa",
+     "Lassa virus"
     ],
     [
      "Marburg",
@@ -2301,7 +2403,8 @@
     ],
     [
      "Hand, foot and mouth disease",
-     "hand foot and mouth"
+     "hand foot and mouth",
+     "HFMD"
     ],
     [
      "Croup",
@@ -2310,7 +2413,8 @@
     "Bronchiolitis",
     [
      "West Nile virus",
-     "west nile fever"
+     "west nile fever",
+     "West Nile"
     ],
     "Chikungunya",
     "Hantavirus",
@@ -2335,16 +2439,32 @@
     "Hepatitis E",
     "Epstein-Barr virus",
     "Viral pneumonia",
-    "Viral conjunctivitis",
+    [
+     "Viral conjunctivitis",
+     "Conjunctivitis",
+     "Pink eye"
+    ],
     [
      "Encephalitis",
      "Viral encephalitis"
     ],
-    "Crimean-Congo haemorrhagic fever",
+    [
+     "Crimean-Congo haemorrhagic fever",
+     "Congo fever",
+     "CCHF",
+     "Crimean-Congo fever",
+     "Crimean-Congo hemorrhagic fever"
+    ],
     "Rift Valley fever",
     "Hantavirus pulmonary syndrome",
-    "Nipah virus",
-    "Hendra virus",
+    [
+     "Nipah virus",
+     "Nipah"
+    ],
+    [
+     "Hendra virus",
+     "Hendra"
+    ],
     "Lujo",
     [
      "Machupo",
@@ -2358,9 +2478,20 @@
     ],
     "Kyasanur Forest disease",
     "Omsk haemorrhagic fever",
-    "Sandfly fever",
-    "Oropouche",
+    [
+     "Sandfly fever",
+     "Pappataci fever",
+     "Phlebotomus fever"
+    ],
+    [
+     "Oropouche",
+     "Oropouche fever"
+    ],
     "Mayaro",
+    [
+     "Tonsillitis",
+     "Viral tonsillitis"
+    ],
     "O'nyong-nyong",
     "Ross River fever",
     "Barmah Forest virus",
@@ -2372,6 +2503,11 @@
     ],
     "Western equine encephalitis",
     "Venezuelan equine encephalitis",
+    [
+     "Ear infection",
+     "Otitis media",
+     "Middle ear infection"
+    ],
     "La Crosse encephalitis",
     "Powassan virus",
     "Usutu virus",
@@ -2381,6 +2517,10 @@
     "Subacute sclerosing panencephalitis",
     "Tropical spastic paraparesis",
     "Orf",
+    [
+     "Diarrhoea",
+     "Viral diarrhoea"
+    ],
     "Cowpox",
     "Vaccinia",
     "Alastrim",
@@ -2388,7 +2528,15 @@
     "Coxsackie",
     "Enterovirus D68",
     "Acute flaccid myelitis",
-    "Rhinovirus",
+    [
+     "Rhinovirus",
+     "Rhinovirus infection"
+    ],
+    [
+     "Sinusitis",
+     "Viral sinusitis",
+     "Sinus infection"
+    ],
     "Adenovirus infection",
     [
      "Parainfluenza",
@@ -2400,7 +2548,10 @@
      "HMPV",
      "metapneumovirus"
     ],
-    "Bocavirus",
+    [
+     "Bocavirus",
+     "Human bocavirus infection"
+    ],
     "Congenital rubella",
     "Congenital CMV",
     [
@@ -2408,6 +2559,12 @@
      "viral hemorrhagic fever"
     ],
     "Dengue haemorrhagic fever",
+    [
+     "Cat flu",
+     "Feline viral rhinotracheitis",
+     "Feline herpesvirus",
+     "Feline herpes"
+    ],
     "Long COVID",
     "Post-polio syndrome",
     "Hairy leukoplakia",
@@ -2423,6 +2580,7 @@
      "Hepatitis B",
      "hep b"
     ],
+    "Chest infection",
     [
      "Hepatitis C",
      "hep c"
@@ -2448,7 +2606,8 @@
     "Bluetongue",
     [
      "Myxomatosis",
-     "myxi"
+     "myxi",
+     "Mixy"
     ],
     [
      "Canine distemper",
@@ -2490,29 +2649,47 @@
      "Tobacco mosaic",
      "tobacco mosaic virus"
     ],
+    "Labyrinthitis",
     [
      "Schmallenberg virus",
      "schmallenberg"
     ],
     "Kennel cough",
+    "Vestibular neuritis",
     "Sore throat",
     "Laryngitis",
+    [
+     "Herpes gladiatorum",
+     "Scrumpox",
+     "Scrum pox"
+    ],
     "Bronchitis",
     "Pneumonia",
+    "Influenza B",
     "Hepatitis G",
+    [
+     "Pharyngitis",
+     "Viral pharyngitis"
+    ],
     "Cervical cancer",
     [
      "Canine influenza",
      "dog flu"
     ],
     [
-     "Feline calicivirus",
-     "feline viral rhinotracheitis"
+     "Adult T-cell leukaemia",
+     "Adult T-cell lymphoma",
+     "Adult T-cell leukemia"
+    ],
+    [
+     "Feline calicivirus"
     ],
     "Vesicular stomatitis",
+    "Anal cancer",
     [
      "Pseudorabies",
-     "Aujeszky's disease"
+     "Aujeszky's disease",
+     "Mad itch"
     ],
     [
      "Porcine reproductive and respiratory syndrome",
@@ -2520,82 +2697,161 @@
      "PRRS"
     ],
     [
+     "Throat cancer",
+     "Oropharyngeal cancer"
+    ],
+    [
      "Bovine viral diarrhoea",
      "BVD"
     ],
     "Marek's disease",
+    "Penile cancer",
     "Psittacine beak and feather disease",
+    [
+     "Feline infectious peritonitis",
+     "FIP"
+    ],
     "Tanapox",
     "Canine hepatitis",
+    [
+     "Feline panleukopenia",
+     "Feline infectious enteritis",
+     "Feline parvovirus",
+     "Feline distemper"
+    ],
     "Phocine distemper",
     "Sacbrood",
+    [
+     "Equine infectious anaemia",
+     "Swamp fever",
+     "EIA"
+    ],
     "Myocarditis",
     "Pericarditis",
+    "African horse sickness",
     "Burkitt lymphoma",
+    "Lumpy skin disease",
     "Merkel cell carcinoma",
-    "Nasopharyngeal carcinoma",
+    [
+     "Nasopharyngeal carcinoma",
+     "Nasopharyngeal cancer"
+    ],
+    [
+     "Peste des petits ruminants",
+     "Sheep and goat plague",
+     "PPR"
+    ],
     "Ramsay Hunt syndrome",
-    "Herpetic whitlow",
+    [
+     "Herpetic whitlow",
+     "Whitlow"
+    ],
+    "Swine vesicular disease",
     "Herpes simplex encephalitis",
     "Neonatal herpes",
+    "Borna disease",
     "Eczema herpeticum",
     [
      "Gingivostomatitis",
      "herpetic gingivostomatitis"
     ],
-    "Hepatocellular carcinoma",
+    [
+     "Squirrelpox",
+     "Squirrel pox"
+    ],
+    [
+     "Hepatocellular carcinoma",
+     "Liver cancer"
+    ],
+    [
+     "Fowlpox",
+     "Fowl pox"
+    ],
     [
      "Enteroviral infection",
-     "enterovirus"
+     "enterovirus",
+     "Enterovirus infection"
     ],
     "Echovirus",
-    "Astrovirus",
+    [
+     "Sheep pox",
+     "Sheeppox"
+    ],
+    [
+     "Astrovirus",
+     "Astrovirus infection"
+    ],
     "Torovirus",
+    "Border disease",
     "Condyloma",
     "Epidermodysplasia verruciformis",
+    "Infectious bronchitis",
     [
      "Focal epithelial hyperplasia",
      "Heck's disease"
     ],
+    [
+     "Gumboro disease",
+     "Infectious bursal disease"
+    ],
     "Severe fever with thrombocytopenia syndrome",
     "Heartland virus",
+    [
+     "Simian immunodeficiency virus",
+     "SIV"
+    ],
     "Bourbon virus",
     [
      "Guanarito",
      "Venezuelan haemorrhagic fever",
      "Venezuelan hemorrhagic fever"
     ],
+    "Alkhurma fever",
     [
      "Sabia",
      "Brazilian haemorrhagic fever",
      "Brazilian hemorrhagic fever"
     ],
     "Bwamba fever",
+    "Chapare",
     [
      "Sindbis fever",
      "Pogosta disease",
      "Sindbis"
     ],
+    "Andes virus",
     "Semliki Forest",
     "California encephalitis",
+    "Sin Nombre virus",
     "Jamestown Canyon",
     "Louping ill",
+    [
+     "Sudan virus disease",
+     "Sudan ebolavirus"
+    ],
     "Toscana virus",
     "Tahyna",
+    "Sapovirus",
     "Wesselsbron",
     "Simian foamy",
+    "Deformed wing virus",
     [
      "Monkey B virus",
      "B virus infection"
     ],
+    "Tulip breaking virus",
     [
      "Human T-lymphotropic virus",
      "HTLV",
-     "HTLV-1"
+     "HTLV-1",
+     "HTLV-1 infection",
+     "Human T-lymphotropic virus 1 infection"
     ],
     "H7N9",
+    "Cucumber mosaic virus",
     "H3N2",
     "H2N2",
+    "Barley yellow dwarf",
     "Influenza A",
     "Congenital varicella syndrome",
     "JC virus",
@@ -2605,23 +2861,14 @@
      "Kaposi's sarcoma",
      "Kaposi sarcoma"
     ],
-    "Oropouche fever",
-    "Rhinovirus infection",
-    "Enterovirus infection",
     [
      "Haemorrhagic fever with renal syndrome",
      "hemorrhagic fever with renal syndrome",
      "HFRS"
     ],
-    "Astrovirus infection",
     [
      "BK virus infection",
      "BK virus"
-    ],
-    "Human bocavirus infection",
-    [
-     "HTLV-1 infection",
-     "Human T-lymphotropic virus 1 infection"
     ]
    ]
   },

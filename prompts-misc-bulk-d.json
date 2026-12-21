@@ -1168,7 +1168,9 @@
      "PE",
      "Physical Education",
      "Gym",
-     "P.E."
+     "P.E.",
+     "Phys Ed",
+     "Games lesson"
     ],
     "French",
     [
@@ -1189,7 +1191,10 @@
      "RMPS",
      "Religious, Moral and Philosophical Studies",
      "RME",
-     "bible studies"
+     "bible studies",
+     "Religion",
+     "Religious Knowledge",
+     "RK"
     ],
     [
      "Biology",
@@ -1209,7 +1214,10 @@
     ],
     [
      "Computing",
-     "Computer Science"
+     "Computer Science",
+     "Computer Studies",
+     "Computing Science",
+     "Computing Studies"
     ],
     [
      "DT",
@@ -1219,7 +1227,9 @@
      "CDT",
      "Craft Design and Technology",
      "Techy",
-     "Tech"
+     "Tech",
+     "Techie",
+     "Technical"
     ],
     [
      "Home Economics",
@@ -1228,7 +1238,8 @@
      "Cookery",
      "Cooking",
      "Practical Cookery",
-     "Health and Food Technology"
+     "Health and Food Technology",
+     "Homecraft"
     ],
     [
      "Food Technology",
@@ -1305,7 +1316,8 @@
     "Sociology",
     [
      "Media Studies",
-     "Media"
+     "Media",
+     "Analysis of Media Content"
     ],
     "Dance",
     "Games",
@@ -1319,7 +1331,10 @@
      "Touch typing",
      "Keyboarding"
     ],
-    "Shorthand",
+    [
+     "Shorthand",
+     "Pitman shorthand"
+    ],
     "Resistant Materials",
     [
      "Graphics",
@@ -1352,7 +1367,8 @@
     [
      "Classics",
      "Classical Civilisation",
-     "Classical Studies"
+     "Classical Studies",
+     "Classical Literature"
     ],
     "Ancient History",
     [
@@ -1390,7 +1406,10 @@
      "Punjabi",
      "Panjabi"
     ],
-    "Bengali",
+    [
+     "Bengali",
+     "Bangla"
+    ],
     "Gujarati",
     [
      "Modern Hebrew",
@@ -1405,7 +1424,8 @@
      "Modern Languages",
      "MFL",
      "Languages",
-     "Modern Foreign Languages"
+     "Modern Foreign Languages",
+     "Community Languages"
     ],
     "Humanities",
     [
@@ -1428,6 +1448,7 @@
     "Anthropology",
     "Archaeology",
     "Thinking Skills",
+    "Study skills",
     "Critical Thinking",
     "General Studies",
     "Film Studies",
@@ -1441,6 +1462,7 @@
      "Engineering",
      "Engineering Science"
     ],
+    "Work experience",
     "Electronics",
     [
      "Child Development",
@@ -1459,6 +1481,7 @@
      "Agriculture",
      "Rural Science"
     ],
+    "Craft and Design",
     [
      "Horticulture",
      "Gardening"
@@ -1477,6 +1500,12 @@
     ],
     "Journalism",
     [
+     "Silent reading",
+     "Quiet reading",
+     "ERIC",
+     "Everyone reading in class"
+    ],
+    [
      "Environmental Science",
      "Environmental Studies"
     ],
@@ -1484,13 +1513,16 @@
      "Sex Education",
      "RSE",
      "Relationships and Sex Education",
-     "Sex Ed"
+     "Sex Ed",
+     "Sex and Relationships Education",
+     "RSHE"
     ],
     [
      "Careers",
      "Careers Education",
      "Careers guidance",
-     "CEIAG"
+     "CEIAG",
+     "Careers lessons"
     ],
     [
      "Handwriting",
@@ -1507,6 +1539,7 @@
      "Spelling and grammar"
     ],
     "Dictation",
+    "Music and Movement",
     [
      "Comprehension",
      "Reading comprehension"
@@ -1528,6 +1561,7 @@
      "Times tables"
     ],
     "Creative Writing",
+    "Dressing up",
     "Social Studies",
     "European Studies",
     "Learning for Life and Work",
@@ -1539,6 +1573,7 @@
      "Craft"
     ],
     "Embroidery",
+    "Finger painting",
     "Music Technology",
     [
      "Administration and IT",
@@ -1557,6 +1592,7 @@
     ],
     "Design and Manufacture",
     "People and Society",
+    "Painting and Decorating",
     "Health and Wellbeing",
     [
      "Lifeskills Maths",
@@ -1574,17 +1610,22 @@
     ],
     "Performing Arts",
     "Hair and Beauty",
+    "Spelling test",
     "Keep Fit",
     "Gymnastics",
     "Chess",
     "Etiquette",
     "Flower Arranging",
-    "Forest School",
+    [
+     "Forest School",
+     "Outdoor learning"
+    ],
     [
      "Nature Study",
      "Nature study",
      "Nature"
     ],
+    "Tutorial",
     [
      "Object lessons",
      "Object lesson"
@@ -1597,6 +1638,7 @@
     "Drawing",
     "Hygiene",
     "Elocution",
+    "Handball",
     "Mechanics",
     "Carpentry",
     "Bricklaying",
@@ -1604,18 +1646,28 @@
     "Engineering Drawing",
     "Motor Mechanics",
     "Rural Studies",
+    "Golf",
     "Animal Care",
     "Botany",
     "Zoology",
     "Ecology",
     "Natural History",
     "Physical Geography",
+    [
+     "Climbing",
+     "Rock climbing"
+    ],
     "Human Geography",
     "Local History",
     "World History",
     "British History",
     "Modern History",
     "Medieval History",
+    [
+     "Scottish country dancing",
+     "Ceilidh dancing",
+     "Social dancing"
+    ],
     "Robotics",
     [
      "Programming",
@@ -1626,6 +1678,10 @@
     "Bookkeeping",
     "Word Processing",
     "Parentcraft",
+    [
+     "Weight training",
+     "Weights"
+    ],
     "Housecraft",
     "Needlecraft",
     "Dressmaking",
@@ -1653,122 +1709,251 @@
     "Tennis",
     "Rounders",
     "Athletics",
+    "Care",
     "Cross Country",
     "Badminton",
+    "Childcare and Development",
     "Trampolining",
+    "Skills for Work",
     "Basketball",
+    "Employability",
     "Volleyball",
+    "Rural Skills",
     "Judo",
     "Fencing",
+    "Information Systems",
     [
      "Horse Riding",
      "riding"
     ],
+    "Information Processing",
     "Outdoor Education",
+    "Office Studies",
     "Debating",
     [
      "Public Speaking",
      "oracy"
     ],
+    "Global Perspectives",
     "Cooking and Nutrition",
+    "World Development",
     "Food and Nutrition",
+    "World Studies",
     "Communication Studies",
+    "Leadership",
     "Calligraphy",
     "Poetry",
+    [
+     "Duke of Edinburgh",
+     "DofE",
+     "Duke of Edinburgh's Award"
+    ],
     "Shakespeare",
+    [
+     "Handicraft",
+     "Handicrafts"
+    ],
     "Arts and Crafts",
+    "Leatherwork",
     "Electronic Products",
+    "Joinery",
     "Technical Studies",
     "Drawing and Painting",
+    "Welding",
     "Baking",
+    [
+     "Basket weaving",
+     "Basketry"
+    ],
     "Health Studies",
+    "Weaving",
     "Human Development",
     "Social Education",
+    "Housewifery",
     "Personal and Social Education",
+    "Mothercraft",
     "Road Safety",
+    [
+     "Laundry work",
+     "Laundry"
+    ],
     "Cycling Proficiency",
+    "Deportment",
     "Woodworking",
     "Metalworking",
+    "Manners",
     "Science Practical",
+    "Catechism",
     "Additional Science",
+    "Rhetoric",
     "Social Science",
+    "Logic",
     "First Aid",
     "Scots",
+    "Navigation",
     "Linguistics",
+    "Surveying",
     "Theology",
+    "Anatomy",
     "Dutch",
+    "Natural Science",
     "Hindi",
     "Cornish",
+    "Esperanto",
     "Writing",
+    "Sanskrit",
     "Literacy",
+    "Swedish",
     "Puppetry",
     "Orienteering",
+    "Modern Greek",
     "Table tennis",
+    "Welsh Literature",
     "Dodgeball",
+    "Irish dancing",
     "Circuit training",
+    "Squash",
     "Lacrosse",
     "Softball",
+    "Archery",
     "Aerobics",
+    "Rowing",
     "Country Dancing",
+    "Skiing",
     "Ballet",
+    "Sailing",
     "Modern Dance",
     "Maypole Dancing",
+    "Canoeing",
     "Percussion",
+    "Cheerleading",
     "Guitar",
+    "Karate",
     "Piano",
     "Violin",
+    "Boxing",
     "Trumpet",
+    "Discus",
     "Band",
+    "Javelin",
     "Musical Theatre",
+    "Shot put",
     "Design",
     "Vocabulary",
+    "Long jump",
     "Punctuation",
+    "High jump",
     "Essay Writing",
+    "Sprinting",
     "Letter Writing",
+    "Tag rugby",
     "Story Writing",
     "Book Club",
+    [
+     "Quick cricket",
+     "Kwik cricket"
+    ],
     "Play",
+    [
+     "Bench ball",
+     "Benchball"
+    ],
     "Role play",
+    "Acting",
     "Junk modelling",
+    "Fashion Design",
     "Sand and water play",
     "Show and share",
+    "Interior Design",
     "Nature walk",
+    "Web Design",
     "Revision",
+    [
+     "Game Design",
+     "Games Design"
+    ],
     "Study period",
     "Current Affairs",
+    "Systems and Control",
     "Bible Study",
+    "Stagecraft",
     "Prayer",
+    "Carpet time",
     "Collective worship",
+    "Nap time",
     "Maths Challenge",
     "Problem solving",
+    "Water play",
     "Fractions",
+    [
+     "Tables test",
+     "Times tables test"
+    ],
     "Long division",
+    [
+     "Colouring in",
+     "Colouring"
+    ],
     "Counting",
+    "Collage",
     "Shapes",
     "Telling the time",
+    "Papier mache",
     "Map reading",
+    "Hymn practice",
     "Online Safety",
+    [
+     "Learning Support",
+     "SEN support"
+    ],
     "Internet Safety",
     "Drugs Education",
+    "Quiet time",
     "Relationships Education",
+    [
+     "Cursive",
+     "Joined-up writing"
+    ],
     "Literature",
+    [
+     "Computer Aided Design",
+     "CAD"
+    ],
     "Nutrition",
+    "Vocational Studies",
     "Food Science",
     "Fashion",
+    "Preparation for Life and Work",
     "Digital Media",
+    "Ukulele",
     [
      "Finance",
      "financial education"
     ],
+    [
+     "Steel pans",
+     "Steel drums"
+    ],
     "Enterprise",
+    "Keyboard",
     "Retail",
     "Biblical Hebrew",
+    "Drums",
     "Foreign Languages",
+    "Flute",
     "Cantonese",
+    "Clarinet",
     "Welsh Baccalaureate",
+    "Cello",
     "Extended Project",
     "Creative and Media",
+    "Saxophone",
     "Core Maths",
+    [
+     "Bagpipes",
+     "Piping",
+     "Chanter"
+    ],
     "Applied Science",
     "Parenting",
     "Wellbeing",

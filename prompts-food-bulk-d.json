@@ -462,17 +462,22 @@
    "answers": [
     [
      "Orange",
-     "orange squash"
+     "orange squash",
+     "double orange"
     ],
     [
      "Blackcurrant",
      "blackcurrant squash",
      "blackcurrant cordial"
     ],
-    "Lemon",
+    [
+     "Lemon",
+     "lemon squash"
+    ],
     [
      "Summer fruits",
-     "summer fruit"
+     "summer fruit",
+     "summer fruits squash"
     ],
     [
      "Apple and blackcurrant",
@@ -482,24 +487,51 @@
      "Lime",
      "lime cordial"
     ],
-    "Elderflower",
-    "Orange and pineapple",
+    [
+     "Elderflower",
+     "elderflower cordial"
+    ],
+    [
+     "Orange and pineapple",
+     "Pineapple and orange",
+     "Pineapple orange"
+    ],
     [
      "Tropical",
      "tropical fruit",
-     "tropical twist"
+     "tropical twist",
+     "tropical fruits",
+     "tropical squash"
     ],
-    "Lemon and lime",
-    "Peach",
+    [
+     "Lemon and lime",
+     "Lime and lemon",
+     "Lime lemon"
+    ],
+    [
+     "Peach",
+     "peach squash"
+    ],
     "Peach and apricot",
     [
      "Apple",
      "apple squash"
     ],
     "Cherry",
-    "Cherry and berry",
-    "Raspberry",
-    "Strawberry",
+    [
+     "Cherry and berry",
+     "Cherries and berries",
+     "berries and Cherries",
+     "Cherries berries"
+    ],
+    [
+     "Raspberry",
+     "raspberry cordial"
+    ],
+    [
+     "Strawberry",
+     "strawberry squash"
+    ],
     [
      "Pink grapefruit",
      "grapefruit"
@@ -543,7 +575,11 @@
      "raspberry and strawberry"
     ],
     "Blood orange",
-    "Orange and mango",
+    [
+     "Orange and mango",
+     "Mango and orange",
+     "Mango orange"
+    ],
     [
      "Peach and raspberry",
      "raspberry and peach"
@@ -593,13 +629,20 @@
     ],
     "Elderflower and pear",
     "Pear",
-    "Rhubarb",
+    [
+     "Rhubarb",
+     "rhubarb cordial"
+    ],
+    "Blue raspberry",
     [
      "Rhubarb and ginger",
      "rhubarb ginger"
     ],
     "Rhubarb and custard",
-    "Ginger",
+    [
+     "Ginger",
+     "ginger cordial"
+    ],
     "Lemon and ginger",
     [
      "Ginger and lemongrass",
@@ -607,22 +650,45 @@
      "lemongrass and ginger"
     ],
     "Lemongrass",
-    "Rose",
+    "Peach and mango",
+    [
+     "Rose",
+     "rose cordial"
+    ],
     [
      "Rosehip",
      "rosehip syrup"
     ],
-    "Lavender",
-    "Mint",
+    [
+     "Lavender",
+     "lavender cordial"
+    ],
+    [
+     "Mint",
+     "mint cordial"
+    ],
     "Cucumber",
     [
      "Cucumber and mint",
      "cucumber mint",
      "mint and cucumber"
     ],
-    "Apple and mango",
-    "Apple and pear",
-    "Orange and passion fruit",
+    "Bitter lemon",
+    [
+     "Apple and mango",
+     "Mango and apple",
+     "Mango apple"
+    ],
+    [
+     "Apple and pear",
+     "Pear and apple",
+     "Pear apple"
+    ],
+    [
+     "Orange and passion fruit",
+     "Passion fruit and orange",
+     "Passion fruit orange"
+    ],
     [
      "Orange and peach",
      "orange peach"
@@ -632,10 +698,19 @@
      "grapefruit and Pineapple",
      "Pineapple grapefruit"
     ],
-    "Lime and mint",
+    [
+     "Lime and mint",
+     "Crushed lime and mint",
+     "mint and Crushed lime",
+     "Crushed lime mint"
+    ],
     [
      "Strawberry and lime",
      "strawberry lime"
+    ],
+    [
+     "Peppermint",
+     "peppermint cordial"
     ],
     "Raspberry and lime",
     "Cherry and pomegranate",
@@ -646,6 +721,7 @@
      "punch"
     ],
     "Fruit cocktail",
+    "Lingonberry",
     "Pink lemonade",
     "Lemonade",
     "Cola",
@@ -656,6 +732,7 @@
     ],
     "Lychee",
     "Guava",
+    "Ginger beer",
     "Papaya",
     "Coconut",
     "Banana",
@@ -678,6 +755,10 @@
     "Honey and lemon",
     "Spiced apple",
     [
+     "Aniseed",
+     "aniseed cordial"
+    ],
+    [
      "Apple and cinnamon",
      "crushed apple and cinnamon"
     ],
@@ -686,29 +767,32 @@
      "mulled punch"
     ],
     "Seville orange",
+    [
+     "Chokeberry",
+     "aronia"
+    ],
     "Clementine",
     "Mandarin",
     "Tangerine",
+    "Bilberry",
     "Satsuma",
     "Sherbet",
     "Sarsaparilla",
+    "Sea buckthorn",
     "Dandelion and burdock",
     "Cream soda",
     "Rosella",
+    "Dragon fruit",
     "Vimto",
     "Ribena",
     [
      "Orange and guava",
      "guava and orange"
     ],
+    "Vanilla",
     [
      "Strawberry and cherry",
      "strawberry cherry and lime"
-    ],
-    [
-     "Cherries and berries",
-     "berries and Cherries",
-     "Cherries berries"
     ],
     [
      "Blackberry and blueberry",
@@ -716,16 +800,12 @@
      "Blackberry blueberry"
     ],
     [
-     "Crushed lime and mint",
-     "mint and Crushed lime",
-     "Crushed lime mint"
-    ],
-    [
      "Rhubarb and apple",
      "apple and rhubarb",
      "Rhubarb apple"
     ],
     "Raspberry, orange and passion fruit",
+    "Strawberry and mint",
     "Cherry, raspberry and blackcurrant",
     [
      "Pineapple and passion fruit",
@@ -736,12 +816,17 @@
      "Winter berry",
      "winter spiced berry"
     ],
+    "Yuzu",
     "Spiced berry",
     "Summer berries",
     [
      "Fruit and barley",
      "barley and Fruit",
      "Fruit barley"
+    ],
+    [
+     "Sour cherry",
+     "morello cherry"
     ],
     [
      "Strawberry and elderflower",
@@ -757,6 +842,7 @@
      "raspberry and Blackcurrant",
      "Blackcurrant raspberry"
     ],
+    "Quince",
     [
      "Blackberry and raspberry",
      "Blackberry raspberry"
@@ -767,34 +853,11 @@
      "Elderflower raspberry"
     ],
     "Elderberry",
-    [
-     "Lime and lemon",
-     "Lime lemon"
-    ],
+    "Meadowsweet",
     [
      "Orange and lime",
      "lime and Orange",
      "Orange lime"
-    ],
-    [
-     "Mango and orange",
-     "Mango orange"
-    ],
-    [
-     "Mango and apple",
-     "Mango apple"
-    ],
-    [
-     "Pineapple and orange",
-     "Pineapple orange"
-    ],
-    [
-     "Passion fruit and orange",
-     "Passion fruit orange"
-    ],
-    [
-     "Pear and apple",
-     "Pear apple"
     ],
     [
      "Cherry and lime",
@@ -805,6 +868,7 @@
      "Cucumber and elderflower",
      "Cucumber elderflower"
     ],
+    "Lemon verbena",
     "Multivitamin",
     "Redcurrant",
     "Double strength orange",
@@ -812,6 +876,7 @@
      "Elderflower and elderberry",
      "elderflower elderberry"
     ],
+    "Tamarind",
     [
      "Pomegranate and elderflower",
      "pomegranate elderflower"
@@ -826,6 +891,7 @@
      "lemon mint",
      "mint and lemon"
     ],
+    "Apricot",
     [
      "Summer fruits barley",
      "fruit barley summer fruits"
