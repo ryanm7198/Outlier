@@ -371,6 +371,10 @@ def match_detail(pid, raw):
         hit = table.get(one)
         if hit:
             return hit, True
+    for many in plurals(pid, n):   # and the other way round: "strawberry" for Strawberries, "bun" for Buns
+        hit = table.get(many)
+        if hit and norm(hit) == many and not hit.isupper():   # the answer itself, not a surname ("wood" isn't Tiger Woods)
+            return hit, True
     for v in abbrev_forms(n):   # "Bond St", "Abbey Rd", "Mt Everest", "Saint Pauls" / "St Pauls"
         hit = table.get(v)
         if hit:
@@ -470,6 +474,24 @@ def singulars(n):
     if w.endswith("ies") and len(w) > 4:
         out.append(w[:-3] + "y")
     return [f"{head} {x}" if head else x for x in out]
+
+
+# Words whose plural is something else: a glass isn't glasses, and new isn't news.
+NOT_ONE_OF = set("glass new good custom arm mean short pant brief boxer draught spectacle trunk mas jean bras "
+                 "all it his her wa ha doe this ye new los pas bos pres".split())
+
+
+def plurals(pid, n):
+    """Every plural the last word of n could have, when it's a real word. Not for rhymes, where the exact word matters."""
+    w = n.rpartition(" ")[2]
+    if PROMPTS[pid]["one_word"] or len(w) < 3 or w not in WORDS or w in NOT_ONE_OF:
+        return []
+    out = [n + "s"]
+    if w.endswith(("s", "x", "z", "ch", "sh", "o")):
+        out.append(n + "es")
+    if w.endswith("y"):
+        out.append(n[:-1] + "ies")
+    return out
 
 
 def singular(w):
