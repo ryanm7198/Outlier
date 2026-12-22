@@ -211,7 +211,7 @@ input.code { text-transform: uppercase; letter-spacing: .3em; text-align: center
    across; they show 43 of them); the big ones listed here, and anyone in a mood, show the shoulders and outfit in full. */
 .av.ch { position: relative; border-radius: 30%; overflow: hidden; background: radial-gradient(circle at 50% 36%, var(--pb), var(--pe)); }
 .av.ch svg { position: absolute; left: -8.14%; top: 0; width: 116.28%; height: 116.28%; display: block; overflow: visible; }
-.cc-hero .av.ch svg, .you-head .av.ch svg, .pod .av.ch svg, .pod-floor .av.ch svg, #players .av.ch svg, .bp-av .av.ch svg,
+.cc-hero .av.ch svg, .pod .av.ch svg, .pod-floor .av.ch svg, #players .av.ch svg, .bp-av .av.ch svg,
 .tv-crowd .av.ch svg, .tv-ticks .av.ch svg, .tv-cur .av.ch svg, .av[class*="mood-"] svg { left: 0; width: 100%; height: 100%; }
 .unl-it[data-p="5"] .av.ch svg { left: -26%; top: -52%; width: 152%; height: 152%; }   /* an outfit's thumbnail looks at the outfit */
 #players .av { width: 44px; height: 44px; }
@@ -1014,12 +1014,9 @@ details.how .steps + .fine { margin-top: 14px; }
 .cta.row2 .btn.big small { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* You: personal stats and badges */
-.you-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px; }
-.you-head .av { width: 76px; height: 76px; }
 .you-name { min-width: 0; }
 .you-name b { display: block; font-size: 1.25rem; font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .you-name small { display: block; color: var(--muted); font-size: .8rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-@media (max-width: 420px) { .you-head { grid-template-columns: auto minmax(0, 1fr); } .you-head .btn { grid-column: 1 / -1; } }
 .stat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 @media (min-width: 640px) { .stat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .stat { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; min-width: 0; }
@@ -1498,3 +1495,10 @@ html.calm .emo-film .flash, html.calm .emo-food .heart { opacity: 1; }
 @keyframes emotwirl { to { transform: rotate(360deg); } }
 @keyframes emobat { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
 @keyframes emobelt { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+
+/* You page: the character stands large at the top, three main stats under it */
+.you-stage .you-name { position: relative; z-index: 1; text-align: center; }
+.you-stage .btn { position: relative; z-index: 1; width: 100%; max-width: 320px; }
+.stat-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#moreStats[hidden], #daily[hidden] { display: none; }
+.nextup .av.ch { width: 48px; height: 48px; flex: none; }

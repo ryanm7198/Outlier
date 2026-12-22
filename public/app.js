@@ -1774,14 +1774,14 @@ function soloMenu() {
   show(`${topbar('Quick game')}
     ${recent.length ? `<section class="sec"><h2 class="sec-h">Jump back in</h2><div class="recent">${recent.map((r, i) =>
       `<button class="recentbtn" data-i="${i}">${ic(CAT_ICON[selsOf(r).length === 1 ? (catOf(selsOf(r)[0][0]).parent || selsOf(r)[0][0]) : 'all'] || 'sparkles')}<span>${esc(pickLabel(r))}</span></button>`).join('')}</div></section>` : ''}
-    <section class="sec"><div id="picker"></div></section>
     <section class="sec settings"><div class="setting"><span>Difficulty</span>${levelSeg(soloLevel())}</div>
       <p class="fine" id="levelHint">${LEVEL_HINT[soloLevel()]}</p></section>
+    <section class="sec"><div id="picker"></div></section>
+    <button class="archrow" id="daily" hidden></button>
     ${ARCHROW()}
     ${SEEDBOX()}
-    <div class="cta row2">
+    <div class="cta">
       <button class="btn primary big" id="free"></button>
-      <button class="btn big" id="daily"></button>
     </div>`);
   const refresh = () => {
     const c = catOf(dailyCat(pick)), saved = store.get('outlier.daily.' + c.id);
@@ -1789,8 +1789,9 @@ function soloMenu() {
     const done = saved && saved.date === today && saved.done;
     const n = poolCount(pick);   // the categories themselves are listed in Your mix, so keep this line short
     $('#free').innerHTML = `${ic('play')}<span><b>Play</b><small>${n} ${selsOf(pick).length ? "in your mix" : "prompts"}</small></span>`;
-    $('#daily').innerHTML = `${ic(done ? 'check' : 'calendar')}<span><b>Daily</b><small>${esc(c.label)}${done ? ` · ${saved.total}` : ''}</small></span>`;
-    $('#daily').title = done ? `Daily seven · ${c.label}: played today (${saved.total} paces)` : `Daily seven · ${c.label}: same seven prompts for everyone today`;
+    // each category has a daily of its own; the main one is on the home screen, so it isn't repeated here
+    $('#daily').hidden = c.id === 'all';
+    $('#daily').innerHTML = `${ic(done ? 'check' : 'calendar')}<span>Today's daily: <b>${esc(c.label)}</b>${done ? ` · ${saved.total}` : ''}</span>${ic('right', 'chev')}`;
     $('#free').disabled = !poolCount(pick);
   };
   mountPicker($('#picker'), refresh);
@@ -4169,12 +4170,30 @@ function youPlusHTML(st) {
       <span class="num">${c.avgPoints}<small>avg score</small></span></li>`).join('')}</ul>` : '<p class="muted">Play a few prompts to see how you do in each category.</p>'}</section>`;
 }
 
+// What to aim for: the badge and the character item you're closest to, with how far along you are
+function nextUpHTML(st, name) {
+  const part = b => { const [a, n] = String(b.progress || '').split('/').map(Number); return n ? a / n : 0; };
+  const closest = (list, f) => list.reduce((best, x) => !best || f(x) > f(best) ? x : best, null);   // the easiest one on a tie
+  const badge = closest(st.badges.filter(b => !b.earned), part);
+  const have = store.get('outlier.unlocks', []), un = st.unlocks || {};
+  const count = it => ((it.sub ? (un.subs || {})[it.sub] : un[it.cat]) || {})[goalOf(it).key] || 0;
+  const item = closest(st.unlocks ? UNLOCKABLES.filter(it => !have.includes(itemKey(it))) : [], it => Math.min(1, count(it) / goalOf(it).n));
+  const row = (pic, title, sub, progress, share) => `<li>${pic}<span class="main"><b>${esc(title)}</b><small>${esc(sub)}</small>
+      <span class="cat-bar" aria-hidden="true"><i style="width:${(100 * share).toFixed(1)}%"></i></span></span><span class="num">${esc(progress)}</span></li>`;
+  const color = store.get('outlier.color', 0);
+  const rows = [
+    badge && row(`<span class="award-ic">${ic(badge.icon || 'trophy')}</span>`, badge.name, badge.desc, badge.progress, part(badge)),
+    item && row(item.emote ? avatar(name, color, BASE_LOOK, 'e-' + item.emote) : avatar(name, color, lookWith(BASE_LOOK, item.part, item.idx)),
+      item.name, itemGoal(item), `${count(item)}/${goalOf(item).n}`, Math.min(1, count(item) / goalOf(item).n))].filter(Boolean);
+  return rows.length ? `<section class="card"><h3>Next up</h3><ul class="rows catstats nextup">${rows.join('')}</ul></section>` : '';
+}
+
 async function youPage() {
   stopTimer();
   const name = store.get('outlier.name', '') || 'You';
   const head = `${topbar('You')}
-    <section class="you-head card">
-      ${avatar(name, store.get('outlier.color', 0), store.get('outlier.look'))}
+    <section class="cc-stage you-stage">
+      <div class="cc-hero">${avatar(name, store.get('outlier.color', 0), store.get('outlier.look'))}</div>
       <span class="you-name"><b>${esc(name)}</b><small>${me ? esc(me.email) : 'Stats saved on this device'}</small></span>
       <button class="btn slim" id="editChar">${ic('user')}<span>Edit character</span></button>
     </section>`;
@@ -4190,18 +4209,27 @@ async function youPage() {
   const card = (v, l) => `<div class="stat"><b>${v}</b><small>${l}</small></div>`;
   const got = st.badges.filter(b => b.earned).length;
   show(`${head}
-    <div class="stat-grid">
-      ${card(h.answers, 'Answers given')}${card(`${h.correctPct}%`, 'Right')}
-      ${card(h.outliers, 'Outliers found')}${card(h.avgPoints, 'Avg points')}
-      ${card(h.dailies, 'Dailies played')}${card(h.bestDaily, 'Best daily')}
+    <div class="stat-grid three">
+      ${card(h.outliers, 'Outliers found')}${card(h.avgPoints, 'Avg points')}${card(`${h.correctPct}%`, 'Right')}
+    </div>
+    <div class="stat-grid three" id="moreStats" hidden>
+      ${card(h.answers, 'Answers given')}${card(h.dailies, 'Dailies played')}${card(h.bestDaily, 'Best daily')}
       ${card(h.parties, 'Party games')}${card(h.partyWins, 'Party wins')}
     </div>
+    <button class="btn slim" id="allStats" aria-expanded="false" aria-controls="moreStats"><span>See all stats</span></button>
+    ${nextUpHTML(st, name)}
     ${h.rarest ? `<section class="card rarest"><small>Your rarest answer</small><b>${esc(h.rarest.answer)}</b>
       <span class="muted">${esc(h.rarest.prompt)} · only ${h.rarest.share}% said it${h.rarest.outlier ? ' · Outlier!' : ''}</span></section>` : ''}
     <section class="sec"><h2 class="sec-h">Badges <small class="muted">${got} of ${st.badges.length}</small></h2>
       <ul class="badges">${st.badges.map(badgeHTML).join('')}</ul></section>
     ${youPlusHTML(st)}`);
   wire();
+  $('#allStats').onclick = () => {
+    const more = $('#moreStats'), open = more.hidden;
+    more.hidden = !open;
+    $('#allStats').setAttribute('aria-expanded', open);
+    $('#allStats span').textContent = open ? 'Show fewer stats' : 'See all stats';
+  };
   if ($('#youPlus')) $('#youPlus').onclick = () => upsellScreen('See all your stats with Outlier Plus');
 }
 
