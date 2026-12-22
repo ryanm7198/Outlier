@@ -63,7 +63,7 @@ VAPID_PRIVATE = os.environ.get("OUTLIER_VAPID_PRIVATE", "").strip()   # its priv
 VAPID_SUB = os.environ.get("OUTLIER_VAPID_SUB", "").strip() or "mailto:hello@outliertrivia.app"   # who push services can contact
 PUSH = bool(webpush and VAPID_PUBLIC and VAPID_PRIVATE)
 REMIND_HOUR = 19   # UK time from which a streak at risk gets its one reminder of the day
-LOOK_RX = re.compile(r"[0-9a-z]{4,5}")   # a party character: head, eyes, mouth, hat, face (one character each)
+LOOK_RX = re.compile(r"[0-9a-z]{4,6}")   # a party character: head, eyes, mouth, hat, face, outfit (one character each)
 PASS_PREFIX = "pass:"   # pass accounts have no email; their "email" column is pass:<random>
 PLUS_EMAILS = {e.strip().lower() for e in os.environ.get("OUTLIER_PLUS_EMAILS", "").split(",") if e.strip()}   # always full access
 REF_DAYS = int(os.environ.get("OUTLIER_REF_DAYS", "30"))   # free Plus for a new player who comes in on a friend's invite link
@@ -2608,7 +2608,7 @@ def add_player(room, name, cid=None):
     used = {p["color"] for p in room["players"].values()}
     color = next((c for c in range(PLAYER_COLORS) if c not in used), room["seq"] % PLAYER_COLORS)
     room["players"][token] = {"n": room["seq"], "name": name, "score": 0, "answer": None, "last": time.time(),
-                              "double_left": True, "doubling": False, "picked": False, "color": color, "look": None}
+                              "double_left": True, "doubling": False, "picked": False, "color": color, "look": None, "outfit": None}
     room["players"][token]["cid"] = str(cid)[:64] if cid else None
     balance_teams(room)
     return token
@@ -3005,7 +3005,7 @@ def shared_state(room):
         "round": room["round"], "rounds": room["rounds"], "secs": room["secs"], "doubles": room["cat"] == "all",
         "label": describe(room["cat"], room["tags"]), "screens": len(live_screens(room)),
         "players": [{"n": p["n"], "name": p["name"], "score": p["score"], "online": online(p), "color": p["color"],
-                     "look": p.get("look"), "emote": p.get("emote"),
+                     "look": p.get("look"), "outfit": p.get("outfit"), "emote": p.get("emote"),
                      "answered": p["answer"] is not None, "picked": p["picked"] or not p["double_left"],
                      "doubleLeft": p["double_left"], "lives": p.get("lives", 0), "out": p.get("out", False), "team": p.get("team"),
                      "bonusAt": p.get("bonus_at", POTATO_BONUS), "bonusStep": p.get("bonus_step", POTATO_BONUS)} for p in room["players"].values()],
@@ -3435,10 +3435,12 @@ def api_post(path, body):
         if 0 <= c < PLAYER_COLORS and all(p["color"] != c for t, p in room["players"].items() if t != token):
             me["color"] = c
         return room_state(room, token)
-    if path == "/api/room/look":   # the player's little character: head, eyes, mouth, hat and face
+    if path == "/api/room/look":   # the player's little character: head, eyes, mouth, hat, face and outfit
         look = str(body.get("look") or "")
         if LOOK_RX.fullmatch(look):
-            room["players"][token]["look"] = look
+            # The outfit goes round on its own: a page from before outfits only understands looks of up to five
+            me, outfit = room["players"][token], look[5:] or str(body.get("outfit") or "")
+            me["look"], me["outfit"] = look[:5], outfit if re.fullmatch(r"[0-9a-z]", outfit) else None
         emote = str(body.get("emote") or "")
         if re.fullmatch(r"[a-z]{2,12}", emote):   # what they do on the podium
             room["players"][token]["emote"] = emote
