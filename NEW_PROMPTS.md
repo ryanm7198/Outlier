@@ -11,7 +11,8 @@ Why: checking 1,720 of the old questions turned up about 41,300 missing answers,
 3. **Get two blind lists.** Two helpers see only the question and rule, never the answers or sources, and write down everything players might type: everyday names, slang, brands, regional names.
 4. **Merge.** Every name from steps 2 and 3 becomes an answer, another spelling of one, or an entry in `rejected` with a reason. Put the answers in order from most to least obvious.
 5. **Search for gaps** (open questions). A third helper sees the merged list, splits the topic into at least 6 sections (decades, channels, countries, varieties, brands, age groups) and looks up each section in turn for what is missing. Everything they find is merged as in step 4 and recorded in `gaps`. Repeat with a fresh helper until a search adds no more than 5% of the list, noting each round's count in `gap_rounds`. In the trial one search was not enough.
-6. **Set at least 8 traps:** tempting wrong answers, close to the edge of the rule.
+   - Make the last round a **player round**: a helper writes 250 or more names a real British player would type, before seeing the list, and runs them through the game. Every right one that is refused goes in, and any that lands on the wrong answer gets split out.
+6. **Set at least 8 traps:** tempting wrong answers, close to the edge of the rule. If both judges pass a trap, look it up: it is usually a right answer and belongs in the list.
 7. **Get two judges.** Run `python prompt_proof.py sheet ID sheet.json`. Both see the question, the rule and the shuffled sheet, and nothing else.
    - The fair judge decides each item on its merits, looking up anything doubtful.
    - The sceptical judge splits the rule into clauses and tries to prove each item wrong against every one.

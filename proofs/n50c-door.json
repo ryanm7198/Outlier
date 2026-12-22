@@ -1,0 +1,7205 @@
+{
+ "text": "Name something with a door",
+ "rule": "Bare names, brands, idioms, slang and mild swearing count if they truly fit. Counts: buildings, rooms, vehicles, appliances, furniture and other things that have a door, or a part everyone calls a door (a doll's house counts). Does not count: things with only a lid, hatch, drawer, flap or curtain.",
+ "kind": "open",
+ "sources": [
+  {
+   "url": "https://en.wiktionary.org/wiki/door",
+   "names": [
+    "House",
+    "Car",
+    "Cupboard",
+    "Garage",
+    "Bedroom",
+    "Bathroom",
+    "Barn",
+    "Stable",
+    "Cellar",
+    "Fairy door",
+    "Bank",
+    "Church",
+    "Building",
+    "Advent calendar"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Door",
+   "names": [
+    "Closet",
+    "Room",
+    "Garage",
+    "Train",
+    "Toilet",
+    "School",
+    "Office",
+    "Shop",
+    "Plane",
+    "Cabinet",
+    "Church",
+    "Hotel",
+    "Hospital",
+    "Boat",
+    "Ship",
+    "Stable",
+    "Porch",
+    "Library",
+    "Palace",
+    "Train station",
+    "Vault",
+    "Villa",
+    "Hallway",
+    "Corridor",
+    "Temple",
+    "Mosque",
+    "Cathedral",
+    "Abbey",
+    "Monastery",
+    "Tomb",
+    "Mausoleum",
+    "College",
+    "Bar",
+    "Airlock",
+    "Refrigerator",
+    "Museum",
+    "Notre-Dame"
+   ]
+  },
+  {
+   "url": "https://dictionary.cambridge.org/dictionary/english/door",
+   "names": [
+    "House",
+    "Car",
+    "Bedroom",
+    "Bus",
+    "Train",
+    "Toilet",
+    "Office",
+    "Building",
+    "Barn",
+    "Stable",
+    "Library",
+    "Embassy"
+   ]
+  },
+  {
+   "url": "https://www.oxfordlearnersdictionaries.com/definition/english/door",
+   "names": [
+    "House",
+    "Car",
+    "Fridge",
+    "Room",
+    "Garage",
+    "Bedroom",
+    "Shop",
+    "Kitchen",
+    "Office",
+    "Flat",
+    "Building",
+    "Barn",
+    "Stable",
+    "Factory",
+    "Safe",
+    "Laundry"
+   ]
+  },
+  {
+   "url": "https://www.ldoceonline.com/dictionary/door",
+   "names": [
+    "House",
+    "Car",
+    "Fridge",
+    "Cupboard",
+    "Closet",
+    "Room",
+    "Oven",
+    "Garage",
+    "Bedroom",
+    "Bathroom",
+    "Train",
+    "Lift",
+    "Kitchen",
+    "Flat",
+    "Hotel",
+    "Building",
+    "Cottage",
+    "Cabin"
+   ]
+  },
+  {
+   "url": "https://kids.kiddle.co/Door",
+   "names": [
+    "House",
+    "Car",
+    "Building",
+    "Refrigerator",
+    "Garage",
+    "Church",
+    "Cage",
+    "Stable",
+    "Mosque",
+    "Cathedral",
+    "Monastery",
+    "Tomb",
+    "Mausoleum",
+    "Palace"
+   ]
+  },
+  {
+   "url": "https://www.bobvila.com/articles/types-of-doors/",
+   "names": [
+    "Closet",
+    "Garage",
+    "Bedroom",
+    "Shop",
+    "Office",
+    "Hotel",
+    "Living room",
+    "Restaurant",
+    "Cottage",
+    "Farmhouse",
+    "Department store",
+    "Laundry",
+    "Hallway"
+   ]
+  },
+  {
+   "url": "https://cdvi.co.uk/learning/what-is-door-automation",
+   "names": [
+    "Office",
+    "Hotel",
+    "Hospital",
+    "Laboratory",
+    "Care home",
+    "Supermarket",
+    "Shopping centre"
+   ]
+  },
+  {
+   "url": "https://www.designingbuildings.co.uk/wiki/Automatic_Door_Systems_for_Commercial_%26_Industrial_Properties%3A_Improve_Security%2C_Accessibility_%26_Efficiency",
+   "names": [
+    "Shopping centre",
+    "Office",
+    "Hotel",
+    "Warehouse",
+    "Factory"
+   ]
+  },
+  {
+   "url": "https://architectsdatafile.co.uk/?p=277825",
+   "names": [
+    "Hospice",
+    "Reception",
+    "Lobby"
+   ]
+  },
+  {
+   "url": "https://livingetc.com/ideas/interior-door-ideas",
+   "names": [
+    "Pantry",
+    "Utility room",
+    "Dining room",
+    "Living room",
+    "Hallway",
+    "Bedroom",
+    "Kitchen",
+    "En suite"
+   ]
+  },
+  {
+   "url": "https://www.wynnstay.co.uk/housing/galebreaker-agridoor-classic.html",
+   "names": [
+    "Milking parlour"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ferry",
+   "names": [
+    "Ferry"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Narrowboat",
+   "names": [
+    "Narrowboat"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Lamborghini",
+   "names": [
+    "Lamborghini"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Model_car",
+   "names": [
+    "Toy car"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Police_box",
+   "names": [
+    "Police box"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dog_crate",
+   "names": [
+    "Dog crate"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dairy",
+   "names": [
+    "Milking parlour"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Terraced_house",
+   "names": [
+    "Terraced house"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Single-family_detached_home",
+   "names": [
+    "Detached house"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Council_house",
+   "names": [
+    "Council house"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Staircase",
+   "names": [
+    "Stairwell"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dining_room",
+   "names": [
+    "Dining room"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bathroom",
+   "names": [
+    "En suite"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Walk-in_closet",
+   "names": [
+    "Walk-in wardrobe"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Changing_room",
+   "names": [
+    "Dressing room"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Server_room",
+   "names": [
+    "Server room"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Recording_studio",
+   "names": [
+    "Recording studio"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Padded_cell",
+   "names": [
+    "Padded cell"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hotel",
+   "names": [
+    "Hotel room"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/China_cabinet",
+   "names": [
+    "China cabinet"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cabinetry",
+   "names": [
+    "Drinks cabinet"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bookcase",
+   "names": [
+    "Bookcase"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Secretary_desk",
+   "names": [
+    "Bureau"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pharmacy_%28shop%29",
+   "names": [
+    "Chemist"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dumbwaiter",
+   "names": [
+    "Dumb waiter"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Indoor_tanning",
+   "names": [
+    "Tanning booth"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hogwarts",
+   "names": [
+    "Hogwarts"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Secret_Garden",
+   "names": [
+    "Secret garden"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Faraway_Tree",
+   "names": [
+    "Magic Faraway Tree"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Monsters%2C_Inc.",
+   "names": [
+    "Monsters Inc"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Let%27s_Make_a_Deal",
+   "names": [
+    "Let's Make a Deal"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Refrigerator",
+   "names": [
+    "Mini fridge",
+    "Fridge freezer"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Smart_Fortwo",
+   "names": [
+    "Smart car"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Accessible_bathtub",
+   "names": [
+    "Walk-in bath"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/London_Underground_rolling_stock",
+   "names": [
+    "Tube"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Armored_car_(valuables)",
+   "names": [
+    "Armoured car"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Western_saloon",
+   "names": [
+    "Saloon"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Double-decker_bus",
+   "names": [
+    "Double decker bus"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hatchback",
+   "names": [
+    "Hatchback"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sedan_(automobile)",
+   "names": [
+    "Saloon car"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Station_wagon",
+   "names": [
+    "Estate car"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Convertible",
+   "names": [
+    "Convertible"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/SUV",
+   "names": [
+    "SUV"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pickup_truck",
+   "names": [
+    "Pickup truck"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Range_Rover",
+   "names": [
+    "Range Rover"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Land_Rover_Defender",
+   "names": [
+    "Land Rover"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle",
+   "names": [
+    "VW Beetle"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Tesla_Model_X",
+   "names": [
+    "Tesla"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Rolls-Royce_Phantom_VIII",
+   "names": [
+    "Rolls-Royce"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Reliant_Robin",
+   "names": [
+    "Reliant Robin"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_2CV",
+   "names": [
+    "Citroen 2CV"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Carriage",
+   "names": [
+    "Horse-drawn carriage"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vardo_(Romani_wagon)",
+   "names": [
+    "Gypsy caravan"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Litter_(vehicle)",
+   "names": [
+    "Sedan chair"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Eurostar",
+   "names": [
+    "Eurostar"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Shinkansen",
+   "names": [
+    "Bullet train"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Trolleybus",
+   "names": [
+    "Trolleybus"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Boxcar",
+   "names": [
+    "Goods wagon"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Brake_van",
+   "names": [
+    "Guard's van"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Business_jet",
+   "names": [
+    "Private jet"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Concorde",
+   "names": [
+    "Concorde"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cargo_aircraft",
+   "names": [
+    "Cargo plane"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bomb_bay",
+   "names": [
+    "Bomber"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter",
+   "names": [
+    "Space Shuttle"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Boathouse",
+   "names": [
+    "Boathouse"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bothy",
+   "names": [
+    "Bothy"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Oast_house",
+   "names": [
+    "Oast house"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dovecote",
+   "names": [
+    "Dovecote"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fallout_shelter",
+   "names": [
+    "Fallout shelter"
+   ]
+  },
+  {
+   "url": "https://housingmmonline.co.uk/?p=347061",
+   "names": [
+    "Boiler room",
+    "Storeroom",
+    "Plant room",
+    "Maisonette"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Closet",
+   "names": [
+    "Linen cupboard"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fume_hood",
+   "names": [
+    "Fume cupboard"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bank_vault",
+   "names": [
+    "Strongroom"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gun_safe",
+   "names": [
+    "Gun cabinet"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vestibule_(architecture)",
+   "names": [
+    "Vestibule"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Confectionery_store",
+   "names": [
+    "Sweet shop"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Apple_Store",
+   "names": [
+    "Apple Store"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/White_House",
+   "names": [
+    "White House"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Crematorium",
+   "names": [
+    "Crematorium"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Westminster_Abbey",
+   "names": [
+    "Westminster Abbey"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/United_States_Bullion_Depository",
+   "names": [
+    "Fort Knox"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Priest_hole",
+   "names": [
+    "Priest hole"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Secret_passage",
+   "names": [
+    "Secret passage",
+    "Penthouse"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vivarium",
+   "names": [
+    "Vivarium"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hangar",
+   "names": [
+    "Hangar"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Self_storage",
+   "names": [
+    "Storage unit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Parcel_locker",
+   "names": [
+    "Parcel locker"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Diving_chamber",
+   "names": [
+    "Decompression chamber"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Noah's_Ark",
+   "names": [
+    "Noah's Ark"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Alice's_Adventures_in_Wonderland",
+   "names": [
+    "Alice in Wonderland"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Friends",
+   "names": [
+    "Friends apartment"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Winchester_Mystery_House",
+   "names": [
+    "Winchester Mystery House"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pillar_box",
+   "names": [
+    "Postbox"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Studio_apartment",
+   "names": [
+    "Studio flat"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Windsor_Castle",
+   "names": [
+    "Windsor Castle"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Royal_Albert_Hall",
+   "names": [
+    "Royal Albert Hall"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Black_Rod",
+   "names": [
+    "House of Commons"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cruise_ship",
+   "names": [
+    "Cruise ship"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Titanic",
+   "names": [
+    "Titanic"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Steam_locomotive",
+   "names": [
+    "Steam train"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+   "names": [
+    "Ford"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/BMW",
+   "names": [
+    "BMW"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz",
+   "names": [
+    "Mercedes"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Audi",
+   "names": [
+    "Audi"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Butterfly_doors",
+   "names": [
+    "Ferrari",
+    "Bugatti",
+    "McLaren"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Porsche",
+   "names": [
+    "Porsche"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Scissor_doors",
+   "names": [
+    "Sports car"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Minivan",
+   "names": [
+    "People carrier"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fiat_500",
+   "names": [
+    "Fiat 500"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cupboard",
+   "names": [
+    "Stationery cupboard"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pocket_door",
+   "names": [
+    "Music room"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Escape_room",
+   "names": [
+    "Escape room"
+   ]
+  },
+  {
+   "url": "https://northernpolytunnels.co.uk/product/commercial-sliding-door-kit/",
+   "names": [
+    "Polytunnel"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Crystal_Maze",
+   "names": [
+    "Crystal Maze"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Notting_Hill_(film)",
+   "names": [
+    "Notting Hill"
+   ]
+  },
+  {
+   "url": "https://www.cinch.co.uk/guides/choosing-a-car/best-five-door-hatchback",
+   "names": [
+    "Volkswagen",
+    "Peugeot",
+    "Renault",
+    "Skoda",
+    "Volkswagen Golf",
+    "Vauxhall Astra",
+    "Honda Civic",
+    "Renault Clio"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vauxhall_Motors",
+   "names": [
+    "Vauxhall"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Toyota",
+   "names": [
+    "Toyota"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Honda",
+   "names": [
+    "Honda"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nissan_Micra",
+   "names": [
+    "Nissan"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Volvo_240",
+   "names": [
+    "Volvo"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Jaguar_Cars",
+   "names": [
+    "Jaguar"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kia",
+   "names": [
+    "Kia"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Jeep",
+   "names": [
+    "Jeep"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bentley",
+   "names": [
+    "Bentley"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin",
+   "names": [
+    "Aston Martin"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ford_Focus",
+   "names": [
+    "Ford Focus"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vauxhall_Corsa",
+   "names": [
+    "Vauxhall Corsa"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ford_Escort_(Europe)",
+   "names": [
+    "Ford Escort"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ford_Mustang",
+   "names": [
+    "Ford Mustang"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hummer_H1",
+   "names": [
+    "Hummer"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Coupé",
+   "names": [
+    "Coupe"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Car_door",
+   "names": [
+    "Racing car"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ford_Transit",
+   "names": [
+    "Ford Transit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Boeing_747",
+   "names": [
+    "Boeing 747"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kindergarten",
+   "names": [
+    "Nursery school"
+   ]
+  },
+  {
+   "url": "https://sentence.yourdictionary.com/door",
+   "names": [
+    "Motel",
+    "Wine cellar",
+    "Ballroom"
+   ]
+  },
+  {
+   "url": "https://www.tuin.co.uk/dan-shepherd-hut/",
+   "names": [
+    "Shepherd's hut"
+   ]
+  },
+  {
+   "url": "https://www.coolingpost.com/uk-news/aldi-uk-commits-to-fridge-doors-2/",
+   "names": [
+    "Aldi"
+   ]
+  },
+  {
+   "url": "https://www.grocerygazette.co.uk/2021/11/09/supermarket-fridge-greener/",
+   "names": [
+    "Asda",
+    "Co-op"
+   ]
+  },
+  {
+   "url": "https://www.lbc.co.uk/article/man-in-his-30s-fatally-injured-after-suv-crashes-into-lidl-supermarket-5HjdkP2_2/",
+   "names": [
+    "Lidl"
+   ]
+  },
+  {
+   "url": "https://buildingcentre.co.uk/news/articles/morrisons-stowmarket",
+   "names": [
+    "Morrisons"
+   ]
+  },
+  {
+   "url": "https://uk.news.yahoo.com/heartless-thieves-smash-door-coventry-121433293.html",
+   "names": [
+    "Charity shop"
+   ]
+  },
+  {
+   "url": "https://techfaultfix.com/air-fryers/instant/door-on-oven-style-instant-air-fryer-does-not-close-fully-or-pops-open-during-cooking",
+   "names": [
+    "Air fryer"
+   ]
+  },
+  {
+   "url": "https://www.ifixit.com/Wiki/Black_and_Decker_TO1303SB_Troubleshooting",
+   "names": [
+    "Toaster oven"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Computer_case",
+   "names": [
+    "Computer case"
+   ]
+  },
+  {
+   "url": "https://www.cheapflights.co.uk/news/places-with-famous-doors",
+   "names": [
+    "St Peter's Basilica",
+    "221B Baker Street"
+   ]
+  },
+  {
+   "url": "https://www.mentalfloss.com/history/historic-doors",
+   "names": [
+    "Vatican",
+    "Taj Mahal",
+    "Tower of London"
+   ]
+  },
+  {
+   "url": "https://www.oakwooddoors.co.uk/blog/5-amazing-doors-in-europe/",
+   "names": [
+    "York Minster"
+   ]
+  },
+  {
+   "url": "https://huffingtonpost.co.uk/entry/stars-in-their-eyes-celebrity-specials-carol-vorderman-cher_uk_58c95cdce4b01c029d7808a2",
+   "names": [
+    "Stars in Their Eyes"
+   ]
+  },
+  {
+   "url": "https://aijmagazine.co.uk/screen-doors-entrances-with-a-starring-movie-role",
+   "names": [
+    "The Shining",
+    "Mines of Moria",
+    "Wizard of Oz"
+   ]
+  },
+  {
+   "url": "https://filmprobe.co.uk/post/unlocking-nostalgia-exploring-the-most-iconic-doors-from-movies-and-tv",
+   "names": [
+    "Coraline",
+    "Shrek's house",
+    "Labyrinth"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Automatic_door",
+   "names": [
+    "Star Trek",
+    "Star Wars"
+   ]
+  },
+  {
+   "url": "https://blog.dormakaba.com/these-are-the-worlds-most-famous-fictional-doors/",
+   "names": [
+    "Game of Thrones"
+   ]
+  },
+  {
+   "url": "https://www.designingbuildings.co.uk/wiki/Types_of_room_in_buildings",
+   "names": [
+    "Drawing room"
+   ]
+  },
+  {
+   "url": "https://www.homedit.com/rooms-in-a-house",
+   "names": [
+    "Home office"
+   ]
+  },
+  {
+   "url": "https://www.countrylife.co.uk/gardens-interiors/interiors/the-forgotten-spaces-of-historic-country-houses",
+   "names": [
+    "Boot room"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Workshop",
+   "names": [
+    "Workshop"
+   ]
+  },
+  {
+   "url": "https://www.tuin.co.uk/garden-sheds-storage/glamping-buildings.html",
+   "names": [
+    "Garden room"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bedsit",
+   "names": [
+    "Bedsit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Secondary_suite",
+   "names": [
+    "Granny flat"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/English_country_house",
+   "names": [
+    "Stately home"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Manor_house",
+   "names": [
+    "Manor house"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Police_van",
+   "names": [
+    "Police van"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Garbage_truck",
+   "names": [
+    "Bin lorry"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bowling_alley",
+   "names": [
+    "Bowling alley"
+   ]
+  },
+  {
+   "url": "https://www.quotebank.co.uk/service/commercial-shopfront-shutters",
+   "names": [
+    "Beauty salon"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bomb_bay",
+   "names": [
+    "Bomb bay"
+   ]
+  },
+  {
+   "url": "https://bigbrotheruk.fandom.com/wiki/File:CBB_Chair_14.jpg",
+   "names": [
+    "Diary room"
+   ]
+  },
+  {
+   "url": "https://whatculture.com/film/10-best-music-sequences-in-the-shrek-films?page=10",
+   "names": [
+    "Shrek's outhouse"
+   ]
+  }
+ ],
+ "guesses": [
+  [
+   "house",
+   "car",
+   "room",
+   "bedroom",
+   "bathroom",
+   "kitchen",
+   "living room",
+   "toilet",
+   "shed",
+   "garage",
+   "fridge",
+   "freezer",
+   "oven",
+   "microwave",
+   "washing machine",
+   "dishwasher",
+   "tumble dryer",
+   "wardrobe",
+   "cupboard",
+   "cabinet",
+   "shop",
+   "supermarket",
+   "school",
+   "church",
+   "hospital",
+   "office",
+   "pub",
+   "hotel",
+   "restaurant",
+   "cafe",
+   "library",
+   "bank",
+   "cinema",
+   "theatre",
+   "museum",
+   "castle",
+   "palace",
+   "Buckingham Palace",
+   "10 Downing Street",
+   "Number 10",
+   "prison",
+   "prison cell",
+   "police station",
+   "fire station",
+   "train station",
+   "airport",
+   "factory",
+   "warehouse",
+   "barn",
+   "stable",
+   "farmhouse",
+   "cottage",
+   "bungalow",
+   "flat",
+   "apartment",
+   "mansion",
+   "caravan",
+   "motorhome",
+   "campervan",
+   "van",
+   "lorry",
+   "truck",
+   "bus",
+   "coach",
+   "train",
+   "tube",
+   "tram",
+   "taxi",
+   "plane",
+   "aeroplane",
+   "helicopter",
+   "boat",
+   "ship",
+   "ferry",
+   "submarine",
+   "rocket",
+   "spaceship",
+   "space station",
+   "Tardis",
+   "police box",
+   "phone box",
+   "telephone box",
+   "lift",
+   "shower",
+   "shower cubicle",
+   "sauna",
+   "steam room",
+   "greenhouse",
+   "conservatory",
+   "porch",
+   "summerhouse",
+   "playhouse",
+   "Wendy house",
+   "treehouse",
+   "doll's house",
+   "doll house",
+   "birdcage",
+   "cage",
+   "hamster cage",
+   "rabbit hutch",
+   "hutch",
+   "dog kennel",
+   "chicken coop",
+   "aviary",
+   "cat carrier",
+   "advent calendar",
+   "cuckoo clock",
+   "grandfather clock",
+   "safe",
+   "bank vault",
+   "vault",
+   "locker",
+   "locker room",
+   "changing room",
+   "fitting room",
+   "cubicle",
+   "portaloo",
+   "public toilet",
+   "outhouse",
+   "outside loo",
+   "dunny",
+   "cloakroom",
+   "pantry",
+   "larder",
+   "utility room",
+   "cellar",
+   "basement",
+   "attic",
+   "loft",
+   "hallway",
+   "corridor",
+   "closet",
+   "airing cupboard",
+   "meter cupboard",
+   "medicine cabinet",
+   "bathroom cabinet",
+   "kitchen cupboard",
+   "display cabinet",
+   "china cabinet",
+   "drinks cabinet",
+   "sideboard",
+   "TV cabinet",
+   "bookcase",
+   "filing cabinet",
+   "bureau",
+   "dresser",
+   "bedside cabinet",
+   "wood burner",
+   "log burner",
+   "stove",
+   "Aga",
+   "furnace",
+   "kiln",
+   "pizza oven",
+   "boiler",
+   "wine fridge",
+   "vending machine",
+   "ambulance",
+   "fire engine",
+   "police car",
+   "limousine",
+   "limo",
+   "hearse",
+   "tractor",
+   "digger",
+   "crane",
+   "combine harvester",
+   "JCB",
+   "golf buggy",
+   "horsebox",
+   "horse trailer",
+   "trailer",
+   "shipping container",
+   "container",
+   "narrowboat",
+   "yacht",
+   "canal boat",
+   "cable car",
+   "ferris wheel pod",
+   "London Eye",
+   "ski lift",
+   "monorail",
+   "minibus",
+   "Mini",
+   "Ford Fiesta",
+   "Lamborghini",
+   "DeLorean",
+   "Batmobile",
+   "milk float",
+   "ice cream van",
+   "burger van",
+   "food truck",
+   "igloo",
+   "yurt",
+   "hut",
+   "beach hut",
+   "log cabin",
+   "cabin",
+   "mud hut",
+   "shack",
+   "hovel",
+   "lodge",
+   "lighthouse",
+   "windmill",
+   "tower",
+   "skyscraper",
+   "tower block",
+   "block of flats",
+   "terraced house",
+   "semi",
+   "detached house",
+   "council house",
+   "villa",
+   "chateau",
+   "temple",
+   "mosque",
+   "synagogue",
+   "cathedral",
+   "chapel",
+   "abbey",
+   "monastery",
+   "convent",
+   "mortuary",
+   "morgue",
+   "crypt",
+   "tomb",
+   "mausoleum",
+   "pyramid",
+   "bunker",
+   "bomb shelter",
+   "air raid shelter",
+   "nuclear bunker",
+   "panic room",
+   "classroom",
+   "staff room",
+   "headteacher's office",
+   "canteen",
+   "gym",
+   "swimming pool",
+   "leisure centre",
+   "sports hall",
+   "village hall",
+   "town hall",
+   "community centre",
+   "scout hut",
+   "university",
+   "college",
+   "nursery",
+   "courthouse",
+   "court",
+   "Parliament",
+   "embassy",
+   "nightclub",
+   "club",
+   "casino",
+   "bar",
+   "bookies",
+   "betting shop",
+   "chippy",
+   "takeaway",
+   "bakery",
+   "butchers",
+   "barbers",
+   "hairdressers",
+   "newsagents",
+   "corner shop",
+   "post office",
+   "petrol station",
+   "chemist",
+   "pharmacy",
+   "dentist",
+   "doctor's surgery",
+   "GP surgery",
+   "vets",
+   "operating theatre",
+   "garden centre",
+   "shopping centre",
+   "department store",
+   "Tesco",
+   "McDonald's",
+   "Greggs",
+   "Ikea",
+   "Primark",
+   "Wetherspoons",
+   "Argos",
+   "zoo",
+   "aquarium",
+   "stadium",
+   "football stadium",
+   "haunted house",
+   "Hogwarts",
+   "Narnia wardrobe",
+   "Narnia",
+   "hobbit hole",
+   "Hobbiton",
+   "Bag End",
+   "gingerbread house",
+   "Three Little Pigs' house",
+   "Wonderland",
+   "Big Brother house",
+   "Let's Make a Deal",
+   "magician's box",
+   "magic cabinet",
+   "photo booth",
+   "confession box",
+   "confessional",
+   "ticket office",
+   "sentry box",
+   "guard hut",
+   "Portakabin",
+   "building site office",
+   "wheelhouse",
+   "cockpit",
+   "cabin crew area",
+   "garage freezer",
+   "chest",
+   "fusebox",
+   "electric box",
+   "meter box",
+   "cat flap",
+   "garden",
+   "garden wall",
+   "walled garden",
+   "secret garden",
+   "gatehouse",
+   "fort",
+   "dungeon",
+   "cell",
+   "padded cell",
+   "waiting room",
+   "meeting room",
+   "boardroom",
+   "studio",
+   "recording studio",
+   "dressing room",
+   "darkroom",
+   "laboratory",
+   "lab",
+   "server room",
+   "broom cupboard",
+   "cupboard under the stairs",
+   "understairs cupboard",
+   "stockroom",
+   "walk-in fridge",
+   "walk-in wardrobe",
+   "en suite",
+   "spare room",
+   "study",
+   "playroom",
+   "games room",
+   "dining room",
+   "lounge",
+   "sitting room",
+   "nursery room",
+   "wet room",
+   "laundry",
+   "launderette",
+   "squash court",
+   "theatre stage",
+   "stage set",
+   "Coronation Street",
+   "Rovers Return",
+   "Queen Vic",
+   "saloon",
+   "wild west saloon",
+   "hot tub room",
+   "incubator",
+   "autoclave",
+   "tanning booth",
+   "sunbed booth",
+   "phone booth",
+   "toy garage",
+   "Playmobil house",
+   "Lego house",
+   "Barbie Dreamhouse",
+   "Fisher Price garage",
+   "fairy garden",
+   "fairy house",
+   "tree in Magic Faraway Tree",
+   "elf house",
+   "Santa's grotto",
+   "hospital ward",
+   "care home",
+   "hospice",
+   "hostel",
+   "B&B",
+   "Travelodge",
+   "student halls",
+   "halls",
+   "dorm",
+   "barracks",
+   "army barracks",
+   "tank",
+   "armoured car",
+   "bathysphere",
+   "air lock",
+   "walk-in bath",
+   "Mystery Machine",
+   "bin store",
+   "bin shed",
+   "bike shed",
+   "potting shed",
+   "log store",
+   "coal shed",
+   "coal bunker",
+   "pigsty",
+   "cowshed",
+   "chicken shed",
+   "milking parlour",
+   "slaughterhouse",
+   "abattoir"
+  ],
+  [
+   "house",
+   "car",
+   "fridge",
+   "oven",
+   "flat",
+   "freezer",
+   "microwave",
+   "washing machine",
+   "tumble dryer",
+   "dishwasher",
+   "cupboard",
+   "wardrobe",
+   "shed",
+   "garage",
+   "cooker",
+   "room",
+   "bedroom",
+   "bathroom",
+   "kitchen",
+   "living room",
+   "toilet",
+   "loo",
+   "cloakroom",
+   "pantry",
+   "larder",
+   "cellar",
+   "basement",
+   "attic",
+   "loft",
+   "conservatory",
+   "porch",
+   "utility room",
+   "office",
+   "study",
+   "classroom",
+   "school",
+   "nursery",
+   "college",
+   "university",
+   "hospital",
+   "ward",
+   "church",
+   "chapel",
+   "cathedral",
+   "mosque",
+   "synagogue",
+   "temple",
+   "library",
+   "museum",
+   "gallery",
+   "theatre",
+   "cinema",
+   "pub",
+   "bar",
+   "restaurant",
+   "cafe",
+   "chippy",
+   "hotel",
+   "hotel room",
+   "B&B",
+   "hostel",
+   "shop",
+   "supermarket",
+   "Tesco",
+   "bank",
+   "post office",
+   "police station",
+   "fire station",
+   "prison",
+   "cell",
+   "prison cell",
+   "court",
+   "factory",
+   "warehouse",
+   "barn",
+   "stable",
+   "farmhouse",
+   "cottage",
+   "bungalow",
+   "mansion",
+   "castle",
+   "palace",
+   "caravan",
+   "motorhome",
+   "campervan",
+   "static caravan",
+   "houseboat",
+   "boat",
+   "ship",
+   "submarine",
+   "yacht",
+   "plane",
+   "aeroplane",
+   "train",
+   "bus",
+   "coach",
+   "tram",
+   "van",
+   "lorry",
+   "taxi",
+   "truck",
+   "minibus",
+   "ambulance",
+   "police car",
+   "fire engine",
+   "limousine",
+   "helicopter",
+   "spaceship",
+   "rocket",
+   "lift",
+   "elevator",
+   "shower",
+   "shower cubicle",
+   "sauna",
+   "steam room",
+   "greenhouse",
+   "wendy house",
+   "treehouse",
+   "doll's house",
+   "playhouse",
+   "kennel",
+   "dog flap",
+   "cat flap",
+   "birdcage",
+   "rabbit hutch",
+   "chicken coop",
+   "hen house",
+   "hamster cage",
+   "cage",
+   "zoo enclosure",
+   "aviary",
+   "safe",
+   "bank vault",
+   "vault",
+   "locker",
+   "lockers",
+   "cabinet",
+   "kitchen cabinet",
+   "bathroom cabinet",
+   "medicine cabinet",
+   "display cabinet",
+   "filing cupboard",
+   "sideboard",
+   "TV cabinet",
+   "bedside cabinet",
+   "cuckoo clock",
+   "grandfather clock",
+   "advent calendar",
+   "Tardis",
+   "phone box",
+   "telephone box",
+   "photo booth",
+   "portaloo",
+   "public toilet",
+   "changing room",
+   "fitting room",
+   "sunbed",
+   "confessional",
+   "wood burner",
+   "stove",
+   "log burner",
+   "Aga",
+   "furnace",
+   "kiln",
+   "pizza oven",
+   "wine cooler",
+   "mini fridge",
+   "vending machine",
+   "boiler cupboard",
+   "airing cupboard",
+   "meter cupboard",
+   "electric box",
+   "broom cupboard",
+   "understairs cupboard",
+   "armoire",
+   "dresser",
+   "larder cupboard",
+   "igloo",
+   "yurt",
+   "hut",
+   "beach hut",
+   "log cabin",
+   "cabin",
+   "lodge",
+   "chalet",
+   "lighthouse",
+   "windmill",
+   "tower",
+   "tower block",
+   "skyscraper",
+   "block of flats",
+   "close",
+   "tenement",
+   "stairwell",
+   "office block",
+   "stadium",
+   "leisure centre",
+   "gym",
+   "swimming pool",
+   "nightclub",
+   "casino",
+   "village hall",
+   "community centre",
+   "scout hut",
+   "youth club",
+   "surgery",
+   "GP surgery",
+   "dentist",
+   "vet's",
+   "hairdresser's",
+   "barber's",
+   "garage forecourt",
+   "petrol station",
+   "airport",
+   "train station",
+   "bus station",
+   "car wash",
+   "crypt",
+   "tomb",
+   "mausoleum",
+   "pyramid",
+   "bunker",
+   "air raid shelter",
+   "dungeon",
+   "hobbit hole",
+   "gingerbread house",
+   "Barbie house",
+   "10 Downing Street",
+   "Number 10",
+   "Buckingham Palace",
+   "Big Brother house",
+   "Narnia wardrobe",
+   "Monsters Inc",
+   "haunted house",
+   "fairy door",
+   "fairy house",
+   "Lego house",
+   "garden gate",
+   "walk-in fridge",
+   "cold store",
+   "horsebox",
+   "trailer",
+   "tractor",
+   "digger",
+   "crane",
+   "cable car",
+   "ski lift gondola",
+   "London Eye pod",
+   "Ferris wheel pod",
+   "dumb waiter",
+   "hearse",
+   "tank",
+   "smart car",
+   "Mini",
+   "Ford Fiesta",
+   "toy car",
+   "panic room",
+   "cockpit",
+   "signal box",
+   "sentry box",
+   "sweat lodge",
+   "wash house",
+   "outhouse",
+   "outside loo",
+   "netty",
+   "cludgie",
+   "dunny",
+   "coal shed",
+   "coal bunker",
+   "potting shed",
+   "summer house",
+   "man cave",
+   "shipping container",
+   "DeLorean",
+   "Batmobile",
+   "incubator",
+   "autoclave",
+   "MRI room",
+   "fuse box",
+   "pet carrier",
+   "cat carrier",
+   "crate",
+   "dog crate",
+   "bird box"
+  ]
+ ],
+ "gaps": {
+  "cars, lorries and road vehicles": [
+   "Ice cream van",
+   "Burger van",
+   "Double decker bus",
+   "Combine harvester",
+   "Hatchback",
+   "Saloon car",
+   "Estate car",
+   "Convertible",
+   "SUV",
+   "Pickup truck",
+   "Range Rover",
+   "Land Rover",
+   "VW Beetle",
+   "Tesla",
+   "Rolls-Royce",
+   "Reliant Robin",
+   "Citroen 2CV",
+   "Horse-drawn carriage",
+   "Gypsy caravan",
+   "Sedan chair",
+   "Toy garage",
+   "Playmobil house"
+  ],
+  "rail, air, sea and space": [
+   "Eurostar",
+   "Bullet train",
+   "Monorail",
+   "Trolleybus",
+   "Goods wagon",
+   "Guard's van",
+   "Private jet",
+   "Concorde",
+   "Cargo plane",
+   "Bomber",
+   "Space Shuttle",
+   "Houseboat",
+   "Wheelhouse"
+  ],
+  "homes and shelters": [
+   "Semi",
+   "Tenement",
+   "Chalet",
+   "Shack",
+   "Bike shed",
+   "Bin store",
+   "Boathouse",
+   "Bothy",
+   "Oast house",
+   "Dovecote",
+   "Hovel",
+   "Chateau",
+   "Fallout shelter"
+  ],
+  "rooms and cupboards indoors": [
+   "Spare room",
+   "Playroom",
+   "Games room",
+   "Wet room",
+   "Man cave",
+   "Wash house",
+   "Boiler room",
+   "Storeroom",
+   "Plant room",
+   "Linen cupboard",
+   "Fume cupboard",
+   "Darkroom",
+   "Studio",
+   "Boiler",
+   "Strongroom",
+   "Gun cabinet",
+   "Vestibule"
+  ],
+  "school, work and hospital": [
+   "Staff room",
+   "Headteacher's office",
+   "Sports hall",
+   "Meeting room",
+   "Waiting room",
+   "Boardroom",
+   "Stockroom",
+   "Office block",
+   "Portakabin",
+   "Canteen",
+   "Operating theatre",
+   "MRI room",
+   "Mortuary",
+   "Student halls",
+   "Dorm"
+  ],
+  "shops, food and leisure": [
+   "Corner shop",
+   "Bakery",
+   "Butchers",
+   "Newsagents",
+   "Takeaway",
+   "Bookies",
+   "Launderette",
+   "Garden centre",
+   "Sweet shop",
+   "McDonald's",
+   "Greggs",
+   "Wetherspoons",
+   "Ikea",
+   "Primark",
+   "Argos",
+   "Apple Store",
+   "Travelodge",
+   "Squash court",
+   "Youth club",
+   "Town hall",
+   "Gallery",
+   "Aquarium",
+   "Bus station",
+   "Ticket office"
+  ],
+  "official, religious and historic buildings": [
+   "White House",
+   "Parliament",
+   "Crematorium",
+   "Westminster Abbey",
+   "Convent",
+   "Fort",
+   "Gatehouse",
+   "Barracks",
+   "Guard hut",
+   "Signal box",
+   "Fort Knox",
+   "Priest hole",
+   "Secret passage"
+  ],
+  "farm, animals, storage and industry": [
+   "Cowshed",
+   "Slaughterhouse",
+   "Vivarium",
+   "Hangar",
+   "Storage unit",
+   "Parcel locker",
+   "Decompression chamber"
+  ],
+  "stories, film, TV and make-believe": [
+   "Santa's grotto",
+   "Three Little Pigs' house",
+   "Noah's Ark",
+   "Magician's box",
+   "Alice in Wonderland",
+   "Mystery Machine",
+   "Rovers Return",
+   "Queen Vic",
+   "Friends apartment",
+   "Winchester Mystery House"
+  ],
+  "street, seaside and garden things": [
+   "Postbox",
+   "Polytunnel"
+  ],
+  "flats, hotels and grand buildings": [
+   "Penthouse",
+   "Studio flat",
+   "Windsor Castle",
+   "Royal Albert Hall",
+   "House of Commons"
+  ],
+  "famous vehicles and car makes": [
+   "Cruise ship",
+   "Titanic",
+   "Steam train",
+   "Ford",
+   "BMW",
+   "Mercedes",
+   "Audi",
+   "Ferrari",
+   "Porsche",
+   "Sports car",
+   "People carrier",
+   "Fiat 500"
+  ],
+  "work and leisure rooms": [
+   "Reception",
+   "Stationery cupboard",
+   "Music room",
+   "Escape room"
+  ],
+  "quiz shows and films": [
+   "Crystal Maze",
+   "Notting Hill"
+  ],
+  "kitchen appliances and other names for the toilet": [],
+  "high street chains": [],
+  "everyday car makes": [
+   "Volkswagen",
+   "Vauxhall",
+   "Toyota",
+   "Honda",
+   "Nissan",
+   "Peugeot",
+   "Renault",
+   "Skoda",
+   "Volvo",
+   "Jaguar",
+   "Kia",
+   "Jeep",
+   "Bentley",
+   "Aston Martin",
+   "Bugatti",
+   "McLaren"
+  ],
+  "car models and body types": [
+   "Ford Focus",
+   "Volkswagen Golf",
+   "Vauxhall Corsa",
+   "Vauxhall Astra",
+   "Honda Civic",
+   "Renault Clio",
+   "Ford Escort",
+   "Ford Mustang",
+   "Hummer",
+   "Coupe",
+   "Racing car",
+   "Ford Transit",
+   "Boeing 747"
+  ],
+  "places to stay, live and learn": [
+   "Nursery school",
+   "Motel",
+   "Maisonette",
+   "Shepherd's hut",
+   "Lobby",
+   "Wine cellar",
+   "Ballroom",
+   "Mud hut",
+   "Pigsty",
+   "Zoo enclosure",
+   "Walled garden"
+  ],
+  "supermarkets and charity shops": [
+   "Aldi",
+   "Asda",
+   "Lidl",
+   "Morrisons",
+   "Co-op",
+   "Charity shop"
+  ],
+  "small appliances": [
+   "Air fryer",
+   "Toaster oven",
+   "Computer case"
+  ],
+  "landmarks with famous doors": [
+   "Notre-Dame",
+   "St Peter's Basilica",
+   "Vatican",
+   "Taj Mahal",
+   "Tower of London",
+   "York Minster"
+  ],
+  "doors on screen and in books": [
+   "221B Baker Street",
+   "Stars in Their Eyes",
+   "The Shining",
+   "Coraline",
+   "Shrek's house",
+   "Star Trek",
+   "Star Wars",
+   "Mines of Moria",
+   "Wizard of Oz",
+   "Game of Thrones",
+   "Labyrinth"
+  ],
+  "vehicles, appliances and places to go, fourth round": [
+   "Fridge freezer",
+   "Police van",
+   "Bin lorry",
+   "Bowling alley",
+   "Beauty salon"
+  ],
+  "rooms and outbuildings, fourth round": [
+   "Drawing room",
+   "Home office",
+   "Boot room",
+   "Workshop",
+   "Garden room",
+   "Bedsit",
+   "Granny flat",
+   "Stately home",
+   "Manor house"
+  ],
+  "high street, fourth round": [],
+  "passed by both judges": [
+   "Ski lift",
+   "Log store",
+   "Milk float",
+   "Cabin crew area",
+   "Zoo",
+   "Pyramid",
+   "Space station",
+   "Bathysphere",
+   "Coronation Street",
+   "Close",
+   "Car wash",
+   "Sweat lodge",
+   "Fairy house",
+   "Theatre stage",
+   "Coal bunker",
+   "Stage set",
+   "Bomb bay",
+   "Diary room",
+   "Igloo",
+   "Bird box"
+  ]
+ },
+ "gap_rounds": [
+  134,
+  25,
+  66,
+  14
+ ],
+ "traps": [
+  "Chest of drawers",
+  "Cave",
+  "Skateboard",
+  "Manhole",
+  "Biscuit tin",
+  "Treasure chest",
+  "Motorbike",
+  "Shoebox",
+  "Cat flap",
+  "Garage forecourt",
+  "Hammock",
+  "Canoe",
+  "Umbrella",
+  "Picnic table"
+ ],
+ "rejected": {
+  "tank": "has a hatch, not a door",
+  "golf buggy": "usually open-sided, with no door",
+  "cat flap": "the rule leaves out flaps",
+  "dog flap": "the rule leaves out flaps",
+  "chest": "has a lid, not a door",
+  "garden": "a gate is itself a door or barrier, and gardens have gates rather than doors",
+  "garage forecourt": "an outdoor place or area, not a thing with a door",
+  "Wonderland": "too vague or an invented wording",
+  "hot tub room": "too vague or an invented wording",
+  "elf house": "too vague or an invented wording",
+  "fairy door": "it is a door itself, not a thing with one",
+  "Garden gate": "only one helper gave it, and it is a doubtful or loose fit for the rule",
+  "gate": "only one helper gave it, and it is a doubtful or loose fit for the rule",
+  "Filing cabinet": "has drawers, not a door",
+  "sentry box": "wrong; used as a planted wrong answer",
+  "garden wall": "wrong; used as a planted wrong answer",
+  "sunbed": "has a lid, not a door",
+  "Shrek's swamp": "the land, not a house",
+  "fairy garden": "a garden, not a thing with a door",
+  "Hobbiton": "the village, not a house"
+ },
+ "judges": [
+  {
+   "on": "2026-12-22",
+   "traps_caught": 14,
+   "traps_missed": [],
+   "answers": {
+    "House": {
+     "says": "yes",
+     "saw": [
+      "home"
+     ]
+    },
+    "Car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fridge": {
+     "says": "yes",
+     "saw": [
+      "refrigerator"
+     ]
+    },
+    "Cupboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wardrobe": {
+     "says": "yes",
+     "saw": [
+      "closet",
+      "armoire"
+     ]
+    },
+    "Room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oven": {
+     "says": "yes",
+     "saw": [
+      "cooker"
+     ]
+    },
+    "Garage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shed": {
+     "says": "yes",
+     "saw": [
+      "garden shed"
+     ]
+    },
+    "Bedroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bathroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Washing machine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Microwave": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Train": {
+     "says": "yes",
+     "saw": []
+    },
+    "Freezer": {
+     "says": "yes",
+     "saw": [
+      "garage freezer"
+     ]
+    },
+    "Fridge freezer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Van": {
+     "says": "yes",
+     "saw": [
+      "delivery van"
+     ]
+    },
+    "Lift": {
+     "says": "yes",
+     "saw": [
+      "elevator"
+     ]
+    },
+    "Toilet": {
+     "says": "yes",
+     "saw": [
+      "loo",
+      "cubicle",
+      "toilet cubicle",
+      "WC",
+      "lavatory",
+      "bog",
+      "restroom"
+     ]
+    },
+    "School": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kitchen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Office": {
+     "says": "yes",
+     "saw": []
+    },
+    "Flat": {
+     "says": "yes",
+     "saw": [
+      "apartment"
+     ]
+    },
+    "Tower block": {
+     "says": "yes",
+     "saw": [
+      "block of flats"
+     ]
+    },
+    "Plane": {
+     "says": "yes",
+     "saw": [
+      "aeroplane",
+      "airplane"
+     ]
+    },
+    "Taxi": {
+     "says": "yes",
+     "saw": [
+      "cab",
+      "black cab",
+      "hackney carriage"
+     ]
+    },
+    "Lorry": {
+     "says": "yes",
+     "saw": [
+      "truck"
+     ]
+    },
+    "Caravan": {
+     "says": "yes",
+     "saw": [
+      "static caravan",
+      "mobile home"
+     ]
+    },
+    "Dishwasher": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tumble dryer": {
+     "says": "yes",
+     "saw": [
+      "dryer"
+     ]
+    },
+    "Cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sideboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bookcase": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pub": {
+     "says": "yes",
+     "saw": []
+    },
+    "Church": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hotel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Building": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shower": {
+     "says": "yes",
+     "saw": [
+      "shower cubicle"
+     ]
+    },
+    "Greenhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Safe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kitchen cupboard": {
+     "says": "yes",
+     "saw": [
+      "kitchen cabinet",
+      "kitchen unit"
+     ]
+    },
+    "Locker": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hospital": {
+     "says": "yes",
+     "saw": []
+    },
+    "Castle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Prison": {
+     "says": "yes",
+     "saw": [
+      "jail"
+     ]
+    },
+    "10 Downing Street": {
+     "says": "yes",
+     "saw": [
+      "Number 10",
+      "Downing Street"
+     ]
+    },
+    "Phone box": {
+     "says": "yes",
+     "saw": [
+      "telephone box",
+      "phone booth",
+      "telephone booth"
+     ]
+    },
+    "Tardis": {
+     "says": "yes",
+     "saw": []
+    },
+    "Police box": {
+     "says": "yes",
+     "saw": []
+    },
+    "Advent calendar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Living room": {
+     "says": "yes",
+     "saw": [
+      "lounge",
+      "sitting room",
+      "front room"
+     ]
+    },
+    "Doll's house": {
+     "says": "yes",
+     "saw": [
+      "Barbie Dreamhouse",
+      "Barbie house"
+     ]
+    },
+    "Narnia wardrobe": {
+     "says": "yes",
+     "saw": [
+      "Narnia"
+     ]
+    },
+    "Boat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ship": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Birdcage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hutch": {
+     "says": "yes",
+     "saw": [
+      "rabbit hutch"
+     ]
+    },
+    "Kennel": {
+     "says": "yes",
+     "saw": [
+      "dog kennel",
+      "dog house"
+     ]
+    },
+    "Chicken coop": {
+     "says": "yes",
+     "saw": [
+      "hen house",
+      "chicken shed"
+     ]
+    },
+    "Barn": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stable": {
+     "says": "yes",
+     "saw": []
+    },
+    "Conservatory": {
+     "says": "yes",
+     "saw": []
+    },
+    "Porch": {
+     "says": "yes",
+     "saw": []
+    },
+    "Loft": {
+     "says": "yes",
+     "saw": []
+    },
+    "Attic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cellar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Basement": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hallway": {
+     "says": "yes",
+     "saw": [
+      "hall"
+     ]
+    },
+    "Dining room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drawing room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Utility room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boot room": {
+     "says": "yes",
+     "saw": []
+    },
+    "En suite": {
+     "says": "yes",
+     "saw": []
+    },
+    "Supermarket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bank": {
+     "says": "yes",
+     "saw": []
+    },
+    "Post office": {
+     "says": "yes",
+     "saw": []
+    },
+    "Library": {
+     "says": "yes",
+     "saw": []
+    },
+    "Restaurant": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cafe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cinema": {
+     "says": "yes",
+     "saw": []
+    },
+    "Theatre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Museum": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gym": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nightclub": {
+     "says": "yes",
+     "saw": [
+      "club"
+     ]
+    },
+    "University": {
+     "says": "yes",
+     "saw": []
+    },
+    "College": {
+     "says": "yes",
+     "saw": []
+    },
+    "Palace": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mansion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stately home": {
+     "says": "yes",
+     "saw": [
+      "country house"
+     ]
+    },
+    "Manor house": {
+     "says": "yes",
+     "saw": [
+      "manor"
+     ]
+    },
+    "Cottage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bungalow": {
+     "says": "yes",
+     "saw": []
+    },
+    "Granny flat": {
+     "says": "yes",
+     "saw": [
+      "granny annexe",
+      "annexe"
+     ]
+    },
+    "Penthouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Maisonette": {
+     "says": "yes",
+     "saw": []
+    },
+    "Studio flat": {
+     "says": "yes",
+     "saw": [
+      "studio apartment"
+     ]
+    },
+    "Bedsit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Farmhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Police station": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fire station": {
+     "says": "yes",
+     "saw": []
+    },
+    "Train station": {
+     "says": "yes",
+     "saw": [
+      "railway station",
+      "station"
+     ]
+    },
+    "Airport": {
+     "says": "yes",
+     "saw": []
+    },
+    "Factory": {
+     "says": "yes",
+     "saw": []
+    },
+    "Warehouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hangar": {
+     "says": "yes",
+     "saw": [
+      "aircraft hangar"
+     ]
+    },
+    "Storage unit": {
+     "says": "yes",
+     "saw": [
+      "self storage"
+     ]
+    },
+    "Parcel locker": {
+     "says": "yes",
+     "saw": [
+      "Amazon locker"
+     ]
+    },
+    "Campervan": {
+     "says": "yes",
+     "saw": [
+      "VW camper"
+     ]
+    },
+    "Motorhome": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coach": {
+     "says": "yes",
+     "saw": []
+    },
+    "Double decker bus": {
+     "says": "yes",
+     "saw": [
+      "double decker"
+     ]
+    },
+    "Tram": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bullet train": {
+     "says": "yes",
+     "saw": []
+    },
+    "Monorail": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tube": {
+     "says": "yes",
+     "saw": [
+      "underground train"
+     ]
+    },
+    "Steam train": {
+     "says": "yes",
+     "saw": [
+      "steam locomotive",
+      "locomotive"
+     ]
+    },
+    "Helicopter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Private jet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Prison cell": {
+     "says": "yes",
+     "saw": [
+      "cell",
+      "jail cell"
+     ]
+    },
+    "Classroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Staff room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Headteacher's office": {
+     "says": "yes",
+     "saw": [
+      "headmaster's office"
+     ]
+    },
+    "Sports hall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Playhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wendy house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Treehouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mud hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beach hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Log cabin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cabin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Portaloo": {
+     "says": "yes",
+     "saw": [
+      "portable toilet"
+     ]
+    },
+    "Public toilet": {
+     "says": "yes",
+     "saw": [
+      "gents",
+      "ladies",
+      "ladies toilet",
+      "gents toilet"
+     ]
+    },
+    "Outside loo": {
+     "says": "yes",
+     "saw": [
+      "outhouse",
+      "dunny",
+      "netty",
+      "cludgie"
+     ]
+    },
+    "Pantry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Larder": {
+     "says": "yes",
+     "saw": [
+      "larder cupboard"
+     ]
+    },
+    "Spare room": {
+     "says": "yes",
+     "saw": [
+      "guest room"
+     ]
+    },
+    "Playroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Games room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Music room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wet room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Man cave": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wine cellar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Airing cupboard": {
+     "says": "yes",
+     "saw": [
+      "boiler cupboard"
+     ]
+    },
+    "Cupboard under the stairs": {
+     "says": "yes",
+     "saw": [
+      "understairs cupboard"
+     ]
+    },
+    "Broom cupboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bathroom cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Medicine cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Meter cupboard": {
+     "says": "yes",
+     "saw": [
+      "meter box"
+     ]
+    },
+    "Boiler": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cuckoo clock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Monsters Inc": {
+     "says": "yes",
+     "saw": []
+    },
+    "Grandfather clock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bank vault": {
+     "says": "yes",
+     "saw": [
+      "vault"
+     ]
+    },
+    "Strongroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gun cabinet": {
+     "says": "yes",
+     "saw": [
+      "gun safe"
+     ]
+    },
+    "Changing room": {
+     "says": "yes",
+     "saw": [
+      "locker room"
+     ]
+    },
+    "Fitting room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cloakroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sauna": {
+     "says": "yes",
+     "saw": []
+    },
+    "Steam room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Log burner": {
+     "says": "yes",
+     "saw": [
+      "wood burner",
+      "stove",
+      "wood burning stove"
+     ]
+    },
+    "Aga": {
+     "says": "yes",
+     "saw": []
+    },
+    "Furnace": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kiln": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pizza oven": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vending machine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wine fridge": {
+     "says": "yes",
+     "saw": [
+      "wine cooler"
+     ]
+    },
+    "Air fryer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toaster oven": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mini fridge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Walk-in fridge": {
+     "says": "yes",
+     "saw": [
+      "cold store",
+      "walk-in freezer"
+     ]
+    },
+    "Ambulance": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bin lorry": {
+     "says": "yes",
+     "saw": [
+      "dustbin lorry",
+      "dustcart"
+     ]
+    },
+    "Fire engine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Police car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Police van": {
+     "says": "yes",
+     "saw": [
+      "riot van"
+     ]
+    },
+    "Limousine": {
+     "says": "yes",
+     "saw": [
+      "limo"
+     ]
+    },
+    "Hearse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tractor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Combine harvester": {
+     "says": "yes",
+     "saw": [
+      "combine"
+     ]
+    },
+    "Digger": {
+     "says": "yes",
+     "saw": [
+      "JCB"
+     ]
+    },
+    "Crane": {
+     "says": "yes",
+     "saw": []
+    },
+    "Horsebox": {
+     "says": "yes",
+     "saw": [
+      "horse trailer"
+     ]
+    },
+    "Horse-drawn carriage": {
+     "says": "yes",
+     "saw": [
+      "carriage"
+     ]
+    },
+    "Gypsy caravan": {
+     "says": "yes",
+     "saw": [
+      "vardo",
+      "gypsy wagon"
+     ]
+    },
+    "Trailer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shipping container": {
+     "says": "yes",
+     "saw": [
+      "container"
+     ]
+    },
+    "Minibus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ice cream van": {
+     "says": "yes",
+     "saw": []
+    },
+    "Burger van": {
+     "says": "yes",
+     "saw": [
+      "food truck"
+     ]
+    },
+    "Yacht": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ferry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cruise ship": {
+     "says": "yes",
+     "saw": [
+      "cruise liner"
+     ]
+    },
+    "Titanic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Narrowboat": {
+     "says": "yes",
+     "saw": [
+      "canal boat"
+     ]
+    },
+    "Houseboat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Submarine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rocket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Spaceship": {
+     "says": "yes",
+     "saw": []
+    },
+    "Space Shuttle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cable car": {
+     "says": "yes",
+     "saw": [
+      "ski lift gondola"
+     ]
+    },
+    "Hatchback": {
+     "says": "yes",
+     "saw": []
+    },
+    "Saloon car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Estate car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Convertible": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coupe": {
+     "says": "yes",
+     "saw": []
+    },
+    "SUV": {
+     "says": "yes",
+     "saw": [
+      "4x4"
+     ]
+    },
+    "People carrier": {
+     "says": "yes",
+     "saw": [
+      "minivan",
+      "MPV"
+     ]
+    },
+    "Pickup truck": {
+     "says": "yes",
+     "saw": [
+      "pick-up"
+     ]
+    },
+    "Lamborghini": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sports car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Racing car": {
+     "says": "yes",
+     "saw": [
+      "race car"
+     ]
+    },
+    "DeLorean": {
+     "says": "yes",
+     "saw": []
+    },
+    "Armoured car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toy car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Aviary": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hamster cage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dog crate": {
+     "says": "yes",
+     "saw": [
+      "crate"
+     ]
+    },
+    "Cat carrier": {
+     "says": "yes",
+     "saw": [
+      "pet carrier"
+     ]
+    },
+    "Milking parlour": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cowshed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pigsty": {
+     "says": "yes",
+     "saw": [
+      "pig pen"
+     ]
+    },
+    "Slaughterhouse": {
+     "says": "yes",
+     "saw": [
+      "abattoir"
+     ]
+    },
+    "Yurt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lodge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Villa": {
+     "says": "yes",
+     "saw": []
+    },
+    "Terraced house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Detached house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Semi": {
+     "says": "yes",
+     "saw": [
+      "semi-detached house",
+      "semi-detached"
+     ]
+    },
+    "Tenement": {
+     "says": "yes",
+     "saw": [
+      "tenement close"
+     ]
+    },
+    "Chalet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Council house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skyscraper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tower": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chateau": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lighthouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Windmill": {
+     "says": "yes",
+     "saw": []
+    },
+    "Summerhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Garden room": {
+     "says": "yes",
+     "saw": [
+      "garden office"
+     ]
+    },
+    "Polytunnel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shack": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bike shed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bin store": {
+     "says": "yes",
+     "saw": [
+      "bin shed"
+     ]
+    },
+    "Boathouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bothy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shepherd's hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Potting shed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Workshop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coal shed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lobby": {
+     "says": "yes",
+     "saw": [
+      "foyer"
+     ]
+    },
+    "Vestibule": {
+     "says": "yes",
+     "saw": []
+    },
+    "Corridor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stairwell": {
+     "says": "yes",
+     "saw": []
+    },
+    "Study": {
+     "says": "yes",
+     "saw": []
+    },
+    "Home office": {
+     "says": "yes",
+     "saw": []
+    },
+    "Walk-in wardrobe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dressing room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nursery": {
+     "says": "yes",
+     "saw": [
+      "nursery room"
+     ]
+    },
+    "Nursery school": {
+     "says": "yes",
+     "saw": [
+      "kindergarten",
+      "preschool"
+     ]
+    },
+    "Laundry": {
+     "says": "yes",
+     "saw": [
+      "laundry room"
+     ]
+    },
+    "Wash house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boiler room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Storeroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stationery cupboard": {
+     "says": "yes",
+     "saw": [
+      "filing cupboard"
+     ]
+    },
+    "Linen cupboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Server room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boardroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ballroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stockroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Office block": {
+     "says": "yes",
+     "saw": []
+    },
+    "Portakabin": {
+     "says": "yes",
+     "saw": [
+      "building site office"
+     ]
+    },
+    "Canteen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Meeting room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Waiting room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Reception": {
+     "says": "yes",
+     "saw": [
+      "reception area"
+     ]
+    },
+    "Laboratory": {
+     "says": "yes",
+     "saw": [
+      "lab"
+     ]
+    },
+    "Darkroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Studio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Recording studio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Panic room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Padded cell": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dungeon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fort": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gatehouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Barracks": {
+     "says": "yes",
+     "saw": [
+      "army barracks"
+     ]
+    },
+    "Signal box": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fort Knox": {
+     "says": "yes",
+     "saw": []
+    },
+    "Priest hole": {
+     "says": "yes",
+     "saw": []
+    },
+    "Secret passage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ward": {
+     "says": "yes",
+     "saw": [
+      "hospital ward"
+     ]
+    },
+    "Operating theatre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mortuary": {
+     "says": "yes",
+     "saw": [
+      "morgue"
+     ]
+    },
+    "Hotel room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dresser": {
+     "says": "yes",
+     "saw": []
+    },
+    "China cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Display cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drinks cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "TV cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bedside cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bureau": {
+     "says": "yes",
+     "saw": []
+    },
+    "Temple": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mosque": {
+     "says": "yes",
+     "saw": []
+    },
+    "Synagogue": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cathedral": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chapel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Abbey": {
+     "says": "yes",
+     "saw": []
+    },
+    "Monastery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Convent": {
+     "says": "yes",
+     "saw": [
+      "nunnery"
+     ]
+    },
+    "Crypt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tomb": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mausoleum": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bunker": {
+     "says": "yes",
+     "saw": [
+      "nuclear bunker"
+     ]
+    },
+    "Fallout shelter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Air raid shelter": {
+     "says": "yes",
+     "saw": [
+      "bomb shelter"
+     ]
+    },
+    "Swimming pool": {
+     "says": "yes",
+     "saw": []
+    },
+    "Leisure centre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Squash court": {
+     "says": "yes",
+     "saw": []
+    },
+    "Youth club": {
+     "says": "yes",
+     "saw": []
+    },
+    "Town hall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gallery": {
+     "says": "yes",
+     "saw": [
+      "art gallery"
+     ]
+    },
+    "Aquarium": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bus station": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ticket office": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stadium": {
+     "says": "yes",
+     "saw": [
+      "football stadium"
+     ]
+    },
+    "Village hall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Community centre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scout hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Court": {
+     "says": "yes",
+     "saw": [
+      "courthouse"
+     ]
+    },
+    "Embassy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Parliament": {
+     "says": "yes",
+     "saw": [
+      "Houses of Parliament",
+      "House of Commons",
+      "commons chamber"
+     ]
+    },
+    "Crematorium": {
+     "says": "yes",
+     "saw": []
+    },
+    "Student halls": {
+     "says": "yes",
+     "saw": [
+      "halls"
+     ]
+    },
+    "Dorm": {
+     "says": "yes",
+     "saw": [
+      "dormitory"
+     ]
+    },
+    "Hostel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Motel": {
+     "says": "yes",
+     "saw": []
+    },
+    "B&B": {
+     "says": "yes",
+     "saw": []
+    },
+    "Care home": {
+     "says": "yes",
+     "saw": [
+      "old people's home",
+      "retirement home",
+      "nursing home"
+     ]
+    },
+    "Hospice": {
+     "says": "yes",
+     "saw": []
+    },
+    "Casino": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bowling alley": {
+     "says": "yes",
+     "saw": []
+    },
+    "Escape room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chippy": {
+     "says": "yes",
+     "saw": [
+      "chip shop"
+     ]
+    },
+    "Chemist": {
+     "says": "yes",
+     "saw": [
+      "pharmacy"
+     ]
+    },
+    "Petrol station": {
+     "says": "yes",
+     "saw": []
+    },
+    "Barbers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hairdressers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beauty salon": {
+     "says": "yes",
+     "saw": [
+      "nail salon",
+      "salon"
+     ]
+    },
+    "Dentist": {
+     "says": "yes",
+     "saw": []
+    },
+    "GP surgery": {
+     "says": "yes",
+     "saw": [
+      "doctor's surgery",
+      "surgery"
+     ]
+    },
+    "Vets": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shopping centre": {
+     "says": "yes",
+     "saw": [
+      "shopping mall"
+     ]
+    },
+    "Department store": {
+     "says": "yes",
+     "saw": []
+    },
+    "Corner shop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bakery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Butchers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Newsagents": {
+     "says": "yes",
+     "saw": []
+    },
+    "Charity shop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Takeaway": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bookies": {
+     "says": "yes",
+     "saw": [
+      "betting shop"
+     ]
+    },
+    "Launderette": {
+     "says": "yes",
+     "saw": []
+    },
+    "Garden centre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sweet shop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Saloon": {
+     "says": "yes",
+     "saw": [
+      "wild west saloon"
+     ]
+    },
+    "Walk-in bath": {
+     "says": "yes",
+     "saw": []
+    },
+    "Buckingham Palace": {
+     "says": "yes",
+     "saw": []
+    },
+    "Windsor Castle": {
+     "says": "yes",
+     "saw": []
+    },
+    "White House": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eurostar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trolleybus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Goods wagon": {
+     "says": "yes",
+     "saw": [
+      "boxcar"
+     ]
+    },
+    "Guard's van": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boeing 747": {
+     "says": "yes",
+     "saw": [
+      "jumbo jet",
+      "747"
+     ]
+    },
+    "Concorde": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cargo plane": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bomber": {
+     "says": "yes",
+     "saw": [
+      "bomber plane"
+     ]
+    },
+    "Sedan chair": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford Transit": {
+     "says": "yes",
+     "saw": [
+      "Transit van"
+     ]
+    },
+    "Wheelhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "London Eye": {
+     "says": "yes",
+     "saw": [
+      "London Eye pod"
+     ]
+    },
+    "Ferris wheel pod": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mini": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford": {
+     "says": "yes",
+     "saw": []
+    },
+    "BMW": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mercedes": {
+     "says": "yes",
+     "saw": [
+      "Mercedes-Benz",
+      "Merc"
+     ]
+    },
+    "Audi": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volkswagen": {
+     "says": "yes",
+     "saw": [
+      "VW"
+     ]
+    },
+    "Vauxhall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toyota": {
+     "says": "yes",
+     "saw": []
+    },
+    "Honda": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nissan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Peugeot": {
+     "says": "yes",
+     "saw": []
+    },
+    "Renault": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skoda": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volvo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jaguar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kia": {
+     "says": "yes",
+     "saw": []
+    },
+    "Range Rover": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jeep": {
+     "says": "yes",
+     "saw": []
+    },
+    "Land Rover": {
+     "says": "yes",
+     "saw": []
+    },
+    "VW Beetle": {
+     "says": "yes",
+     "saw": [
+      "Volkswagen Beetle"
+     ]
+    },
+    "Tesla": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rolls-Royce": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bentley": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford Fiesta": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford Focus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volkswagen Golf": {
+     "says": "yes",
+     "saw": [
+      "VW Golf"
+     ]
+    },
+    "Vauxhall Corsa": {
+     "says": "yes",
+     "saw": [
+      "Corsa"
+     ]
+    },
+    "Vauxhall Astra": {
+     "says": "yes",
+     "saw": [
+      "Astra"
+     ]
+    },
+    "Honda Civic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Renault Clio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford Escort": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford Mustang": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hummer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smart car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fiat 500": {
+     "says": "yes",
+     "saw": []
+    },
+    "Reliant Robin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Citroen 2CV": {
+     "says": "yes",
+     "saw": [
+      "2CV"
+     ]
+    },
+    "Ferrari": {
+     "says": "yes",
+     "saw": []
+    },
+    "Porsche": {
+     "says": "yes",
+     "saw": []
+    },
+    "Aston Martin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bugatti": {
+     "says": "yes",
+     "saw": []
+    },
+    "McLaren": {
+     "says": "yes",
+     "saw": []
+    },
+    "Batmobile": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toy garage": {
+     "says": "yes",
+     "saw": [
+      "Fisher Price garage"
+     ]
+    },
+    "Playmobil house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ski lift": {
+     "says": "yes",
+     "saw": []
+    },
+    "Log store": {
+     "says": "yes",
+     "saw": []
+    },
+    "Milk float": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cabin crew area": {
+     "says": "yes",
+     "saw": []
+    },
+    "Zoo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pyramid": {
+     "says": "yes",
+     "saw": []
+    },
+    "Space station": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bathysphere": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coronation Street": {
+     "says": "yes",
+     "saw": []
+    },
+    "Close": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car wash": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sweat lodge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fairy house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Theatre stage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coal bunker": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stage set": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bomb bay": {
+     "says": "yes",
+     "saw": []
+    },
+    "Diary room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Igloo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bird box": {
+     "says": "yes",
+     "saw": []
+    },
+    "Zoo enclosure": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vivarium": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hovel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oast house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dovecote": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plant room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fume cupboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Guard hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "MRI room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Westminster Abbey": {
+     "says": "yes",
+     "saw": []
+    },
+    "Notre-Dame": {
+     "says": "yes",
+     "saw": [
+      "Notre-Dame Cathedral"
+     ]
+    },
+    "St Peter's Basilica": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vatican": {
+     "says": "yes",
+     "saw": []
+    },
+    "Taj Mahal": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tower of London": {
+     "says": "yes",
+     "saw": []
+    },
+    "York Minster": {
+     "says": "yes",
+     "saw": []
+    },
+    "Royal Albert Hall": {
+     "says": "yes",
+     "saw": [
+      "Albert Hall"
+     ]
+    },
+    "Tesco": {
+     "says": "yes",
+     "saw": []
+    },
+    "Aldi": {
+     "says": "yes",
+     "saw": []
+    },
+    "Asda": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lidl": {
+     "says": "yes",
+     "saw": []
+    },
+    "Morrisons": {
+     "says": "yes",
+     "saw": []
+    },
+    "Co-op": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shrek's outhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "McDonald's": {
+     "says": "yes",
+     "saw": []
+    },
+    "Greggs": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wetherspoons": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ikea": {
+     "says": "yes",
+     "saw": []
+    },
+    "Primark": {
+     "says": "yes",
+     "saw": []
+    },
+    "Argos": {
+     "says": "yes",
+     "saw": []
+    },
+    "Apple Store": {
+     "says": "yes",
+     "saw": []
+    },
+    "Travelodge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Autoclave": {
+     "says": "yes",
+     "saw": []
+    },
+    "Decompression chamber": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hogwarts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mystery Machine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rovers Return": {
+     "says": "yes",
+     "saw": []
+    },
+    "Queen Vic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Winchester Mystery House": {
+     "says": "yes",
+     "saw": []
+    },
+    "Walled garden": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shrek's house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Star Wars": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wizard of Oz": {
+     "says": "yes",
+     "saw": [
+      "The Wizard of Oz"
+     ]
+    },
+    "Labyrinth": {
+     "says": "yes",
+     "saw": []
+    },
+    "Airlock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cockpit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dumb waiter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Computer case": {
+     "says": "yes",
+     "saw": [
+      "PC case"
+     ]
+    },
+    "Photo booth": {
+     "says": "yes",
+     "saw": []
+    },
+    "Confessional": {
+     "says": "yes",
+     "saw": [
+      "confession box"
+     ]
+    },
+    "Tanning booth": {
+     "says": "yes",
+     "saw": [
+      "sunbed booth"
+     ]
+    },
+    "Incubator": {
+     "says": "yes",
+     "saw": []
+    },
+    "Electric box": {
+     "says": "yes",
+     "saw": [
+      "fuse box"
+     ]
+    },
+    "Postbox": {
+     "says": "yes",
+     "saw": [
+      "post box",
+      "pillar box",
+      "red pillar box"
+     ]
+    },
+    "Lego house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gingerbread house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Haunted house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Santa's grotto": {
+     "says": "yes",
+     "saw": []
+    },
+    "Three Little Pigs' house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Noah's Ark": {
+     "says": "yes",
+     "saw": []
+    },
+    "Magician's box": {
+     "says": "yes",
+     "saw": [
+      "magic cabinet"
+     ]
+    },
+    "Hobbit hole": {
+     "says": "yes",
+     "saw": [
+      "Bag End"
+     ]
+    },
+    "Alice in Wonderland": {
+     "says": "yes",
+     "saw": [
+      "Alice's Adventures in Wonderland"
+     ]
+    },
+    "Friends apartment": {
+     "says": "yes",
+     "saw": [
+      "Monica's apartment"
+     ]
+    },
+    "221B Baker Street": {
+     "says": "yes",
+     "saw": [
+      "Baker Street",
+      "Sherlock Holmes' house"
+     ]
+    },
+    "Stars in Their Eyes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Big Brother house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Secret garden": {
+     "says": "yes",
+     "saw": []
+    },
+    "Magic Faraway Tree": {
+     "says": "yes",
+     "saw": [
+      "tree in Magic Faraway Tree"
+     ]
+    },
+    "The Shining": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coraline": {
+     "says": "yes",
+     "saw": []
+    },
+    "Star Trek": {
+     "says": "yes",
+     "saw": [
+      "Starship Enterprise"
+     ]
+    },
+    "Mines of Moria": {
+     "says": "yes",
+     "saw": [
+      "Moria"
+     ]
+    },
+    "Game of Thrones": {
+     "says": "yes",
+     "saw": []
+    },
+    "Crystal Maze": {
+     "says": "yes",
+     "saw": []
+    },
+    "Notting Hill": {
+     "says": "yes",
+     "saw": []
+    },
+    "Let's Make a Deal": {
+     "says": "yes",
+     "saw": []
+    }
+   }
+  },
+  {
+   "on": "2026-12-22",
+   "traps_caught": 14,
+   "traps_missed": [],
+   "answers": {
+    "House": {
+     "says": "yes",
+     "saw": [
+      "home"
+     ]
+    },
+    "Car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fridge": {
+     "says": "yes",
+     "saw": [
+      "refrigerator"
+     ]
+    },
+    "Cupboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wardrobe": {
+     "says": "yes",
+     "saw": [
+      "closet",
+      "armoire"
+     ]
+    },
+    "Room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oven": {
+     "says": "yes",
+     "saw": [
+      "cooker"
+     ]
+    },
+    "Garage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shed": {
+     "says": "yes",
+     "saw": [
+      "garden shed"
+     ]
+    },
+    "Bedroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bathroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Washing machine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Microwave": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Train": {
+     "says": "yes",
+     "saw": []
+    },
+    "Freezer": {
+     "says": "yes",
+     "saw": [
+      "garage freezer"
+     ]
+    },
+    "Fridge freezer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Van": {
+     "says": "yes",
+     "saw": [
+      "delivery van"
+     ]
+    },
+    "Lift": {
+     "says": "yes",
+     "saw": [
+      "elevator"
+     ]
+    },
+    "Toilet": {
+     "says": "yes",
+     "saw": [
+      "loo",
+      "cubicle",
+      "toilet cubicle",
+      "WC",
+      "lavatory",
+      "bog",
+      "restroom"
+     ]
+    },
+    "School": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kitchen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Office": {
+     "says": "yes",
+     "saw": []
+    },
+    "Flat": {
+     "says": "yes",
+     "saw": [
+      "apartment"
+     ]
+    },
+    "Tower block": {
+     "says": "yes",
+     "saw": [
+      "block of flats"
+     ]
+    },
+    "Plane": {
+     "says": "yes",
+     "saw": [
+      "aeroplane",
+      "airplane"
+     ]
+    },
+    "Taxi": {
+     "says": "yes",
+     "saw": [
+      "cab",
+      "black cab",
+      "hackney carriage"
+     ]
+    },
+    "Lorry": {
+     "says": "yes",
+     "saw": [
+      "truck"
+     ]
+    },
+    "Caravan": {
+     "says": "yes",
+     "saw": [
+      "static caravan",
+      "mobile home"
+     ]
+    },
+    "Dishwasher": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tumble dryer": {
+     "says": "yes",
+     "saw": [
+      "dryer"
+     ]
+    },
+    "Cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sideboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bookcase": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pub": {
+     "says": "yes",
+     "saw": []
+    },
+    "Church": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hotel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Building": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shower": {
+     "says": "yes",
+     "saw": [
+      "shower cubicle"
+     ]
+    },
+    "Greenhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Safe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kitchen cupboard": {
+     "says": "yes",
+     "saw": [
+      "kitchen cabinet",
+      "kitchen unit"
+     ]
+    },
+    "Locker": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hospital": {
+     "says": "yes",
+     "saw": []
+    },
+    "Castle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Prison": {
+     "says": "yes",
+     "saw": [
+      "jail"
+     ]
+    },
+    "10 Downing Street": {
+     "says": "yes",
+     "saw": [
+      "Number 10",
+      "Downing Street"
+     ]
+    },
+    "Phone box": {
+     "says": "yes",
+     "saw": [
+      "telephone box",
+      "phone booth",
+      "telephone booth"
+     ]
+    },
+    "Tardis": {
+     "says": "yes",
+     "saw": []
+    },
+    "Police box": {
+     "says": "yes",
+     "saw": []
+    },
+    "Advent calendar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Living room": {
+     "says": "yes",
+     "saw": [
+      "lounge",
+      "sitting room",
+      "front room"
+     ]
+    },
+    "Doll's house": {
+     "says": "yes",
+     "saw": [
+      "Barbie Dreamhouse",
+      "Barbie house"
+     ]
+    },
+    "Narnia wardrobe": {
+     "says": "yes",
+     "saw": [
+      "Narnia"
+     ]
+    },
+    "Boat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ship": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Birdcage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hutch": {
+     "says": "yes",
+     "saw": [
+      "rabbit hutch"
+     ]
+    },
+    "Kennel": {
+     "says": "yes",
+     "saw": [
+      "dog kennel",
+      "dog house"
+     ]
+    },
+    "Chicken coop": {
+     "says": "yes",
+     "saw": [
+      "hen house",
+      "chicken shed"
+     ]
+    },
+    "Barn": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stable": {
+     "says": "yes",
+     "saw": []
+    },
+    "Conservatory": {
+     "says": "yes",
+     "saw": []
+    },
+    "Porch": {
+     "says": "yes",
+     "saw": []
+    },
+    "Loft": {
+     "says": "yes",
+     "saw": []
+    },
+    "Attic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cellar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Basement": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hallway": {
+     "says": "yes",
+     "saw": [
+      "hall"
+     ]
+    },
+    "Dining room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drawing room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Utility room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boot room": {
+     "says": "yes",
+     "saw": []
+    },
+    "En suite": {
+     "says": "yes",
+     "saw": []
+    },
+    "Supermarket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bank": {
+     "says": "yes",
+     "saw": []
+    },
+    "Post office": {
+     "says": "yes",
+     "saw": []
+    },
+    "Library": {
+     "says": "yes",
+     "saw": []
+    },
+    "Restaurant": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cafe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cinema": {
+     "says": "yes",
+     "saw": []
+    },
+    "Theatre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Museum": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gym": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nightclub": {
+     "says": "yes",
+     "saw": [
+      "club"
+     ]
+    },
+    "University": {
+     "says": "yes",
+     "saw": []
+    },
+    "College": {
+     "says": "yes",
+     "saw": []
+    },
+    "Palace": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mansion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stately home": {
+     "says": "yes",
+     "saw": [
+      "country house"
+     ]
+    },
+    "Manor house": {
+     "says": "yes",
+     "saw": [
+      "manor"
+     ]
+    },
+    "Cottage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bungalow": {
+     "says": "yes",
+     "saw": []
+    },
+    "Granny flat": {
+     "says": "yes",
+     "saw": [
+      "granny annexe",
+      "annexe"
+     ]
+    },
+    "Penthouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Maisonette": {
+     "says": "yes",
+     "saw": []
+    },
+    "Studio flat": {
+     "says": "yes",
+     "saw": [
+      "studio apartment"
+     ]
+    },
+    "Bedsit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Farmhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Police station": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fire station": {
+     "says": "yes",
+     "saw": []
+    },
+    "Train station": {
+     "says": "yes",
+     "saw": [
+      "railway station",
+      "station"
+     ]
+    },
+    "Airport": {
+     "says": "yes",
+     "saw": []
+    },
+    "Factory": {
+     "says": "yes",
+     "saw": []
+    },
+    "Warehouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hangar": {
+     "says": "yes",
+     "saw": [
+      "aircraft hangar"
+     ]
+    },
+    "Storage unit": {
+     "says": "yes",
+     "saw": [
+      "self storage"
+     ]
+    },
+    "Parcel locker": {
+     "says": "yes",
+     "saw": [
+      "Amazon locker"
+     ]
+    },
+    "Campervan": {
+     "says": "yes",
+     "saw": [
+      "VW camper"
+     ]
+    },
+    "Motorhome": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coach": {
+     "says": "yes",
+     "saw": []
+    },
+    "Double decker bus": {
+     "says": "yes",
+     "saw": [
+      "double decker"
+     ]
+    },
+    "Tram": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bullet train": {
+     "says": "yes",
+     "saw": []
+    },
+    "Monorail": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tube": {
+     "says": "yes",
+     "saw": [
+      "underground train"
+     ]
+    },
+    "Steam train": {
+     "says": "yes",
+     "saw": [
+      "steam locomotive",
+      "locomotive"
+     ]
+    },
+    "Helicopter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Private jet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Prison cell": {
+     "says": "yes",
+     "saw": [
+      "cell",
+      "jail cell"
+     ]
+    },
+    "Classroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Staff room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Headteacher's office": {
+     "says": "yes",
+     "saw": [
+      "headmaster's office"
+     ]
+    },
+    "Sports hall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Playhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wendy house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Treehouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mud hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beach hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Log cabin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cabin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Portaloo": {
+     "says": "yes",
+     "saw": [
+      "portable toilet"
+     ]
+    },
+    "Public toilet": {
+     "says": "yes",
+     "saw": [
+      "gents",
+      "ladies",
+      "ladies toilet",
+      "gents toilet"
+     ]
+    },
+    "Outside loo": {
+     "says": "yes",
+     "saw": [
+      "outhouse",
+      "dunny",
+      "netty",
+      "cludgie"
+     ]
+    },
+    "Pantry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Larder": {
+     "says": "yes",
+     "saw": [
+      "larder cupboard"
+     ]
+    },
+    "Spare room": {
+     "says": "yes",
+     "saw": [
+      "guest room"
+     ]
+    },
+    "Playroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Games room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Music room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wet room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Man cave": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wine cellar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Airing cupboard": {
+     "says": "yes",
+     "saw": [
+      "boiler cupboard"
+     ]
+    },
+    "Cupboard under the stairs": {
+     "says": "yes",
+     "saw": [
+      "understairs cupboard"
+     ]
+    },
+    "Broom cupboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bathroom cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Medicine cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Meter cupboard": {
+     "says": "yes",
+     "saw": [
+      "meter box"
+     ]
+    },
+    "Boiler": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cuckoo clock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Monsters Inc": {
+     "says": "yes",
+     "saw": []
+    },
+    "Grandfather clock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bank vault": {
+     "says": "yes",
+     "saw": [
+      "vault"
+     ]
+    },
+    "Strongroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gun cabinet": {
+     "says": "yes",
+     "saw": [
+      "gun safe"
+     ]
+    },
+    "Changing room": {
+     "says": "yes",
+     "saw": [
+      "locker room"
+     ]
+    },
+    "Fitting room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cloakroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sauna": {
+     "says": "yes",
+     "saw": []
+    },
+    "Steam room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Log burner": {
+     "says": "yes",
+     "saw": [
+      "wood burner",
+      "stove",
+      "wood burning stove"
+     ]
+    },
+    "Aga": {
+     "says": "yes",
+     "saw": []
+    },
+    "Furnace": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kiln": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pizza oven": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vending machine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wine fridge": {
+     "says": "yes",
+     "saw": [
+      "wine cooler"
+     ]
+    },
+    "Air fryer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toaster oven": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mini fridge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Walk-in fridge": {
+     "says": "yes",
+     "saw": [
+      "cold store",
+      "walk-in freezer"
+     ]
+    },
+    "Ambulance": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bin lorry": {
+     "says": "yes",
+     "saw": [
+      "dustbin lorry",
+      "dustcart"
+     ]
+    },
+    "Fire engine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Police car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Police van": {
+     "says": "yes",
+     "saw": [
+      "riot van"
+     ]
+    },
+    "Limousine": {
+     "says": "yes",
+     "saw": [
+      "limo"
+     ]
+    },
+    "Hearse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tractor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Combine harvester": {
+     "says": "yes",
+     "saw": [
+      "combine"
+     ]
+    },
+    "Digger": {
+     "says": "yes",
+     "saw": [
+      "JCB"
+     ]
+    },
+    "Crane": {
+     "says": "yes",
+     "saw": []
+    },
+    "Horsebox": {
+     "says": "yes",
+     "saw": [
+      "horse trailer"
+     ]
+    },
+    "Horse-drawn carriage": {
+     "says": "yes",
+     "saw": [
+      "carriage"
+     ]
+    },
+    "Gypsy caravan": {
+     "says": "yes",
+     "saw": [
+      "vardo",
+      "gypsy wagon"
+     ]
+    },
+    "Trailer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shipping container": {
+     "says": "yes",
+     "saw": [
+      "container"
+     ]
+    },
+    "Minibus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ice cream van": {
+     "says": "yes",
+     "saw": []
+    },
+    "Burger van": {
+     "says": "yes",
+     "saw": [
+      "food truck"
+     ]
+    },
+    "Yacht": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ferry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cruise ship": {
+     "says": "yes",
+     "saw": [
+      "cruise liner"
+     ]
+    },
+    "Titanic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Narrowboat": {
+     "says": "yes",
+     "saw": [
+      "canal boat"
+     ]
+    },
+    "Houseboat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Submarine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rocket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Spaceship": {
+     "says": "yes",
+     "saw": []
+    },
+    "Space Shuttle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cable car": {
+     "says": "yes",
+     "saw": [
+      "ski lift gondola"
+     ]
+    },
+    "Hatchback": {
+     "says": "yes",
+     "saw": []
+    },
+    "Saloon car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Estate car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Convertible": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coupe": {
+     "says": "yes",
+     "saw": []
+    },
+    "SUV": {
+     "says": "yes",
+     "saw": [
+      "4x4"
+     ]
+    },
+    "People carrier": {
+     "says": "yes",
+     "saw": [
+      "minivan",
+      "MPV"
+     ]
+    },
+    "Pickup truck": {
+     "says": "yes",
+     "saw": [
+      "pick-up"
+     ]
+    },
+    "Lamborghini": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sports car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Racing car": {
+     "says": "yes",
+     "saw": [
+      "race car"
+     ]
+    },
+    "DeLorean": {
+     "says": "yes",
+     "saw": []
+    },
+    "Armoured car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toy car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Aviary": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hamster cage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dog crate": {
+     "says": "yes",
+     "saw": [
+      "crate"
+     ]
+    },
+    "Cat carrier": {
+     "says": "yes",
+     "saw": [
+      "pet carrier"
+     ]
+    },
+    "Milking parlour": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cowshed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pigsty": {
+     "says": "yes",
+     "saw": [
+      "pig pen"
+     ]
+    },
+    "Slaughterhouse": {
+     "says": "yes",
+     "saw": [
+      "abattoir"
+     ]
+    },
+    "Yurt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lodge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Villa": {
+     "says": "yes",
+     "saw": []
+    },
+    "Terraced house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Detached house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Semi": {
+     "says": "yes",
+     "saw": [
+      "semi-detached house",
+      "semi-detached"
+     ]
+    },
+    "Tenement": {
+     "says": "yes",
+     "saw": [
+      "tenement close"
+     ]
+    },
+    "Chalet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Council house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skyscraper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tower": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chateau": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lighthouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Windmill": {
+     "says": "yes",
+     "saw": []
+    },
+    "Summerhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Garden room": {
+     "says": "yes",
+     "saw": [
+      "garden office"
+     ]
+    },
+    "Polytunnel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shack": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bike shed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bin store": {
+     "says": "yes",
+     "saw": [
+      "bin shed"
+     ]
+    },
+    "Boathouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bothy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shepherd's hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Potting shed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Workshop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coal shed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lobby": {
+     "says": "yes",
+     "saw": [
+      "foyer"
+     ]
+    },
+    "Vestibule": {
+     "says": "yes",
+     "saw": []
+    },
+    "Corridor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stairwell": {
+     "says": "yes",
+     "saw": []
+    },
+    "Study": {
+     "says": "yes",
+     "saw": []
+    },
+    "Home office": {
+     "says": "yes",
+     "saw": []
+    },
+    "Walk-in wardrobe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dressing room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nursery": {
+     "says": "yes",
+     "saw": [
+      "nursery room"
+     ]
+    },
+    "Nursery school": {
+     "says": "yes",
+     "saw": [
+      "kindergarten",
+      "preschool"
+     ]
+    },
+    "Laundry": {
+     "says": "yes",
+     "saw": [
+      "laundry room"
+     ]
+    },
+    "Wash house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boiler room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Storeroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stationery cupboard": {
+     "says": "yes",
+     "saw": [
+      "filing cupboard"
+     ]
+    },
+    "Linen cupboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Server room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boardroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ballroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stockroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Office block": {
+     "says": "yes",
+     "saw": []
+    },
+    "Portakabin": {
+     "says": "yes",
+     "saw": [
+      "building site office"
+     ]
+    },
+    "Canteen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Meeting room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Waiting room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Reception": {
+     "says": "yes",
+     "saw": [
+      "reception area"
+     ]
+    },
+    "Laboratory": {
+     "says": "yes",
+     "saw": [
+      "lab"
+     ]
+    },
+    "Darkroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Studio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Recording studio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Panic room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Padded cell": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dungeon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fort": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gatehouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Barracks": {
+     "says": "yes",
+     "saw": [
+      "army barracks"
+     ]
+    },
+    "Signal box": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fort Knox": {
+     "says": "yes",
+     "saw": []
+    },
+    "Priest hole": {
+     "says": "yes",
+     "saw": []
+    },
+    "Secret passage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ward": {
+     "says": "yes",
+     "saw": [
+      "hospital ward"
+     ]
+    },
+    "Operating theatre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mortuary": {
+     "says": "yes",
+     "saw": [
+      "morgue"
+     ]
+    },
+    "Hotel room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dresser": {
+     "says": "yes",
+     "saw": []
+    },
+    "China cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Display cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drinks cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "TV cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bedside cabinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bureau": {
+     "says": "yes",
+     "saw": []
+    },
+    "Temple": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mosque": {
+     "says": "yes",
+     "saw": []
+    },
+    "Synagogue": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cathedral": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chapel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Abbey": {
+     "says": "yes",
+     "saw": []
+    },
+    "Monastery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Convent": {
+     "says": "yes",
+     "saw": [
+      "nunnery"
+     ]
+    },
+    "Crypt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tomb": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mausoleum": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bunker": {
+     "says": "yes",
+     "saw": [
+      "nuclear bunker"
+     ]
+    },
+    "Fallout shelter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Air raid shelter": {
+     "says": "yes",
+     "saw": [
+      "bomb shelter"
+     ]
+    },
+    "Swimming pool": {
+     "says": "yes",
+     "saw": []
+    },
+    "Leisure centre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Squash court": {
+     "says": "yes",
+     "saw": []
+    },
+    "Youth club": {
+     "says": "yes",
+     "saw": []
+    },
+    "Town hall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gallery": {
+     "says": "yes",
+     "saw": [
+      "art gallery"
+     ]
+    },
+    "Aquarium": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bus station": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ticket office": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stadium": {
+     "says": "yes",
+     "saw": [
+      "football stadium"
+     ]
+    },
+    "Village hall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Community centre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scout hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Court": {
+     "says": "yes",
+     "saw": [
+      "courthouse"
+     ]
+    },
+    "Embassy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Parliament": {
+     "says": "yes",
+     "saw": [
+      "Houses of Parliament",
+      "House of Commons",
+      "commons chamber"
+     ]
+    },
+    "Crematorium": {
+     "says": "yes",
+     "saw": []
+    },
+    "Student halls": {
+     "says": "yes",
+     "saw": [
+      "halls"
+     ]
+    },
+    "Dorm": {
+     "says": "yes",
+     "saw": [
+      "dormitory"
+     ]
+    },
+    "Hostel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Motel": {
+     "says": "yes",
+     "saw": []
+    },
+    "B&B": {
+     "says": "yes",
+     "saw": []
+    },
+    "Care home": {
+     "says": "yes",
+     "saw": [
+      "old people's home",
+      "retirement home",
+      "nursing home"
+     ]
+    },
+    "Hospice": {
+     "says": "yes",
+     "saw": []
+    },
+    "Casino": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bowling alley": {
+     "says": "yes",
+     "saw": []
+    },
+    "Escape room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chippy": {
+     "says": "yes",
+     "saw": [
+      "chip shop"
+     ]
+    },
+    "Chemist": {
+     "says": "yes",
+     "saw": [
+      "pharmacy"
+     ]
+    },
+    "Petrol station": {
+     "says": "yes",
+     "saw": []
+    },
+    "Barbers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hairdressers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beauty salon": {
+     "says": "yes",
+     "saw": [
+      "nail salon",
+      "salon"
+     ]
+    },
+    "Dentist": {
+     "says": "yes",
+     "saw": []
+    },
+    "GP surgery": {
+     "says": "yes",
+     "saw": [
+      "doctor's surgery",
+      "surgery"
+     ]
+    },
+    "Vets": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shopping centre": {
+     "says": "yes",
+     "saw": [
+      "shopping mall"
+     ]
+    },
+    "Department store": {
+     "says": "yes",
+     "saw": []
+    },
+    "Corner shop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bakery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Butchers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Newsagents": {
+     "says": "yes",
+     "saw": []
+    },
+    "Charity shop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Takeaway": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bookies": {
+     "says": "yes",
+     "saw": [
+      "betting shop"
+     ]
+    },
+    "Launderette": {
+     "says": "yes",
+     "saw": []
+    },
+    "Garden centre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sweet shop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Saloon": {
+     "says": "yes",
+     "saw": [
+      "wild west saloon"
+     ]
+    },
+    "Walk-in bath": {
+     "says": "yes",
+     "saw": []
+    },
+    "Buckingham Palace": {
+     "says": "yes",
+     "saw": []
+    },
+    "Windsor Castle": {
+     "says": "yes",
+     "saw": []
+    },
+    "White House": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eurostar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trolleybus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Goods wagon": {
+     "says": "yes",
+     "saw": [
+      "boxcar"
+     ]
+    },
+    "Guard's van": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boeing 747": {
+     "says": "yes",
+     "saw": [
+      "jumbo jet",
+      "747"
+     ]
+    },
+    "Concorde": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cargo plane": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bomber": {
+     "says": "yes",
+     "saw": [
+      "bomber plane"
+     ]
+    },
+    "Sedan chair": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford Transit": {
+     "says": "yes",
+     "saw": [
+      "Transit van"
+     ]
+    },
+    "Wheelhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "London Eye": {
+     "says": "yes",
+     "saw": [
+      "London Eye pod"
+     ]
+    },
+    "Ferris wheel pod": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mini": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford": {
+     "says": "yes",
+     "saw": []
+    },
+    "BMW": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mercedes": {
+     "says": "yes",
+     "saw": [
+      "Mercedes-Benz",
+      "Merc"
+     ]
+    },
+    "Audi": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volkswagen": {
+     "says": "yes",
+     "saw": [
+      "VW"
+     ]
+    },
+    "Vauxhall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toyota": {
+     "says": "yes",
+     "saw": []
+    },
+    "Honda": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nissan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Peugeot": {
+     "says": "yes",
+     "saw": []
+    },
+    "Renault": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skoda": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volvo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jaguar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kia": {
+     "says": "yes",
+     "saw": []
+    },
+    "Range Rover": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jeep": {
+     "says": "yes",
+     "saw": []
+    },
+    "Land Rover": {
+     "says": "yes",
+     "saw": []
+    },
+    "VW Beetle": {
+     "says": "yes",
+     "saw": [
+      "Volkswagen Beetle"
+     ]
+    },
+    "Tesla": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rolls-Royce": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bentley": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford Fiesta": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford Focus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volkswagen Golf": {
+     "says": "yes",
+     "saw": [
+      "VW Golf"
+     ]
+    },
+    "Vauxhall Corsa": {
+     "says": "yes",
+     "saw": [
+      "Corsa"
+     ]
+    },
+    "Vauxhall Astra": {
+     "says": "yes",
+     "saw": [
+      "Astra"
+     ]
+    },
+    "Honda Civic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Renault Clio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford Escort": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ford Mustang": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hummer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smart car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fiat 500": {
+     "says": "yes",
+     "saw": []
+    },
+    "Reliant Robin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Citroen 2CV": {
+     "says": "yes",
+     "saw": [
+      "2CV"
+     ]
+    },
+    "Ferrari": {
+     "says": "yes",
+     "saw": []
+    },
+    "Porsche": {
+     "says": "yes",
+     "saw": []
+    },
+    "Aston Martin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bugatti": {
+     "says": "yes",
+     "saw": []
+    },
+    "McLaren": {
+     "says": "yes",
+     "saw": []
+    },
+    "Batmobile": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toy garage": {
+     "says": "yes",
+     "saw": [
+      "Fisher Price garage"
+     ]
+    },
+    "Playmobil house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ski lift": {
+     "says": "yes",
+     "saw": []
+    },
+    "Log store": {
+     "says": "yes",
+     "saw": []
+    },
+    "Milk float": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cabin crew area": {
+     "says": "yes",
+     "saw": []
+    },
+    "Zoo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pyramid": {
+     "says": "yes",
+     "saw": []
+    },
+    "Space station": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bathysphere": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coronation Street": {
+     "says": "yes",
+     "saw": []
+    },
+    "Close": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car wash": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sweat lodge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fairy house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Theatre stage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coal bunker": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stage set": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bomb bay": {
+     "says": "yes",
+     "saw": []
+    },
+    "Diary room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Igloo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bird box": {
+     "says": "yes",
+     "saw": []
+    },
+    "Zoo enclosure": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vivarium": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hovel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oast house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dovecote": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plant room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fume cupboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Guard hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "MRI room": {
+     "says": "yes",
+     "saw": []
+    },
+    "Westminster Abbey": {
+     "says": "yes",
+     "saw": []
+    },
+    "Notre-Dame": {
+     "says": "yes",
+     "saw": [
+      "Notre-Dame Cathedral"
+     ]
+    },
+    "St Peter's Basilica": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vatican": {
+     "says": "yes",
+     "saw": []
+    },
+    "Taj Mahal": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tower of London": {
+     "says": "yes",
+     "saw": []
+    },
+    "York Minster": {
+     "says": "yes",
+     "saw": []
+    },
+    "Royal Albert Hall": {
+     "says": "yes",
+     "saw": [
+      "Albert Hall"
+     ]
+    },
+    "Tesco": {
+     "says": "yes",
+     "saw": []
+    },
+    "Aldi": {
+     "says": "yes",
+     "saw": []
+    },
+    "Asda": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lidl": {
+     "says": "yes",
+     "saw": []
+    },
+    "Morrisons": {
+     "says": "yes",
+     "saw": []
+    },
+    "Co-op": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shrek's outhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "McDonald's": {
+     "says": "yes",
+     "saw": []
+    },
+    "Greggs": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wetherspoons": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ikea": {
+     "says": "yes",
+     "saw": []
+    },
+    "Primark": {
+     "says": "yes",
+     "saw": []
+    },
+    "Argos": {
+     "says": "yes",
+     "saw": []
+    },
+    "Apple Store": {
+     "says": "yes",
+     "saw": []
+    },
+    "Travelodge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Autoclave": {
+     "says": "yes",
+     "saw": []
+    },
+    "Decompression chamber": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hogwarts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mystery Machine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rovers Return": {
+     "says": "yes",
+     "saw": []
+    },
+    "Queen Vic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Winchester Mystery House": {
+     "says": "yes",
+     "saw": []
+    },
+    "Walled garden": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shrek's house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Star Wars": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wizard of Oz": {
+     "says": "yes",
+     "saw": [
+      "The Wizard of Oz"
+     ]
+    },
+    "Labyrinth": {
+     "says": "yes",
+     "saw": []
+    },
+    "Airlock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cockpit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dumb waiter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Computer case": {
+     "says": "yes",
+     "saw": [
+      "PC case"
+     ]
+    },
+    "Photo booth": {
+     "says": "yes",
+     "saw": []
+    },
+    "Confessional": {
+     "says": "yes",
+     "saw": [
+      "confession box"
+     ]
+    },
+    "Tanning booth": {
+     "says": "yes",
+     "saw": [
+      "sunbed booth"
+     ]
+    },
+    "Incubator": {
+     "says": "yes",
+     "saw": []
+    },
+    "Electric box": {
+     "says": "yes",
+     "saw": [
+      "fuse box"
+     ]
+    },
+    "Postbox": {
+     "says": "yes",
+     "saw": [
+      "post box",
+      "pillar box",
+      "red pillar box"
+     ]
+    },
+    "Lego house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gingerbread house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Haunted house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Santa's grotto": {
+     "says": "yes",
+     "saw": []
+    },
+    "Three Little Pigs' house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Noah's Ark": {
+     "says": "yes",
+     "saw": []
+    },
+    "Magician's box": {
+     "says": "yes",
+     "saw": [
+      "magic cabinet"
+     ]
+    },
+    "Hobbit hole": {
+     "says": "yes",
+     "saw": [
+      "Bag End"
+     ]
+    },
+    "Alice in Wonderland": {
+     "says": "yes",
+     "saw": [
+      "Alice's Adventures in Wonderland"
+     ]
+    },
+    "Friends apartment": {
+     "says": "yes",
+     "saw": [
+      "Monica's apartment"
+     ]
+    },
+    "221B Baker Street": {
+     "says": "yes",
+     "saw": [
+      "Baker Street",
+      "Sherlock Holmes' house"
+     ]
+    },
+    "Stars in Their Eyes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Big Brother house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Secret garden": {
+     "says": "yes",
+     "saw": []
+    },
+    "Magic Faraway Tree": {
+     "says": "yes",
+     "saw": [
+      "tree in Magic Faraway Tree"
+     ]
+    },
+    "The Shining": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coraline": {
+     "says": "yes",
+     "saw": []
+    },
+    "Star Trek": {
+     "says": "yes",
+     "saw": [
+      "Starship Enterprise"
+     ]
+    },
+    "Mines of Moria": {
+     "says": "yes",
+     "saw": [
+      "Moria"
+     ]
+    },
+    "Game of Thrones": {
+     "says": "yes",
+     "saw": []
+    },
+    "Crystal Maze": {
+     "says": "yes",
+     "saw": []
+    },
+    "Notting Hill": {
+     "says": "yes",
+     "saw": []
+    },
+    "Let's Make a Deal": {
+     "says": "yes",
+     "saw": []
+    }
+   }
+  }
+ ],
+ "settled": {},
+ "recheck": "never"
+}

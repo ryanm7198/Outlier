@@ -1,0 +1,11833 @@
+{
+ "text": "Name something you can insure (like a car or a pet)",
+ "rule": "Bare names, brands, idioms, slang and mild swearing count if they truly fit. Counts: possessions, people, body parts, events, risks and named types of insurance. Does not count: insurance companies, or things no insurer covers.",
+ "kind": "open",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Insurance",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Phone",
+    "Mobile phone",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Medical",
+    "Bicycle",
+    "Horse",
+    "Jewellery",
+    "Dental",
+    "Dentist",
+    "Computer",
+    "TV",
+    "Television",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Wages",
+    "Boiler",
+    "Body",
+    "Taxi",
+    "Plane",
+    "Aircraft",
+    "Painting",
+    "Camera",
+    "Fire",
+    "Theft",
+    "Flood",
+    "Funeral",
+    "Death",
+    "Sickness",
+    "Illness",
+    "Accident",
+    "Personal accident",
+    "Injury",
+    "Disability",
+    "Unemployment",
+    "Payment protection",
+    "Public liability",
+    "Employers' liability",
+    "Professional indemnity",
+    "Product liability",
+    "Third party",
+    "Breakdown",
+    "Legal expenses",
+    "Excess",
+    "Keys",
+    "GAP",
+    "GAP insurance",
+    "Landlord",
+    "Tenants",
+    "Tenant",
+    "Rent",
+    "Plumbing",
+    "Furniture",
+    "Carpets",
+    "Carpet",
+    "Appliances",
+    "Musical instruments",
+    "Musical instrument",
+    "Golf",
+    "Sports equipment",
+    "Wine",
+    "Deposits",
+    "Savings",
+    "Fleet",
+    "Livestock",
+    "Cattle",
+    "Farm",
+    "Crops",
+    "Shop",
+    "Restaurant",
+    "Cafe",
+    "Event",
+    "Films",
+    "Film",
+    "Hole in one",
+    "Storm",
+    "Earthquake",
+    "Terrorism",
+    "Kidnap and ransom",
+    "Kidnap",
+    "Cyber",
+    "Cyber attack",
+    "Marine",
+    "Cargo",
+    "Baggage",
+    "Flights",
+    "Flight",
+    "Cancellation",
+    "Cruise",
+    "Tickets",
+    "University",
+    "Student",
+    "Employees",
+    "Staff",
+    "Directors",
+    "Director",
+    "Directors and officers",
+    "Term life",
+    "Trade credit",
+    "Credit card",
+    "Poultry",
+    "Frost",
+    "Frost damage",
+    "Hurricane",
+    "Volcano",
+    "Embezzlement",
+    "Defamation",
+    "Divorce",
+    "Tornado",
+    "Shipwreck"
+   ]
+  },
+  {
+   "url": "https://www.lovemoney.com/news/11185/the-nine-strangest-things-ever-insured",
+   "names": [
+    "Car",
+    "Car insurance",
+    "Home",
+    "House",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Contents",
+    "Jewellery",
+    "Computer",
+    "Legs",
+    "Body",
+    "Body parts",
+    "Fire",
+    "Flood",
+    "Death",
+    "Injury",
+    "Bottom",
+    "Moustache",
+    "Whisky",
+    "Event",
+    "Accidental damage",
+    "Alien abduction",
+    "Loch Ness Monster",
+    "Immaculate conception",
+    "Pregnancy",
+    "Children",
+    "Your partner",
+    "Flights",
+    "Flight",
+    "Cruise",
+    "Employees",
+    "Staff",
+    "Credit card",
+    "Werewolf",
+    "Vampires",
+    "Winning the lottery",
+    "Cigars"
+   ]
+  },
+  {
+   "url": "https://www.quotezone.co.uk/presszone/strange-to-insure",
+   "names": [
+    "Car",
+    "Car insurance",
+    "Home",
+    "Boat",
+    "Caravan",
+    "Wedding",
+    "Legs",
+    "Body",
+    "Body parts",
+    "Injury",
+    "Bottom",
+    "Buttocks",
+    "Breasts",
+    "Tongue",
+    "Learner driver",
+    "Shop",
+    "Wimbledon",
+    "Alien abduction",
+    "Loch Ness Monster",
+    "Loch Ness Monster attacks",
+    "Multiple births",
+    "Cruise",
+    "Kit car",
+    "Pandemic",
+    "Falling coconuts",
+    "Cold feet",
+    "Fish and chip shop",
+    "Driving instructor",
+    "Covid",
+    "Cruise ship",
+    "Fishing boat"
+   ]
+  },
+  {
+   "url": "https://caaneo.ca/magazine/protect/6-strange-insurance-policies-actually-exist/",
+   "names": [
+    "Car",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Dog",
+    "Kitten",
+    "Health",
+    "Teeth",
+    "TV",
+    "Legs",
+    "Body",
+    "Body parts",
+    "Voice",
+    "Vocal cords",
+    "Smile",
+    "Tongue",
+    "Films",
+    "Film"
+   ]
+  },
+  {
+   "url": "https://restless.co.uk/money/insurance/what-are-the-different-types-of-general-insurance/",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "Dog",
+    "Cat",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Medical",
+    "Jewellery",
+    "Dental",
+    "Laptop",
+    "TV",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Aircraft",
+    "Painting",
+    "Antiques",
+    "Camera",
+    "Fire",
+    "Theft",
+    "Flood",
+    "Critical illness",
+    "Illness",
+    "Accident",
+    "Injury",
+    "Disability",
+    "Third party",
+    "Fully comprehensive",
+    "Fire and theft",
+    "Third party, fire and theft",
+    "Breakdown",
+    "Breakdown cover",
+    "No claims bonus",
+    "Excess",
+    "Keys",
+    "Windscreen",
+    "Alloy wheels",
+    "GAP",
+    "GAP insurance",
+    "Landlord",
+    "Shed",
+    "Drains",
+    "Pipes",
+    "Savings",
+    "Event",
+    "Storm",
+    "Subsidence",
+    "Accidental damage",
+    "Flights",
+    "Flight",
+    "Cancellation",
+    "Tickets",
+    "University",
+    "Travel delay",
+    "Satellite dish",
+    "Burst pipes",
+    "Smoke",
+    "Arson",
+    "Vet bills"
+   ]
+  },
+  {
+   "url": "https://www.adrianflux.co.uk/",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "House",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Contents",
+    "Buildings",
+    "Van",
+    "Motorbike",
+    "Motorcycle",
+    "Bike",
+    "Caravan",
+    "Motorhome",
+    "Campervan",
+    "Business",
+    "Truck",
+    "HGV",
+    "Cab",
+    "Moped",
+    "Scooter",
+    "Classic car",
+    "Vintage car",
+    "Gadgets",
+    "Gadget",
+    "Flood",
+    "Over 50s",
+    "Injury",
+    "Public liability",
+    "Third party",
+    "Breakdown",
+    "Breakdown cover",
+    "Legal cover",
+    "No claims bonus",
+    "Excess",
+    "Keys",
+    "Windscreen",
+    "Landlord",
+    "Rent",
+    "Flat",
+    "Holiday home",
+    "Roof",
+    "Golf",
+    "Savings",
+    "Quad bike",
+    "Trailer",
+    "Courier",
+    "Black box",
+    "Learner driver",
+    "Sports car",
+    "Land",
+    "Event",
+    "Subsidence",
+    "Student",
+    "Employees",
+    "Staff",
+    "Log cabin",
+    "Kit car",
+    "Memorabilia",
+    "Park home",
+    "Listed building",
+    "Self-build",
+    "Modified car",
+    "Company car",
+    "Convicted driver",
+    "Convicted drivers",
+    "Track day",
+    "Flat roof",
+    "Holiday let",
+    "Pick-up"
+   ]
+  },
+  {
+   "url": "https://www.moneysupermarket.com/insurance/",
+   "names": [
+    "Car",
+    "Motor",
+    "Car insurance",
+    "Home",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Medical",
+    "Van",
+    "Motorbike",
+    "Bicycle",
+    "Boat",
+    "Caravan",
+    "Horse",
+    "Jewellery",
+    "Wedding",
+    "Motorhome",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Taxi",
+    "Gadgets",
+    "Gadget",
+    "Fire",
+    "Flood",
+    "Burglary",
+    "Funeral",
+    "Over 50s",
+    "Critical illness",
+    "Illness",
+    "Payment protection",
+    "Public liability",
+    "Breakdown",
+    "Breakdown cover",
+    "Excess",
+    "GAP",
+    "GAP insurance",
+    "Landlord",
+    "Holiday home",
+    "Appliances",
+    "Black box",
+    "Rabbit",
+    "Shop",
+    "Storm",
+    "Storm damage",
+    "Cancellation",
+    "Student"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Types_of_insurance",
+   "names": [
+    "Vehicle",
+    "Home",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Contents",
+    "Health",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Wages",
+    "Boiler",
+    "Flood",
+    "Death",
+    "Critical illness",
+    "Illness",
+    "Accident",
+    "Disability",
+    "Payment protection",
+    "Legal expenses",
+    "Keys",
+    "GAP",
+    "GAP insurance",
+    "Rent",
+    "Deposits",
+    "Earthquake",
+    "Terrorism",
+    "Kidnap and ransom",
+    "Kidnap",
+    "Cyber",
+    "Marine",
+    "Cancellation",
+    "Key person",
+    "Directors",
+    "Director",
+    "Directors and officers",
+    "Trade credit"
+   ]
+  },
+  {
+   "url": "https://foxbusiness.com/features/8-of-the-weirdest-insurance-policies",
+   "names": [
+    "Home",
+    "Life",
+    "Holiday",
+    "Contents",
+    "Health",
+    "Wedding",
+    "TV",
+    "Business",
+    "Legs",
+    "Mortgage",
+    "Income",
+    "Body",
+    "Body parts",
+    "Plane",
+    "Aircraft",
+    "Artwork",
+    "Fire",
+    "Death",
+    "Illness",
+    "Accident",
+    "Injury",
+    "Disability",
+    "Voice",
+    "Smile",
+    "Tongue",
+    "Nose",
+    "Fingers",
+    "Chest hair",
+    "Taste buds",
+    "Freezer",
+    "Whisky",
+    "Collectibles",
+    "Sculpture",
+    "Savings",
+    "Event",
+    "Films",
+    "Film",
+    "Film star",
+    "Storm",
+    "Terrorism",
+    "Loch Ness Monster",
+    "Twins",
+    "Multiple births",
+    "Having twins",
+    "Spouse",
+    "Cancellation",
+    "Winter sports",
+    "Staff",
+    "Cold feet",
+    "Laughing to death",
+    "Crossed eyes"
+   ]
+  },
+  {
+   "url": "https://insurancequotes.com/insurance-tips/strange-unique-insurance-policies",
+   "names": [
+    "Car",
+    "Car insurance",
+    "Home",
+    "Life",
+    "Contents",
+    "Health",
+    "Wedding",
+    "Business",
+    "Legs",
+    "Income",
+    "Salary",
+    "Body",
+    "Body parts",
+    "Injury",
+    "Disability",
+    "Voice",
+    "Breasts",
+    "Smile",
+    "Collectibles",
+    "Rental car",
+    "Event",
+    "Cyber",
+    "Alien abduction",
+    "Twins",
+    "Multiple births",
+    "Having twins",
+    "Pregnancy",
+    "Children",
+    "University",
+    "Doll collection",
+    "Dolls",
+    "Knees",
+    "Knee"
+   ]
+  },
+  {
+   "url": "https://www.shared.com/celebrities-who-insured-body-parts/",
+   "names": [
+    "Business",
+    "Restaurant",
+    "The kids"
+   ]
+  },
+  {
+   "url": "https://gov.uk/hmrc-internal-manuals/insurance-premium-tax/ipt11100",
+   "names": [
+    "Car",
+    "Vehicle",
+    "Life",
+    "Contents",
+    "Bicycle",
+    "Business",
+    "Aeroplane",
+    "Yacht",
+    "Theft",
+    "Death",
+    "Injury",
+    "Public liability",
+    "Employers' liability",
+    "Product liability",
+    "Third party",
+    "Legal expenses",
+    "Keys",
+    "Shop",
+    "Factory",
+    "Event",
+    "Cargo",
+    "School fees",
+    "Employees",
+    "Credit card",
+    "Jeweller"
+   ]
+  },
+  {
+   "url": "https://insurancebusinessmag.com/uk/news/breaking-news/insurance-the-weird-and-wonderful-37697.aspx",
+   "names": [
+    "Car",
+    "Motor",
+    "Life",
+    "Travel",
+    "Contents",
+    "Health",
+    "TV",
+    "Business",
+    "Legs",
+    "Body",
+    "Body parts",
+    "Flood",
+    "Injury",
+    "Voice",
+    "Backside",
+    "Breasts",
+    "Nose",
+    "GAP",
+    "Whisky",
+    "Fleet",
+    "Event",
+    "Films",
+    "Film",
+    "Cyber",
+    "Data breach",
+    "Marine",
+    "Student",
+    "Spaceship"
+   ]
+  },
+  {
+   "url": "https://www.gfsc.gg/consumers/insurance/types-insurance",
+   "names": [
+    "Motor",
+    "Vehicle",
+    "Life",
+    "Travel",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Death",
+    "Critical illness",
+    "Illness",
+    "Windscreen",
+    "Event"
+   ]
+  },
+  {
+   "url": "https://imoney.my/articles/?p=14461",
+   "names": [
+    "Car",
+    "Home",
+    "Life",
+    "Travel",
+    "Contents",
+    "Medical",
+    "Teeth",
+    "Television",
+    "Business",
+    "Legs",
+    "David Beckham's legs",
+    "Income",
+    "Body",
+    "Camera",
+    "Fire",
+    "Accident",
+    "Smile",
+    "Nose",
+    "Fingers",
+    "Taste buds",
+    "Wine",
+    "Footballer",
+    "Winter sports",
+    "Credit card"
+   ]
+  },
+  {
+   "url": "https://www.lloyds.com/about-lloyds/history/innovation-and-unusual-risks",
+   "names": [
+    "Contents",
+    "Buildings",
+    "Computer",
+    "Shop",
+    "Marine",
+    "Flights",
+    "Flight"
+   ]
+  },
+  {
+   "url": "https://www.insure4sport.co.uk/",
+   "names": [
+    "Contents",
+    "Business",
+    "Coach",
+    "Theft",
+    "Accident",
+    "Personal accident",
+    "Injury",
+    "Public liability",
+    "Employers' liability",
+    "Third party",
+    "GAP",
+    "Sports equipment",
+    "Accidental damage"
+   ]
+  },
+  {
+   "url": "https://www.protectivity.com/",
+   "names": [
+    "Motor",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Dog",
+    "Cat",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Van",
+    "Jewellery",
+    "Wedding",
+    "Computer",
+    "TV",
+    "Television",
+    "Business",
+    "Body",
+    "Coach",
+    "Taxi",
+    "Painting",
+    "Camera",
+    "Injury",
+    "Voice",
+    "Public liability",
+    "Employers' liability",
+    "Professional indemnity",
+    "Product liability",
+    "Third party",
+    "Keys",
+    "Landlord",
+    "Shed",
+    "Garden",
+    "Conservatory",
+    "Plumbing",
+    "Furniture",
+    "Carpets",
+    "Carpet",
+    "Appliances",
+    "White goods",
+    "Handbag",
+    "Musical instruments",
+    "Musical instrument",
+    "Golf clubs",
+    "Golf",
+    "Fishing tackle",
+    "Wine",
+    "Trailer",
+    "Farm",
+    "Shop",
+    "Cafe",
+    "Event",
+    "Films",
+    "Film",
+    "Children",
+    "Baby",
+    "Luggage",
+    "Employees",
+    "Staff",
+    "Directors",
+    "Director",
+    "Yoga teacher",
+    "Dance teacher",
+    "Children's entertainer",
+    "Entertainer",
+    "Magician",
+    "Off licence",
+    "Gym",
+    "Kennels",
+    "Chef",
+    "Massage therapist",
+    "Makeup artist",
+    "Choir"
+   ]
+  },
+  {
+   "url": "https://www.assetsure.com/",
+   "names": [
+    "House",
+    "Phone",
+    "Bike",
+    "Jewellery",
+    "Engagement ring",
+    "Rings",
+    "Camera",
+    "Theft",
+    "Fingers",
+    "Hearing aids",
+    "Necklace",
+    "Diamonds",
+    "Diamond",
+    "Collectables",
+    "Savings",
+    "Event",
+    "Accidental damage",
+    "Your partner",
+    "Cruise",
+    "Staff"
+   ]
+  },
+  {
+   "url": "https://www.simplybusiness.co.uk/business-insurance/",
+   "names": [
+    "Vehicle",
+    "Home",
+    "Phone",
+    "Contents",
+    "Buildings",
+    "Business",
+    "Income",
+    "Body",
+    "Fire",
+    "Illness",
+    "Accident",
+    "Personal accident",
+    "Injury",
+    "Public liability",
+    "Employers' liability",
+    "Professional indemnity",
+    "Third party",
+    "Legal expenses",
+    "Excess",
+    "Keys",
+    "Rent",
+    "Savings",
+    "Shop",
+    "Pub",
+    "Restaurant",
+    "Cyber",
+    "Cyber attack",
+    "Data breach",
+    "Cancellation",
+    "Employees",
+    "Staff",
+    "Takeaway",
+    "Hairdresser",
+    "Mobile hairdresser",
+    "Architect",
+    "Nails",
+    "Baker",
+    "Delivery driver",
+    "Insolvency"
+   ]
+  },
+  {
+   "url": "https://www.exoticdirect.co.uk/",
+   "names": [
+    "Pet",
+    "Pets",
+    "Contents",
+    "Business",
+    "Over 50s",
+    "Illness",
+    "Exotic pet",
+    "Rabbit",
+    "Parrot",
+    "Snake",
+    "Tortoise",
+    "Degu"
+   ]
+  },
+  {
+   "url": "https://www.hiscox.co.uk/home-insurance",
+   "names": [
+    "Home",
+    "House",
+    "Life",
+    "Holiday",
+    "Contents",
+    "Buildings",
+    "Jewellery",
+    "Business",
+    "Fire",
+    "Flood",
+    "Injury",
+    "Legal expenses",
+    "Keys",
+    "Holiday home",
+    "Second home",
+    "Drains",
+    "Subsidence",
+    "Water leaks",
+    "Accidental damage",
+    "Staff"
+   ]
+  },
+  {
+   "url": "https://www.insurancewith.com/",
+   "names": [
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Health",
+    "Medical",
+    "Your health",
+    "Over 50s",
+    "Cancer",
+    "Breasts",
+    "Cancellation",
+    "Cruise",
+    "Skis"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Alien_abduction_insurance",
+   "names": [
+    "Car",
+    "Car insurance",
+    "Home",
+    "Life",
+    "Travel",
+    "Contents",
+    "Van",
+    "Business",
+    "Legs",
+    "Body",
+    "Body parts",
+    "Fire",
+    "Death",
+    "Disability",
+    "Vocal cords",
+    "Nose",
+    "Penis",
+    "Keys",
+    "Piano",
+    "Golf",
+    "Cattle",
+    "Crops",
+    "Event",
+    "Films",
+    "Film",
+    "Hole in one",
+    "Storm",
+    "Kidnapping",
+    "Alien abduction",
+    "Twins",
+    "Virgin birth",
+    "Flights",
+    "Flight",
+    "Ghosts",
+    "Poltergeists",
+    "Second Coming"
+   ]
+  },
+  {
+   "url": "https://www.ripeinsurance.co.uk/",
+   "names": [
+    "Car",
+    "Car insurance",
+    "Home",
+    "Holiday",
+    "Boat",
+    "Caravan",
+    "Motorhome",
+    "Campervan",
+    "Business",
+    "Classic car",
+    "Landlord",
+    "Holiday home",
+    "Golf",
+    "Shooting"
+   ]
+  },
+  {
+   "url": "https://www.ansvar.co.uk/",
+   "names": [
+    "Contents",
+    "Business",
+    "Income",
+    "Keys",
+    "Pipes",
+    "Event",
+    "Storm",
+    "Storm damage"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Lloyd%27s_of_London",
+   "names": [
+    "Motor",
+    "Vehicle",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Jewellery",
+    "Dental",
+    "Teeth",
+    "Computer",
+    "Television",
+    "Business",
+    "Legs",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Wages",
+    "Boiler",
+    "Body",
+    "Fire",
+    "Flood",
+    "Burglary",
+    "Over 50s",
+    "Death",
+    "Accident",
+    "Personal accident",
+    "Injury",
+    "Disability",
+    "Unemployment",
+    "Payment protection",
+    "Vocal cords",
+    "Taste buds",
+    "Penis",
+    "Employers' liability",
+    "Third party",
+    "Legal expenses",
+    "Excess",
+    "Keys",
+    "GAP",
+    "GAP insurance",
+    "Landlord",
+    "Wine",
+    "Whisky",
+    "Deposits",
+    "Savings",
+    "Fleet",
+    "Helicopter",
+    "Farm",
+    "Crops",
+    "Shop",
+    "Event",
+    "Films",
+    "Film",
+    "Earthquake",
+    "Terrorism",
+    "Kidnap and ransom",
+    "Kidnap",
+    "Cyber",
+    "Marine",
+    "Oil rig",
+    "Cancellation",
+    "University",
+    "Student",
+    "Employees",
+    "Directors",
+    "Director",
+    "Directors and officers",
+    "Term life",
+    "Trade credit",
+    "Pandemic",
+    "Theatre"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Home_insurance",
+   "names": [
+    "Vehicle",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Medical",
+    "Dental",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Boiler",
+    "Aircraft",
+    "Fire",
+    "Theft",
+    "Flood",
+    "Burglary",
+    "Death",
+    "Accident",
+    "Injury",
+    "Disability",
+    "Payment protection",
+    "Breakdown",
+    "Legal expenses",
+    "Keys",
+    "GAP",
+    "GAP insurance",
+    "Landlord",
+    "Tenants",
+    "Tenant",
+    "Rent",
+    "Apartment",
+    "Shed",
+    "Garden",
+    "Swimming pool",
+    "Plumbing",
+    "Pipes",
+    "Furniture",
+    "Clothes",
+    "Golf",
+    "Deposits",
+    "Savings",
+    "Crops",
+    "Event",
+    "Storm",
+    "Lightning",
+    "Subsidence",
+    "Earthquake",
+    "Terrorism",
+    "Kidnap and ransom",
+    "Kidnap",
+    "Cyber",
+    "Marine",
+    "Cancellation",
+    "Directors",
+    "Director",
+    "Directors and officers",
+    "Term life",
+    "Trade credit",
+    "Riot",
+    "Riots"
+   ]
+  },
+  {
+   "url": "https://www.quotezone.co.uk/sitemap",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "Health",
+    "Medical",
+    "Van",
+    "Motorbike",
+    "Bike",
+    "Bicycle",
+    "Boat",
+    "Caravan",
+    "Horse",
+    "Jewellery",
+    "Wedding",
+    "Dental",
+    "Motorhome",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Boiler",
+    "Coach",
+    "Lorry",
+    "HGV",
+    "Taxi",
+    "Classic car",
+    "Gadgets",
+    "Gadget",
+    "Public liability",
+    "Employers' liability",
+    "Professional indemnity",
+    "Breakdown",
+    "Breakdown cover",
+    "Excess",
+    "GAP",
+    "GAP insurance",
+    "Landlord",
+    "Tenants",
+    "Tenant",
+    "Rent",
+    "Holiday home",
+    "Garden",
+    "Solar panels",
+    "Musical instruments",
+    "Musical instrument",
+    "Golf",
+    "Savings",
+    "Trailer",
+    "Horsebox",
+    "Minibus",
+    "Limo",
+    "Fleet",
+    "Courier",
+    "Learner driver",
+    "Farm",
+    "Shop",
+    "Event",
+    "Cyber",
+    "Goods in transit",
+    "Flights",
+    "Flight",
+    "Directors",
+    "Director",
+    "Directors and officers",
+    "Credit card",
+    "Kit car",
+    "Unoccupied property"
+   ]
+  },
+  {
+   "url": "https://howdeninsurance.co.uk/personal",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Medical",
+    "Van",
+    "Motorbike",
+    "Motorcycle",
+    "Bike",
+    "Bicycle",
+    "Boat",
+    "Caravan",
+    "Static caravan",
+    "Laptop",
+    "Motorhome",
+    "Campervan",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Taxi",
+    "Cab",
+    "Moped",
+    "Classic car",
+    "Gadgets",
+    "Gadget",
+    "Camera",
+    "Flood",
+    "Over 50s",
+    "Critical illness",
+    "Sickness",
+    "Illness",
+    "Accident",
+    "Personal accident",
+    "Unemployment",
+    "Payment protection",
+    "Breakdown",
+    "Breakdown cover",
+    "Legal expenses",
+    "Legal cover",
+    "Excess",
+    "Keys",
+    "Landlord",
+    "Buy to let",
+    "Tenants",
+    "Tenant",
+    "Rent",
+    "Flat",
+    "Holiday home",
+    "Second home",
+    "Outbuildings",
+    "Solar panels",
+    "Roof",
+    "Musical instruments",
+    "Musical instrument",
+    "Golf",
+    "Collectibles",
+    "Savings",
+    "Trailer",
+    "Horsebox",
+    "Tractor",
+    "Fleet",
+    "Black box",
+    "Learner driver",
+    "Livestock",
+    "Farm",
+    "Shop",
+    "Event",
+    "Subsidence",
+    "Children",
+    "Marine",
+    "Cancellation",
+    "Student",
+    "Key person",
+    "Beach hut",
+    "Golf buggy",
+    "Import car",
+    "Japanese import",
+    "Trike",
+    "Inheritance tax",
+    "Inheritance",
+    "Cycling",
+    "Unoccupied property"
+   ]
+  },
+  {
+   "url": "https://howdeninsurance.co.uk/personal/leisure/musical-instrument-insurance",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Medical",
+    "Van",
+    "Motorbike",
+    "Motorcycle",
+    "Bicycle",
+    "Boat",
+    "Caravan",
+    "Static caravan",
+    "Laptop",
+    "Motorhome",
+    "Campervan",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Taxi",
+    "Moped",
+    "Classic car",
+    "Gadgets",
+    "Gadget",
+    "Camera",
+    "Flood",
+    "Over 50s",
+    "Critical illness",
+    "Sickness",
+    "Illness",
+    "Accident",
+    "Personal accident",
+    "Unemployment",
+    "Payment protection",
+    "Third party",
+    "Breakdown",
+    "Breakdown cover",
+    "Legal expenses",
+    "Legal cover",
+    "Excess",
+    "Keys",
+    "Landlord",
+    "Buy to let",
+    "Tenants",
+    "Tenant",
+    "Rent",
+    "Flat",
+    "Holiday home",
+    "Second home",
+    "Outbuildings",
+    "Solar panels",
+    "Roof",
+    "Musical instruments",
+    "Musical instrument",
+    "Golf",
+    "Collectibles",
+    "Trailer",
+    "Horsebox",
+    "Tractor",
+    "Black box",
+    "Learner driver",
+    "Livestock",
+    "Farm",
+    "Shop",
+    "Event",
+    "Subsidence",
+    "Children",
+    "Marine",
+    "Cancellation",
+    "Student",
+    "Key person",
+    "Beach hut",
+    "Golf buggy"
+   ]
+  },
+  {
+   "url": "https://ripeinsurance.co.uk/music/what-we-insure/musical-instruments",
+   "names": [
+    "Home",
+    "Contents",
+    "Theft",
+    "Over 50s",
+    "Public liability",
+    "Third party",
+    "Excess",
+    "Piano",
+    "DJ",
+    "Musician",
+    "Band"
+   ]
+  },
+  {
+   "url": "https://www.quotezone.co.uk/home-insurance/contents",
+   "names": [
+    "Car",
+    "Vehicle",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Travel",
+    "Contents",
+    "Home contents",
+    "Buildings",
+    "Van",
+    "Motorbike",
+    "Bicycle",
+    "Jewellery",
+    "Laptop",
+    "Television",
+    "Business",
+    "Boiler",
+    "Artwork",
+    "Painting",
+    "Gadgets",
+    "Gadget",
+    "Fire",
+    "Theft",
+    "Flood",
+    "Burglary",
+    "Accident",
+    "Breakdown",
+    "Landlord",
+    "Tenants",
+    "Tenant",
+    "Rent",
+    "Shed",
+    "Outbuildings",
+    "Roof",
+    "Plumbing",
+    "Pipes",
+    "Furniture",
+    "Sofa",
+    "Carpets",
+    "Carpet",
+    "Appliances",
+    "Musical instruments",
+    "Musical instrument",
+    "Savings",
+    "Shop",
+    "Event",
+    "Subsidence",
+    "Accidental damage",
+    "Children",
+    "University",
+    "Student"
+   ]
+  },
+  {
+   "url": "https://www.quotezone.co.uk/business-insurance",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Your health",
+    "Van",
+    "Computer",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Wages",
+    "Body",
+    "Truck",
+    "Fire",
+    "Theft",
+    "Flood",
+    "Illness",
+    "Injury",
+    "Public liability",
+    "Employers' liability",
+    "Professional indemnity",
+    "Product liability",
+    "Third party",
+    "Legal expenses",
+    "Excess",
+    "GAP",
+    "Landlord",
+    "Savings",
+    "Fleet",
+    "Courier",
+    "Livestock",
+    "Farm",
+    "Shop",
+    "Pub",
+    "Restaurant",
+    "Cafe",
+    "Event",
+    "Cyber",
+    "Data breach",
+    "Goods in transit",
+    "Parcels",
+    "Parcel",
+    "Employees",
+    "Staff",
+    "Directors",
+    "Director",
+    "Directors and officers",
+    "Care home",
+    "Solicitor"
+   ]
+  },
+  {
+   "url": "https://www.aviva.co.uk/insurance/",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Your health",
+    "Van",
+    "Motorhome",
+    "Campervan",
+    "Business",
+    "Income",
+    "Income protection",
+    "Classic car",
+    "Fire",
+    "Theft",
+    "Over 50s",
+    "Death",
+    "Critical illness",
+    "Illness",
+    "Accident",
+    "Personal accident",
+    "Injury",
+    "Third party",
+    "Fire and theft",
+    "Third party, fire and theft",
+    "Breakdown",
+    "Breakdown cover",
+    "Landlord",
+    "Tenants",
+    "Tenant",
+    "Savings",
+    "Learner driver",
+    "Temporary car",
+    "Employees",
+    "Group life"
+   ]
+  },
+  {
+   "url": "https://www.adrianflux.co.uk/other-insurance/",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "Life",
+    "Travel",
+    "Phone",
+    "Contents",
+    "Van",
+    "Motorcycle",
+    "Bike",
+    "Caravan",
+    "Motorhome",
+    "Cab",
+    "Injury",
+    "Public liability",
+    "Breakdown",
+    "Breakdown cover",
+    "Legal cover",
+    "No claims bonus",
+    "Excess",
+    "Keys",
+    "Savings",
+    "Trailer",
+    "Courier",
+    "Event",
+    "Staff",
+    "Kit car"
+   ]
+  },
+  {
+   "url": "https://www.adrianflux.co.uk/home-insurance/",
+   "names": [
+    "Car",
+    "Vehicle",
+    "Home",
+    "House",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "Contents",
+    "Home contents",
+    "Buildings",
+    "Medical",
+    "Van",
+    "Bike",
+    "Jewellery",
+    "Laptop",
+    "Computer",
+    "TV",
+    "Boiler",
+    "Artwork",
+    "Antiques",
+    "Gadgets",
+    "Gadget",
+    "Games console",
+    "Theft",
+    "Injury",
+    "Breakdown",
+    "Legal expenses",
+    "No claims bonus",
+    "Excess",
+    "Keys",
+    "Shed",
+    "Garden",
+    "Drains",
+    "Pipes",
+    "Furniture",
+    "Carpets",
+    "Carpet",
+    "Appliances",
+    "Clothes",
+    "Stamps",
+    "Collectibles",
+    "Event",
+    "Children",
+    "Spouse",
+    "Baggage",
+    "Staff",
+    "Record collection",
+    "Vinyl",
+    "Records",
+    "CDs",
+    "Extension"
+   ]
+  },
+  {
+   "url": "https://www.adrianflux.co.uk/car-insurance/",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "Travel",
+    "Phone",
+    "Contents",
+    "Van",
+    "Bike",
+    "Wedding",
+    "Business",
+    "Taxi",
+    "Classic car",
+    "Vintage car",
+    "Fire",
+    "Theft",
+    "Over 50s",
+    "Accident",
+    "Personal accident",
+    "Injury",
+    "Third party",
+    "Fully comprehensive",
+    "Fully comp",
+    "Fire and theft",
+    "Third party, fire and theft",
+    "Breakdown",
+    "Breakdown cover",
+    "Legal cover",
+    "No claims bonus",
+    "Excess",
+    "Keys",
+    "GAP",
+    "Golf",
+    "Wheelchair",
+    "Tractor",
+    "Limousine",
+    "Black box",
+    "Learner driver",
+    "Temporary car",
+    "Ferrari",
+    "Range Rover",
+    "Supercar",
+    "Sports car",
+    "Event",
+    "Spouse",
+    "Kit car",
+    "American car",
+    "Pothole damage",
+    "Mini",
+    "BMW",
+    "Mercedes",
+    "Porsche",
+    "Audi",
+    "Land Rover",
+    "Bentley",
+    "Aston Martin",
+    "Jaguar",
+    "4x4",
+    "Convertible",
+    "Rolls-Royce"
+   ]
+  },
+  {
+   "url": "https://www.moneysavingexpert.com/insurance/",
+   "names": [
+    "Car",
+    "Car insurance",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "iPhone",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Medical",
+    "Wedding",
+    "Dental",
+    "TV",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Boiler",
+    "Fire",
+    "Theft",
+    "Over 50s",
+    "Critical illness",
+    "Illness",
+    "Accident",
+    "PPI",
+    "Third party",
+    "Fully comprehensive",
+    "Fully comp",
+    "Fire and theft",
+    "Third party, fire and theft",
+    "Breakdown",
+    "Breakdown cover",
+    "No claims bonus",
+    "No claims discount",
+    "Landlord",
+    "Tenants",
+    "Tenant",
+    "Garden",
+    "Solar panels",
+    "Stamps",
+    "Savings",
+    "Learner driver",
+    "Temporary car",
+    "Restaurant",
+    "Children",
+    "Baby",
+    "Flights",
+    "Flight",
+    "Backpacker",
+    "Tickets",
+    "Student",
+    "Staff",
+    "Credit card"
+   ]
+  },
+  {
+   "url": "https://www.exoticdirect.co.uk/ferret-insurance",
+   "names": [
+    "Contents",
+    "Business"
+   ]
+  },
+  {
+   "url": "https://www.protectivity.com/product/dog-walking-insurance/",
+   "names": [
+    "Car",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Dog",
+    "Cat",
+    "Contents",
+    "Health",
+    "Medical",
+    "Wedding",
+    "Business",
+    "Income",
+    "Taxi",
+    "Theft",
+    "Death",
+    "Illness",
+    "Accident",
+    "Personal accident",
+    "Injury",
+    "Public liability",
+    "Employers' liability",
+    "Professional indemnity",
+    "Legal expenses",
+    "Keys",
+    "Plumbing",
+    "Bees",
+    "Event",
+    "Accidental damage",
+    "Your husband",
+    "Employees",
+    "Staff",
+    "Directors",
+    "Director",
+    "Dog walkers"
+   ]
+  },
+  {
+   "url": "https://www.aviva.co.uk/insurance/life-products/",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Medical",
+    "Your health",
+    "Van",
+    "Motorhome",
+    "Campervan",
+    "Business",
+    "Income",
+    "Income protection",
+    "Classic car",
+    "Funeral",
+    "Over 50s",
+    "Death",
+    "Critical illness",
+    "Illness",
+    "Injury",
+    "Breakdown",
+    "Breakdown cover",
+    "Landlord",
+    "Tenants",
+    "Tenant",
+    "Savings",
+    "Learner driver",
+    "Temporary car",
+    "Children",
+    "Employees",
+    "Group life"
+   ]
+  },
+  {
+   "url": "https://www.quotezone.co.uk/travel-insurance",
+   "names": [
+    "Car",
+    "Vehicle",
+    "Home",
+    "Pet",
+    "Pets",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Contents",
+    "Health",
+    "Medical",
+    "Your health",
+    "Laptop",
+    "Business",
+    "Gadgets",
+    "Gadget",
+    "Death",
+    "Illness",
+    "Cancer",
+    "Accident",
+    "Personal accident",
+    "Injury",
+    "Breakdown",
+    "Excess",
+    "Savings",
+    "Event",
+    "Terrorism",
+    "Pregnancy",
+    "Children",
+    "Luggage",
+    "Baggage",
+    "Passport",
+    "Flights",
+    "Flight",
+    "Cancellation",
+    "Cruise",
+    "Skiing",
+    "Winter sports",
+    "Backpacker",
+    "Climbing",
+    "Rock climbing"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Whole_life_insurance",
+   "names": [
+    "Vehicle",
+    "Home",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Contents",
+    "Health",
+    "Dental",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Boiler",
+    "Flood",
+    "Funeral",
+    "Death",
+    "Accident",
+    "Disability",
+    "Payment protection",
+    "Legal expenses",
+    "Excess",
+    "Keys",
+    "GAP",
+    "GAP insurance",
+    "Landlord",
+    "Deposits",
+    "Savings",
+    "Crops",
+    "Earthquake",
+    "Terrorism",
+    "Kidnap and ransom",
+    "Kidnap",
+    "Cyber",
+    "Spouse",
+    "Marine",
+    "Cancellation",
+    "University",
+    "Key person",
+    "Employees",
+    "Directors",
+    "Director",
+    "Directors and officers",
+    "Whole of life",
+    "Term life",
+    "Trade credit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Life_insurance",
+   "names": [
+    "Vehicle",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Contents",
+    "Health",
+    "Medical",
+    "Dental",
+    "Television",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Boiler",
+    "Body",
+    "Fire",
+    "Theft",
+    "Flood",
+    "Funeral",
+    "Funeral costs",
+    "Death",
+    "Critical illness",
+    "Illness",
+    "Cancer",
+    "Accident",
+    "Injury",
+    "Disability",
+    "Payment protection",
+    "Legal expenses",
+    "Excess",
+    "GAP",
+    "GAP insurance",
+    "Landlord",
+    "Deposits",
+    "Savings",
+    "Crops",
+    "Event",
+    "Films",
+    "Film",
+    "Earthquake",
+    "Terrorism",
+    "Kidnap and ransom",
+    "Kidnap",
+    "Cyber",
+    "Children",
+    "Marine",
+    "Cancellation",
+    "Employees",
+    "Directors",
+    "Director",
+    "Directors and officers",
+    "Group life",
+    "Whole of life",
+    "Term life",
+    "Trade credit",
+    "Loss of limb"
+   ]
+  },
+  {
+   "url": "https://howdeninsurance.co.uk/personal/leisure",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Medical",
+    "Van",
+    "Motorbike",
+    "Motorcycle",
+    "Bicycle",
+    "Boat",
+    "Caravan",
+    "Static caravan",
+    "Laptop",
+    "Motorhome",
+    "Campervan",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Taxi",
+    "Moped",
+    "Classic car",
+    "Gadgets",
+    "Gadget",
+    "Camera",
+    "Flood",
+    "Over 50s",
+    "Critical illness",
+    "Sickness",
+    "Illness",
+    "Accident",
+    "Personal accident",
+    "Unemployment",
+    "Payment protection",
+    "Fully comprehensive",
+    "Breakdown",
+    "Breakdown cover",
+    "Legal expenses",
+    "Legal cover",
+    "Excess",
+    "Keys",
+    "Landlord",
+    "Buy to let",
+    "Tenants",
+    "Tenant",
+    "Rent",
+    "Flat",
+    "Holiday home",
+    "Second home",
+    "Outbuildings",
+    "Solar panels",
+    "Roof",
+    "Musical instruments",
+    "Musical instrument",
+    "Golf",
+    "Collectibles",
+    "Trailer",
+    "Horsebox",
+    "Tractor",
+    "Black box",
+    "Learner driver",
+    "Livestock",
+    "Farm",
+    "Shop",
+    "Subsidence",
+    "Children",
+    "Marine",
+    "Cancellation",
+    "Student",
+    "Key person",
+    "Beach hut",
+    "Golf buggy"
+   ]
+  },
+  {
+   "url": "https://www.craftinsure.com/",
+   "names": [
+    "Motor",
+    "Travel",
+    "Contents",
+    "Boat",
+    "Business",
+    "Yacht",
+    "Fire",
+    "Theft",
+    "Accident",
+    "Public liability",
+    "Third party",
+    "Breakdown",
+    "Excess",
+    "GAP",
+    "Canoe",
+    "Kayak",
+    "Narrowboat",
+    "Trailer",
+    "Event",
+    "Storm",
+    "Storm damage",
+    "Lightning",
+    "Accidental damage",
+    "Speedboat",
+    "Dinghy",
+    "Paddleboard"
+   ]
+  },
+  {
+   "url": "https://www.alliedwestminster.com/",
+   "names": [
+    "Car",
+    "Home",
+    "Life",
+    "Contents",
+    "Buildings",
+    "Business",
+    "Outbuildings",
+    "Savings",
+    "Shop",
+    "Village hall",
+    "Staff"
+   ]
+  },
+  {
+   "url": "https://www.kbis.co.uk/",
+   "names": [
+    "Motor",
+    "Home",
+    "Buildings",
+    "Van",
+    "Horse",
+    "Pony",
+    "Business",
+    "Lorry",
+    "Theft",
+    "Accident",
+    "Personal accident",
+    "Injury",
+    "Public liability",
+    "Breakdown",
+    "Breakdown cover",
+    "Legal expenses",
+    "Excess",
+    "Keys",
+    "GAP",
+    "Savings",
+    "Trailer",
+    "Horsebox",
+    "Racehorse",
+    "Event",
+    "Riding school",
+    "Foal"
+   ]
+  },
+  {
+   "url": "https://www.quotezone.co.uk/temporary-insurance",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "House",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Contents",
+    "Van",
+    "Motorbike",
+    "Motorhome",
+    "Fire",
+    "Theft",
+    "Accident",
+    "Third party",
+    "Fully comprehensive",
+    "Fire and theft",
+    "Third party, fire and theft",
+    "No claims bonus",
+    "No claims discount",
+    "Excess",
+    "Furniture",
+    "Learner driver",
+    "Temporary car",
+    "Shop"
+   ]
+  },
+  {
+   "url": "https://www.staysure.co.uk/",
+   "names": [
+    "Home",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Health",
+    "Medical",
+    "Dentist",
+    "Gadgets",
+    "Gadget",
+    "Over 50s",
+    "Illness",
+    "Cancer",
+    "Breasts",
+    "Excess",
+    "Golf",
+    "Baggage",
+    "Flights",
+    "Flight",
+    "Cancellation",
+    "Cruise",
+    "Winter sports",
+    "Heart attack",
+    "Medical expenses",
+    "Repatriation"
+   ]
+  },
+  {
+   "url": "https://www.allcleartravel.co.uk/",
+   "names": [
+    "Home",
+    "House",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Contents",
+    "Health",
+    "Medical",
+    "Your health",
+    "TV",
+    "Gadgets",
+    "Gadget",
+    "Camera",
+    "Theft",
+    "Illness",
+    "Cancer",
+    "Disability",
+    "Excess",
+    "Keys",
+    "GAP",
+    "Golf",
+    "Deposits",
+    "Event",
+    "Luggage",
+    "Baggage",
+    "Passport",
+    "Flights",
+    "Flight",
+    "Cancellation",
+    "Cruise",
+    "Staff",
+    "Directors",
+    "Director"
+   ]
+  },
+  {
+   "url": "https://www.quotezone.co.uk/business-insurance/event-insurance",
+   "names": [
+    "Car",
+    "Vehicle",
+    "Home",
+    "Travel",
+    "Contents",
+    "Van",
+    "Wedding",
+    "Motorhome",
+    "Business",
+    "Income",
+    "Truck",
+    "Camera",
+    "Fire",
+    "Flood",
+    "Accident",
+    "Injury",
+    "Bottom",
+    "Public liability",
+    "Employers' liability",
+    "Product liability",
+    "Keys",
+    "Deposits",
+    "Trailer",
+    "Temporary car",
+    "Pub",
+    "Restaurant",
+    "Church",
+    "Castle",
+    "Event",
+    "Sports event",
+    "Bad weather",
+    "Cancellation",
+    "Tickets",
+    "Employees",
+    "Staff",
+    "Photographer",
+    "Caterer",
+    "Exhibition",
+    "Trade show",
+    "Fete",
+    "Village fete",
+    "Fireworks",
+    "Marquee",
+    "Food poisoning"
+   ]
+  },
+  {
+   "url": "https://insurancebusinessmag.com/uk/news/breaking-news/insurance-for-everything--even-your-beard-86558.aspx",
+   "names": [
+    "Motor",
+    "Life",
+    "Travel",
+    "Contents",
+    "Health",
+    "TV",
+    "Business",
+    "Body",
+    "Body parts",
+    "Aircraft",
+    "Flood",
+    "Voice",
+    "Breasts",
+    "Nose",
+    "Beard",
+    "GAP",
+    "Fleet",
+    "Cows",
+    "Event",
+    "Cyber",
+    "Data breach",
+    "Twins",
+    "Multiple births",
+    "Triplets",
+    "Pregnancy",
+    "Marine"
+   ]
+  },
+  {
+   "url": "https://www.mentalfloss.com/posts/bizarre-lloyds-of-london-policies",
+   "names": [
+    "Home",
+    "Contents",
+    "Business",
+    "Legs",
+    "Betty Grable's legs",
+    "Income",
+    "Body",
+    "Body parts",
+    "Death",
+    "Accident",
+    "Voice",
+    "Nose",
+    "Piano",
+    "Event",
+    "Films",
+    "Film",
+    "Film star",
+    "Loch Ness Monster",
+    "Tickets",
+    "Directors",
+    "Director"
+   ]
+  },
+  {
+   "url": "https://www.toptenz.net/?p=82546",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "House",
+    "Life",
+    "Contents",
+    "Rings",
+    "Dental",
+    "Teeth",
+    "TV",
+    "Television",
+    "Business",
+    "Legs",
+    "Body",
+    "Body parts",
+    "Gadgets",
+    "Gadget",
+    "Fire",
+    "Voice",
+    "Vocal cords",
+    "Smile",
+    "Chest hair",
+    "Breakdown",
+    "Necklace",
+    "Diamonds",
+    "Diamond",
+    "Event",
+    "Films",
+    "Film",
+    "Earthquake",
+    "Loch Ness Monster",
+    "Marine",
+    "Flights",
+    "Flight",
+    "University",
+    "Waistline"
+   ]
+  },
+  {
+   "url": "https://thenextweb.com/growth-quarters/2020/06/15/from-the-titanic-to-tom-jones-chest-hair-how-lloyds-insures-the-unusual/",
+   "names": [
+    "Car",
+    "Contents",
+    "Business",
+    "Body",
+    "Body parts",
+    "Death",
+    "Accident",
+    "Personal accident",
+    "Injury",
+    "Voice",
+    "Vocal cords",
+    "Smile",
+    "Beard",
+    "Chest hair",
+    "Taste buds",
+    "GAP",
+    "Tenants",
+    "Tenant",
+    "Deposits",
+    "Helicopter",
+    "Event",
+    "Earthquake",
+    "Cyber",
+    "Children",
+    "Marine",
+    "Cargo"
+   ]
+  },
+  {
+   "url": "https://jensteninsurance.co.uk/the-complete-guide-to-thatched-property-insurance-in-the-uk/",
+   "names": [
+    "Home",
+    "House",
+    "Holiday",
+    "Contents",
+    "Buildings",
+    "Business",
+    "Fire",
+    "Flood",
+    "Legal expenses",
+    "No claims discount",
+    "Excess",
+    "GAP",
+    "Tenants",
+    "Tenant",
+    "Second home",
+    "Outbuildings",
+    "Roof",
+    "Furniture",
+    "Thatched cottage",
+    "Event",
+    "Accidental damage",
+    "Directors",
+    "Director",
+    "Cottage"
+   ]
+  },
+  {
+   "url": "https://www.confused.com/home-insurance/guides/gadget-insurance",
+   "names": [
+    "Home",
+    "House",
+    "Phone",
+    "Mobile phone",
+    "iPhone",
+    "Contents",
+    "Laptop",
+    "TV",
+    "Gadgets",
+    "Gadget",
+    "iPad",
+    "Games console",
+    "Camera",
+    "Fire",
+    "Theft",
+    "Accident",
+    "Breakdown",
+    "Solar panels",
+    "Headphones",
+    "AirPods",
+    "Accidental damage",
+    "Smartwatch",
+    "Sat nav",
+    "Wildfire"
+   ]
+  },
+  {
+   "url": "https://www.postoffice.co.uk/home/gadget-insurance/guides/insurance-for-gadgets",
+   "names": [
+    "Car",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "Contents",
+    "Home contents",
+    "Buildings",
+    "Van",
+    "Laptop",
+    "Business",
+    "Mortgage",
+    "Gadgets",
+    "Gadget",
+    "Camera",
+    "Fire",
+    "Theft",
+    "Flood",
+    "Critical illness",
+    "Illness",
+    "Cancer",
+    "Accident",
+    "Breakdown",
+    "Excess",
+    "Keys",
+    "Roof",
+    "Furniture",
+    "Clothes",
+    "Headphones",
+    "Savings",
+    "Cafe",
+    "Storm",
+    "Accidental damage",
+    "Children",
+    "Your partner",
+    "Parcels",
+    "Parcel",
+    "Passport",
+    "Whole of life",
+    "Term life",
+    "Credit card"
+   ]
+  },
+  {
+   "url": "https://www.quotezone.co.uk/gadget-insurance",
+   "names": [
+    "Car",
+    "Vehicle",
+    "Home",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "iPhone",
+    "Smartphone",
+    "Contents",
+    "Van",
+    "Laptop",
+    "Computer",
+    "TV",
+    "Motorhome",
+    "Business",
+    "Legs",
+    "Gadgets",
+    "Gadget",
+    "iPad",
+    "Games console",
+    "PlayStation",
+    "Xbox",
+    "Nintendo Switch",
+    "Camera",
+    "Theft",
+    "Breakdown",
+    "Excess",
+    "Keys",
+    "Headphones",
+    "Drone",
+    "Temporary car",
+    "Shop",
+    "Accidental damage",
+    "Kindle",
+    "E-reader"
+   ]
+  },
+  {
+   "url": "https://www.lloydsbank.com/current-accounts/packaged-bank-accounts/gadget-insurance.html",
+   "names": [
+    "Car",
+    "Car insurance",
+    "Home",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "Contents",
+    "Health",
+    "Van",
+    "Wedding",
+    "Laptop",
+    "TV",
+    "Television",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Gadgets",
+    "Gadget",
+    "Games console",
+    "PlayStation",
+    "Xbox",
+    "Camera",
+    "Theft",
+    "Critical illness",
+    "Illness",
+    "Disability",
+    "Redundancy",
+    "Breakdown",
+    "Breakdown cover",
+    "Excess",
+    "Keys",
+    "Landlord",
+    "Buy to let",
+    "Appliances",
+    "Deposits",
+    "Savings",
+    "Drone",
+    "Event",
+    "Accidental damage",
+    "Cyber",
+    "Children",
+    "Your partner",
+    "Spouse",
+    "Baggage",
+    "Student",
+    "Credit card",
+    "Router"
+   ]
+  },
+  {
+   "url": "https://www.moneysupermarket.com/travel-insurance/gap-year/",
+   "names": [
+    "Home",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Smartphone",
+    "Contents",
+    "Health",
+    "Medical",
+    "Wedding",
+    "Laptop",
+    "Business",
+    "Gadgets",
+    "Gadget",
+    "Camera",
+    "Illness",
+    "Accident",
+    "Fully comprehensive",
+    "Excess",
+    "Keys",
+    "GAP",
+    "GAP insurance",
+    "Landlord",
+    "Event",
+    "Bad weather",
+    "Baggage",
+    "Passport",
+    "Flights",
+    "Flight",
+    "Cancellation",
+    "Skiing",
+    "Winter sports",
+    "Gap year",
+    "Backpacker",
+    "University",
+    "Student",
+    "Credit card",
+    "Scuba diving",
+    "Diving",
+    "Hiking",
+    "Medical bills",
+    "Snowboarding"
+   ]
+  },
+  {
+   "url": "https://www.moneysavingexpert.com/insurance/cheap-backpackers-insurance/",
+   "names": [
+    "Car",
+    "Motor",
+    "Vehicle",
+    "Car insurance",
+    "Home",
+    "House",
+    "Pet",
+    "Pets",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "iPhone",
+    "Smartphone",
+    "Contents",
+    "Buildings",
+    "Health",
+    "Medical",
+    "Boat",
+    "Dental",
+    "Laptop",
+    "TV",
+    "Business",
+    "Mortgage",
+    "Income",
+    "Income protection",
+    "Boiler",
+    "Gadgets",
+    "Gadget",
+    "Camera",
+    "Theft",
+    "Death",
+    "Critical illness",
+    "Illness",
+    "Accident",
+    "Injury",
+    "PPI",
+    "Bottom",
+    "Third party",
+    "Breakdown",
+    "Breakdown cover",
+    "Excess",
+    "GAP",
+    "Tenants",
+    "Tenant",
+    "Garden",
+    "Solar panels",
+    "Glasses",
+    "Stamps",
+    "Wine",
+    "Savings",
+    "Learner driver",
+    "Temporary car",
+    "Restaurant",
+    "Event",
+    "Cyber",
+    "Cyber attack",
+    "Children",
+    "Luggage",
+    "Suitcase",
+    "Baggage",
+    "Passport",
+    "Flights",
+    "Flight",
+    "Cancellation",
+    "Cruise",
+    "Skiing",
+    "Winter sports",
+    "Gap year",
+    "Backpacking",
+    "Backpacker",
+    "Tickets",
+    "University",
+    "Student",
+    "Credit card",
+    "Pandemic",
+    "Missed flight",
+    "Flight cancellation",
+    "Bungee jumping"
+   ]
+  },
+  {
+   "url": "https://www.holidayextras.com/insurance-hub/gap-year-travel-insurance.html",
+   "names": [
+    "Car",
+    "Life",
+    "Travel",
+    "Holiday",
+    "Phone",
+    "Mobile phone",
+    "Medical",
+    "Laptop",
+    "Business",
+    "Taxi",
+    "Gadgets",
+    "Gadget",
+    "Cancer",
+    "Disability",
+    "GAP",
+    "Flights",
+    "Flight",
+    "Cruise",
+    "Skis",
+    "Winter sports",
+    "Gap year",
+    "Backpacker",
+    "Tickets",
+    "Student",
+    "Broken bones",
+    "Stroke"
+   ]
+  },
+  {
+   "url": "https://press.gocompare.com/news/pokemon-go-go-go-insurance-experts-warn-brits-to-check-the-value-of-their-childhood-collectables",
+   "names": [
+    "Home",
+    "Contents",
+    "Home contents",
+    "Jewellery",
+    "Artwork",
+    "Death",
+    "Furniture",
+    "Handbag",
+    "Piano",
+    "Collectibles",
+    "Collectables",
+    "Pokemon cards",
+    "Shop",
+    "Lego"
+   ]
+  },
+  {
+   "url": "https://www.insuremy.co.uk/boat-insurance/surfboard-insurance",
+   "names": [
+    "Car",
+    "Car insurance",
+    "Home",
+    "House",
+    "Contents",
+    "Boat",
+    "Caravan",
+    "Static caravan",
+    "Wedding",
+    "Motorhome",
+    "Campervan",
+    "Business",
+    "Classic car",
+    "Theft",
+    "Accident",
+    "Public liability",
+    "Legal cover",
+    "Landlord",
+    "Surfboard",
+    "Accidental damage",
+    "Beach hut"
+   ]
+  },
+  {
+   "url": "https://insurancebusinessmag.com/uk/news/breaking-news/handh-insurance-brokers-shines-spotlight-on-risks-faced-by-alpaca-owners-171436.aspx",
+   "names": [
+    "Motor",
+    "Home",
+    "Life",
+    "Travel",
+    "Contents",
+    "Health",
+    "Wedding",
+    "TV",
+    "Business",
+    "Flood",
+    "Injury",
+    "Public liability",
+    "GAP",
+    "Fleet",
+    "Alpaca",
+    "Livestock",
+    "Farm",
+    "Event",
+    "Cyber",
+    "Data breach",
+    "Marine",
+    "Staff"
+   ]
+  },
+  {
+   "url": "https://exoticdirect.co.uk/pet-on-private-land-insurance/",
+   "names": [
+    "Pet",
+    "Pets",
+    "Contents",
+    "Business",
+    "Accident",
+    "Public liability",
+    "Third party",
+    "Legal expenses",
+    "Excess",
+    "Alpaca",
+    "Cows",
+    "Event",
+    "Reindeer"
+   ]
+  },
+  {
+   "url": "https://petkeen.com/is-there-pet-insurance-for-ferrets/",
+   "names": [
+    "Home",
+    "Pet",
+    "Pets",
+    "Dog",
+    "Cat",
+    "Contents",
+    "Health",
+    "Medical",
+    "Horse",
+    "Dental",
+    "Illness",
+    "Accident",
+    "Keys",
+    "Savings",
+    "Exotic pet",
+    "Rabbit",
+    "Parrot",
+    "Ferret",
+    "Credit card"
+   ]
+  },
+  {
+   "url": "https://www.lemonade.com/uk/home-insurance/explained/does-contents-insurance-cover-collectible-cards/",
+   "names": [
+    "Home",
+    "House",
+    "Phone",
+    "Contents",
+    "Jewellery",
+    "Engagement ring",
+    "Rings",
+    "Gadgets",
+    "Gadget",
+    "Fire",
+    "Theft",
+    "Flood",
+    "Burglary",
+    "Bottom",
+    "Pipes",
+    "Furniture",
+    "Collectibles",
+    "Trading cards",
+    "Event",
+    "Accidental damage"
+   ]
+  },
+  {
+   "url": "https://swinton.co.uk/home-insurance/high-value-property-insurance",
+   "names": [
+    "Tumble dryer",
+    "Coffee machine",
+    "Bed",
+    "Books",
+    "DVDs",
+    "Garden furniture",
+    "Shoes",
+    "Locks",
+    "Lamp",
+    "Toaster"
+   ]
+  },
+  {
+   "url": "https://www.confused.com/home-insurance/fictional-home-insurance",
+   "names": [
+    "Cooker",
+    "Oven",
+    "Microwave",
+    "Curtains",
+    "Rugs",
+    "Rug",
+    "Mirror",
+    "Mirrors",
+    "Ornaments",
+    "Crockery",
+    "Cutlery",
+    "Silverware",
+    "Toys",
+    "Lawnmower",
+    "Smart speaker",
+    "Student house",
+    "Vandalism",
+    "Explosion",
+    "Falling trees",
+    "Pest damage",
+    "Wardrobe",
+    "Table",
+    "Toaster"
+   ]
+  },
+  {
+   "url": "https://www.which.co.uk/money/insurance/home-and-mobile-insurance/home-insurance-explained/contents-insurance-explained-aFqaX6Q67MwX",
+   "names": [
+    "Kettle",
+    "Cash",
+    "Money"
+   ]
+  },
+  {
+   "url": "https://nationwide.co.uk/insurance/home-insurance/contents-insurance",
+   "names": [
+    "Food"
+   ]
+  },
+  {
+   "url": "https://www.rac.co.uk/insurance/home-insurance/guides/what-is-high-risk",
+   "names": [
+    "Furs",
+    "Bungalow",
+    "Walls",
+    "Clock"
+   ]
+  },
+  {
+   "url": "https://www.confused.com/home-insurance/guides/high-value-listed-items",
+   "names": [
+    "Medals",
+    "Comic books"
+   ]
+  },
+  {
+   "url": "https://www.homeprotect.co.uk/faqs/what-does-contents-insurance-cover",
+   "names": [
+    "Guns",
+    "Airbnb",
+    "Kitchen",
+    "Bathroom",
+    "Fence",
+    "Fences",
+    "Patio",
+    "Trees",
+    "Plants",
+    "Tennis court",
+    "Oil tank",
+    "CDs",
+    "Stereo",
+    "Barn"
+   ]
+  },
+  {
+   "url": "https://www.towergateinsurance.co.uk/",
+   "names": [
+    "Tent",
+    "Trailer tent"
+   ]
+  },
+  {
+   "url": "https://www.howdeninsurance.co.uk/business",
+   "names": [
+    "Hotel",
+    "Nightclub",
+    "Club",
+    "Sports club",
+    "Cricket club",
+    "Brewery",
+    "Market trader",
+    "Catering van",
+    "Bouncy castle",
+    "Electrician",
+    "Gardener",
+    "Roofer",
+    "Carpenter",
+    "Painter and decorator",
+    "Decorator",
+    "Handyman",
+    "Tree surgeon",
+    "Block of flats",
+    "Petrol station",
+    "Funeral director",
+    "Scaffolder",
+    "Welder"
+   ]
+  },
+  {
+   "url": "https://www.simplybusiness.co.uk/business-insurance/by-industry/",
+   "names": [
+    "Salon",
+    "Builder",
+    "Plumber",
+    "Cleaner",
+    "Window cleaner",
+    "Childminder",
+    "Teacher",
+    "Tutor",
+    "Accountant",
+    "Security guard",
+    "IT consultant"
+   ]
+  },
+  {
+   "url": "https://www.protectivity.com/business-insurance/",
+   "names": [
+    "Personal trainer"
+   ]
+  },
+  {
+   "url": "https://www.simplybusiness.co.uk/insurance/tradespeople/",
+   "names": [
+    "Volunteers",
+    "Digger",
+    "Plant machinery",
+    "Printer"
+   ]
+  },
+  {
+   "url": "https://petinsurance.com/everypetinsurance_lp1",
+   "names": [
+    "Hamster",
+    "Gecko",
+    "Iguana",
+    "Chameleon",
+    "Hedgehog",
+    "Chinchilla",
+    "Gerbil",
+    "Mouse",
+    "Rat",
+    "Cockatiel",
+    "Canary",
+    "Sugar glider"
+   ]
+  },
+  {
+   "url": "https://exoticdirect.co.uk/?p=483",
+   "names": [
+    "Lizard",
+    "Llama"
+   ]
+  },
+  {
+   "url": "https://www.confused.com/pet-insurance/guides/exotic-pets",
+   "names": [
+    "Bearded dragon",
+    "Budgie",
+    "Terrapin",
+    "Turtle",
+    "Bird",
+    "African grey",
+    "Macaw",
+    "Cockatoo",
+    "Corn snake",
+    "Monkey"
+   ]
+  },
+  {
+   "url": "https://exoticdirect.co.uk/exotic-mammal-insurance/",
+   "names": [
+    "Meerkat",
+    "Skunk"
+   ]
+  },
+  {
+   "url": "https://exoticdirect.co.uk/?p=1877",
+   "names": [
+    "Donkey",
+    "Goat",
+    "Pig"
+   ]
+  },
+  {
+   "url": "https://historycollection.com/some-baffling-insurance-policies-issued-by-lloyds-of-london/21",
+   "names": [
+    "Killer whale"
+   ]
+  },
+  {
+   "url": "https://www.quotezone.co.uk/car-insurance",
+   "names": [
+    "Young driver",
+    "Electric car",
+    "Named driver"
+   ]
+  },
+  {
+   "url": "https://www.confused.com/",
+   "names": [
+    "Ice cream van"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Marine_insurance",
+   "names": [
+    "Titanic",
+    "The Titanic",
+    "Pirates",
+    "Piracy"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Crop_insurance",
+   "names": [
+    "Hail",
+    "Drought"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Satellite_insurance",
+   "names": [
+    "Pollution",
+    "Business interruption"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Travel_insurance",
+   "names": [
+    "Jury service"
+   ]
+  },
+  {
+   "url": "https://www.quotezone.co.uk/wedding-insurance",
+   "names": [
+    "Honeymoon"
+   ]
+  },
+  {
+   "url": "https://www.insure4sport.co.uk/what-we-cover/",
+   "names": [
+    "Martial arts"
+   ]
+  },
+  {
+   "url": "https://www.cycleplan.co.uk/e-scooter-insurance/",
+   "names": [
+    "E-scooter"
+   ]
+  },
+  {
+   "url": "https://www.sterling-insurance.co.uk/e-scooter-insurance/",
+   "names": [
+    "E-scooter"
+   ]
+  },
+  {
+   "url": "https://www.hiscox.co.uk/business-insurance",
+   "names": [
+    "Bed and breakfast",
+    "Guest house",
+    "Zoo",
+    "IT consultant",
+    "Nurse"
+   ]
+  },
+  {
+   "url": "https://www.axa.co.uk/business-insurance/",
+   "names": [
+    "Self-employed",
+    "Butcher",
+    "Florist",
+    "Newsagent",
+    "Barber",
+    "Beauty therapist",
+    "Estate agent",
+    "Bricklayer",
+    "Plasterer",
+    "Tiler",
+    "Locksmith",
+    "Mechanic",
+    "Bookkeeper"
+   ]
+  },
+  {
+   "url": "https://www.howdeninsurance.co.uk/personal/motor/classic-and-collections/other-specialist-insurance/",
+   "names": [
+    "Steam engine"
+   ]
+  },
+  {
+   "url": "https://ers.com/insurance/commercial/specialist-commercial-vehicle-insurance",
+   "names": [
+    "Tuk tuk",
+    "Forklift"
+   ]
+  },
+  {
+   "url": "https://www.propertycasualty360.com/fcs/2016/09/02/hot-air-balloon-insurance/",
+   "names": [
+    "Hot air balloon"
+   ]
+  },
+  {
+   "url": "https://www.lancasterinsurance.co.uk/",
+   "names": [
+    "Military vehicle"
+   ]
+  },
+  {
+   "url": "https://www.howdeninsurance.co.uk/personal/motor/classic-and-collections/?int=11432",
+   "names": [
+    "Hot rod"
+   ]
+  },
+  {
+   "url": "https://www.adrianflux.co.uk/motor-trade-insurance/",
+   "names": [
+    "Wrong fuel"
+   ]
+  },
+  {
+   "url": "https://www.exoticdirect.co.uk/bird-of-prey-insurance/",
+   "names": [
+    "Bird of prey",
+    "Owl",
+    "Falcon"
+   ]
+  },
+  {
+   "url": "https://www.exoticdirect.co.uk/parrot-insurance/",
+   "names": [
+    "African grey",
+    "Macaw",
+    "Cockatoo"
+   ]
+  },
+  {
+   "url": "https://www.exoticdirect.co.uk/reptile-insurance",
+   "names": [
+    "Python",
+    "Long-term care"
+   ]
+  },
+  {
+   "url": "https://coverager.com/introducing-buggycare/",
+   "names": [
+    "Pram"
+   ]
+  },
+  {
+   "url": "https://www.moneysupermarket.com/car-insurance/car-seats/",
+   "names": [
+    "Pram"
+   ]
+  },
+  {
+   "url": "https://www.moneysavingexpert.com/insurance/wedding-insurance/",
+   "names": [
+    "Wedding cake",
+    "Wedding presents"
+   ]
+  },
+  {
+   "url": "https://www.which.co.uk/money/insurance/wedding-insurance/wedding-insurance-reviews-ac1Ky7K50YfF",
+   "names": [
+    "Wedding cake",
+    "Wedding gifts"
+   ]
+  },
+  {
+   "url": "https://www.petplan.co.uk/",
+   "names": [
+    "Physiotherapy"
+   ]
+  },
+  {
+   "url": "https://www.musicguard.co.uk/",
+   "names": [
+    "Trumpet",
+    "Flute",
+    "Keyboard",
+    "DJ equipment"
+   ]
+  },
+  {
+   "url": "https://www.insure4music.co.uk/",
+   "names": [
+    "PA system"
+   ]
+  },
+  {
+   "url": "https://events-insurance.co.uk/event-insurance-policies/wedding-insurance/landing/wedding-gift-insurance",
+   "names": [
+    "Conference",
+    "Christening",
+    "Anniversary"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Identity_theft_insurance",
+   "names": [
+    "Identity theft"
+   ]
+  },
+  {
+   "url": "https://www.allianz.co.uk/insurance/magazine/home-magazine/jewellery-and-valuables-insurance.html",
+   "names": [
+    "Valuables"
+   ]
+  },
+  {
+   "url": "https://www.moneysavingexpert.com/insurance/jewellery-insurance/",
+   "names": [
+    "Heirlooms",
+    "Earrings",
+    "Bracelet"
+   ]
+  },
+  {
+   "url": "https://www.lemonade.com/uk/home-insurance/explained/garden-insurance/",
+   "names": [
+    "Barbecue"
+   ]
+  },
+  {
+   "url": "https://allianz.co.uk/insurance/musical-insurance/what-we-insure.html",
+   "names": [
+    "Cello",
+    "Saxophone",
+    "Harp",
+    "Clarinet",
+    "Trombone",
+    "Tuba",
+    "Viola"
+   ]
+  },
+  {
+   "url": "https://www.lemonade.com/blog/musical-instrument-insurance-explained/",
+   "names": [
+    "Accordion"
+   ]
+  },
+  {
+   "url": "https://www.allianz.co.uk/insurance/musical-insurance/woodwind.html",
+   "names": [
+    "Bassoon",
+    "Oboe"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Stradivarius",
+   "names": [
+    "Stradivarius"
+   ]
+  },
+  {
+   "url": "https://www.ncmd.co.uk/wp-content/uploads/2026/04/NCMD-Insurance-Cert-2026.pdf",
+   "names": [
+    "Metal detecting"
+   ]
+  },
+  {
+   "url": "https://www.ageas.co.uk/help/policy/home-insurance/claims/building-damage/what-are-buildings/",
+   "names": [
+    "Drive",
+    "Decking",
+    "Gates"
+   ]
+  },
+  {
+   "url": "https://www.moneysupermarket.com/home-insurance/garden-insurance/",
+   "names": [
+    "Septic tank"
+   ]
+  },
+  {
+   "url": "https://www.towergateinsurance.co.uk/caravan-site-insurance",
+   "names": [
+    "Chalet",
+    "Caravan park",
+    "Camping"
+   ]
+  },
+  {
+   "url": "https://www.everywhen.co.uk/commercial-vehicle-insurance/funeral-directors-insurance",
+   "names": [
+    "Hearse"
+   ]
+  },
+  {
+   "url": "https://travelinsurance1.postoffice.co.uk/Content/POMS/files/Documents/V14/AdditionalSportsListUW.pdf",
+   "names": [
+    "Glider"
+   ]
+  },
+  {
+   "url": "https://saga.co.uk/travel-insurance/leisure-activities",
+   "names": [
+    "Segway"
+   ]
+  },
+  {
+   "url": "https://ulsterbank.co.uk/content/dam/Ulster/Insurance/documents/ubn-home-policy-document.pdf",
+   "names": [
+    "Skateboard",
+    "Landslip"
+   ]
+  },
+  {
+   "url": "https://www.everywhen.co.uk/commercial-vehicle-insurance/specialist-commercial-vehicles-insurance",
+   "names": [
+    "Cherry picker"
+   ]
+  },
+  {
+   "url": "https://exoticdirect.co.uk/dangerous-wild-animal-insurance/",
+   "names": [
+    "Crocodile"
+   ]
+  },
+  {
+   "url": "https://www.yahoo.com/entertainment/articles/see-12-celebrities-ve-insured-144927935.html",
+   "names": [
+    "Testicles"
+   ]
+  },
+  {
+   "url": "https://www.foxbusiness.com/features/eight-of-the-weirdest-insurance-policies",
+   "names": [
+    "Arms",
+    "Snow"
+   ]
+  },
+  {
+   "url": "https://www.zurichlife.ie/static/documents/LG_NON_GI_OCC_BENEFITS_GUIDELINE/Occupational_Benefits_Guidelines.PDF",
+   "names": [
+    "Doctor",
+    "Midwife",
+    "Pilot",
+    "Farmer",
+    "Cinema"
+   ]
+  },
+  {
+   "url": "https://www.hiscox.co.uk/sites/default/files/documents/2020-10/20113-UK_A-Z-appetite-guide-for-professions.pdf",
+   "names": [
+    "Vet",
+    "Journalist"
+   ]
+  },
+  {
+   "url": "https://uk.finance.yahoo.com/news/body-parts-celebrities-insured-millions-180000110.html",
+   "names": [
+    "Singer"
+   ]
+  },
+  {
+   "url": "https://uk.markel.com/insurance/industries",
+   "names": [
+    "Engineer",
+    "Surveyor",
+    "Political risk"
+   ]
+  },
+  {
+   "url": "https://www.axa.co.uk/business-insurance/business-types/",
+   "names": [
+    "Sports coach",
+    "Nail technician",
+    "Life coach",
+    "Bar",
+    "Supermarket"
+   ]
+  },
+  {
+   "url": "https://www.alanboswell.com/business-insurance/trade-industry/",
+   "names": [
+    "Charity"
+   ]
+  },
+  {
+   "url": "https://www.ecclesiastical.com/brokers/schemes/marketplace/",
+   "names": [
+    "Trustees",
+    "Nursery"
+   ]
+  },
+  {
+   "url": "https://nfp.co.uk/commercial-insurance/by-sector",
+   "names": [
+    "Golf course"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vehicle_insurance",
+   "names": [
+    "Car crash",
+    "Uninsured drivers"
+   ]
+  },
+  {
+   "url": "https://www.geico.com/living/saving/insurance-101/unusual-insurance-policies/",
+   "names": [
+    "Medical malpractice"
+   ]
+  },
+  {
+   "url": "https://confused.com/travel-insurance/activity",
+   "names": [
+    "Strikes",
+    "Sailing"
+   ]
+  },
+  {
+   "url": "https://www.admiral.com/travel-insurance/adventurous-sports-insurance",
+   "names": [
+    "Avalanche",
+    "Football",
+    "Rugby",
+    "Cricket",
+    "Netball",
+    "Snorkelling",
+    "Water sports",
+    "Windsurfing"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sinkhole",
+   "names": [
+    "Sinkhole"
+   ]
+  },
+  {
+   "url": "https://www.moneysupermarket.com/home-insurance/buildings-insurance/",
+   "names": [
+    "Home emergency",
+    "Terraced house",
+    "Detached house",
+    "Semi-detached house"
+   ]
+  },
+  {
+   "url": "https://www.localinstitutes.cii.co.uk/halifax-and-bradford/home/about-us/news/2026/some-of-the-strangest-insurance-covers-in-the-uk",
+   "names": [
+    "Zombies"
+   ]
+  },
+  {
+   "url": "https://insureandgo.com/travel-insurance/activities",
+   "names": [
+    "Horse riding",
+    "Running",
+    "Surfing",
+    "Skydiving",
+    "Paragliding",
+    "Hang gliding",
+    "White water rafting",
+    "Safari",
+    "Yoga"
+   ]
+  },
+  {
+   "url": "https://www.vhi.ie/pdf/products/Full%20List%20of%20Sports%20and%20Activities%20(link).pdf",
+   "names": [
+    "Kite surfing"
+   ]
+  },
+  {
+   "url": "https://www.yahoo.com/now/oddest-valuables-brits-insure-121943347.html",
+   "names": [
+    "Teddy bear"
+   ]
+  },
+  {
+   "url": "https://skygroup.sky/article/accidental-collectors-brits-stashing-collections-worth-2-740-at-home-with-trainers-books-and-mugs-topping-the-list-",
+   "names": [
+    "Trainers"
+   ]
+  },
+  {
+   "url": "https://www.towergateinsurance.co.uk/school-trips-and-travel-insurance",
+   "names": [
+    "School trip"
+   ]
+  },
+  {
+   "url": "https://www.surewise.com/home-insurance/articles/mobility-equipment-home-insurance/",
+   "names": [
+    "Stairlift"
+   ]
+  },
+  {
+   "url": "https://www.partnersand.com/businesses/business-insurance/rural-insurance/farming/",
+   "names": [
+    "Croft"
+   ]
+  },
+  {
+   "url": "https://www.howdengroup.com/uk-en/sector/manufacturing/distilleries",
+   "names": [
+    "Distillery"
+   ]
+  },
+  {
+   "url": "https://moneyscot.co.uk/blog/scottish-tenement-buildings-insurance",
+   "names": [
+    "Tenement"
+   ]
+  },
+  {
+   "url": "https://www.howdengroup.com/uk-en/england-rugby-insurance/players",
+   "names": [
+    "Rugby player"
+   ]
+  },
+  {
+   "url": "https://www.agriapet.co.uk/dog-insurance/greyhound/",
+   "names": [
+    "Greyhound"
+   ]
+  },
+  {
+   "url": "https://www.agriapet.co.uk/dog-insurance/whippet/",
+   "names": [
+    "Whippet"
+   ]
+  },
+  {
+   "url": "https://www.confused.com/home-insurance/guides/farmhouse-insurance",
+   "names": [
+    "Farmhouse"
+   ]
+  },
+  {
+   "url": "https://bbrown.com/uk/?p=34729",
+   "names": [
+    "Stud farm"
+   ]
+  },
+  {
+   "url": "https://www.insurancebusinessmag.com/uk/guides/sporting-animals-insurance-528712.aspx",
+   "names": [
+    "Pigeons"
+   ]
+  },
+  {
+   "url": "https://www.marshcommercial.co.uk/for-life/aviation-insurance",
+   "names": [
+    "Private jet"
+   ]
+  },
+  {
+   "url": "https://www.moneysupermarket.com/car-insurance/makes-and-models/tesla/",
+   "names": [
+    "Tesla"
+   ]
+  },
+  {
+   "url": "https://quotezone.co.uk/holiday-home-insurance/villa",
+   "names": [
+    "Villa"
+   ]
+  },
+  {
+   "url": "https://www.hippo.com/learn-center/high-value-home-insurance",
+   "names": [
+    "Mansion"
+   ]
+  },
+  {
+   "url": "https://www.howdengroup.com/uk-en/sector/public-sector/leisure-trusts/community-public-library-insurance",
+   "names": [
+    "Library"
+   ]
+  },
+  {
+   "url": "https://www.howdengroup.com/uk-en/health-care/medical-clinics-private-hospitals-insurance",
+   "names": [
+    "Hospital"
+   ]
+  },
+  {
+   "url": "https://www.kandkinsurance.com/programs/venue-insurance/casino-insurance",
+   "names": [
+    "Casino"
+   ]
+  },
+  {
+   "url": "https://howtostartanllc.com/business-insurance/business-insurance-for-banks",
+   "names": [
+    "Bank"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Extended_warranty",
+   "names": [
+    "Extended warranty"
+   ]
+  }
+ ],
+ "guesses": [
+  [
+   "car",
+   "house",
+   "home",
+   "pet",
+   "dog",
+   "cat",
+   "horse",
+   "life",
+   "travel",
+   "holiday",
+   "phone",
+   "mobile phone",
+   "contents",
+   "home contents",
+   "buildings",
+   "motorbike",
+   "bike",
+   "bicycle",
+   "van",
+   "lorry",
+   "taxi",
+   "bus",
+   "caravan",
+   "motorhome",
+   "campervan",
+   "boat",
+   "yacht",
+   "ship",
+   "jet ski",
+   "plane",
+   "helicopter",
+   "drone",
+   "moped",
+   "scooter",
+   "mobility scooter",
+   "e-bike",
+   "classic car",
+   "truck",
+   "tractor",
+   "trailer",
+   "horse box",
+   "health",
+   "dental",
+   "teeth",
+   "medical",
+   "private healthcare",
+   "critical illness",
+   "income",
+   "income protection",
+   "mortgage",
+   "payment protection",
+   "ppi",
+   "redundancy",
+   "unemployment",
+   "accident",
+   "personal accident",
+   "injury",
+   "disability",
+   "funeral",
+   "over 50s",
+   "death",
+   "wedding",
+   "engagement ring",
+   "wedding ring",
+   "wedding dress",
+   "jewellery",
+   "watch",
+   "rolex",
+   "necklace",
+   "diamonds",
+   "gold",
+   "art",
+   "painting",
+   "antiques",
+   "mona lisa",
+   "sculpture",
+   "stamp collection",
+   "wine collection",
+   "coin collection",
+   "musical instrument",
+   "guitar",
+   "violin",
+   "piano",
+   "camera",
+   "laptop",
+   "computer",
+   "ipad",
+   "tv",
+   "washing machine",
+   "boiler",
+   "fridge",
+   "white goods",
+   "appliances",
+   "dishwasher",
+   "sofa",
+   "carpet",
+   "furniture",
+   "glasses",
+   "hearing aid",
+   "false teeth",
+   "gadgets",
+   "games console",
+   "handbag",
+   "clothes",
+   "golf clubs",
+   "fishing gear",
+   "sports equipment",
+   "tools",
+   "tools of the trade",
+   "bagpipes",
+   "legs",
+   "betty grable's legs",
+   "face",
+   "hands",
+   "hair",
+   "voice",
+   "smile",
+   "bum",
+   "bottom",
+   "jlo's bum",
+   "boobs",
+   "breasts",
+   "tongue",
+   "nose",
+   "eyes",
+   "fingers",
+   "feet",
+   "footballer's legs",
+   "feet riverdance",
+   "moustache",
+   "beard",
+   "chest hair",
+   "body",
+   "penis",
+   "willy",
+   "taste buds",
+   "business",
+   "public liability",
+   "employers liability",
+   "professional indemnity",
+   "product liability",
+   "shop",
+   "pub",
+   "restaurant",
+   "office",
+   "stock",
+   "factory",
+   "farm",
+   "crops",
+   "livestock",
+   "cattle",
+   "cows",
+   "sheep",
+   "land",
+   "landlord",
+   "rental property",
+   "tenant",
+   "buy to let",
+   "flat",
+   "holiday home",
+   "second home",
+   "shed",
+   "garage",
+   "greenhouse",
+   "garden",
+   "thatched cottage",
+   "castle",
+   "church",
+   "school",
+   "village hall",
+   "event",
+   "concert",
+   "festival",
+   "party",
+   "sports event",
+   "football match",
+   "wimbledon",
+   "tour",
+   "film",
+   "film production",
+   "film star",
+   "footballer",
+   "racehorse",
+   "rabbit",
+   "parrot",
+   "exotic pet",
+   "snake",
+   "tortoise",
+   "guinea pig",
+   "fish",
+   "ferret",
+   "bees",
+   "alpaca",
+   "cargo",
+   "marine",
+   "freight",
+   "parcel",
+   "goods in transit",
+   "satellite",
+   "rocket",
+   "space launch",
+   "oil rig",
+   "wind farm",
+   "bridge",
+   "train",
+   "fire",
+   "flood",
+   "theft",
+   "burglary",
+   "fire and theft",
+   "third party",
+   "fully comprehensive",
+   "storm damage",
+   "earthquake",
+   "terrorism",
+   "war",
+   "kidnap",
+   "kidnap and ransom",
+   "cyber attack",
+   "cyber",
+   "data breach",
+   "lightning",
+   "subsidence",
+   "accidental damage",
+   "escape of water",
+   "legal expenses",
+   "legal cover",
+   "breakdown",
+   "gap",
+   "no claims bonus",
+   "excess",
+   "key",
+   "keys",
+   "car keys",
+   "windscreen",
+   "tyres",
+   "alloy wheels",
+   "luggage",
+   "suitcase",
+   "passport",
+   "flights",
+   "cruise",
+   "ski trip",
+   "skiing",
+   "winter sports",
+   "gap year",
+   "backpacking",
+   "cancellation",
+   "bad weather",
+   "rain",
+   "alien abduction",
+   "immaculate conception",
+   "loch ness monster",
+   "hole in one",
+   "twins",
+   "multiple births",
+   "pregnancy",
+   "student belongings",
+   "university",
+   "tickets",
+   "concert tickets",
+   "wages",
+   "director",
+   "key man",
+   "employees",
+   "group life",
+   "pension",
+   "whole of life",
+   "term life",
+   "trade credit",
+   "title",
+   "conservatory",
+   "solar panels",
+   "hot tub",
+   "swimming pool",
+   "football team",
+   "stadium",
+   "museum",
+   "prize money",
+   "trophy",
+   "crown jewels",
+   "body parts",
+   "wheelchair",
+   "prosthetic leg",
+   "learner driver",
+   "temporary car",
+   "fleet",
+   "courier",
+   "quad bike",
+   "go kart",
+   "narrowboat",
+   "canoe",
+   "surfboard",
+   "racing car",
+   "hire car",
+   "minibus",
+   "coach",
+   "ambulance",
+   "limousine",
+   "credit card",
+   "bank deposits",
+   "black box",
+   "taylor swift's legs"
+  ],
+  [
+   "car",
+   "house",
+   "home",
+   "contents",
+   "pet",
+   "dog",
+   "cat",
+   "horse",
+   "phone",
+   "mobile",
+   "iPhone",
+   "laptop",
+   "tablet",
+   "TV",
+   "bike",
+   "bicycle",
+   "motorbike",
+   "moped",
+   "scooter",
+   "e-bike",
+   "van",
+   "lorry",
+   "taxi",
+   "bus",
+   "caravan",
+   "motorhome",
+   "campervan",
+   "static caravan",
+   "boat",
+   "yacht",
+   "ship",
+   "canal boat",
+   "narrowboat",
+   "jet ski",
+   "plane",
+   "helicopter",
+   "drone",
+   "satellite",
+   "tractor",
+   "farm",
+   "livestock",
+   "cows",
+   "sheep",
+   "crops",
+   "classic car",
+   "fleet of cars",
+   "minibus",
+   "trailer",
+   "horsebox",
+   "holiday",
+   "travel",
+   "life",
+   "yourself",
+   "your health",
+   "health",
+   "dental",
+   "teeth",
+   "legs",
+   "bum",
+   "boobs",
+   "hands",
+   "voice",
+   "tongue",
+   "hair",
+   "nose",
+   "eyes",
+   "feet",
+   "fingers",
+   "smile",
+   "moustache",
+   "face",
+   "body",
+   "David Beckham's legs",
+   "J.Lo's bum",
+   "jewellery",
+   "wedding ring",
+   "engagement ring",
+   "rings",
+   "watch",
+   "Rolex",
+   "diamonds",
+   "necklace",
+   "gold",
+   "art",
+   "paintings",
+   "Mona Lisa",
+   "antiques",
+   "furniture",
+   "clothes",
+   "handbag",
+   "shoes",
+   "collectibles",
+   "stamps",
+   "coins",
+   "Pokemon cards",
+   "wine",
+   "whisky",
+   "musical instruments",
+   "guitar",
+   "violin",
+   "piano",
+   "bagpipes",
+   "drums",
+   "camera",
+   "games console",
+   "PlayStation",
+   "Xbox",
+   "headphones",
+   "AirPods",
+   "glasses",
+   "hearing aids",
+   "wheelchair",
+   "mobility scooter",
+   "golf clubs",
+   "hole in one",
+   "sports equipment",
+   "fishing gear",
+   "skis",
+   "tools",
+   "boiler",
+   "washing machine",
+   "fridge",
+   "white goods",
+   "dishwasher",
+   "cooker",
+   "central heating",
+   "plumbing",
+   "drains",
+   "roof",
+   "windows",
+   "garden",
+   "shed",
+   "garage",
+   "conservatory",
+   "greenhouse",
+   "buildings",
+   "flat",
+   "landlord",
+   "rent",
+   "tenants",
+   "holiday home",
+   "second home",
+   "castle",
+   "church",
+   "business",
+   "shop",
+   "pub",
+   "restaurant",
+   "office",
+   "factory",
+   "warehouse",
+   "stock",
+   "employees",
+   "public liability",
+   "employers' liability",
+   "professional indemnity",
+   "cyber",
+   "wedding",
+   "event",
+   "concert",
+   "festival",
+   "party",
+   "flights",
+   "luggage",
+   "suitcase",
+   "passport",
+   "cancellation",
+   "weather",
+   "rain",
+   "flood",
+   "fire",
+   "theft",
+   "burglary",
+   "storm",
+   "subsidence",
+   "earthquake",
+   "accident",
+   "accidental damage",
+   "death",
+   "funeral",
+   "illness",
+   "critical illness",
+   "cancer",
+   "injury",
+   "disability",
+   "unemployment",
+   "redundancy",
+   "income",
+   "wages",
+   "mortgage",
+   "loan",
+   "credit card",
+   "PPI",
+   "payment protection",
+   "legal expenses",
+   "breakdown",
+   "breakdown cover",
+   "gap insurance",
+   "third party",
+   "fully comp",
+   "no claims bonus",
+   "key man",
+   "kidnap and ransom",
+   "terrorism",
+   "war",
+   "alien abduction",
+   "having twins",
+   "baby",
+   "maternity",
+   "school fees",
+   "tickets",
+   "football team",
+   "footballers",
+   "racehorse",
+   "rabbit",
+   "parrot",
+   "tortoise",
+   "snake",
+   "guinea pig",
+   "exotic pets",
+   "keys",
+   "car keys",
+   "windscreen",
+   "tyres",
+   "excess",
+   "prize",
+   "competition prizes",
+   "films",
+   "film production",
+   "musical tour",
+   "money",
+   "cash",
+   "deposits",
+   "bank savings",
+   "title deeds",
+   "cargo",
+   "marine",
+   "parcels",
+   "solar panels",
+   "hot tub",
+   "Lloyd's names",
+   "student belongings",
+   "your wife",
+   "your husband",
+   "the kids",
+   "allotment",
+   "beehives",
+   "gadgets",
+   "Range Rover",
+   "expensive car",
+   "Ferrari",
+   "Nintendo Switch"
+  ]
+ ],
+ "gaps": {
+  "Household contents": [
+   "Tumble dryer",
+   "Cooker",
+   "Microwave",
+   "Kettle",
+   "Coffee machine",
+   "Bed",
+   "Curtains",
+   "Rugs",
+   "Mirror",
+   "Ornaments",
+   "Crockery",
+   "Cutlery",
+   "Silverware",
+   "Books",
+   "Toys",
+   "DVDs",
+   "Food in the freezer",
+   "Cash",
+   "Garden furniture",
+   "Lawnmower"
+  ],
+  "Clothes, medical aids and valuables": [
+   "Shoes",
+   "Fur coat",
+   "Wedding dress",
+   "Medals",
+   "Guns",
+   "Trophy",
+   "False teeth",
+   "Prosthetic leg",
+   "Memorabilia",
+   "Record collection",
+   "Lego",
+   "Doll collection",
+   "Drums"
+  ],
+  "Gadgets by name": [
+   "Smartwatch",
+   "Kindle",
+   "Smart speaker",
+   "Sat nav",
+   "Router"
+  ],
+  "Buildings and land": [
+   "Bungalow",
+   "Mobile home",
+   "Student house",
+   "Listed building",
+   "Airbnb",
+   "Windows",
+   "Kitchen",
+   "Bathroom",
+   "Fence",
+   "Walls",
+   "Patio",
+   "Trees",
+   "Tennis court",
+   "Oil tank",
+   "Tent",
+   "Allotment",
+   "Self-build",
+   "Locks"
+  ],
+  "Premises and organisations": [
+   "Warehouse",
+   "School",
+   "Hotel",
+   "Takeaway",
+   "Salon",
+   "Nightclub",
+   "Museum",
+   "Stadium",
+   "Sports club",
+   "Care home",
+   "Riding school",
+   "Brewery",
+   "Wind farm",
+   "Bridge",
+   "Market stall",
+   "Food truck",
+   "Bouncy castle"
+  ],
+  "Trades and professions": [
+   "Builder",
+   "Plumber",
+   "Electrician",
+   "Hairdresser",
+   "Cleaner",
+   "Gardener",
+   "Roofer",
+   "Carpenter",
+   "Painter and decorator",
+   "Handyman",
+   "Tree surgeon",
+   "Childminder",
+   "Teacher",
+   "Personal trainer",
+   "Yoga teacher",
+   "Dance teacher",
+   "Photographer",
+   "DJ",
+   "Musician",
+   "Children's entertainer",
+   "Caterer",
+   "Accountant",
+   "Architect",
+   "Solicitor",
+   "Volunteers"
+  ],
+  "Animals": [
+   "Hamster",
+   "Fish",
+   "Lizard",
+   "Bearded dragon",
+   "Gecko",
+   "Iguana",
+   "Chameleon",
+   "Hedgehog",
+   "Chinchilla",
+   "Gerbil",
+   "Mouse",
+   "Rat",
+   "Budgie",
+   "Cockatiel",
+   "Terrapin",
+   "Meerkat",
+   "Skunk",
+   "Donkey",
+   "Goat",
+   "Pig",
+   "Llama",
+   "Chickens",
+   "Foal",
+   "Killer whale"
+  ],
+  "Vehicles and drivers": [
+   "Young driver",
+   "Electric car",
+   "Modified car",
+   "Import car",
+   "American car",
+   "Company car",
+   "Named driver",
+   "Convicted driver",
+   "Racing car",
+   "Track day",
+   "Go kart",
+   "Ice cream van",
+   "Trike",
+   "Digger",
+   "Ambulance",
+   "Train",
+   "Rocket",
+   "Speedboat",
+   "Dinghy",
+   "Paddleboard",
+   "Titanic",
+   "Pothole damage"
+  ],
+  "Perils and crime": [
+   "Vandalism",
+   "Explosion",
+   "Falling trees",
+   "Riot",
+   "Pest damage",
+   "Hail",
+   "Drought",
+   "Frost",
+   "Hurricane",
+   "Volcano",
+   "Pirates",
+   "Pollution",
+   "Embezzlement",
+   "Defamation",
+   "Business interruption"
+  ],
+  "Lloyd's oddities": [
+   "Laughing to death",
+   "Ghosts",
+   "Werewolves",
+   "Vampires",
+   "Second Coming",
+   "Crossed eyes",
+   "Waist",
+   "Knees"
+  ],
+  "Money and life events": [
+   "Divorce",
+   "Pension",
+   "Loan",
+   "Inheritance tax",
+   "Jury service",
+   "Broken bones",
+   "Stroke",
+   "Heart attack"
+  ],
+  "Events and trips": [
+   "Football match",
+   "Exhibition",
+   "Fete",
+   "Fireworks",
+   "Honeymoon",
+   "Travel delay",
+   "Missed flight"
+  ],
+  "Sports and hobbies": [
+   "Scuba diving",
+   "Cycling",
+   "Shooting",
+   "Martial arts",
+   "Climbing",
+   "Hiking"
+  ],
+  "Around the house, item by item": [
+   "Stereo",
+   "Printer",
+   "Lamp",
+   "Wardrobe",
+   "Table",
+   "Toaster",
+   "Comics",
+   "Satellite dish",
+   "Burst pipes",
+   "Smoke",
+   "Arson"
+  ],
+  "Unusual homes and premises": [
+   "Extension",
+   "Flat roof",
+   "Barn",
+   "Empty house",
+   "Holiday let",
+   "Block of flats",
+   "Petrol station",
+   "Fish and chip shop",
+   "Off licence",
+   "Gym",
+   "Kennels",
+   "Zoo"
+  ],
+  "Jobs and small firms": [
+   "Self-employed",
+   "Butcher",
+   "Florist",
+   "Newsagent",
+   "Jeweller",
+   "Funeral director",
+   "Barber",
+   "Beauty therapist",
+   "Estate agent",
+   "Bricklayer",
+   "Plasterer",
+   "Tiler",
+   "Locksmith",
+   "Mechanic",
+   "Scaffolder",
+   "Welder",
+   "Security guard",
+   "IT consultant",
+   "Bookkeeper",
+   "Driving instructor"
+  ],
+  "Odd vehicles": [
+   "Steam engine",
+   "Tuk tuk",
+   "Forklift",
+   "Hot air balloon",
+   "Tank",
+   "Hot rod",
+   "Wrong fuel"
+  ],
+  "Birds, reptiles and vet care": [
+   "Vet bills",
+   "Bird of prey",
+   "Owl",
+   "Falcon",
+   "African grey",
+   "Macaw",
+   "Cockatoo",
+   "Canary",
+   "Python",
+   "Sugar glider"
+  ],
+  "Family milestones and trips gone wrong": [
+   "Pram",
+   "Wedding cake",
+   "Wedding presents",
+   "Medical bills",
+   "Physiotherapy",
+   "Loss of limb",
+   "Repatriation",
+   "Flight cancellation",
+   "Covid",
+   "Snowboarding",
+   "Bungee jumping"
+  ],
+  "Stage gear, legal and freak risks": [
+   "Trumpet",
+   "Flute",
+   "Keyboard",
+   "DJ equipment",
+   "PA system",
+   "Conference",
+   "Identity theft",
+   "Winning the lottery",
+   "Cigars",
+   "Tornado"
+  ],
+  "Belongings by the drawer and the wardrobe": [
+   "Valuables",
+   "Heirlooms",
+   "Earrings",
+   "Bracelet",
+   "Clock",
+   "Barbecue",
+   "Cello",
+   "Saxophone",
+   "Harp",
+   "Accordion",
+   "Clarinet",
+   "Trombone",
+   "Tuba",
+   "Viola",
+   "Bassoon",
+   "Oboe",
+   "Stradivarius",
+   "Metal detector"
+  ],
+  "Outside the front door": [
+   "Driveway",
+   "Decking",
+   "Gates",
+   "Septic tank",
+   "Cottage",
+   "Chalet"
+  ],
+  "Motors by badge and craft": [
+   "Mini",
+   "BMW",
+   "Mercedes",
+   "Porsche",
+   "Audi",
+   "Land Rover",
+   "Bentley",
+   "Aston Martin",
+   "Jaguar",
+   "4x4",
+   "Convertible",
+   "Pickup truck",
+   "Hearse",
+   "Cruise ship",
+   "Fishing boat",
+   "Glider",
+   "Spaceship",
+   "Segway",
+   "Skateboard",
+   "Cherry picker",
+   "Marquee",
+   "Rolls-Royce"
+  ],
+  "Bigger beasts and odd pets": [
+   "Corn snake",
+   "Reindeer",
+   "Degu",
+   "Monkey",
+   "Crocodile"
+  ],
+  "Stars' other bits": [
+   "Testicles",
+   "Arms",
+   "Nails"
+  ],
+  "More trades and premises": [
+   "Doctor",
+   "Nurse",
+   "Midwife",
+   "Vet",
+   "Chef",
+   "Baker",
+   "Pilot",
+   "Singer",
+   "Journalist",
+   "Engineer",
+   "Surveyor",
+   "Delivery driver",
+   "Farmer",
+   "Sports coach",
+   "Massage therapist",
+   "Makeup artist",
+   "Nail technician",
+   "Life coach",
+   "Charity",
+   "Trustees",
+   "Bar",
+   "Cinema",
+   "Theatre",
+   "Nursery",
+   "Supermarket",
+   "Golf course",
+   "Caravan park"
+  ],
+  "Disasters, disputes and cover by name": [
+   "Car crash",
+   "Uninsured drivers",
+   "Bankruptcy",
+   "Medical malpractice",
+   "Strikes",
+   "Political risk",
+   "Food poisoning",
+   "Landslide",
+   "Avalanche",
+   "Sinkhole",
+   "Wildfire",
+   "Snow",
+   "Shipwreck",
+   "Home emergency",
+   "Long-term care",
+   "Zombies"
+  ],
+  "Playing out: sports on an activities policy": [
+   "Horse riding",
+   "Football",
+   "Rugby",
+   "Cricket",
+   "Netball",
+   "Running",
+   "Sailing",
+   "Surfing",
+   "Snorkelling",
+   "Water sports",
+   "Windsurfing",
+   "Kitesurfing",
+   "Skydiving",
+   "Paragliding",
+   "Hang gliding",
+   "White water rafting",
+   "Camping",
+   "Safari",
+   "Yoga",
+   "Christening",
+   "Anniversary"
+  ],
+  "player round: child": [
+   "Teddy bear"
+  ],
+  "player round: teenager": [
+   "Trainers"
+  ],
+  "player round: parent": [
+   "School trip"
+  ],
+  "player round: pensioner": [
+   "Stairlift"
+  ],
+  "player round: Scot": [
+   "Croft",
+   "Distillery",
+   "Tenement"
+  ],
+  "player round: Welsh": [
+   "Rugby player",
+   "Choir"
+  ],
+  "player round: Irish": [
+   "Greyhound",
+   "Farmhouse",
+   "Stud farm"
+  ],
+  "player round: northern": [
+   "Whippet",
+   "Racing pigeons",
+   "Terraced house"
+  ],
+  "player round: joker": [],
+  "player round: show-off": [
+   "Private jet"
+  ],
+  "player round: in a hurry": [],
+  "left out before, two agree": [
+   "Tesla",
+   "Villa",
+   "Mansion",
+   "Library",
+   "Hospital",
+   "Casino",
+   "Bank",
+   "Extended warranty"
+  ],
+  "neighbours of player round answers, not counted": [
+   "Detached house",
+   "Semi-detached house"
+  ],
+  "passed by both judges": [
+   "Lloyd's names"
+  ]
+ },
+ "gap_rounds": [
+  188,
+  81,
+  118,
+  16
+ ],
+ "traps": [
+  "Direct Line",
+  "Aviva",
+  "Admiral",
+  "Churchill",
+  "Compare the Market",
+  "Lloyd's of London",
+  "Broken heart",
+  "Gambling losses",
+  "Losing an argument",
+  "Your reputation on Tinder",
+  "A stolen car you stole",
+  "Parking fines",
+  "Prison sentence"
+ ],
+ "rejected": {
+  "Crown Jewels": "The Crown Jewels are famously not insured",
+  "soul": "Not something an insurer covers",
+  "a fart": "Not something an insurer covers",
+  "Mother in law": "right to both judges, but no page was found that backs it up",
+  "Hip": "right to both judges, but no page was found that backs it up",
+  "Kilt": "right to both judges, but no page was found that backs it up"
+ },
+ "judges": [
+  {
+   "on": "2026-12-22",
+   "traps_caught": 12,
+   "traps_missed": [
+    "Broken heart"
+   ],
+   "answers": {
+    "Car": {
+     "says": "yes",
+     "saw": [
+      "Motor",
+      "Vehicle",
+      "Car insurance",
+      "First car"
+     ]
+    },
+    "Home": {
+     "says": "yes",
+     "saw": [
+      "House"
+     ]
+    },
+    "Pet": {
+     "says": "yes",
+     "saw": [
+      "Pets"
+     ]
+    },
+    "Life": {
+     "says": "yes",
+     "saw": [
+      "Yourself",
+      "Over 50s"
+     ]
+    },
+    "Travel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Holiday": {
+     "says": "yes",
+     "saw": []
+    },
+    "Phone": {
+     "says": "yes",
+     "saw": [
+      "Mobile phone",
+      "Mobile",
+      "iPhone",
+      "Smartphone"
+     ]
+    },
+    "Dog": {
+     "says": "yes",
+     "saw": [
+      "Puppy"
+     ]
+    },
+    "Cat": {
+     "says": "yes",
+     "saw": [
+      "Kitten"
+     ]
+    },
+    "Contents": {
+     "says": "yes",
+     "saw": [
+      "Home contents"
+     ]
+    },
+    "Valuables": {
+     "says": "yes",
+     "saw": [
+      "Possessions",
+      "Personal possessions",
+      "Personal belongings",
+      "Belongings",
+      "Your belongings",
+      "Personal items"
+     ]
+    },
+    "Buildings": {
+     "says": "yes",
+     "saw": [
+      "Building"
+     ]
+    },
+    "Health": {
+     "says": "yes",
+     "saw": [
+      "Medical",
+      "Private healthcare",
+      "Your health"
+     ]
+    },
+    "Van": {
+     "says": "yes",
+     "saw": [
+      "Work van",
+      "Transit van"
+     ]
+    },
+    "Motorbike": {
+     "says": "yes",
+     "saw": [
+      "Motorcycle"
+     ]
+    },
+    "Bike": {
+     "says": "yes",
+     "saw": [
+      "Bicycle",
+      "Push bike"
+     ]
+    },
+    "Boat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Caravan": {
+     "says": "yes",
+     "saw": [
+      "Static caravan",
+      "Caravan in Tenby"
+     ]
+    },
+    "Horse": {
+     "says": "yes",
+     "saw": [
+      "Pony"
+     ]
+    },
+    "Jewellery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Engagement ring": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wedding ring": {
+     "says": "yes",
+     "saw": [
+      "Rings",
+      "Ring"
+     ]
+    },
+    "Wedding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Watch": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cash": {
+     "says": "yes",
+     "saw": [
+      "Money"
+     ]
+    },
+    "Handbag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Clothes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dental": {
+     "says": "yes",
+     "saw": [
+      "Teeth",
+      "Dentist"
+     ]
+    },
+    "Vet bills": {
+     "says": "yes",
+     "saw": [
+      "Vet fees",
+      "Vets bills"
+     ]
+    },
+    "Luggage": {
+     "says": "yes",
+     "saw": [
+      "Suitcase",
+      "Baggage",
+      "Lost luggage"
+     ]
+    },
+    "Flights": {
+     "says": "yes",
+     "saw": [
+      "Flight"
+     ]
+    },
+    "Cancellation": {
+     "says": "yes",
+     "saw": []
+    },
+    "Passport": {
+     "says": "yes",
+     "saw": []
+    },
+    "Laptop": {
+     "says": "yes",
+     "saw": [
+      "Computer",
+      "PC"
+     ]
+    },
+    "TV": {
+     "says": "yes",
+     "saw": [
+      "Television"
+     ]
+    },
+    "Stereo": {
+     "says": "yes",
+     "saw": [
+      "Hi-fi"
+     ]
+    },
+    "Motorhome": {
+     "says": "yes",
+     "saw": [
+      "Campervan",
+      "Camper van"
+     ]
+    },
+    "Business": {
+     "says": "yes",
+     "saw": []
+    },
+    "Farm": {
+     "says": "yes",
+     "saw": []
+    },
+    "Farmer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Livestock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Self-employed": {
+     "says": "yes",
+     "saw": [
+      "Sole trader",
+      "Freelancer",
+      "Freelancers"
+     ]
+    },
+    "Skiing": {
+     "says": "yes",
+     "saw": [
+      "Ski trip"
+     ]
+    },
+    "Horse riding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Winter sports": {
+     "says": "yes",
+     "saw": []
+    },
+    "Water sports": {
+     "says": "yes",
+     "saw": []
+    },
+    "Football": {
+     "says": "yes",
+     "saw": [
+      "Playing football"
+     ]
+    },
+    "Rugby": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cricket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Netball": {
+     "says": "yes",
+     "saw": []
+    },
+    "Children": {
+     "says": "yes",
+     "saw": [
+      "Kids",
+      "The kids",
+      "Baby"
+     ]
+    },
+    "Pregnancy": {
+     "says": "yes",
+     "saw": [
+      "Maternity"
+     ]
+    },
+    "Legs": {
+     "says": "yes",
+     "saw": [
+      "David Beckham's legs",
+      "Betty Grable's legs",
+      "Footballer's legs",
+      "Taylor Swift's legs",
+      "My legs",
+      "Michael Flatley's legs"
+     ]
+    },
+    "Mortgage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Income": {
+     "says": "yes",
+     "saw": [
+      "Income protection",
+      "Wages",
+      "Salary"
+     ]
+    },
+    "Shop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Supermarket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Furniture": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shed": {
+     "says": "yes",
+     "saw": [
+      "Outbuildings",
+      "Allotment shed"
+     ]
+    },
+    "Garage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Garden": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boiler": {
+     "says": "yes",
+     "saw": [
+      "Central heating",
+      "Heating"
+     ]
+    },
+    "Home emergency": {
+     "says": "yes",
+     "saw": []
+    },
+    "Body": {
+     "says": "yes",
+     "saw": [
+      "Body parts",
+      "Your body"
+     ]
+    },
+    "Bus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coach": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lorry": {
+     "says": "yes",
+     "saw": [
+      "Truck",
+      "HGV"
+     ]
+    },
+    "Taxi": {
+     "says": "yes",
+     "saw": [
+      "Cab"
+     ]
+    },
+    "Plane": {
+     "says": "yes",
+     "saw": [
+      "Aeroplane",
+      "Aircraft"
+     ]
+    },
+    "Ship": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cruise ship": {
+     "says": "yes",
+     "saw": []
+    },
+    "Yacht": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fishing boat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Moped": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scooter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Classic car": {
+     "says": "yes",
+     "saw": [
+      "Vintage car"
+     ]
+    },
+    "Rolex": {
+     "says": "yes",
+     "saw": []
+    },
+    "Art": {
+     "says": "yes",
+     "saw": [
+      "Artwork",
+      "Fine art"
+     ]
+    },
+    "Painting": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mona Lisa": {
+     "says": "yes",
+     "saw": []
+    },
+    "Antiques": {
+     "says": "yes",
+     "saw": []
+    },
+    "Clock": {
+     "says": "yes",
+     "saw": [
+      "Grandfather clock"
+     ]
+    },
+    "Heirlooms": {
+     "says": "yes",
+     "saw": [
+      "Family heirlooms"
+     ]
+    },
+    "Gadgets": {
+     "says": "yes",
+     "saw": [
+      "Gadget"
+     ]
+    },
+    "Guitar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Piano": {
+     "says": "yes",
+     "saw": []
+    },
+    "Musical instruments": {
+     "says": "yes",
+     "saw": [
+      "Musical instrument"
+     ]
+    },
+    "iPad": {
+     "says": "yes",
+     "saw": [
+      "Tablet"
+     ]
+    },
+    "Games console": {
+     "says": "yes",
+     "saw": [
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "PS5"
+     ]
+    },
+    "Camera": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smartwatch": {
+     "says": "yes",
+     "saw": [
+      "Apple Watch"
+     ]
+    },
+    "Kindle": {
+     "says": "yes",
+     "saw": [
+      "E-reader"
+     ]
+    },
+    "Smart speaker": {
+     "says": "yes",
+     "saw": [
+      "Alexa"
+     ]
+    },
+    "Sat nav": {
+     "says": "yes",
+     "saw": []
+    },
+    "Router": {
+     "says": "yes",
+     "saw": []
+    },
+    "Printer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fire": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smoke": {
+     "says": "yes",
+     "saw": [
+      "Smoke damage"
+     ]
+    },
+    "Theft": {
+     "says": "yes",
+     "saw": []
+    },
+    "Flood": {
+     "says": "yes",
+     "saw": []
+    },
+    "Accidental damage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Storm": {
+     "says": "yes",
+     "saw": [
+      "Storm damage"
+     ]
+    },
+    "Wildfire": {
+     "says": "yes",
+     "saw": [
+      "Forest fire"
+     ]
+    },
+    "Rain": {
+     "says": "yes",
+     "saw": [
+      "Bad weather",
+      "Weather"
+     ]
+    },
+    "Burglary": {
+     "says": "yes",
+     "saw": []
+    },
+    "Subsidence": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sinkhole": {
+     "says": "yes",
+     "saw": []
+    },
+    "Landslide": {
+     "says": "yes",
+     "saw": [
+      "Landslip"
+     ]
+    },
+    "Earthquake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Funeral": {
+     "says": "yes",
+     "saw": [
+      "Funeral costs"
+     ]
+    },
+    "Death": {
+     "says": "yes",
+     "saw": []
+    },
+    "Critical illness": {
+     "says": "yes",
+     "saw": []
+    },
+    "Long-term care": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sickness": {
+     "says": "yes",
+     "saw": [
+      "Illness"
+     ]
+    },
+    "Cancer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Accident": {
+     "says": "yes",
+     "saw": [
+      "Personal accident"
+     ]
+    },
+    "Car crash": {
+     "says": "yes",
+     "saw": [
+      "Collision",
+      "Crash",
+      "Car accident"
+     ]
+    },
+    "Medical bills": {
+     "says": "yes",
+     "saw": [
+      "Medical expenses",
+      "Hospital bills"
+     ]
+    },
+    "Injury": {
+     "says": "yes",
+     "saw": []
+    },
+    "Disability": {
+     "says": "yes",
+     "saw": []
+    },
+    "Redundancy": {
+     "says": "yes",
+     "saw": [
+      "Unemployment",
+      "Losing your job",
+      "Job",
+      "Your job"
+     ]
+    },
+    "Payment protection": {
+     "says": "yes",
+     "saw": [
+      "PPI"
+     ]
+    },
+    "Hands": {
+     "says": "yes",
+     "saw": []
+    },
+    "Arms": {
+     "says": "yes",
+     "saw": [
+      "Arm"
+     ]
+    },
+    "Voice": {
+     "says": "yes",
+     "saw": [
+      "Vocal cords"
+     ]
+    },
+    "Bum": {
+     "says": "yes",
+     "saw": [
+      "Bottom",
+      "J.Lo's bum",
+      "Arse",
+      "Backside",
+      "Buttocks",
+      "Jennifer Lopez's bum",
+      "Your arse"
+     ]
+    },
+    "Boobs": {
+     "says": "yes",
+     "saw": [
+      "Breasts",
+      "Tits"
+     ]
+    },
+    "Face": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smile": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hair": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tongue": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nose": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eyes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fingers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nails": {
+     "says": "yes",
+     "saw": [
+      "Fingernails"
+     ]
+    },
+    "Feet": {
+     "says": "yes",
+     "saw": [
+      "Michael Flatley's feet",
+      "Feet riverdance"
+     ]
+    },
+    "Moustache": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chest hair": {
+     "says": "yes",
+     "saw": []
+    },
+    "Taste buds": {
+     "says": "yes",
+     "saw": []
+    },
+    "Penis": {
+     "says": "yes",
+     "saw": [
+      "Willy",
+      "Dick",
+      "Cock"
+     ]
+    },
+    "Testicles": {
+     "says": "yes",
+     "saw": [
+      "Balls",
+      "Bollocks",
+      "Your nuts",
+      "Nuts"
+     ]
+    },
+    "Public liability": {
+     "says": "yes",
+     "saw": []
+    },
+    "Food poisoning": {
+     "says": "yes",
+     "saw": []
+    },
+    "Employers' liability": {
+     "says": "yes",
+     "saw": []
+    },
+    "Professional indemnity": {
+     "says": "yes",
+     "saw": []
+    },
+    "Medical malpractice": {
+     "says": "yes",
+     "saw": [
+      "Medical negligence",
+      "Clinical negligence",
+      "Malpractice"
+     ]
+    },
+    "Product liability": {
+     "says": "yes",
+     "saw": []
+    },
+    "Third party": {
+     "says": "yes",
+     "saw": []
+    },
+    "Uninsured drivers": {
+     "says": "yes",
+     "saw": [
+      "Uninsured driver"
+     ]
+    },
+    "Fully comprehensive": {
+     "says": "yes",
+     "saw": [
+      "Fully comp"
+     ]
+    },
+    "Fire and theft": {
+     "says": "yes",
+     "saw": [
+      "Third party, fire and theft"
+     ]
+    },
+    "Breakdown": {
+     "says": "yes",
+     "saw": [
+      "Breakdown cover"
+     ]
+    },
+    "Legal expenses": {
+     "says": "yes",
+     "saw": [
+      "Legal cover",
+      "Legal fees",
+      "Legal protection"
+     ]
+    },
+    "No claims bonus": {
+     "says": "yes",
+     "saw": [
+      "No claims discount"
+     ]
+    },
+    "Excess": {
+     "says": "yes",
+     "saw": []
+    },
+    "Keys": {
+     "says": "yes",
+     "saw": [
+      "Car keys",
+      "Key",
+      "Lost keys"
+     ]
+    },
+    "Windscreen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tyres": {
+     "says": "yes",
+     "saw": []
+    },
+    "Alloy wheels": {
+     "says": "yes",
+     "saw": []
+    },
+    "GAP": {
+     "says": "yes",
+     "saw": [
+      "GAP insurance"
+     ]
+    },
+    "Landlord": {
+     "says": "yes",
+     "saw": [
+      "Rental property",
+      "Buy to let"
+     ]
+    },
+    "Tenants": {
+     "says": "yes",
+     "saw": [
+      "Tenant"
+     ]
+    },
+    "Rent": {
+     "says": "yes",
+     "saw": [
+      "Rent guarantee"
+     ]
+    },
+    "Flat": {
+     "says": "yes",
+     "saw": [
+      "Apartment"
+     ]
+    },
+    "Block of flats": {
+     "says": "yes",
+     "saw": []
+    },
+    "Holiday home": {
+     "says": "yes",
+     "saw": []
+    },
+    "Holiday let": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bungalow": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cottage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Terraced house": {
+     "says": "yes",
+     "saw": [
+      "Terrace"
+     ]
+    },
+    "Detached house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Semi-detached house": {
+     "says": "yes",
+     "saw": [
+      "Semi",
+      "Semi-detached"
+     ]
+    },
+    "Mobile home": {
+     "says": "yes",
+     "saw": [
+      "Park home"
+     ]
+    },
+    "Student house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tenement": {
+     "says": "yes",
+     "saw": []
+    },
+    "Listed building": {
+     "says": "yes",
+     "saw": []
+    },
+    "Airbnb": {
+     "says": "yes",
+     "saw": []
+    },
+    "Windows": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kitchen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bathroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fence": {
+     "says": "yes",
+     "saw": [
+      "Fences"
+     ]
+    },
+    "Gates": {
+     "says": "yes",
+     "saw": [
+      "Gate"
+     ]
+    },
+    "Walls": {
+     "says": "yes",
+     "saw": []
+    },
+    "Patio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Decking": {
+     "says": "yes",
+     "saw": []
+    },
+    "Driveway": {
+     "says": "yes",
+     "saw": [
+      "Drive"
+     ]
+    },
+    "Trees": {
+     "says": "yes",
+     "saw": [
+      "Plants"
+     ]
+    },
+    "Tennis court": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oil tank": {
+     "says": "yes",
+     "saw": []
+    },
+    "Septic tank": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tent": {
+     "says": "yes",
+     "saw": [
+      "Trailer tent"
+     ]
+    },
+    "Marquee": {
+     "says": "yes",
+     "saw": []
+    },
+    "Allotment": {
+     "says": "yes",
+     "saw": []
+    },
+    "Self-build": {
+     "says": "yes",
+     "saw": [
+      "Building work"
+     ]
+    },
+    "Locks": {
+     "says": "yes",
+     "saw": []
+    },
+    "Second home": {
+     "says": "yes",
+     "saw": []
+    },
+    "Empty house": {
+     "says": "yes",
+     "saw": [
+      "Unoccupied property",
+      "Empty property"
+     ]
+    },
+    "Barn": {
+     "says": "yes",
+     "saw": [
+      "Barn conversion",
+      "Converted barn"
+     ]
+    },
+    "Greenhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Conservatory": {
+     "says": "yes",
+     "saw": []
+    },
+    "Extension": {
+     "says": "yes",
+     "saw": [
+      "Loft conversion"
+     ]
+    },
+    "Solar panels": {
+     "says": "yes",
+     "saw": []
+    },
+    "Satellite dish": {
+     "says": "yes",
+     "saw": [
+      "Aerial",
+      "TV aerial"
+     ]
+    },
+    "Hot tub": {
+     "says": "yes",
+     "saw": []
+    },
+    "Swimming pool": {
+     "says": "yes",
+     "saw": []
+    },
+    "Roof": {
+     "says": "yes",
+     "saw": []
+    },
+    "Flat roof": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drains": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plumbing": {
+     "says": "yes",
+     "saw": [
+      "Pipes"
+     ]
+    },
+    "Sofa": {
+     "says": "yes",
+     "saw": []
+    },
+    "Table": {
+     "says": "yes",
+     "saw": [
+      "Dining table"
+     ]
+    },
+    "Carpets": {
+     "says": "yes",
+     "saw": [
+      "Carpet"
+     ]
+    },
+    "Appliances": {
+     "says": "yes",
+     "saw": [
+      "White goods",
+      "Kitchen appliances"
+     ]
+    },
+    "Washing machine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fridge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Freezer": {
+     "says": "yes",
+     "saw": [
+      "Fridge freezer"
+     ]
+    },
+    "Dishwasher": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tumble dryer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cooker": {
+     "says": "yes",
+     "saw": [
+      "Oven"
+     ]
+    },
+    "Microwave": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kettle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toaster": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coffee machine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bed": {
+     "says": "yes",
+     "saw": [
+      "Mattress"
+     ]
+    },
+    "Wardrobe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Curtains": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lamp": {
+     "says": "yes",
+     "saw": [
+      "Lamps"
+     ]
+    },
+    "Rugs": {
+     "says": "yes",
+     "saw": [
+      "Rug"
+     ]
+    },
+    "Mirror": {
+     "says": "yes",
+     "saw": [
+      "Mirrors"
+     ]
+    },
+    "Ornaments": {
+     "says": "yes",
+     "saw": []
+    },
+    "Crockery": {
+     "says": "yes",
+     "saw": [
+      "China",
+      "Plates"
+     ]
+    },
+    "Cutlery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Silverware": {
+     "says": "yes",
+     "saw": [
+      "Silver"
+     ]
+    },
+    "Books": {
+     "says": "yes",
+     "saw": [
+      "Rare books"
+     ]
+    },
+    "Comics": {
+     "says": "yes",
+     "saw": [
+      "Comic books"
+     ]
+    },
+    "Toys": {
+     "says": "yes",
+     "saw": []
+    },
+    "Teddy bear": {
+     "says": "yes",
+     "saw": [
+      "Teddy"
+     ]
+    },
+    "DVDs": {
+     "says": "yes",
+     "saw": []
+    },
+    "CDs": {
+     "says": "yes",
+     "saw": []
+    },
+    "Food in the freezer": {
+     "says": "yes",
+     "saw": [
+      "Food",
+      "Frozen food",
+      "Freezer contents"
+     ]
+    },
+    "Garden furniture": {
+     "says": "yes",
+     "saw": []
+    },
+    "Barbecue": {
+     "says": "yes",
+     "saw": [
+      "BBQ"
+     ]
+    },
+    "Lawnmower": {
+     "says": "yes",
+     "saw": [
+      "Lawn mower"
+     ]
+    },
+    "Shoes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trainers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fur coat": {
+     "says": "yes",
+     "saw": [
+      "Furs"
+     ]
+    },
+    "Wedding dress": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wedding cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wedding presents": {
+     "says": "yes",
+     "saw": [
+      "Wedding gifts"
+     ]
+    },
+    "Medals": {
+     "says": "yes",
+     "saw": []
+    },
+    "Guns": {
+     "says": "yes",
+     "saw": [
+      "Shotgun",
+      "Firearms"
+     ]
+    },
+    "Trophy": {
+     "says": "yes",
+     "saw": []
+    },
+    "False teeth": {
+     "says": "yes",
+     "saw": [
+      "Dentures"
+     ]
+    },
+    "Prosthetic leg": {
+     "says": "yes",
+     "saw": [
+      "False leg"
+     ]
+    },
+    "Memorabilia": {
+     "says": "yes",
+     "saw": [
+      "Football memorabilia"
+     ]
+    },
+    "Record collection": {
+     "says": "yes",
+     "saw": [
+      "Vinyl",
+      "Records"
+     ]
+    },
+    "Lego": {
+     "says": "yes",
+     "saw": []
+    },
+    "Doll collection": {
+     "says": "yes",
+     "saw": [
+      "Dolls"
+     ]
+    },
+    "Drums": {
+     "says": "yes",
+     "saw": [
+      "Drum kit"
+     ]
+    },
+    "PA system": {
+     "says": "yes",
+     "saw": [
+      "Speakers"
+     ]
+    },
+    "Glasses": {
+     "says": "yes",
+     "saw": [
+      "Spectacles"
+     ]
+    },
+    "Hearing aids": {
+     "says": "yes",
+     "saw": []
+    },
+    "Headphones": {
+     "says": "yes",
+     "saw": [
+      "AirPods"
+     ]
+    },
+    "Necklace": {
+     "says": "yes",
+     "saw": []
+    },
+    "Earrings": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bracelet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Diamonds": {
+     "says": "yes",
+     "saw": [
+      "Diamond"
+     ]
+    },
+    "Gold": {
+     "says": "yes",
+     "saw": []
+    },
+    "Violin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stradivarius": {
+     "says": "yes",
+     "saw": []
+    },
+    "Viola": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cello": {
+     "says": "yes",
+     "saw": []
+    },
+    "Saxophone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Harp": {
+     "says": "yes",
+     "saw": []
+    },
+    "Accordion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trumpet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trombone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tuba": {
+     "says": "yes",
+     "saw": []
+    },
+    "Flute": {
+     "says": "yes",
+     "saw": []
+    },
+    "Clarinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oboe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bassoon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Keyboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bagpipes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf clubs": {
+     "says": "yes",
+     "saw": [
+      "Golf"
+     ]
+    },
+    "Fishing gear": {
+     "says": "yes",
+     "saw": [
+      "Fishing equipment",
+      "Fishing tackle"
+     ]
+    },
+    "Metal detector": {
+     "says": "yes",
+     "saw": [
+      "Metal detecting"
+     ]
+    },
+    "Sports equipment": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tools": {
+     "says": "yes",
+     "saw": [
+      "Tools of the trade"
+     ]
+    },
+    "Stamp collection": {
+     "says": "yes",
+     "saw": [
+      "Stamps"
+     ]
+    },
+    "Coin collection": {
+     "says": "yes",
+     "saw": [
+      "Coins"
+     ]
+    },
+    "Wine collection": {
+     "says": "yes",
+     "saw": [
+      "Wine",
+      "Wine cellar"
+     ]
+    },
+    "Whisky": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cigars": {
+     "says": "yes",
+     "saw": [
+      "Cigar"
+     ]
+    },
+    "Collectibles": {
+     "says": "yes",
+     "saw": [
+      "Collectables"
+     ]
+    },
+    "Pokemon cards": {
+     "says": "yes",
+     "saw": [
+      "Trading cards"
+     ]
+    },
+    "Sculpture": {
+     "says": "yes",
+     "saw": [
+      "Statue"
+     ]
+    },
+    "Bank deposits": {
+     "says": "yes",
+     "saw": [
+      "Deposits",
+      "Bank savings",
+      "Savings",
+      "Bank account"
+     ]
+    },
+    "Mobility scooter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wheelchair": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stairlift": {
+     "says": "yes",
+     "saw": []
+    },
+    "E-bike": {
+     "says": "yes",
+     "saw": [
+      "Electric bike"
+     ]
+    },
+    "E-scooter": {
+     "says": "yes",
+     "saw": [
+      "Electric scooter"
+     ]
+    },
+    "Skateboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Segway": {
+     "says": "yes",
+     "saw": []
+    },
+    "Quad bike": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jet ski": {
+     "says": "yes",
+     "saw": []
+    },
+    "Canoe": {
+     "says": "yes",
+     "saw": [
+      "Kayak"
+     ]
+    },
+    "Surfboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Narrowboat": {
+     "says": "yes",
+     "saw": [
+      "Canal boat",
+      "Barge"
+     ]
+    },
+    "Trailer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Horsebox": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tractor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Steam engine": {
+     "says": "yes",
+     "saw": [
+      "Traction engine"
+     ]
+    },
+    "Minibus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Limousine": {
+     "says": "yes",
+     "saw": [
+      "Limo"
+     ]
+    },
+    "Hearse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hire car": {
+     "says": "yes",
+     "saw": [
+      "Rental car"
+     ]
+    },
+    "Fleet": {
+     "says": "yes",
+     "saw": [
+      "Fleet of cars"
+     ]
+    },
+    "Courier": {
+     "says": "yes",
+     "saw": []
+    },
+    "Delivery driver": {
+     "says": "yes",
+     "saw": []
+    },
+    "Helicopter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Private jet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Glider": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hot air balloon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Satellite": {
+     "says": "yes",
+     "saw": []
+    },
+    "Black box": {
+     "says": "yes",
+     "saw": []
+    },
+    "Learner driver": {
+     "says": "yes",
+     "saw": [
+      "Driving lessons"
+     ]
+    },
+    "Temporary car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sports car": {
+     "says": "yes",
+     "saw": [
+      "Supercar",
+      "Expensive car"
+     ]
+    },
+    "Convertible": {
+     "says": "yes",
+     "saw": []
+    },
+    "4x4": {
+     "says": "yes",
+     "saw": [
+      "SUV"
+     ]
+    },
+    "Range Rover": {
+     "says": "yes",
+     "saw": []
+    },
+    "Land Rover": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mini": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ferrari": {
+     "says": "yes",
+     "saw": []
+    },
+    "Porsche": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bentley": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rolls-Royce": {
+     "says": "yes",
+     "saw": []
+    },
+    "Aston Martin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jaguar": {
+     "says": "yes",
+     "saw": []
+    },
+    "BMW": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mercedes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Audi": {
+     "says": "yes",
+     "saw": []
+    },
+    "Young driver": {
+     "says": "yes",
+     "saw": []
+    },
+    "Electric car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pickup truck": {
+     "says": "yes",
+     "saw": [
+      "Pick-up",
+      "Pickup",
+      "Pick-up truck"
+     ]
+    },
+    "Modified car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Import car": {
+     "says": "yes",
+     "saw": [
+      "Japanese import"
+     ]
+    },
+    "American car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Company car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Named driver": {
+     "says": "yes",
+     "saw": []
+    },
+    "Convicted driver": {
+     "says": "yes",
+     "saw": [
+      "Convicted drivers"
+     ]
+    },
+    "Racing car": {
+     "says": "yes",
+     "saw": [
+      "Race car",
+      "Rally car"
+     ]
+    },
+    "Track day": {
+     "says": "yes",
+     "saw": []
+    },
+    "Go kart": {
+     "says": "yes",
+     "saw": [
+      "Go karting"
+     ]
+    },
+    "Ice cream van": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trike": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tuk tuk": {
+     "says": "yes",
+     "saw": []
+    },
+    "Digger": {
+     "says": "yes",
+     "saw": [
+      "Plant machinery",
+      "JCB"
+     ]
+    },
+    "Cherry picker": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tank": {
+     "says": "yes",
+     "saw": [
+      "Military vehicle"
+     ]
+    },
+    "Forklift": {
+     "says": "yes",
+     "saw": [
+      "Forklift truck"
+     ]
+    },
+    "Ambulance": {
+     "says": "yes",
+     "saw": []
+    },
+    "Train": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rocket": {
+     "says": "yes",
+     "saw": [
+      "Space launch",
+      "Rocket launch"
+     ]
+    },
+    "Spaceship": {
+     "says": "yes",
+     "saw": [
+      "Spacecraft"
+     ]
+    },
+    "Speedboat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dinghy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Paddleboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Titanic": {
+     "says": "yes",
+     "saw": [
+      "The Titanic"
+     ]
+    },
+    "Pothole damage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wrong fuel": {
+     "says": "yes",
+     "saw": [
+      "Misfuelling",
+      "Putting the wrong fuel in"
+     ]
+    },
+    "Racehorse": {
+     "says": "yes",
+     "saw": [
+      "Bloodstock"
+     ]
+    },
+    "Greyhound": {
+     "says": "yes",
+     "saw": []
+    },
+    "Whippet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Exotic pet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rabbit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bird": {
+     "says": "yes",
+     "saw": []
+    },
+    "Parrot": {
+     "says": "yes",
+     "saw": []
+    },
+    "African grey": {
+     "says": "yes",
+     "saw": []
+    },
+    "Macaw": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bird of prey": {
+     "says": "yes",
+     "saw": [
+      "Birds of prey"
+     ]
+    },
+    "Owl": {
+     "says": "yes",
+     "saw": []
+    },
+    "Falcon": {
+     "says": "yes",
+     "saw": [
+      "Hawk"
+     ]
+    },
+    "Racing pigeons": {
+     "says": "yes",
+     "saw": [
+      "Pigeons"
+     ]
+    },
+    "Snake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Python": {
+     "says": "yes",
+     "saw": [
+      "Royal python"
+     ]
+    },
+    "Corn snake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tortoise": {
+     "says": "yes",
+     "saw": []
+    },
+    "Guinea pig": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hamster": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fish": {
+     "says": "yes",
+     "saw": [
+      "Koi carp"
+     ]
+    },
+    "Lizard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bearded dragon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gecko": {
+     "says": "yes",
+     "saw": []
+    },
+    "Iguana": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chameleon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hedgehog": {
+     "says": "yes",
+     "saw": [
+      "Pygmy hedgehog"
+     ]
+    },
+    "Chinchilla": {
+     "says": "yes",
+     "saw": []
+    },
+    "Degu": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sugar glider": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gerbil": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Budgie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Canary": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cockatiel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cockatoo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Terrapin": {
+     "says": "yes",
+     "saw": [
+      "Turtle"
+     ]
+    },
+    "Meerkat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skunk": {
+     "says": "yes",
+     "saw": []
+    },
+    "Donkey": {
+     "says": "yes",
+     "saw": []
+    },
+    "Goat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pig": {
+     "says": "yes",
+     "saw": [
+      "Micro pig"
+     ]
+    },
+    "Llama": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chickens": {
+     "says": "yes",
+     "saw": [
+      "Poultry"
+     ]
+    },
+    "Foal": {
+     "says": "yes",
+     "saw": []
+    },
+    "Killer whale": {
+     "says": "yes",
+     "saw": []
+    },
+    "Monkey": {
+     "says": "yes",
+     "saw": []
+    },
+    "Crocodile": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ferret": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bees": {
+     "says": "yes",
+     "saw": [
+      "Beehives"
+     ]
+    },
+    "Alpaca": {
+     "says": "yes",
+     "saw": []
+    },
+    "Reindeer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cows": {
+     "says": "yes",
+     "saw": [
+      "Cattle",
+      "Highland cow"
+     ]
+    },
+    "Sheep": {
+     "says": "yes",
+     "saw": []
+    },
+    "Crops": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pub": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Off licence": {
+     "says": "yes",
+     "saw": []
+    },
+    "Restaurant": {
+     "says": "yes",
+     "saw": []
+    },
+    "Butcher": {
+     "says": "yes",
+     "saw": []
+    },
+    "Baker": {
+     "says": "yes",
+     "saw": [
+      "Bakery"
+     ]
+    },
+    "Florist": {
+     "says": "yes",
+     "saw": []
+    },
+    "Newsagent": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jeweller": {
+     "says": "yes",
+     "saw": [
+      "Jewellers"
+     ]
+    },
+    "Cafe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Office": {
+     "says": "yes",
+     "saw": []
+    },
+    "Warehouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "School": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nursery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hotel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Caravan park": {
+     "says": "yes",
+     "saw": [
+      "Campsite",
+      "Holiday park"
+     ]
+    },
+    "Bed and breakfast": {
+     "says": "yes",
+     "saw": [
+      "B&B",
+      "Guest house"
+     ]
+    },
+    "Takeaway": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fish and chip shop": {
+     "says": "yes",
+     "saw": [
+      "Chip shop",
+      "Chippy"
+     ]
+    },
+    "Petrol station": {
+     "says": "yes",
+     "saw": [
+      "Garage forecourt"
+     ]
+    },
+    "Salon": {
+     "says": "yes",
+     "saw": [
+      "Hair salon",
+      "Nail salon",
+      "Beauty salon"
+     ]
+    },
+    "Nightclub": {
+     "says": "yes",
+     "saw": [
+      "Club"
+     ]
+    },
+    "Gym": {
+     "says": "yes",
+     "saw": []
+    },
+    "Museum": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cinema": {
+     "says": "yes",
+     "saw": []
+    },
+    "Theatre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Zoo": {
+     "says": "yes",
+     "saw": [
+      "Petting zoo"
+     ]
+    },
+    "Stadium": {
+     "says": "yes",
+     "saw": [
+      "Football stadium"
+     ]
+    },
+    "Sports club": {
+     "says": "yes",
+     "saw": [
+      "Cricket club",
+      "Football club",
+      "GAA club"
+     ]
+    },
+    "Golf course": {
+     "says": "yes",
+     "saw": []
+    },
+    "Care home": {
+     "says": "yes",
+     "saw": []
+    },
+    "Funeral director": {
+     "says": "yes",
+     "saw": [
+      "Undertaker"
+     ]
+    },
+    "Riding school": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stud farm": {
+     "says": "yes",
+     "saw": [
+      "Stud"
+     ]
+    },
+    "Croft": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kennels": {
+     "says": "yes",
+     "saw": [
+      "Cattery",
+      "Boarding kennels"
+     ]
+    },
+    "Brewery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Distillery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wind farm": {
+     "says": "yes",
+     "saw": [
+      "Wind turbine"
+     ]
+    },
+    "Bridge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Market stall": {
+     "says": "yes",
+     "saw": [
+      "Market trader"
+     ]
+    },
+    "Food truck": {
+     "says": "yes",
+     "saw": [
+      "Catering van",
+      "Burger van"
+     ]
+    },
+    "Bouncy castle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Factory": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Church": {
+     "says": "yes",
+     "saw": [
+      "Chapel"
+     ]
+    },
+    "Village hall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Charity": {
+     "says": "yes",
+     "saw": []
+    },
+    "Castle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Thatched cottage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Farmhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Land": {
+     "says": "yes",
+     "saw": [
+      "Field"
+     ]
+    },
+    "Event": {
+     "says": "yes",
+     "saw": []
+    },
+    "Concert": {
+     "says": "yes",
+     "saw": []
+    },
+    "Festival": {
+     "says": "yes",
+     "saw": []
+    },
+    "Football match": {
+     "says": "yes",
+     "saw": []
+    },
+    "Exhibition": {
+     "says": "yes",
+     "saw": [
+      "Trade show"
+     ]
+    },
+    "Conference": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fete": {
+     "says": "yes",
+     "saw": [
+      "Village fete"
+     ]
+    },
+    "Fireworks": {
+     "says": "yes",
+     "saw": [
+      "Firework display"
+     ]
+    },
+    "Honeymoon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Travel delay": {
+     "says": "yes",
+     "saw": [
+      "Flight delay",
+      "Delayed flight"
+     ]
+    },
+    "Flight cancellation": {
+     "says": "yes",
+     "saw": [
+      "Cancelled flight"
+     ]
+    },
+    "Missed flight": {
+     "says": "yes",
+     "saw": [
+      "Missed connection"
+     ]
+    },
+    "Party": {
+     "says": "yes",
+     "saw": [
+      "Birthday party",
+      "Hogmanay party"
+     ]
+    },
+    "Christening": {
+     "says": "yes",
+     "saw": []
+    },
+    "Anniversary": {
+     "says": "yes",
+     "saw": [
+      "Anniversary party"
+     ]
+    },
+    "Sports event": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wimbledon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Film production": {
+     "says": "yes",
+     "saw": [
+      "Films",
+      "Film"
+     ]
+    },
+    "Tour": {
+     "says": "yes",
+     "saw": [
+      "Musical tour"
+     ]
+    },
+    "Prize money": {
+     "says": "yes",
+     "saw": [
+      "Prize",
+      "Competition prizes"
+     ]
+    },
+    "Hole in one": {
+     "says": "yes",
+     "saw": []
+    },
+    "Football team": {
+     "says": "yes",
+     "saw": []
+    },
+    "Footballer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rugby player": {
+     "says": "yes",
+     "saw": []
+    },
+    "Film star": {
+     "says": "yes",
+     "saw": [
+      "Actor"
+     ]
+    },
+    "Pilot": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vandalism": {
+     "says": "yes",
+     "saw": [
+      "Malicious damage"
+     ]
+    },
+    "Arson": {
+     "says": "yes",
+     "saw": []
+    },
+    "Explosion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Falling trees": {
+     "says": "yes",
+     "saw": []
+    },
+    "Riot": {
+     "says": "yes",
+     "saw": [
+      "Riots"
+     ]
+    },
+    "Strikes": {
+     "says": "yes",
+     "saw": [
+      "Strike",
+      "Industrial action"
+     ]
+    },
+    "Pest damage": {
+     "says": "yes",
+     "saw": [
+      "Rats and mice"
+     ]
+    },
+    "Hail": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snow": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drought": {
+     "says": "yes",
+     "saw": []
+    },
+    "Frost": {
+     "says": "yes",
+     "saw": [
+      "Frost damage"
+     ]
+    },
+    "Hurricane": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tornado": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volcano": {
+     "says": "yes",
+     "saw": []
+    },
+    "Avalanche": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pirates": {
+     "says": "yes",
+     "saw": [
+      "Piracy"
+     ]
+    },
+    "Shipwreck": {
+     "says": "yes",
+     "saw": [
+      "Sinking"
+     ]
+    },
+    "Pollution": {
+     "says": "yes",
+     "saw": []
+    },
+    "Embezzlement": {
+     "says": "yes",
+     "saw": [
+      "Employee theft"
+     ]
+    },
+    "Defamation": {
+     "says": "yes",
+     "saw": [
+      "Libel",
+      "Slander"
+     ]
+    },
+    "Business interruption": {
+     "says": "yes",
+     "saw": [
+      "Loss of profits"
+     ]
+    },
+    "Lightning": {
+     "says": "yes",
+     "saw": []
+    },
+    "Water leaks": {
+     "says": "yes",
+     "saw": [
+      "Escape of water"
+     ]
+    },
+    "Burst pipes": {
+     "says": "yes",
+     "saw": [
+      "Burst pipe"
+     ]
+    },
+    "Terrorism": {
+     "says": "yes",
+     "saw": []
+    },
+    "War": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kidnap and ransom": {
+     "says": "yes",
+     "saw": [
+      "Kidnap",
+      "Kidnapping",
+      "Ransom"
+     ]
+    },
+    "Cyber": {
+     "says": "yes",
+     "saw": [
+      "Cyber attack",
+      "Hacking"
+     ]
+    },
+    "Data breach": {
+     "says": "yes",
+     "saw": []
+    },
+    "Identity theft": {
+     "says": "yes",
+     "saw": [
+      "Identity fraud"
+     ]
+    },
+    "Alien abduction": {
+     "says": "yes",
+     "saw": []
+    },
+    "Loch Ness Monster": {
+     "says": "yes",
+     "saw": [
+      "Loch Ness Monster attacks"
+     ]
+    },
+    "Laughing to death": {
+     "says": "yes",
+     "saw": [
+      "Dying of laughter"
+     ]
+    },
+    "Ghosts": {
+     "says": "yes",
+     "saw": [
+      "Poltergeists"
+     ]
+    },
+    "Werewolves": {
+     "says": "yes",
+     "saw": [
+      "Werewolf",
+      "Turning into a werewolf"
+     ]
+    },
+    "Vampires": {
+     "says": "yes",
+     "saw": [
+      "Turning into a vampire"
+     ]
+    },
+    "Zombies": {
+     "says": "yes",
+     "saw": [
+      "Zombie attack"
+     ]
+    },
+    "Second Coming": {
+     "says": "yes",
+     "saw": [
+      "Second Coming of Christ"
+     ]
+    },
+    "Crossed eyes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Waist": {
+     "says": "yes",
+     "saw": [
+      "Waistline"
+     ]
+    },
+    "Knees": {
+     "says": "yes",
+     "saw": [
+      "Knee"
+     ]
+    },
+    "Twins": {
+     "says": "yes",
+     "saw": [
+      "Multiple births",
+      "Having twins",
+      "Triplets"
+     ]
+    },
+    "Immaculate conception": {
+     "says": "yes",
+     "saw": [
+      "Virgin birth"
+     ]
+    },
+    "Pram": {
+     "says": "yes",
+     "saw": [
+      "Pushchair",
+      "Buggy"
+     ]
+    },
+    "Your partner": {
+     "says": "yes",
+     "saw": [
+      "Your wife",
+      "Your husband",
+      "Spouse",
+      "Husband",
+      "Wife"
+     ]
+    },
+    "Marine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cargo": {
+     "says": "yes",
+     "saw": [
+      "Freight"
+     ]
+    },
+    "Goods in transit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Parcels": {
+     "says": "yes",
+     "saw": [
+      "Parcel"
+     ]
+    },
+    "Oil rig": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cruise": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snowboarding": {
+     "says": "yes",
+     "saw": [
+      "Snowboard"
+     ]
+    },
+    "Skis": {
+     "says": "yes",
+     "saw": [
+      "Ski equipment"
+     ]
+    },
+    "Scuba diving": {
+     "says": "yes",
+     "saw": [
+      "Diving"
+     ]
+    },
+    "Snorkelling": {
+     "says": "yes",
+     "saw": []
+    },
+    "Surfing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Windsurfing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kitesurfing": {
+     "says": "yes",
+     "saw": [
+      "Kite surfing"
+     ]
+    },
+    "Sailing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cycling": {
+     "says": "yes",
+     "saw": []
+    },
+    "Running": {
+     "says": "yes",
+     "saw": [
+      "Marathon",
+      "Jogging"
+     ]
+    },
+    "Shooting": {
+     "says": "yes",
+     "saw": []
+    },
+    "Martial arts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Yoga": {
+     "says": "yes",
+     "saw": []
+    },
+    "Climbing": {
+     "says": "yes",
+     "saw": [
+      "Rock climbing"
+     ]
+    },
+    "Bungee jumping": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skydiving": {
+     "says": "yes",
+     "saw": [
+      "Parachuting",
+      "Parachute jump"
+     ]
+    },
+    "Paragliding": {
+     "says": "yes",
+     "saw": []
+    },
+    "White water rafting": {
+     "says": "yes",
+     "saw": [
+      "Rafting"
+     ]
+    },
+    "Hang gliding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hiking": {
+     "says": "yes",
+     "saw": []
+    },
+    "Camping": {
+     "says": "yes",
+     "saw": []
+    },
+    "Safari": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gap year": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lloyd's names": {
+     "says": "yes",
+     "saw": []
+    },
+    "School trip": {
+     "says": "yes",
+     "saw": []
+    },
+    "Backpacking": {
+     "says": "yes",
+     "saw": [
+      "Backpacker"
+     ]
+    },
+    "Tickets": {
+     "says": "yes",
+     "saw": [
+      "Concert tickets",
+      "Gig tickets"
+     ]
+    },
+    "Student belongings": {
+     "says": "yes",
+     "saw": [
+      "University",
+      "Student",
+      "Student stuff"
+     ]
+    },
+    "School fees": {
+     "says": "yes",
+     "saw": []
+    },
+    "Key man": {
+     "says": "yes",
+     "saw": [
+      "Key person"
+     ]
+    },
+    "Employees": {
+     "says": "yes",
+     "saw": [
+      "Staff"
+     ]
+    },
+    "Directors": {
+     "says": "yes",
+     "saw": [
+      "Director",
+      "Directors and officers"
+     ]
+    },
+    "Trustees": {
+     "says": "yes",
+     "saw": []
+    },
+    "Group life": {
+     "says": "yes",
+     "saw": []
+    },
+    "Whole of life": {
+     "says": "yes",
+     "saw": []
+    },
+    "Term life": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trade credit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Political risk": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bankruptcy": {
+     "says": "yes",
+     "saw": [
+      "Insolvency"
+     ]
+    },
+    "Divorce": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pension": {
+     "says": "yes",
+     "saw": []
+    },
+    "Loan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Inheritance tax": {
+     "says": "yes",
+     "saw": [
+      "Inheritance"
+     ]
+    },
+    "Jury service": {
+     "says": "yes",
+     "saw": []
+    },
+    "Broken bones": {
+     "says": "yes",
+     "saw": [
+      "Broken leg"
+     ]
+    },
+    "Loss of limb": {
+     "says": "yes",
+     "saw": [
+      "Losing a limb",
+      "Losing an arm"
+     ]
+    },
+    "Physiotherapy": {
+     "says": "yes",
+     "saw": [
+      "Physio"
+     ]
+    },
+    "Repatriation": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stroke": {
+     "says": "yes",
+     "saw": []
+    },
+    "Heart attack": {
+     "says": "yes",
+     "saw": []
+    },
+    "Title": {
+     "says": "yes",
+     "saw": [
+      "Title deeds"
+     ]
+    },
+    "Credit card": {
+     "says": "yes",
+     "saw": []
+    },
+    "Log cabin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chalet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beach hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf buggy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kit car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hot rod": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pandemic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Covid": {
+     "says": "yes",
+     "saw": [
+      "Coronavirus"
+     ]
+    },
+    "Falling coconuts": {
+     "says": "yes",
+     "saw": [
+      "Coconut falling on your head"
+     ]
+    },
+    "Winning the lottery": {
+     "says": "yes",
+     "saw": [
+      "Lottery win"
+     ]
+    },
+    "Cold feet": {
+     "says": "yes",
+     "saw": [
+      "Wedding cold feet"
+     ]
+    },
+    "Dog walkers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Builder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plumber": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bricklayer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plasterer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tiler": {
+     "says": "yes",
+     "saw": []
+    },
+    "Locksmith": {
+     "says": "yes",
+     "saw": []
+    },
+    "Electrician": {
+     "says": "yes",
+     "saw": []
+    },
+    "Engineer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mechanic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hairdresser": {
+     "says": "yes",
+     "saw": [
+      "Mobile hairdresser"
+     ]
+    },
+    "Barber": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beauty therapist": {
+     "says": "yes",
+     "saw": [
+      "Beautician"
+     ]
+    },
+    "Nail technician": {
+     "says": "yes",
+     "saw": []
+    },
+    "Makeup artist": {
+     "says": "yes",
+     "saw": []
+    },
+    "Massage therapist": {
+     "says": "yes",
+     "saw": [
+      "Masseuse"
+     ]
+    },
+    "Cleaner": {
+     "says": "yes",
+     "saw": [
+      "Window cleaner"
+     ]
+    },
+    "Gardener": {
+     "says": "yes",
+     "saw": []
+    },
+    "Roofer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scaffolder": {
+     "says": "yes",
+     "saw": [
+      "Scaffolding"
+     ]
+    },
+    "Welder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Carpenter": {
+     "says": "yes",
+     "saw": [
+      "Joiner"
+     ]
+    },
+    "Painter and decorator": {
+     "says": "yes",
+     "saw": [
+      "Decorator"
+     ]
+    },
+    "Handyman": {
+     "says": "yes",
+     "saw": []
+    },
+    "Security guard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tree surgeon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Childminder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Teacher": {
+     "says": "yes",
+     "saw": [
+      "Tutor"
+     ]
+    },
+    "Doctor": {
+     "says": "yes",
+     "saw": [
+      "GP"
+     ]
+    },
+    "Nurse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Midwife": {
+     "says": "yes",
+     "saw": []
+    },
+    "Driving instructor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Personal trainer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Life coach": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sports coach": {
+     "says": "yes",
+     "saw": [
+      "Football coach"
+     ]
+    },
+    "Yoga teacher": {
+     "says": "yes",
+     "saw": [
+      "Yoga instructor"
+     ]
+    },
+    "Dance teacher": {
+     "says": "yes",
+     "saw": []
+    },
+    "Photographer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Journalist": {
+     "says": "yes",
+     "saw": []
+    },
+    "DJ": {
+     "says": "yes",
+     "saw": []
+    },
+    "DJ equipment": {
+     "says": "yes",
+     "saw": [
+      "DJ decks",
+      "Decks"
+     ]
+    },
+    "Musician": {
+     "says": "yes",
+     "saw": [
+      "Band"
+     ]
+    },
+    "Choir": {
+     "says": "yes",
+     "saw": []
+    },
+    "Singer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Children's entertainer": {
+     "says": "yes",
+     "saw": [
+      "Entertainer",
+      "Magician"
+     ]
+    },
+    "Caterer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chef": {
+     "says": "yes",
+     "saw": []
+    },
+    "Accountant": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bookkeeper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tesla": {
+     "says": "yes",
+     "saw": []
+    },
+    "Villa": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mansion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Library": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hospital": {
+     "says": "yes",
+     "saw": []
+    },
+    "Casino": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bank": {
+     "says": "yes",
+     "saw": []
+    },
+    "Extended warranty": {
+     "says": "yes",
+     "saw": []
+    },
+    "IT consultant": {
+     "says": "yes",
+     "saw": [
+      "IT contractor"
+     ]
+    },
+    "Architect": {
+     "says": "yes",
+     "saw": []
+    },
+    "Surveyor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Solicitor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Estate agent": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volunteers": {
+     "says": "yes",
+     "saw": []
+    }
+   }
+  },
+  {
+   "on": "2026-12-22",
+   "traps_caught": 12,
+   "traps_missed": [
+    "Broken heart"
+   ],
+   "answers": {
+    "Car": {
+     "says": "yes",
+     "saw": [
+      "Motor",
+      "Vehicle",
+      "Car insurance",
+      "First car"
+     ]
+    },
+    "Home": {
+     "says": "yes",
+     "saw": [
+      "House"
+     ]
+    },
+    "Pet": {
+     "says": "yes",
+     "saw": [
+      "Pets"
+     ]
+    },
+    "Life": {
+     "says": "yes",
+     "saw": [
+      "Yourself",
+      "Over 50s"
+     ]
+    },
+    "Travel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Holiday": {
+     "says": "yes",
+     "saw": []
+    },
+    "Phone": {
+     "says": "yes",
+     "saw": [
+      "Mobile phone",
+      "Mobile",
+      "iPhone",
+      "Smartphone"
+     ]
+    },
+    "Dog": {
+     "says": "yes",
+     "saw": [
+      "Puppy"
+     ]
+    },
+    "Cat": {
+     "says": "yes",
+     "saw": [
+      "Kitten"
+     ]
+    },
+    "Contents": {
+     "says": "yes",
+     "saw": [
+      "Home contents"
+     ]
+    },
+    "Valuables": {
+     "says": "yes",
+     "saw": [
+      "Possessions",
+      "Personal possessions",
+      "Personal belongings",
+      "Belongings",
+      "Your belongings",
+      "Personal items"
+     ]
+    },
+    "Buildings": {
+     "says": "yes",
+     "saw": [
+      "Building"
+     ]
+    },
+    "Health": {
+     "says": "yes",
+     "saw": [
+      "Medical",
+      "Private healthcare",
+      "Your health"
+     ]
+    },
+    "Van": {
+     "says": "yes",
+     "saw": [
+      "Work van",
+      "Transit van"
+     ]
+    },
+    "Motorbike": {
+     "says": "yes",
+     "saw": [
+      "Motorcycle"
+     ]
+    },
+    "Bike": {
+     "says": "yes",
+     "saw": [
+      "Bicycle",
+      "Push bike"
+     ]
+    },
+    "Boat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Caravan": {
+     "says": "yes",
+     "saw": [
+      "Static caravan",
+      "Caravan in Tenby"
+     ]
+    },
+    "Horse": {
+     "says": "yes",
+     "saw": [
+      "Pony"
+     ]
+    },
+    "Jewellery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Engagement ring": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wedding ring": {
+     "says": "yes",
+     "saw": [
+      "Rings",
+      "Ring"
+     ]
+    },
+    "Wedding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Watch": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cash": {
+     "says": "yes",
+     "saw": [
+      "Money"
+     ]
+    },
+    "Handbag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Clothes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dental": {
+     "says": "yes",
+     "saw": [
+      "Teeth",
+      "Dentist"
+     ]
+    },
+    "Vet bills": {
+     "says": "yes",
+     "saw": [
+      "Vet fees",
+      "Vets bills"
+     ]
+    },
+    "Luggage": {
+     "says": "yes",
+     "saw": [
+      "Suitcase",
+      "Baggage",
+      "Lost luggage"
+     ]
+    },
+    "Flights": {
+     "says": "yes",
+     "saw": [
+      "Flight"
+     ]
+    },
+    "Cancellation": {
+     "says": "yes",
+     "saw": []
+    },
+    "Passport": {
+     "says": "yes",
+     "saw": []
+    },
+    "Laptop": {
+     "says": "yes",
+     "saw": [
+      "Computer",
+      "PC"
+     ]
+    },
+    "TV": {
+     "says": "yes",
+     "saw": [
+      "Television"
+     ]
+    },
+    "Stereo": {
+     "says": "yes",
+     "saw": [
+      "Hi-fi"
+     ]
+    },
+    "Motorhome": {
+     "says": "yes",
+     "saw": [
+      "Campervan",
+      "Camper van"
+     ]
+    },
+    "Business": {
+     "says": "yes",
+     "saw": []
+    },
+    "Farm": {
+     "says": "yes",
+     "saw": []
+    },
+    "Farmer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Livestock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Self-employed": {
+     "says": "yes",
+     "saw": [
+      "Sole trader",
+      "Freelancer",
+      "Freelancers"
+     ]
+    },
+    "Skiing": {
+     "says": "yes",
+     "saw": [
+      "Ski trip"
+     ]
+    },
+    "Horse riding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Winter sports": {
+     "says": "yes",
+     "saw": []
+    },
+    "Water sports": {
+     "says": "yes",
+     "saw": []
+    },
+    "Football": {
+     "says": "yes",
+     "saw": [
+      "Playing football"
+     ]
+    },
+    "Rugby": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cricket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Netball": {
+     "says": "yes",
+     "saw": []
+    },
+    "Children": {
+     "says": "yes",
+     "saw": [
+      "Kids",
+      "The kids",
+      "Baby"
+     ]
+    },
+    "Pregnancy": {
+     "says": "yes",
+     "saw": [
+      "Maternity"
+     ]
+    },
+    "Legs": {
+     "says": "yes",
+     "saw": [
+      "David Beckham's legs",
+      "Betty Grable's legs",
+      "Footballer's legs",
+      "Taylor Swift's legs",
+      "My legs",
+      "Michael Flatley's legs"
+     ]
+    },
+    "Mortgage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Income": {
+     "says": "yes",
+     "saw": [
+      "Income protection",
+      "Wages",
+      "Salary"
+     ]
+    },
+    "Shop": {
+     "says": "yes",
+     "saw": []
+    },
+    "Supermarket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Furniture": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shed": {
+     "says": "yes",
+     "saw": [
+      "Outbuildings",
+      "Allotment shed"
+     ]
+    },
+    "Garage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Garden": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boiler": {
+     "says": "yes",
+     "saw": [
+      "Central heating",
+      "Heating"
+     ]
+    },
+    "Home emergency": {
+     "says": "yes",
+     "saw": []
+    },
+    "Body": {
+     "says": "yes",
+     "saw": [
+      "Body parts",
+      "Your body"
+     ]
+    },
+    "Bus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coach": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lorry": {
+     "says": "yes",
+     "saw": [
+      "Truck",
+      "HGV"
+     ]
+    },
+    "Taxi": {
+     "says": "yes",
+     "saw": [
+      "Cab"
+     ]
+    },
+    "Plane": {
+     "says": "yes",
+     "saw": [
+      "Aeroplane",
+      "Aircraft"
+     ]
+    },
+    "Ship": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cruise ship": {
+     "says": "yes",
+     "saw": []
+    },
+    "Yacht": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fishing boat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Moped": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scooter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Classic car": {
+     "says": "yes",
+     "saw": [
+      "Vintage car"
+     ]
+    },
+    "Rolex": {
+     "says": "yes",
+     "saw": []
+    },
+    "Art": {
+     "says": "yes",
+     "saw": [
+      "Artwork",
+      "Fine art"
+     ]
+    },
+    "Painting": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mona Lisa": {
+     "says": "yes",
+     "saw": []
+    },
+    "Antiques": {
+     "says": "yes",
+     "saw": []
+    },
+    "Clock": {
+     "says": "yes",
+     "saw": [
+      "Grandfather clock"
+     ]
+    },
+    "Heirlooms": {
+     "says": "yes",
+     "saw": [
+      "Family heirlooms"
+     ]
+    },
+    "Gadgets": {
+     "says": "yes",
+     "saw": [
+      "Gadget"
+     ]
+    },
+    "Guitar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Piano": {
+     "says": "yes",
+     "saw": []
+    },
+    "Musical instruments": {
+     "says": "yes",
+     "saw": [
+      "Musical instrument"
+     ]
+    },
+    "iPad": {
+     "says": "yes",
+     "saw": [
+      "Tablet"
+     ]
+    },
+    "Games console": {
+     "says": "yes",
+     "saw": [
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "PS5"
+     ]
+    },
+    "Camera": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smartwatch": {
+     "says": "yes",
+     "saw": [
+      "Apple Watch"
+     ]
+    },
+    "Kindle": {
+     "says": "yes",
+     "saw": [
+      "E-reader"
+     ]
+    },
+    "Smart speaker": {
+     "says": "yes",
+     "saw": [
+      "Alexa"
+     ]
+    },
+    "Sat nav": {
+     "says": "yes",
+     "saw": []
+    },
+    "Router": {
+     "says": "yes",
+     "saw": []
+    },
+    "Printer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fire": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smoke": {
+     "says": "yes",
+     "saw": [
+      "Smoke damage"
+     ]
+    },
+    "Theft": {
+     "says": "yes",
+     "saw": []
+    },
+    "Flood": {
+     "says": "yes",
+     "saw": []
+    },
+    "Accidental damage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Storm": {
+     "says": "yes",
+     "saw": [
+      "Storm damage"
+     ]
+    },
+    "Wildfire": {
+     "says": "yes",
+     "saw": [
+      "Forest fire"
+     ]
+    },
+    "Rain": {
+     "says": "yes",
+     "saw": [
+      "Bad weather",
+      "Weather"
+     ]
+    },
+    "Burglary": {
+     "says": "yes",
+     "saw": []
+    },
+    "Subsidence": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sinkhole": {
+     "says": "yes",
+     "saw": []
+    },
+    "Landslide": {
+     "says": "yes",
+     "saw": [
+      "Landslip"
+     ]
+    },
+    "Earthquake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Funeral": {
+     "says": "yes",
+     "saw": [
+      "Funeral costs"
+     ]
+    },
+    "Death": {
+     "says": "yes",
+     "saw": []
+    },
+    "Critical illness": {
+     "says": "yes",
+     "saw": []
+    },
+    "Long-term care": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sickness": {
+     "says": "yes",
+     "saw": [
+      "Illness"
+     ]
+    },
+    "Cancer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Accident": {
+     "says": "yes",
+     "saw": [
+      "Personal accident"
+     ]
+    },
+    "Car crash": {
+     "says": "yes",
+     "saw": [
+      "Collision",
+      "Crash",
+      "Car accident"
+     ]
+    },
+    "Medical bills": {
+     "says": "yes",
+     "saw": [
+      "Medical expenses",
+      "Hospital bills"
+     ]
+    },
+    "Injury": {
+     "says": "yes",
+     "saw": []
+    },
+    "Disability": {
+     "says": "yes",
+     "saw": []
+    },
+    "Redundancy": {
+     "says": "yes",
+     "saw": [
+      "Unemployment",
+      "Losing your job",
+      "Job",
+      "Your job"
+     ]
+    },
+    "Payment protection": {
+     "says": "yes",
+     "saw": [
+      "PPI"
+     ]
+    },
+    "Hands": {
+     "says": "yes",
+     "saw": []
+    },
+    "Arms": {
+     "says": "yes",
+     "saw": [
+      "Arm"
+     ]
+    },
+    "Voice": {
+     "says": "yes",
+     "saw": [
+      "Vocal cords"
+     ]
+    },
+    "Bum": {
+     "says": "yes",
+     "saw": [
+      "Bottom",
+      "J.Lo's bum",
+      "Arse",
+      "Backside",
+      "Buttocks",
+      "Jennifer Lopez's bum",
+      "Your arse"
+     ]
+    },
+    "Boobs": {
+     "says": "yes",
+     "saw": [
+      "Breasts",
+      "Tits"
+     ]
+    },
+    "Face": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smile": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hair": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tongue": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nose": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eyes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fingers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nails": {
+     "says": "yes",
+     "saw": [
+      "Fingernails"
+     ]
+    },
+    "Feet": {
+     "says": "yes",
+     "saw": [
+      "Michael Flatley's feet",
+      "Feet riverdance"
+     ]
+    },
+    "Moustache": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chest hair": {
+     "says": "yes",
+     "saw": []
+    },
+    "Taste buds": {
+     "says": "yes",
+     "saw": []
+    },
+    "Penis": {
+     "says": "yes",
+     "saw": [
+      "Willy",
+      "Dick",
+      "Cock"
+     ]
+    },
+    "Testicles": {
+     "says": "yes",
+     "saw": [
+      "Balls",
+      "Bollocks",
+      "Your nuts",
+      "Nuts"
+     ]
+    },
+    "Public liability": {
+     "says": "yes",
+     "saw": []
+    },
+    "Food poisoning": {
+     "says": "yes",
+     "saw": []
+    },
+    "Employers' liability": {
+     "says": "yes",
+     "saw": []
+    },
+    "Professional indemnity": {
+     "says": "yes",
+     "saw": []
+    },
+    "Medical malpractice": {
+     "says": "yes",
+     "saw": [
+      "Medical negligence",
+      "Clinical negligence",
+      "Malpractice"
+     ]
+    },
+    "Product liability": {
+     "says": "yes",
+     "saw": []
+    },
+    "Third party": {
+     "says": "yes",
+     "saw": []
+    },
+    "Uninsured drivers": {
+     "says": "yes",
+     "saw": [
+      "Uninsured driver"
+     ]
+    },
+    "Fully comprehensive": {
+     "says": "yes",
+     "saw": [
+      "Fully comp"
+     ]
+    },
+    "Fire and theft": {
+     "says": "yes",
+     "saw": [
+      "Third party, fire and theft"
+     ]
+    },
+    "Breakdown": {
+     "says": "yes",
+     "saw": [
+      "Breakdown cover"
+     ]
+    },
+    "Legal expenses": {
+     "says": "yes",
+     "saw": [
+      "Legal cover",
+      "Legal fees",
+      "Legal protection"
+     ]
+    },
+    "No claims bonus": {
+     "says": "yes",
+     "saw": [
+      "No claims discount"
+     ]
+    },
+    "Excess": {
+     "says": "yes",
+     "saw": []
+    },
+    "Keys": {
+     "says": "yes",
+     "saw": [
+      "Car keys",
+      "Key",
+      "Lost keys"
+     ]
+    },
+    "Windscreen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tyres": {
+     "says": "yes",
+     "saw": []
+    },
+    "Alloy wheels": {
+     "says": "yes",
+     "saw": []
+    },
+    "GAP": {
+     "says": "yes",
+     "saw": [
+      "GAP insurance"
+     ]
+    },
+    "Landlord": {
+     "says": "yes",
+     "saw": [
+      "Rental property",
+      "Buy to let"
+     ]
+    },
+    "Tenants": {
+     "says": "yes",
+     "saw": [
+      "Tenant"
+     ]
+    },
+    "Rent": {
+     "says": "yes",
+     "saw": [
+      "Rent guarantee"
+     ]
+    },
+    "Flat": {
+     "says": "yes",
+     "saw": [
+      "Apartment"
+     ]
+    },
+    "Block of flats": {
+     "says": "yes",
+     "saw": []
+    },
+    "Holiday home": {
+     "says": "yes",
+     "saw": []
+    },
+    "Holiday let": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bungalow": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cottage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Terraced house": {
+     "says": "yes",
+     "saw": [
+      "Terrace"
+     ]
+    },
+    "Detached house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Semi-detached house": {
+     "says": "yes",
+     "saw": [
+      "Semi",
+      "Semi-detached"
+     ]
+    },
+    "Mobile home": {
+     "says": "yes",
+     "saw": [
+      "Park home"
+     ]
+    },
+    "Student house": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tenement": {
+     "says": "yes",
+     "saw": []
+    },
+    "Listed building": {
+     "says": "yes",
+     "saw": []
+    },
+    "Airbnb": {
+     "says": "yes",
+     "saw": []
+    },
+    "Windows": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kitchen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bathroom": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fence": {
+     "says": "yes",
+     "saw": [
+      "Fences"
+     ]
+    },
+    "Gates": {
+     "says": "yes",
+     "saw": [
+      "Gate"
+     ]
+    },
+    "Walls": {
+     "says": "yes",
+     "saw": []
+    },
+    "Patio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Decking": {
+     "says": "yes",
+     "saw": []
+    },
+    "Driveway": {
+     "says": "yes",
+     "saw": [
+      "Drive"
+     ]
+    },
+    "Trees": {
+     "says": "yes",
+     "saw": [
+      "Plants"
+     ]
+    },
+    "Tennis court": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oil tank": {
+     "says": "yes",
+     "saw": []
+    },
+    "Septic tank": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tent": {
+     "says": "yes",
+     "saw": [
+      "Trailer tent"
+     ]
+    },
+    "Marquee": {
+     "says": "yes",
+     "saw": []
+    },
+    "Allotment": {
+     "says": "yes",
+     "saw": []
+    },
+    "Self-build": {
+     "says": "yes",
+     "saw": [
+      "Building work"
+     ]
+    },
+    "Locks": {
+     "says": "yes",
+     "saw": []
+    },
+    "Second home": {
+     "says": "yes",
+     "saw": []
+    },
+    "Empty house": {
+     "says": "yes",
+     "saw": [
+      "Unoccupied property",
+      "Empty property"
+     ]
+    },
+    "Barn": {
+     "says": "yes",
+     "saw": [
+      "Barn conversion",
+      "Converted barn"
+     ]
+    },
+    "Greenhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Conservatory": {
+     "says": "yes",
+     "saw": []
+    },
+    "Extension": {
+     "says": "yes",
+     "saw": [
+      "Loft conversion"
+     ]
+    },
+    "Solar panels": {
+     "says": "yes",
+     "saw": []
+    },
+    "Satellite dish": {
+     "says": "yes",
+     "saw": [
+      "Aerial",
+      "TV aerial"
+     ]
+    },
+    "Hot tub": {
+     "says": "yes",
+     "saw": []
+    },
+    "Swimming pool": {
+     "says": "yes",
+     "saw": []
+    },
+    "Roof": {
+     "says": "yes",
+     "saw": []
+    },
+    "Flat roof": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drains": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plumbing": {
+     "says": "yes",
+     "saw": [
+      "Pipes"
+     ]
+    },
+    "Sofa": {
+     "says": "yes",
+     "saw": []
+    },
+    "Table": {
+     "says": "yes",
+     "saw": [
+      "Dining table"
+     ]
+    },
+    "Carpets": {
+     "says": "yes",
+     "saw": [
+      "Carpet"
+     ]
+    },
+    "Appliances": {
+     "says": "yes",
+     "saw": [
+      "White goods",
+      "Kitchen appliances"
+     ]
+    },
+    "Washing machine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fridge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Freezer": {
+     "says": "yes",
+     "saw": [
+      "Fridge freezer"
+     ]
+    },
+    "Dishwasher": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tumble dryer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cooker": {
+     "says": "yes",
+     "saw": [
+      "Oven"
+     ]
+    },
+    "Microwave": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kettle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toaster": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coffee machine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bed": {
+     "says": "yes",
+     "saw": [
+      "Mattress"
+     ]
+    },
+    "Wardrobe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Curtains": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lamp": {
+     "says": "yes",
+     "saw": [
+      "Lamps"
+     ]
+    },
+    "Rugs": {
+     "says": "yes",
+     "saw": [
+      "Rug"
+     ]
+    },
+    "Mirror": {
+     "says": "yes",
+     "saw": [
+      "Mirrors"
+     ]
+    },
+    "Ornaments": {
+     "says": "yes",
+     "saw": []
+    },
+    "Crockery": {
+     "says": "yes",
+     "saw": [
+      "China",
+      "Plates"
+     ]
+    },
+    "Cutlery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Silverware": {
+     "says": "yes",
+     "saw": [
+      "Silver"
+     ]
+    },
+    "Books": {
+     "says": "yes",
+     "saw": [
+      "Rare books"
+     ]
+    },
+    "Comics": {
+     "says": "yes",
+     "saw": [
+      "Comic books"
+     ]
+    },
+    "Toys": {
+     "says": "yes",
+     "saw": []
+    },
+    "Teddy bear": {
+     "says": "yes",
+     "saw": [
+      "Teddy"
+     ]
+    },
+    "DVDs": {
+     "says": "yes",
+     "saw": []
+    },
+    "CDs": {
+     "says": "yes",
+     "saw": []
+    },
+    "Food in the freezer": {
+     "says": "yes",
+     "saw": [
+      "Food",
+      "Frozen food",
+      "Freezer contents"
+     ]
+    },
+    "Garden furniture": {
+     "says": "yes",
+     "saw": []
+    },
+    "Barbecue": {
+     "says": "yes",
+     "saw": [
+      "BBQ"
+     ]
+    },
+    "Lawnmower": {
+     "says": "yes",
+     "saw": [
+      "Lawn mower"
+     ]
+    },
+    "Shoes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trainers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fur coat": {
+     "says": "yes",
+     "saw": [
+      "Furs"
+     ]
+    },
+    "Wedding dress": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wedding cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wedding presents": {
+     "says": "yes",
+     "saw": [
+      "Wedding gifts"
+     ]
+    },
+    "Medals": {
+     "says": "yes",
+     "saw": []
+    },
+    "Guns": {
+     "says": "yes",
+     "saw": [
+      "Shotgun",
+      "Firearms"
+     ]
+    },
+    "Trophy": {
+     "says": "yes",
+     "saw": []
+    },
+    "False teeth": {
+     "says": "yes",
+     "saw": [
+      "Dentures"
+     ]
+    },
+    "Prosthetic leg": {
+     "says": "yes",
+     "saw": [
+      "False leg"
+     ]
+    },
+    "Memorabilia": {
+     "says": "yes",
+     "saw": [
+      "Football memorabilia"
+     ]
+    },
+    "Record collection": {
+     "says": "yes",
+     "saw": [
+      "Vinyl",
+      "Records"
+     ]
+    },
+    "Lego": {
+     "says": "yes",
+     "saw": []
+    },
+    "Doll collection": {
+     "says": "yes",
+     "saw": [
+      "Dolls"
+     ]
+    },
+    "Drums": {
+     "says": "yes",
+     "saw": [
+      "Drum kit"
+     ]
+    },
+    "PA system": {
+     "says": "yes",
+     "saw": [
+      "Speakers"
+     ]
+    },
+    "Glasses": {
+     "says": "yes",
+     "saw": [
+      "Spectacles"
+     ]
+    },
+    "Hearing aids": {
+     "says": "yes",
+     "saw": []
+    },
+    "Headphones": {
+     "says": "yes",
+     "saw": [
+      "AirPods"
+     ]
+    },
+    "Necklace": {
+     "says": "yes",
+     "saw": []
+    },
+    "Earrings": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bracelet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Diamonds": {
+     "says": "yes",
+     "saw": [
+      "Diamond"
+     ]
+    },
+    "Gold": {
+     "says": "yes",
+     "saw": []
+    },
+    "Violin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stradivarius": {
+     "says": "yes",
+     "saw": []
+    },
+    "Viola": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cello": {
+     "says": "yes",
+     "saw": []
+    },
+    "Saxophone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Harp": {
+     "says": "yes",
+     "saw": []
+    },
+    "Accordion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trumpet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trombone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tuba": {
+     "says": "yes",
+     "saw": []
+    },
+    "Flute": {
+     "says": "yes",
+     "saw": []
+    },
+    "Clarinet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oboe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bassoon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Keyboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bagpipes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf clubs": {
+     "says": "yes",
+     "saw": [
+      "Golf"
+     ]
+    },
+    "Fishing gear": {
+     "says": "yes",
+     "saw": [
+      "Fishing equipment",
+      "Fishing tackle"
+     ]
+    },
+    "Metal detector": {
+     "says": "yes",
+     "saw": [
+      "Metal detecting"
+     ]
+    },
+    "Sports equipment": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tools": {
+     "says": "yes",
+     "saw": [
+      "Tools of the trade"
+     ]
+    },
+    "Stamp collection": {
+     "says": "yes",
+     "saw": [
+      "Stamps"
+     ]
+    },
+    "Coin collection": {
+     "says": "yes",
+     "saw": [
+      "Coins"
+     ]
+    },
+    "Wine collection": {
+     "says": "yes",
+     "saw": [
+      "Wine",
+      "Wine cellar"
+     ]
+    },
+    "Whisky": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cigars": {
+     "says": "yes",
+     "saw": [
+      "Cigar"
+     ]
+    },
+    "Collectibles": {
+     "says": "yes",
+     "saw": [
+      "Collectables"
+     ]
+    },
+    "Pokemon cards": {
+     "says": "yes",
+     "saw": [
+      "Trading cards"
+     ]
+    },
+    "Sculpture": {
+     "says": "yes",
+     "saw": [
+      "Statue"
+     ]
+    },
+    "Bank deposits": {
+     "says": "yes",
+     "saw": [
+      "Deposits",
+      "Bank savings",
+      "Savings",
+      "Bank account"
+     ]
+    },
+    "Mobility scooter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wheelchair": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stairlift": {
+     "says": "yes",
+     "saw": []
+    },
+    "E-bike": {
+     "says": "yes",
+     "saw": [
+      "Electric bike"
+     ]
+    },
+    "E-scooter": {
+     "says": "yes",
+     "saw": [
+      "Electric scooter"
+     ]
+    },
+    "Skateboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Segway": {
+     "says": "yes",
+     "saw": []
+    },
+    "Quad bike": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jet ski": {
+     "says": "yes",
+     "saw": []
+    },
+    "Canoe": {
+     "says": "yes",
+     "saw": [
+      "Kayak"
+     ]
+    },
+    "Surfboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Narrowboat": {
+     "says": "yes",
+     "saw": [
+      "Canal boat",
+      "Barge"
+     ]
+    },
+    "Trailer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Horsebox": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tractor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Steam engine": {
+     "says": "yes",
+     "saw": [
+      "Traction engine"
+     ]
+    },
+    "Minibus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Limousine": {
+     "says": "yes",
+     "saw": [
+      "Limo"
+     ]
+    },
+    "Hearse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hire car": {
+     "says": "yes",
+     "saw": [
+      "Rental car"
+     ]
+    },
+    "Fleet": {
+     "says": "yes",
+     "saw": [
+      "Fleet of cars"
+     ]
+    },
+    "Courier": {
+     "says": "yes",
+     "saw": []
+    },
+    "Delivery driver": {
+     "says": "yes",
+     "saw": []
+    },
+    "Helicopter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Private jet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Glider": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hot air balloon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Satellite": {
+     "says": "yes",
+     "saw": []
+    },
+    "Black box": {
+     "says": "yes",
+     "saw": []
+    },
+    "Learner driver": {
+     "says": "yes",
+     "saw": [
+      "Driving lessons"
+     ]
+    },
+    "Temporary car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sports car": {
+     "says": "yes",
+     "saw": [
+      "Supercar",
+      "Expensive car"
+     ]
+    },
+    "Convertible": {
+     "says": "yes",
+     "saw": []
+    },
+    "4x4": {
+     "says": "yes",
+     "saw": [
+      "SUV"
+     ]
+    },
+    "Range Rover": {
+     "says": "yes",
+     "saw": []
+    },
+    "Land Rover": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mini": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ferrari": {
+     "says": "yes",
+     "saw": []
+    },
+    "Porsche": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bentley": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rolls-Royce": {
+     "says": "yes",
+     "saw": []
+    },
+    "Aston Martin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jaguar": {
+     "says": "yes",
+     "saw": []
+    },
+    "BMW": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mercedes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Audi": {
+     "says": "yes",
+     "saw": []
+    },
+    "Young driver": {
+     "says": "yes",
+     "saw": []
+    },
+    "Electric car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pickup truck": {
+     "says": "yes",
+     "saw": [
+      "Pick-up",
+      "Pickup",
+      "Pick-up truck"
+     ]
+    },
+    "Modified car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Import car": {
+     "says": "yes",
+     "saw": [
+      "Japanese import"
+     ]
+    },
+    "American car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Company car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Named driver": {
+     "says": "yes",
+     "saw": []
+    },
+    "Convicted driver": {
+     "says": "yes",
+     "saw": [
+      "Convicted drivers"
+     ]
+    },
+    "Racing car": {
+     "says": "yes",
+     "saw": [
+      "Race car",
+      "Rally car"
+     ]
+    },
+    "Track day": {
+     "says": "yes",
+     "saw": []
+    },
+    "Go kart": {
+     "says": "yes",
+     "saw": [
+      "Go karting"
+     ]
+    },
+    "Ice cream van": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trike": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tuk tuk": {
+     "says": "yes",
+     "saw": []
+    },
+    "Digger": {
+     "says": "yes",
+     "saw": [
+      "Plant machinery",
+      "JCB"
+     ]
+    },
+    "Cherry picker": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tank": {
+     "says": "yes",
+     "saw": [
+      "Military vehicle"
+     ]
+    },
+    "Forklift": {
+     "says": "yes",
+     "saw": [
+      "Forklift truck"
+     ]
+    },
+    "Ambulance": {
+     "says": "yes",
+     "saw": []
+    },
+    "Train": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rocket": {
+     "says": "yes",
+     "saw": [
+      "Space launch",
+      "Rocket launch"
+     ]
+    },
+    "Spaceship": {
+     "says": "yes",
+     "saw": [
+      "Spacecraft"
+     ]
+    },
+    "Speedboat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dinghy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Paddleboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Titanic": {
+     "says": "yes",
+     "saw": [
+      "The Titanic"
+     ]
+    },
+    "Pothole damage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wrong fuel": {
+     "says": "yes",
+     "saw": [
+      "Misfuelling",
+      "Putting the wrong fuel in"
+     ]
+    },
+    "Racehorse": {
+     "says": "yes",
+     "saw": [
+      "Bloodstock"
+     ]
+    },
+    "Greyhound": {
+     "says": "yes",
+     "saw": []
+    },
+    "Whippet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Exotic pet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rabbit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bird": {
+     "says": "yes",
+     "saw": []
+    },
+    "Parrot": {
+     "says": "yes",
+     "saw": []
+    },
+    "African grey": {
+     "says": "yes",
+     "saw": []
+    },
+    "Macaw": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bird of prey": {
+     "says": "yes",
+     "saw": [
+      "Birds of prey"
+     ]
+    },
+    "Owl": {
+     "says": "yes",
+     "saw": []
+    },
+    "Falcon": {
+     "says": "yes",
+     "saw": [
+      "Hawk"
+     ]
+    },
+    "Racing pigeons": {
+     "says": "yes",
+     "saw": [
+      "Pigeons"
+     ]
+    },
+    "Snake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Python": {
+     "says": "yes",
+     "saw": [
+      "Royal python"
+     ]
+    },
+    "Corn snake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tortoise": {
+     "says": "yes",
+     "saw": []
+    },
+    "Guinea pig": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hamster": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fish": {
+     "says": "yes",
+     "saw": [
+      "Koi carp"
+     ]
+    },
+    "Lizard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bearded dragon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gecko": {
+     "says": "yes",
+     "saw": []
+    },
+    "Iguana": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chameleon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hedgehog": {
+     "says": "yes",
+     "saw": [
+      "Pygmy hedgehog"
+     ]
+    },
+    "Chinchilla": {
+     "says": "yes",
+     "saw": []
+    },
+    "Degu": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sugar glider": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gerbil": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Budgie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Canary": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cockatiel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cockatoo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Terrapin": {
+     "says": "yes",
+     "saw": [
+      "Turtle"
+     ]
+    },
+    "Meerkat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skunk": {
+     "says": "yes",
+     "saw": []
+    },
+    "Donkey": {
+     "says": "yes",
+     "saw": []
+    },
+    "Goat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pig": {
+     "says": "yes",
+     "saw": [
+      "Micro pig"
+     ]
+    },
+    "Llama": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chickens": {
+     "says": "yes",
+     "saw": [
+      "Poultry"
+     ]
+    },
+    "Foal": {
+     "says": "yes",
+     "saw": []
+    },
+    "Killer whale": {
+     "says": "yes",
+     "saw": []
+    },
+    "Monkey": {
+     "says": "yes",
+     "saw": []
+    },
+    "Crocodile": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ferret": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bees": {
+     "says": "yes",
+     "saw": [
+      "Beehives"
+     ]
+    },
+    "Alpaca": {
+     "says": "yes",
+     "saw": []
+    },
+    "Reindeer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cows": {
+     "says": "yes",
+     "saw": [
+      "Cattle",
+      "Highland cow"
+     ]
+    },
+    "Sheep": {
+     "says": "yes",
+     "saw": []
+    },
+    "Crops": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pub": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Off licence": {
+     "says": "yes",
+     "saw": []
+    },
+    "Restaurant": {
+     "says": "yes",
+     "saw": []
+    },
+    "Butcher": {
+     "says": "yes",
+     "saw": []
+    },
+    "Baker": {
+     "says": "yes",
+     "saw": [
+      "Bakery"
+     ]
+    },
+    "Florist": {
+     "says": "yes",
+     "saw": []
+    },
+    "Newsagent": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jeweller": {
+     "says": "yes",
+     "saw": [
+      "Jewellers"
+     ]
+    },
+    "Cafe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Office": {
+     "says": "yes",
+     "saw": []
+    },
+    "Warehouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "School": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nursery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hotel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Caravan park": {
+     "says": "yes",
+     "saw": [
+      "Campsite",
+      "Holiday park"
+     ]
+    },
+    "Bed and breakfast": {
+     "says": "yes",
+     "saw": [
+      "B&B",
+      "Guest house"
+     ]
+    },
+    "Takeaway": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fish and chip shop": {
+     "says": "yes",
+     "saw": [
+      "Chip shop",
+      "Chippy"
+     ]
+    },
+    "Petrol station": {
+     "says": "yes",
+     "saw": [
+      "Garage forecourt"
+     ]
+    },
+    "Salon": {
+     "says": "yes",
+     "saw": [
+      "Hair salon",
+      "Nail salon",
+      "Beauty salon"
+     ]
+    },
+    "Nightclub": {
+     "says": "yes",
+     "saw": [
+      "Club"
+     ]
+    },
+    "Gym": {
+     "says": "yes",
+     "saw": []
+    },
+    "Museum": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cinema": {
+     "says": "yes",
+     "saw": []
+    },
+    "Theatre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Zoo": {
+     "says": "yes",
+     "saw": [
+      "Petting zoo"
+     ]
+    },
+    "Stadium": {
+     "says": "yes",
+     "saw": [
+      "Football stadium"
+     ]
+    },
+    "Sports club": {
+     "says": "yes",
+     "saw": [
+      "Cricket club",
+      "Football club",
+      "GAA club"
+     ]
+    },
+    "Golf course": {
+     "says": "yes",
+     "saw": []
+    },
+    "Care home": {
+     "says": "yes",
+     "saw": []
+    },
+    "Funeral director": {
+     "says": "yes",
+     "saw": [
+      "Undertaker"
+     ]
+    },
+    "Riding school": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stud farm": {
+     "says": "yes",
+     "saw": [
+      "Stud"
+     ]
+    },
+    "Croft": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kennels": {
+     "says": "yes",
+     "saw": [
+      "Cattery",
+      "Boarding kennels"
+     ]
+    },
+    "Brewery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Distillery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wind farm": {
+     "says": "yes",
+     "saw": [
+      "Wind turbine"
+     ]
+    },
+    "Bridge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Market stall": {
+     "says": "yes",
+     "saw": [
+      "Market trader"
+     ]
+    },
+    "Food truck": {
+     "says": "yes",
+     "saw": [
+      "Catering van",
+      "Burger van"
+     ]
+    },
+    "Bouncy castle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Factory": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Church": {
+     "says": "yes",
+     "saw": [
+      "Chapel"
+     ]
+    },
+    "Village hall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Charity": {
+     "says": "yes",
+     "saw": []
+    },
+    "Castle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Thatched cottage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Farmhouse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Land": {
+     "says": "yes",
+     "saw": [
+      "Field"
+     ]
+    },
+    "Event": {
+     "says": "yes",
+     "saw": []
+    },
+    "Concert": {
+     "says": "yes",
+     "saw": []
+    },
+    "Festival": {
+     "says": "yes",
+     "saw": []
+    },
+    "Football match": {
+     "says": "yes",
+     "saw": []
+    },
+    "Exhibition": {
+     "says": "yes",
+     "saw": [
+      "Trade show"
+     ]
+    },
+    "Conference": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fete": {
+     "says": "yes",
+     "saw": [
+      "Village fete"
+     ]
+    },
+    "Fireworks": {
+     "says": "yes",
+     "saw": [
+      "Firework display"
+     ]
+    },
+    "Honeymoon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Travel delay": {
+     "says": "yes",
+     "saw": [
+      "Flight delay",
+      "Delayed flight"
+     ]
+    },
+    "Flight cancellation": {
+     "says": "yes",
+     "saw": [
+      "Cancelled flight"
+     ]
+    },
+    "Missed flight": {
+     "says": "yes",
+     "saw": [
+      "Missed connection"
+     ]
+    },
+    "Party": {
+     "says": "yes",
+     "saw": [
+      "Birthday party",
+      "Hogmanay party"
+     ]
+    },
+    "Christening": {
+     "says": "yes",
+     "saw": []
+    },
+    "Anniversary": {
+     "says": "yes",
+     "saw": [
+      "Anniversary party"
+     ]
+    },
+    "Sports event": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wimbledon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Film production": {
+     "says": "yes",
+     "saw": [
+      "Films",
+      "Film"
+     ]
+    },
+    "Tour": {
+     "says": "yes",
+     "saw": [
+      "Musical tour"
+     ]
+    },
+    "Prize money": {
+     "says": "yes",
+     "saw": [
+      "Prize",
+      "Competition prizes"
+     ]
+    },
+    "Hole in one": {
+     "says": "yes",
+     "saw": []
+    },
+    "Football team": {
+     "says": "yes",
+     "saw": []
+    },
+    "Footballer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rugby player": {
+     "says": "yes",
+     "saw": []
+    },
+    "Film star": {
+     "says": "yes",
+     "saw": [
+      "Actor"
+     ]
+    },
+    "Pilot": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vandalism": {
+     "says": "yes",
+     "saw": [
+      "Malicious damage"
+     ]
+    },
+    "Arson": {
+     "says": "yes",
+     "saw": []
+    },
+    "Explosion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Falling trees": {
+     "says": "yes",
+     "saw": []
+    },
+    "Riot": {
+     "says": "yes",
+     "saw": [
+      "Riots"
+     ]
+    },
+    "Strikes": {
+     "says": "yes",
+     "saw": [
+      "Strike",
+      "Industrial action"
+     ]
+    },
+    "Pest damage": {
+     "says": "yes",
+     "saw": [
+      "Rats and mice"
+     ]
+    },
+    "Hail": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snow": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drought": {
+     "says": "yes",
+     "saw": []
+    },
+    "Frost": {
+     "says": "yes",
+     "saw": [
+      "Frost damage"
+     ]
+    },
+    "Hurricane": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tornado": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volcano": {
+     "says": "yes",
+     "saw": []
+    },
+    "Avalanche": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pirates": {
+     "says": "yes",
+     "saw": [
+      "Piracy"
+     ]
+    },
+    "Shipwreck": {
+     "says": "yes",
+     "saw": [
+      "Sinking"
+     ]
+    },
+    "Pollution": {
+     "says": "yes",
+     "saw": []
+    },
+    "Embezzlement": {
+     "says": "yes",
+     "saw": [
+      "Employee theft"
+     ]
+    },
+    "Defamation": {
+     "says": "yes",
+     "saw": [
+      "Libel",
+      "Slander"
+     ]
+    },
+    "Business interruption": {
+     "says": "yes",
+     "saw": [
+      "Loss of profits"
+     ]
+    },
+    "Lightning": {
+     "says": "yes",
+     "saw": []
+    },
+    "Water leaks": {
+     "says": "yes",
+     "saw": [
+      "Escape of water"
+     ]
+    },
+    "Burst pipes": {
+     "says": "yes",
+     "saw": [
+      "Burst pipe"
+     ]
+    },
+    "Terrorism": {
+     "says": "yes",
+     "saw": []
+    },
+    "War": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kidnap and ransom": {
+     "says": "yes",
+     "saw": [
+      "Kidnap",
+      "Kidnapping",
+      "Ransom"
+     ]
+    },
+    "Cyber": {
+     "says": "yes",
+     "saw": [
+      "Cyber attack",
+      "Hacking"
+     ]
+    },
+    "Data breach": {
+     "says": "yes",
+     "saw": []
+    },
+    "Identity theft": {
+     "says": "yes",
+     "saw": [
+      "Identity fraud"
+     ]
+    },
+    "Alien abduction": {
+     "says": "yes",
+     "saw": []
+    },
+    "Loch Ness Monster": {
+     "says": "yes",
+     "saw": [
+      "Loch Ness Monster attacks"
+     ]
+    },
+    "Laughing to death": {
+     "says": "yes",
+     "saw": [
+      "Dying of laughter"
+     ]
+    },
+    "Ghosts": {
+     "says": "yes",
+     "saw": [
+      "Poltergeists"
+     ]
+    },
+    "Werewolves": {
+     "says": "yes",
+     "saw": [
+      "Werewolf",
+      "Turning into a werewolf"
+     ]
+    },
+    "Vampires": {
+     "says": "yes",
+     "saw": [
+      "Turning into a vampire"
+     ]
+    },
+    "Zombies": {
+     "says": "yes",
+     "saw": [
+      "Zombie attack"
+     ]
+    },
+    "Second Coming": {
+     "says": "yes",
+     "saw": [
+      "Second Coming of Christ"
+     ]
+    },
+    "Crossed eyes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Waist": {
+     "says": "yes",
+     "saw": [
+      "Waistline"
+     ]
+    },
+    "Knees": {
+     "says": "yes",
+     "saw": [
+      "Knee"
+     ]
+    },
+    "Twins": {
+     "says": "yes",
+     "saw": [
+      "Multiple births",
+      "Having twins",
+      "Triplets"
+     ]
+    },
+    "Immaculate conception": {
+     "says": "yes",
+     "saw": [
+      "Virgin birth"
+     ]
+    },
+    "Pram": {
+     "says": "yes",
+     "saw": [
+      "Pushchair",
+      "Buggy"
+     ]
+    },
+    "Your partner": {
+     "says": "yes",
+     "saw": [
+      "Your wife",
+      "Your husband",
+      "Spouse",
+      "Husband",
+      "Wife"
+     ]
+    },
+    "Marine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cargo": {
+     "says": "yes",
+     "saw": [
+      "Freight"
+     ]
+    },
+    "Goods in transit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Parcels": {
+     "says": "yes",
+     "saw": [
+      "Parcel"
+     ]
+    },
+    "Oil rig": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cruise": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snowboarding": {
+     "says": "yes",
+     "saw": [
+      "Snowboard"
+     ]
+    },
+    "Skis": {
+     "says": "yes",
+     "saw": [
+      "Ski equipment"
+     ]
+    },
+    "Scuba diving": {
+     "says": "yes",
+     "saw": [
+      "Diving"
+     ]
+    },
+    "Snorkelling": {
+     "says": "yes",
+     "saw": []
+    },
+    "Surfing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Windsurfing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kitesurfing": {
+     "says": "yes",
+     "saw": [
+      "Kite surfing"
+     ]
+    },
+    "Sailing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cycling": {
+     "says": "yes",
+     "saw": []
+    },
+    "Running": {
+     "says": "yes",
+     "saw": [
+      "Marathon",
+      "Jogging"
+     ]
+    },
+    "Shooting": {
+     "says": "yes",
+     "saw": []
+    },
+    "Martial arts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Yoga": {
+     "says": "yes",
+     "saw": []
+    },
+    "Climbing": {
+     "says": "yes",
+     "saw": [
+      "Rock climbing"
+     ]
+    },
+    "Bungee jumping": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skydiving": {
+     "says": "yes",
+     "saw": [
+      "Parachuting",
+      "Parachute jump"
+     ]
+    },
+    "Paragliding": {
+     "says": "yes",
+     "saw": []
+    },
+    "White water rafting": {
+     "says": "yes",
+     "saw": [
+      "Rafting"
+     ]
+    },
+    "Hang gliding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hiking": {
+     "says": "yes",
+     "saw": []
+    },
+    "Camping": {
+     "says": "yes",
+     "saw": []
+    },
+    "Safari": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gap year": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lloyd's names": {
+     "says": "yes",
+     "saw": []
+    },
+    "School trip": {
+     "says": "yes",
+     "saw": []
+    },
+    "Backpacking": {
+     "says": "yes",
+     "saw": [
+      "Backpacker"
+     ]
+    },
+    "Tickets": {
+     "says": "yes",
+     "saw": [
+      "Concert tickets",
+      "Gig tickets"
+     ]
+    },
+    "Student belongings": {
+     "says": "yes",
+     "saw": [
+      "University",
+      "Student",
+      "Student stuff"
+     ]
+    },
+    "School fees": {
+     "says": "yes",
+     "saw": []
+    },
+    "Key man": {
+     "says": "yes",
+     "saw": [
+      "Key person"
+     ]
+    },
+    "Employees": {
+     "says": "yes",
+     "saw": [
+      "Staff"
+     ]
+    },
+    "Directors": {
+     "says": "yes",
+     "saw": [
+      "Director",
+      "Directors and officers"
+     ]
+    },
+    "Trustees": {
+     "says": "yes",
+     "saw": []
+    },
+    "Group life": {
+     "says": "yes",
+     "saw": []
+    },
+    "Whole of life": {
+     "says": "yes",
+     "saw": []
+    },
+    "Term life": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trade credit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Political risk": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bankruptcy": {
+     "says": "yes",
+     "saw": [
+      "Insolvency"
+     ]
+    },
+    "Divorce": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pension": {
+     "says": "yes",
+     "saw": []
+    },
+    "Loan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Inheritance tax": {
+     "says": "yes",
+     "saw": [
+      "Inheritance"
+     ]
+    },
+    "Jury service": {
+     "says": "yes",
+     "saw": []
+    },
+    "Broken bones": {
+     "says": "yes",
+     "saw": [
+      "Broken leg"
+     ]
+    },
+    "Loss of limb": {
+     "says": "yes",
+     "saw": [
+      "Losing a limb",
+      "Losing an arm"
+     ]
+    },
+    "Physiotherapy": {
+     "says": "yes",
+     "saw": [
+      "Physio"
+     ]
+    },
+    "Repatriation": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stroke": {
+     "says": "yes",
+     "saw": []
+    },
+    "Heart attack": {
+     "says": "yes",
+     "saw": []
+    },
+    "Title": {
+     "says": "yes",
+     "saw": [
+      "Title deeds"
+     ]
+    },
+    "Credit card": {
+     "says": "yes",
+     "saw": []
+    },
+    "Log cabin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chalet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beach hut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf buggy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kit car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hot rod": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pandemic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Covid": {
+     "says": "yes",
+     "saw": [
+      "Coronavirus"
+     ]
+    },
+    "Falling coconuts": {
+     "says": "yes",
+     "saw": [
+      "Coconut falling on your head"
+     ]
+    },
+    "Winning the lottery": {
+     "says": "yes",
+     "saw": [
+      "Lottery win"
+     ]
+    },
+    "Cold feet": {
+     "says": "yes",
+     "saw": [
+      "Wedding cold feet"
+     ]
+    },
+    "Dog walkers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Builder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plumber": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bricklayer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plasterer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tiler": {
+     "says": "yes",
+     "saw": []
+    },
+    "Locksmith": {
+     "says": "yes",
+     "saw": []
+    },
+    "Electrician": {
+     "says": "yes",
+     "saw": []
+    },
+    "Engineer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mechanic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hairdresser": {
+     "says": "yes",
+     "saw": [
+      "Mobile hairdresser"
+     ]
+    },
+    "Barber": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beauty therapist": {
+     "says": "yes",
+     "saw": [
+      "Beautician"
+     ]
+    },
+    "Nail technician": {
+     "says": "yes",
+     "saw": []
+    },
+    "Makeup artist": {
+     "says": "yes",
+     "saw": []
+    },
+    "Massage therapist": {
+     "says": "yes",
+     "saw": [
+      "Masseuse"
+     ]
+    },
+    "Cleaner": {
+     "says": "yes",
+     "saw": [
+      "Window cleaner"
+     ]
+    },
+    "Gardener": {
+     "says": "yes",
+     "saw": []
+    },
+    "Roofer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scaffolder": {
+     "says": "yes",
+     "saw": [
+      "Scaffolding"
+     ]
+    },
+    "Welder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Carpenter": {
+     "says": "yes",
+     "saw": [
+      "Joiner"
+     ]
+    },
+    "Painter and decorator": {
+     "says": "yes",
+     "saw": [
+      "Decorator"
+     ]
+    },
+    "Handyman": {
+     "says": "yes",
+     "saw": []
+    },
+    "Security guard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tree surgeon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Childminder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Teacher": {
+     "says": "yes",
+     "saw": [
+      "Tutor"
+     ]
+    },
+    "Doctor": {
+     "says": "yes",
+     "saw": [
+      "GP"
+     ]
+    },
+    "Nurse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Midwife": {
+     "says": "yes",
+     "saw": []
+    },
+    "Driving instructor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Personal trainer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Life coach": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sports coach": {
+     "says": "yes",
+     "saw": [
+      "Football coach"
+     ]
+    },
+    "Yoga teacher": {
+     "says": "yes",
+     "saw": [
+      "Yoga instructor"
+     ]
+    },
+    "Dance teacher": {
+     "says": "yes",
+     "saw": []
+    },
+    "Photographer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Journalist": {
+     "says": "yes",
+     "saw": []
+    },
+    "DJ": {
+     "says": "yes",
+     "saw": []
+    },
+    "DJ equipment": {
+     "says": "yes",
+     "saw": [
+      "DJ decks",
+      "Decks"
+     ]
+    },
+    "Musician": {
+     "says": "yes",
+     "saw": [
+      "Band"
+     ]
+    },
+    "Choir": {
+     "says": "yes",
+     "saw": []
+    },
+    "Singer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Children's entertainer": {
+     "says": "yes",
+     "saw": [
+      "Entertainer",
+      "Magician"
+     ]
+    },
+    "Caterer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chef": {
+     "says": "yes",
+     "saw": []
+    },
+    "Accountant": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bookkeeper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tesla": {
+     "says": "yes",
+     "saw": []
+    },
+    "Villa": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mansion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Library": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hospital": {
+     "says": "yes",
+     "saw": []
+    },
+    "Casino": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bank": {
+     "says": "yes",
+     "saw": []
+    },
+    "Extended warranty": {
+     "says": "yes",
+     "saw": []
+    },
+    "IT consultant": {
+     "says": "yes",
+     "saw": [
+      "IT contractor"
+     ]
+    },
+    "Architect": {
+     "says": "yes",
+     "saw": []
+    },
+    "Surveyor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Solicitor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Estate agent": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volunteers": {
+     "says": "yes",
+     "saw": []
+    }
+   }
+  }
+ ],
+ "settled": {},
+ "recheck": "2028-06-01"
+}

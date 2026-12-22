@@ -1,0 +1,4311 @@
+{
+ "text": "Name something with pockets",
+ "rule": "Bare names, brands, idioms, slang and mild swearing count if they truly fit. Counts: clothes, bags, furniture, vehicles and other things that have at least one pocket or pouch commonly called a pocket (snooker table, pitta bread, car seat back, kangaroo as a loose fit). Does not count: clothes that hardly ever have pockets, or things with only drawers or compartments.",
+ "kind": "open",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pocket",
+   "names": [
+    "Trousers",
+    "Jeans",
+    "Coat",
+    "Jacket",
+    "Backpack",
+    "Waistcoat",
+    "Tuxedo",
+    "Suitcase",
+    "Breeches"
+   ]
+  },
+  {
+   "url": "https://sewguide.com/different-types-of-pockets/",
+   "names": [
+    "Pants",
+    "Jeans",
+    "Coat",
+    "Suit jacket",
+    "Shirt",
+    "Cargo pants",
+    "Skirt",
+    "Tunic",
+    "Jeggings",
+    "Jacket"
+   ]
+  },
+  {
+   "url": "https://blog.treasurie.com/types-of-pockets/",
+   "names": [
+    "Pants",
+    "Jeans",
+    "Skirt",
+    "Shirt",
+    "Dress",
+    "Bag",
+    "Suit jacket",
+    "Tracksuit top"
+   ]
+  },
+  {
+   "url": "https://www.gentlemansgazette.com/pockets-complete-guide/",
+   "names": [
+    "Trousers",
+    "Jeans",
+    "Jacket",
+    "Suit",
+    "Shirt",
+    "Cargo pants",
+    "Safari jacket",
+    "Tweed jacket",
+    "Chinos",
+    "Coat"
+   ]
+  },
+  {
+   "url": "https://dictionary.cambridge.org/dictionary/english/pocket",
+   "names": [
+    "Trousers",
+    "Coat",
+    "Jacket",
+    "Shirt",
+    "Rucksack",
+    "Car door",
+    "Billiard table",
+    "Pants"
+   ]
+  },
+  {
+   "url": "https://www.ldoceonline.com/dictionary/pocket",
+   "names": [
+    "Coat",
+    "Jacket",
+    "Shirt",
+    "Pool table",
+    "Billiard table",
+    "Trousers"
+   ]
+  },
+  {
+   "url": "https://en.wiktionary.org/wiki/pocket",
+   "names": [
+    "Coat",
+    "Jeans",
+    "Billiard table",
+    "Pocket t-shirt",
+    "Hot Pocket"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cargo_pants",
+   "names": [
+    "Cargo pants",
+    "Cargo trousers",
+    "Cargo shorts"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pita",
+   "names": [
+    "Pita bread"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pouch_(marsupial)",
+   "names": [
+    "Marsupial",
+    "Kangaroo",
+    "Wallaby",
+    "Koala",
+    "Wombat",
+    "Opossum"
+   ]
+  },
+  {
+   "url": "https://www.decathlon.co.uk/vc/trousers-with-pockets-for-women",
+   "names": [
+    "Trousers",
+    "Joggers",
+    "Walking trousers",
+    "Ski trousers",
+    "Waterproof trousers"
+   ]
+  },
+  {
+   "url": "https://scottevest.com/pages/women-need-clothes-with-pockets",
+   "names": [
+    "Hoodie",
+    "Cardigan",
+    "Skort"
+   ]
+  },
+  {
+   "url": "https://www.rollingstone.com/product-recommendations/lifestyle/best-duffel-bags-1154681/",
+   "names": [
+    "Duffel bag",
+    "Gym bag"
+   ]
+  },
+  {
+   "url": "https://www.buzzfeed.com/bross/bags-with-plenty-of-pockets",
+   "names": [
+    "Bag",
+    "Backpack",
+    "Fanny pack",
+    "Toiletry bag",
+    "Duffel bag"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Jorts",
+   "names": [
+    "Denim shorts"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Trousers",
+   "names": [
+    "Slacks"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Rugby_shorts",
+   "names": [
+    "Rugby shorts"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Aloha_shirt",
+   "names": [
+    "Hawaiian shirt"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dress_shirt",
+   "names": [
+    "Dress shirt"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Flight_suit",
+   "names": [
+    "Flying suit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dry_suit",
+   "names": [
+    "Dry suit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Money_belt",
+   "names": [
+    "Money belt"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Stamp_album",
+   "names": [
+    "Stamp album"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Baby_sling",
+   "names": [
+    "Baby carrier"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mattress",
+   "names": [
+    "Pocket sprung mattress"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gingival_sulcus",
+   "names": [
+    "Gums"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bandolier",
+   "names": [
+    "Bandolier"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bulletproof_vest",
+   "names": [
+    "Body armour"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Personal_Load_Carrying_Equipment",
+   "names": [
+    "Webbing"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Polo_shirt",
+   "names": [
+    "Polo shirt"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Waistcoat",
+   "names": [
+    "Fishing vest"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pea_coat",
+   "names": [
+    "Peacoat"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Greatcoat",
+   "names": [
+    "Greatcoat"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Covert_coat",
+   "names": [
+    "Covert coat"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Windbreaker",
+   "names": [
+    "Windbreaker"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Chore_jacket",
+   "names": [
+    "Chore jacket"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Flight_jacket",
+   "names": [
+    "Flight jacket"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/M-1965_field_jacket",
+   "names": [
+    "Field jacket"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Motorcycle_personal_protective_equipment",
+   "names": [
+    "Motorbike jacket"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Norfolk_jacket",
+   "names": [
+    "Norfolk jacket"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Western_wear",
+   "names": [
+    "Cowboy shirt"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bowling_shirt",
+   "names": [
+    "Bowling shirt"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Guayabera",
+   "names": [
+    "Guayabera"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Thawb",
+   "names": [
+    "Thawb"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mao_suit",
+   "names": [
+    "Mao suit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Zoot_suit",
+   "names": [
+    "Zoot suit"
+   ]
+  },
+  {
+   "url": "https://www.digitalcameraworld.com/buying-guides/best-photo-vests-waistcoats-and-jackets-with-big-pockets-for-photographers",
+   "names": [
+    "Photographer's vest"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ski_suit",
+   "names": [
+    "Ski suit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hand_luggage",
+   "names": [
+    "Hand luggage"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Medical_bag",
+   "names": [
+    "Doctor's bag"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Roulette",
+   "names": [
+    "Roulette wheel"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Carrom",
+   "names": [
+    "Carrom board"
+   ]
+  },
+  {
+   "url": "https://stridewise.com/baracuta-g-9-h",
+   "names": [
+    "Harrington jacket"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Letterman_(sports)",
+   "names": [
+    "Varsity jacket"
+   ]
+  },
+  {
+   "url": "https://www.mazeys.co.uk/blogs/news/crombie-coat-mod-outerwear-guide",
+   "names": [
+    "Crombie"
+   ]
+  },
+  {
+   "url": "https://elederhosen.com/what-is-lederhosen/",
+   "names": [
+    "Lederhosen"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Carpenter_jeans",
+   "names": [
+    "Carpenter jeans"
+   ]
+  },
+  {
+   "url": "https://uk.nuby.com/products/silicone-bibs-3-pack",
+   "names": [
+    "Bib"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Lacrosse_stick",
+   "names": [
+    "Lacrosse stick"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Skippy_the_Bush_Kangaroo",
+   "names": [
+    "Skippy"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Quokka",
+   "names": [
+    "Quokka"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Tasmanian_devil",
+   "names": [
+    "Tasmanian devil"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Chipmunk",
+   "names": [
+    "Chipmunk"
+   ]
+  }
+ ],
+ "guesses": [
+  [
+   "trousers",
+   "jeans",
+   "coat",
+   "jacket",
+   "shorts",
+   "shirt",
+   "hoodie",
+   "bag",
+   "handbag",
+   "rucksack",
+   "backpack",
+   "school bag",
+   "suitcase",
+   "purse",
+   "wallet",
+   "cargo pants",
+   "combats",
+   "combat trousers",
+   "dungarees",
+   "overalls",
+   "boiler suit",
+   "blazer",
+   "suit",
+   "suit jacket",
+   "waistcoat",
+   "dressing gown",
+   "apron",
+   "cardigan",
+   "gilet",
+   "fleece",
+   "joggers",
+   "tracksuit",
+   "tracksuit bottoms",
+   "tracksuit top",
+   "sweatpants",
+   "chinos",
+   "cords",
+   "corduroys",
+   "denim jacket",
+   "leather jacket",
+   "bomber jacket",
+   "puffer jacket",
+   "parka",
+   "anorak",
+   "raincoat",
+   "trench coat",
+   "duffel coat",
+   "overcoat",
+   "donkey jacket",
+   "wax jacket",
+   "Barbour jacket",
+   "ski jacket",
+   "ski trousers",
+   "salopettes",
+   "snowsuit",
+   "onesie",
+   "pyjamas",
+   "pyjama bottoms",
+   "skirt",
+   "denim skirt",
+   "dress",
+   "dress with pockets",
+   "dress shirt",
+   "polo shirt",
+   "T-shirt with a pocket",
+   "jumpsuit",
+   "playsuit",
+   "boilersuit",
+   "flying suit",
+   "utility vest",
+   "fishing vest",
+   "fisherman's jacket",
+   "hunting jacket",
+   "body warmer",
+   "hi vis",
+   "hi vis vest",
+   "lab coat",
+   "doctor's coat",
+   "white coat",
+   "scrubs",
+   "nurse's uniform",
+   "nurse's tunic",
+   "chef's jacket",
+   "chef's trousers",
+   "tabard",
+   "tunic",
+   "uniform",
+   "police uniform",
+   "army uniform",
+   "stab vest",
+   "work trousers",
+   "decorator's trousers",
+   "Dickies",
+   "Snickers trousers",
+   "Levi's",
+   "swimming trunks",
+   "swimming shorts",
+   "board shorts",
+   "football shorts",
+   "cricket trousers",
+   "golf trousers",
+   "golf bag",
+   "cycling jersey",
+   "cycling top",
+   "running shorts",
+   "running jacket",
+   "leggings with pockets",
+   "yoga pants",
+   "jeggings",
+   "tweed jacket",
+   "dinner jacket",
+   "tuxedo",
+   "tailcoat",
+   "morning coat",
+   "smoking jacket",
+   "kaftan",
+   "kagool",
+   "cagoule",
+   "poncho",
+   "housecoat",
+   "cloak",
+   "magician's cloak",
+   "poacher's jacket",
+   "poacher's coat",
+   "snooker table",
+   "pool table",
+   "billiard table",
+   "billiards table",
+   "snooker player",
+   "pitta",
+   "pitta bread",
+   "pitta pocket",
+   "Hot Pocket",
+   "calzone",
+   "kangaroo",
+   "wallaby",
+   "koala",
+   "wombat",
+   "marsupial",
+   "opossum",
+   "hamster cheeks",
+   "hamster",
+   "car",
+   "car door",
+   "car seat",
+   "car seat back",
+   "back of a car seat",
+   "back of a plane seat",
+   "aeroplane seat",
+   "plane seat",
+   "train seat",
+   "coach seat",
+   "bus seat",
+   "laptop bag",
+   "laptop case",
+   "camera bag",
+   "briefcase",
+   "satchel",
+   "messenger bag",
+   "tote bag",
+   "gym bag",
+   "sports bag",
+   "holdall",
+   "duffel bag",
+   "bumbag",
+   "bum bag",
+   "fanny pack",
+   "man bag",
+   "cross-body bag",
+   "clutch bag",
+   "shoulder bag",
+   "beach bag",
+   "weekend bag",
+   "changing bag",
+   "nappy bag",
+   "baby bag",
+   "pannier",
+   "bike bag",
+   "saddle bag",
+   "toiletry bag",
+   "wash bag",
+   "make-up bag",
+   "pencil case",
+   "filofax",
+   "folder",
+   "ring binder",
+   "notebook",
+   "diary",
+   "Moleskine",
+   "planner",
+   "phone case",
+   "passport holder",
+   "passport cover",
+   "travel wallet",
+   "money belt",
+   "card holder",
+   "briefs with pockets",
+   "tool belt",
+   "tool bag",
+   "toolbelt",
+   "carpenter's apron",
+   "waiter's apron",
+   "waitress apron",
+   "gardening apron",
+   "gardening trousers",
+   "shoe organiser",
+   "shoe rack on the door",
+   "shoe hanger",
+   "over-door organiser",
+   "hanging organiser",
+   "wall organiser",
+   "bedside caddy",
+   "bed organiser",
+   "cot tidy",
+   "armchair caddy",
+   "sofa arm organiser",
+   "laundry bag",
+   "advent calendar",
+   "fabric advent calendar",
+   "tent",
+   "sleeping bag",
+   "hammock",
+   "camping chair",
+   "deckchair",
+   "folding chair",
+   "pushchair",
+   "pram",
+   "buggy",
+   "stroller",
+   "golf trolley",
+   "caravan",
+   "boat",
+   "trampoline",
+   "trolley bag",
+   "cool bag",
+   "lunch bag",
+   "lunchbox",
+   "picnic blanket",
+   "picnic bag",
+   "CD wallet",
+   "DVD case",
+   "photo album",
+   "coin album",
+   "stamp album",
+   "football sticker album",
+   "card binder",
+   "Pokemon binder",
+   "quilt",
+   "cushion",
+   "tooth fairy cushion",
+   "tooth fairy pillow",
+   "teddy bear",
+   "hot water bottle cover",
+   "baseball glove",
+   "baseball mitt",
+   "goalkeeper bag",
+   "gums",
+   "air pocket",
+   "gun holster",
+   "holster",
+   "bandolier",
+   "body armour",
+   "webbing",
+   "Bergen",
+   "life jacket",
+   "buoyancy aid",
+   "diving vest",
+   "dry suit",
+   "wetsuit",
+   "spacesuit",
+   "space suit",
+   "astronaut",
+   "hydration pack",
+   "running belt",
+   "running vest",
+   "armband",
+   "saddle",
+   "tack bag",
+   "dog coat",
+   "dog walking jacket",
+   "dog lead bag",
+   "treat bag",
+   "dog walker",
+   "walking trousers",
+   "walking jacket",
+   "walking coat",
+   "hiking trousers",
+   "fishing jacket",
+   "North Face jacket",
+   "Berghaus jacket",
+   "Superdry jacket",
+   "Canada Goose coat",
+   "Oodie",
+   "Snuggie",
+   "dryrobe",
+   "bathrobe",
+   "robe",
+   "fur coat",
+   "sheepskin coat",
+   "gown",
+   "academic gown",
+   "barrister's gown",
+   "jodhpurs",
+   "breeches",
+   "kilt",
+   "sporran",
+   "culottes",
+   "palazzo pants",
+   "pinafore",
+   "pinafore dress",
+   "shacket",
+   "checked shirt",
+   "lumberjack shirt",
+   "Hawaiian shirt",
+   "work shirt",
+   "flannel shirt",
+   "school shirt",
+   "school trousers",
+   "school blazer",
+   "school coat",
+   "school dress",
+   "kids' coat",
+   "baby carrier",
+   "wheelchair bag",
+   "walker bag",
+   "zimmer frame bag",
+   "shopping trolley",
+   "shopping bag",
+   "bag for life",
+   "reusable shopping bag",
+   "envelope wallet",
+   "file",
+   "plastic wallet",
+   "poly pocket",
+   "umbrella bag",
+   "cricket bag",
+   "tennis bag",
+   "bowling bag",
+   "snooker cue case",
+   "guitar case",
+   "violin case",
+   "instrument case",
+   "keyboard case",
+   "tablet case",
+   "iPad case",
+   "Kindle case",
+   "filing system",
+   "garden kneeler",
+   "planter",
+   "vertical planter",
+   "clown trousers",
+   "clown",
+   "builder",
+   "plumber",
+   "Paddington's coat",
+   "Doraemon",
+   "Santa suit",
+   "Inspector Gadget's coat",
+   "Bilbo",
+   "Doctor Who's coat"
+  ],
+  [
+   "jeans",
+   "trousers",
+   "coat",
+   "jacket",
+   "shorts",
+   "shirt",
+   "hoodie",
+   "joggers",
+   "tracksuit",
+   "trackies",
+   "combats",
+   "cargo pants",
+   "cargo trousers",
+   "cargo shorts",
+   "chinos",
+   "cords",
+   "suit",
+   "suit jacket",
+   "blazer",
+   "school blazer",
+   "waistcoat",
+   "cardigan",
+   "dressing gown",
+   "pyjamas",
+   "pyjama bottoms",
+   "dungarees",
+   "overalls",
+   "boiler suit",
+   "onesie",
+   "apron",
+   "skirt",
+   "denim skirt",
+   "dress",
+   "jumpsuit",
+   "playsuit",
+   "parka",
+   "anorak",
+   "cagoule",
+   "raincoat",
+   "mac",
+   "trench coat",
+   "duffel coat",
+   "puffer jacket",
+   "gilet",
+   "body warmer",
+   "fleece",
+   "denim jacket",
+   "leather jacket",
+   "bomber jacket",
+   "Barbour",
+   "wax jacket",
+   "donkey jacket",
+   "overcoat",
+   "ski jacket",
+   "ski trousers",
+   "salopettes",
+   "snowsuit",
+   "hi-vis",
+   "hi vis vest",
+   "fishing vest",
+   "fishing jacket",
+   "tool belt",
+   "lab coat",
+   "scrubs",
+   "nurse's uniform",
+   "chef's jacket",
+   "military uniform",
+   "army uniform",
+   "police vest",
+   "stab vest",
+   "utility vest",
+   "golf trousers",
+   "gym shorts",
+   "football shorts",
+   "swimming shorts",
+   "swimming trunks",
+   "cycling jersey",
+   "running belt",
+   "running shorts",
+   "leggings",
+   "yoga pants",
+   "jeggings",
+   "kilt jacket",
+   "sporran",
+   "polo shirt",
+   "T-shirt",
+   "tunic",
+   "smock",
+   "tabard",
+   "pinafore",
+   "skort",
+   "hunting jacket",
+   "safari jacket",
+   "shooting jacket",
+   "magician's coat",
+   "magician's cloak",
+   "tuxedo",
+   "dinner jacket",
+   "tailcoat",
+   "smoking jacket",
+   "tweed jacket",
+   "housecoat",
+   "pinny",
+   "bag",
+   "handbag",
+   "rucksack",
+   "backpack",
+   "school bag",
+   "suitcase",
+   "laptop bag",
+   "briefcase",
+   "satchel",
+   "bumbag",
+   "bum bag",
+   "gym bag",
+   "holdall",
+   "sports bag",
+   "tote bag",
+   "man bag",
+   "shoulder bag",
+   "messenger bag",
+   "camera bag",
+   "changing bag",
+   "nappy bag",
+   "golf bag",
+   "snooker cue case",
+   "guitar case",
+   "pencil case",
+   "wash bag",
+   "toiletry bag",
+   "cool bag",
+   "lunch bag",
+   "shopping trolley",
+   "trolley bag",
+   "tool bag",
+   "purse",
+   "wallet",
+   "passport holder",
+   "phone case",
+   "card holder",
+   "folder",
+   "ring binder",
+   "plastic wallet",
+   "filofax",
+   "diary",
+   "notebook",
+   "document wallet",
+   "photo album",
+   "snooker table",
+   "pool table",
+   "billiard table",
+   "snooker",
+   "pitta bread",
+   "pitta",
+   "calzone",
+   "pasty",
+   "ravioli",
+   "hot pocket",
+   "wrap",
+   "car door",
+   "car",
+   "car seat",
+   "back of a car seat",
+   "plane seat",
+   "aeroplane seat",
+   "aeroplane",
+   "train seat",
+   "coach seat",
+   "bus seat",
+   "tent",
+   "caravan",
+   "pushchair",
+   "pram",
+   "buggy",
+   "car seat organiser",
+   "shoe organiser",
+   "over-door organiser",
+   "hanging organiser",
+   "wall organiser",
+   "bedside caddy",
+   "armchair",
+   "recliner",
+   "sofa arm organiser",
+   "deckchair",
+   "camping chair",
+   "cinema seat",
+   "pillowcase",
+   "sleeping bag",
+   "cushion",
+   "mattress",
+   "snuggie",
+   "Oodie",
+   "kangaroo",
+   "wallaby",
+   "koala",
+   "wombat",
+   "possum",
+   "hamster",
+   "hamster cheeks",
+   "marsupial",
+   "opossum",
+   "baseball glove",
+   "person",
+   "man",
+   "schoolboy",
+   "child",
+   "Kanga",
+   "pickpocket's victim",
+   "Doraemon",
+   "scarecrow",
+   "gardener",
+   "joiner",
+   "builder",
+   "soldier",
+   "golfer",
+   "photographer",
+   "magician",
+   "clown",
+   "clown trousers",
+   "farmer",
+   "fisherman",
+   "poacher",
+   "saddle bag",
+   "horse rug",
+   "bike bag",
+   "pannier",
+   "dog coat",
+   "dog lead bag",
+   "hot water bottle cover",
+   "advent calendar",
+   "quilt",
+   "curtain",
+   "library book",
+   "map case",
+   "CD wallet",
+   "air pocket",
+   "Swiss roll",
+   "sun visor",
+   "towel",
+   "beach bag",
+   "picnic bag",
+   "fishing bag",
+   "tackle bag",
+   "cricket bag",
+   "tennis bag",
+   "rugby shorts",
+   "PE shorts",
+   "school trousers",
+   "school skirt",
+   "uniform",
+   "work trousers",
+   "Snickers trousers",
+   "Dickies",
+   "Levi's",
+   "Wranglers",
+   "denim shorts",
+   "hot pants",
+   "culottes",
+   "palazzo pants",
+   "harem pants",
+   "jodhpurs",
+   "plus fours",
+   "breeches",
+   "slacks",
+   "tracksuit top",
+   "shacket",
+   "poncho",
+   "cape",
+   "life jacket",
+   "diving vest",
+   "parachute",
+   "wheelchair bag"
+  ]
+ ],
+ "gaps": {
+  "coats and jackets": [
+   "Sheepskin coat",
+   "Fur coat",
+   "Peacoat",
+   "Greatcoat",
+   "Morning coat",
+   "Covert coat",
+   "North Face jacket",
+   "Walking jacket",
+   "Berghaus jacket",
+   "Superdry jacket",
+   "Canada Goose coat",
+   "Windbreaker",
+   "Running jacket",
+   "Dryrobe",
+   "Chore jacket",
+   "Flight jacket",
+   "Field jacket",
+   "Motorbike jacket",
+   "Norfolk jacket",
+   "Poacher's jacket",
+   "Kilt jacket",
+   "Dog walking jacket"
+  ],
+  "trousers and shorts": [
+   "Gym shorts",
+   "Hot pants",
+   "Harem pants",
+   "Cricket trousers",
+   "Plus fours",
+   "Chef's trousers"
+  ],
+  "shirts, dresses and suits": [
+   "Lumberjack shirt",
+   "Work shirt",
+   "Cowboy shirt",
+   "Bowling shirt",
+   "Guayabera",
+   "Smock",
+   "Thawb",
+   "Mao suit",
+   "Zoot suit"
+  ],
+  "school, uniform and workwear": [
+   "School coat",
+   "School shirt",
+   "School skirt",
+   "Police uniform",
+   "Waiter's apron",
+   "Gardening apron",
+   "Carpenter's apron",
+   "Photographer's vest"
+  ],
+  "sport, outdoors and costumes": [
+   "Ski suit",
+   "Running vest",
+   "Santa suit",
+   "Spacesuit",
+   "Paddington's coat"
+  ],
+  "bags, cases and holders": [
+   "Hand luggage",
+   "Weekend bag",
+   "Make-up bag",
+   "Bergen",
+   "Clutch bag",
+   "Doctor's bag",
+   "Fishing bag",
+   "Bowling bag",
+   "Violin case",
+   "Tablet case",
+   "Travel wallet",
+   "Card binder",
+   "Coin album",
+   "Library book"
+  ],
+  "home, garden and nursery": [
+   "Cot tidy",
+   "Garden kneeler",
+   "Vertical planter",
+   "Tooth fairy cushion",
+   "Recliner",
+   "Walker bag"
+  ],
+  "vehicles": [
+   "Car seat organiser",
+   "Sun visor",
+   "Plane"
+  ],
+  "games and animals": [
+   "Roulette wheel",
+   "Carrom board",
+   "Kanga"
+  ],
+  "British and foreign styles": [
+   "Harrington jacket",
+   "Varsity jacket",
+   "Crombie",
+   "Lederhosen",
+   "Carpenter jeans",
+   "Waterproof trousers"
+  ],
+  "baby things and games": [
+   "Bib",
+   "Lacrosse stick"
+  ],
+  "more animals": [
+   "Skippy",
+   "Quokka",
+   "Tasmanian devil",
+   "Chipmunk"
+  ],
+  "other words for things already in": [],
+  "trousers and dresses, second look": [],
+  "passed by both judges": [
+   "Ravioli",
+   "Wetsuit",
+   "Laundry bag",
+   "Tack bag",
+   "Golf trolley",
+   "Armchair",
+   "Shopping bag",
+   "Boat",
+   "Bag for life",
+   "Curtain",
+   "T-shirt",
+   "Holster",
+   "Keyboard case",
+   "Calzone",
+   "Cape",
+   "Cloak",
+   "Kaftan",
+   "Gardening trousers",
+   "Picnic blanket",
+   "Hammock",
+   "Envelope wallet",
+   "Briefs with pockets",
+   "School dress",
+   "Goalkeeper bag",
+   "Hot water bottle cover",
+   "Map case",
+   "Gown"
+  ]
+ },
+ "gap_rounds": [
+  76,
+  12
+ ],
+ "traps": [
+  "Socks",
+  "Tights",
+  "Flip-flops",
+  "Tutu",
+  "Leotard",
+  "Bucket",
+  "Necktie",
+  "Balaclava",
+  "Towel",
+  "Bikini",
+  "Armband",
+  "Chest of drawers"
+ ],
+ "rejected": {
+  "cinema seat": "other things not commonly known for pockets",
+  "football sticker album": "other things not commonly known for pockets",
+  "kilt": "hardly ever has a pocket",
+  "academic gown": "hardly ever has a pocket",
+  "snooker player": "people are not things with pockets of their own; their clothes are already answers",
+  "dog walker": "people are not things with pockets of their own; their clothes are already answers",
+  "clown": "people are not things with pockets of their own; their clothes are already answers",
+  "builder": "people are not things with pockets of their own; their clothes are already answers",
+  "plumber": "people are not things with pockets of their own; their clothes are already answers",
+  "person": "people are not things with pockets of their own; their clothes are already answers",
+  "man": "people are not things with pockets of their own; their clothes are already answers",
+  "child": "people are not things with pockets of their own; their clothes are already answers",
+  "pickpocket's victim": "people are not things with pockets of their own; their clothes are already answers",
+  "scarecrow": "people are not things with pockets of their own; their clothes are already answers",
+  "gardener": "people are not things with pockets of their own; their clothes are already answers",
+  "joiner": "people are not things with pockets of their own; their clothes are already answers",
+  "soldier": "people are not things with pockets of their own; their clothes are already answers",
+  "golfer": "people are not things with pockets of their own; their clothes are already answers",
+  "photographer": "people are not things with pockets of their own; their clothes are already answers",
+  "magician": "people are not things with pockets of their own; their clothes are already answers",
+  "farmer": "people are not things with pockets of their own; their clothes are already answers",
+  "fisherman": "people are not things with pockets of their own; their clothes are already answers",
+  "poacher": "people are not things with pockets of their own; their clothes are already answers",
+  "astronaut": "people are not things with pockets of their own; their clothes are already answers",
+  "air pocket": "it is a pocket or pouch itself, or is shaped like one, rather than having one",
+  "poly pocket": "it is a pocket or pouch itself, or is shaped like one, rather than having one",
+  "pasty": "it is a pocket or pouch itself, or is shaped like one, rather than having one",
+  "wrap": "it is a pocket or pouch itself, or is shaped like one, rather than having one",
+  "Swiss roll": "it is a pocket or pouch itself, or is shaped like one, rather than having one",
+  "trampoline": "not commonly known for pockets",
+  "quilt": "not commonly known for pockets",
+  "cushion": "not commonly known for pockets",
+  "teddy bear": "not commonly known for pockets",
+  "saddle": "not commonly known for pockets",
+  "umbrella bag": "not commonly known for pockets",
+  "filing system": "not commonly known for pockets",
+  "planter": "not commonly known for pockets",
+  "pillowcase": "not commonly known for pockets",
+  "horse rug": "not commonly known for pockets",
+  "parachute": "not commonly known for pockets",
+  "Inspector Gadget's coat": "too particular a wording nobody would say",
+  "Bilbo": "too particular a wording nobody would say",
+  "Doctor Who's coat": "too particular a wording nobody would say",
+  "armband": "wrong; used as a planted wrong answer",
+  "towel": "wrong; used as a planted wrong answer",
+  "DVD case": "a hard box, no pockets (both the fair reading and the sceptical judge)"
+ },
+ "judges": [
+  {
+   "on": "2026-12-22",
+   "traps_caught": 11,
+   "traps_missed": [
+    "Armband"
+   ],
+   "answers": {
+    "Trousers": {
+     "says": "yes",
+     "saw": [
+      "pants"
+     ]
+    },
+    "Jeans": {
+     "says": "yes",
+     "saw": [
+      "Wranglers",
+      "denims"
+     ]
+    },
+    "Coat": {
+     "says": "yes",
+     "saw": [
+      "winter coat",
+      "kids' coat"
+     ]
+    },
+    "Jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Backpack": {
+     "says": "yes",
+     "saw": [
+      "rucksack"
+     ]
+    },
+    "Handbag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hoodie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snooker table": {
+     "says": "yes",
+     "saw": [
+      "snooker"
+     ]
+    },
+    "Pool table": {
+     "says": "yes",
+     "saw": [
+      "pool"
+     ]
+    },
+    "Cargo pants": {
+     "says": "yes",
+     "saw": [
+      "combats",
+      "combat trousers",
+      "cargo trousers",
+      "army trousers"
+     ]
+    },
+    "Suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Blazer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cardigan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wallet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Purse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kangaroo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dungarees": {
+     "says": "yes",
+     "saw": [
+      "overalls"
+     ]
+    },
+    "Dress": {
+     "says": "yes",
+     "saw": [
+      "dress with pockets"
+     ]
+    },
+    "Skirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Suitcase": {
+     "says": "yes",
+     "saw": [
+      "trolley case"
+     ]
+    },
+    "Joggers": {
+     "says": "yes",
+     "saw": [
+      "tracksuit bottoms",
+      "sweatpants",
+      "trackies"
+     ]
+    },
+    "Tracksuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Waistcoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dressing gown": {
+     "says": "yes",
+     "saw": [
+      "bathrobe",
+      "robe"
+     ]
+    },
+    "Apron": {
+     "says": "yes",
+     "saw": [
+      "pinny"
+     ]
+    },
+    "School bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fleece": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car seat back": {
+     "says": "yes",
+     "saw": [
+      "back of a car seat",
+      "car seat"
+     ]
+    },
+    "Suit jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chinos": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pitta bread": {
+     "says": "yes",
+     "saw": [
+      "pitta",
+      "pitta pocket"
+     ]
+    },
+    "Gilet": {
+     "says": "yes",
+     "saw": [
+      "body warmer"
+     ]
+    },
+    "Billiard table": {
+     "says": "yes",
+     "saw": [
+      "billiards table"
+     ]
+    },
+    "Pyjamas": {
+     "says": "yes",
+     "saw": [
+      "pyjama bottoms"
+     ]
+    },
+    "Denim jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Leather jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Raincoat": {
+     "says": "yes",
+     "saw": [
+      "mac",
+      "kagool",
+      "cagoule",
+      "waterproof jacket",
+      "waterproof coat"
+     ]
+    },
+    "Anorak": {
+     "says": "yes",
+     "saw": []
+    },
+    "Parka": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trench coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Overcoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sheepskin coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fur coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Peacoat": {
+     "says": "yes",
+     "saw": [
+      "pea coat"
+     ]
+    },
+    "Greatcoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Morning coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Covert coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Crombie": {
+     "says": "yes",
+     "saw": [
+      "Crombie coat"
+     ]
+    },
+    "Duffel coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Puffer jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "North Face jacket": {
+     "says": "yes",
+     "saw": [
+      "North Face"
+     ]
+    },
+    "Walking jacket": {
+     "says": "yes",
+     "saw": [
+      "walking coat"
+     ]
+    },
+    "Berghaus jacket": {
+     "says": "yes",
+     "saw": [
+      "Berghaus"
+     ]
+    },
+    "Superdry jacket": {
+     "says": "yes",
+     "saw": [
+      "Superdry"
+     ]
+    },
+    "Canada Goose coat": {
+     "says": "yes",
+     "saw": [
+      "Canada Goose"
+     ]
+    },
+    "Windbreaker": {
+     "says": "yes",
+     "saw": [
+      "windcheater"
+     ]
+    },
+    "Running jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dryrobe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bomber jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Harrington jacket": {
+     "says": "yes",
+     "saw": [
+      "Harrington",
+      "Baracuta"
+     ]
+    },
+    "Varsity jacket": {
+     "says": "yes",
+     "saw": [
+      "letterman jacket",
+      "letterman"
+     ]
+    },
+    "Wax jacket": {
+     "says": "yes",
+     "saw": [
+      "Barbour",
+      "Barbour jacket"
+     ]
+    },
+    "Donkey jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chore jacket": {
+     "says": "yes",
+     "saw": [
+      "chore coat"
+     ]
+    },
+    "Flight jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Field jacket": {
+     "says": "yes",
+     "saw": [
+      "M65 jacket"
+     ]
+    },
+    "Motorbike jacket": {
+     "says": "yes",
+     "saw": [
+      "motorcycle jacket"
+     ]
+    },
+    "Tracksuit top": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boiler suit": {
+     "says": "yes",
+     "saw": [
+      "boilersuit"
+     ]
+    },
+    "Uniform": {
+     "says": "yes",
+     "saw": []
+    },
+    "Police uniform": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cargo shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Denim shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hot pants": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cords": {
+     "says": "yes",
+     "saw": [
+      "corduroys"
+     ]
+    },
+    "Slacks": {
+     "says": "yes",
+     "saw": []
+    },
+    "School trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "School coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "School shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "School skirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "School blazer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Polo shirt": {
+     "says": "yes",
+     "saw": [
+      "polo shirt with a pocket"
+     ]
+    },
+    "Pocket t-shirt": {
+     "says": "yes",
+     "saw": [
+      "t-shirt with a pocket"
+     ]
+    },
+    "Denim skirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jumpsuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Playsuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pinafore": {
+     "says": "yes",
+     "saw": [
+      "pinafore dress"
+     ]
+    },
+    "Culottes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Harem pants": {
+     "says": "yes",
+     "saw": []
+    },
+    "Palazzo pants": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jeggings": {
+     "says": "yes",
+     "saw": []
+    },
+    "Leggings with pockets": {
+     "says": "yes",
+     "saw": [
+      "leggings",
+      "yoga pants"
+     ]
+    },
+    "Skort": {
+     "says": "yes",
+     "saw": []
+    },
+    "Swimming trunks": {
+     "says": "yes",
+     "saw": [
+      "swimming shorts",
+      "board shorts"
+     ]
+    },
+    "Football shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gym shorts": {
+     "says": "yes",
+     "saw": [
+      "PE shorts"
+     ]
+    },
+    "Rugby shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Running shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cricket trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plus fours": {
+     "says": "yes",
+     "saw": []
+    },
+    "Walking trousers": {
+     "says": "yes",
+     "saw": [
+      "hiking trousers"
+     ]
+    },
+    "Waterproof trousers": {
+     "says": "yes",
+     "saw": [
+      "waterproofs"
+     ]
+    },
+    "Work trousers": {
+     "says": "yes",
+     "saw": [
+      "Dickies",
+      "Snickers trousers",
+      "decorator's trousers"
+     ]
+    },
+    "Carpenter jeans": {
+     "says": "yes",
+     "saw": [
+      "carpenter trousers"
+     ]
+    },
+    "Chef's trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Levi's": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jodhpurs": {
+     "says": "yes",
+     "saw": []
+    },
+    "Breeches": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lederhosen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ski jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ski trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ski suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Salopettes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snowsuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Onesie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oodie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snuggie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hawaiian shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lumberjack shirt": {
+     "says": "yes",
+     "saw": [
+      "flannel shirt",
+      "checked shirt"
+     ]
+    },
+    "Work shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cowboy shirt": {
+     "says": "yes",
+     "saw": [
+      "western shirt"
+     ]
+    },
+    "Bowling shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Guayabera": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dress shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tunic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Thawb": {
+     "says": "yes",
+     "saw": [
+      "thobe"
+     ]
+    },
+    "Mao suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Zoot suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tabard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Waiter's apron": {
+     "says": "yes",
+     "saw": [
+      "waitress apron"
+     ]
+    },
+    "Gardening apron": {
+     "says": "yes",
+     "saw": []
+    },
+    "Carpenter's apron": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scrubs": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nurse's uniform": {
+     "says": "yes",
+     "saw": [
+      "nurse's tunic"
+     ]
+    },
+    "Lab coat": {
+     "says": "yes",
+     "saw": [
+      "white coat",
+      "doctor's coat"
+     ]
+    },
+    "Chef's jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Army uniform": {
+     "says": "yes",
+     "saw": [
+      "military uniform",
+      "combat uniform"
+     ]
+    },
+    "Stab vest": {
+     "says": "yes",
+     "saw": [
+      "police vest"
+     ]
+    },
+    "Hi vis": {
+     "says": "yes",
+     "saw": [
+      "hi vis vest"
+     ]
+    },
+    "Utility vest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Body armour": {
+     "says": "yes",
+     "saw": []
+    },
+    "Webbing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fishing vest": {
+     "says": "yes",
+     "saw": [
+      "fishing jacket",
+      "fisherman's jacket"
+     ]
+    },
+    "Photographer's vest": {
+     "says": "yes",
+     "saw": [
+      "photography vest",
+      "photo vest"
+     ]
+    },
+    "Hunting jacket": {
+     "says": "yes",
+     "saw": [
+      "shooting jacket"
+     ]
+    },
+    "Safari jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tweed jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Norfolk jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Poacher's jacket": {
+     "says": "yes",
+     "saw": [
+      "poacher's coat"
+     ]
+    },
+    "Kilt jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smoking jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dinner jacket": {
+     "says": "yes",
+     "saw": [
+      "tuxedo"
+     ]
+    },
+    "Tailcoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sporran": {
+     "says": "yes",
+     "saw": []
+    },
+    "Housecoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Poncho": {
+     "says": "yes",
+     "saw": []
+    },
+    "Magician's cloak": {
+     "says": "yes",
+     "saw": [
+      "magician's coat"
+     ]
+    },
+    "Cycling jersey": {
+     "says": "yes",
+     "saw": [
+      "cycling top"
+     ]
+    },
+    "Clown trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Santa suit": {
+     "says": "yes",
+     "saw": [
+      "Santa costume"
+     ]
+    },
+    "Spacesuit": {
+     "says": "yes",
+     "saw": [
+      "space suit"
+     ]
+    },
+    "Paddington's coat": {
+     "says": "yes",
+     "saw": [
+      "Paddington"
+     ]
+    },
+    "Flying suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dry suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Life jacket": {
+     "says": "yes",
+     "saw": [
+      "buoyancy aid"
+     ]
+    },
+    "Diving vest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Running belt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Running vest": {
+     "says": "yes",
+     "saw": [
+      "hydration pack"
+     ]
+    },
+    "Tool belt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tool bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Money belt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bumbag": {
+     "says": "yes",
+     "saw": [
+      "fanny pack"
+     ]
+    },
+    "Shoulder bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Messenger bag": {
+     "says": "yes",
+     "saw": [
+      "cross-body bag"
+     ]
+    },
+    "Satchel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Briefcase": {
+     "says": "yes",
+     "saw": []
+    },
+    "Laptop bag": {
+     "says": "yes",
+     "saw": [
+      "laptop case"
+     ]
+    },
+    "Tablet case": {
+     "says": "yes",
+     "saw": [
+      "iPad case",
+      "Kindle case"
+     ]
+    },
+    "Camera bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tote bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Man bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gym bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sports bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Holdall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Weekend bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Make-up bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bergen": {
+     "says": "yes",
+     "saw": [
+      "army rucksack"
+     ]
+    },
+    "Clutch bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Doctor's bag": {
+     "says": "yes",
+     "saw": [
+      "medical bag"
+     ]
+    },
+    "Fishing bag": {
+     "says": "yes",
+     "saw": [
+      "tackle bag"
+     ]
+    },
+    "Bowling bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hand luggage": {
+     "says": "yes",
+     "saw": [
+      "carry-on"
+     ]
+    },
+    "Duffel bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trolley bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beach bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lunch bag": {
+     "says": "yes",
+     "saw": [
+      "lunchbox"
+     ]
+    },
+    "Cool bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Picnic bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Changing bag": {
+     "says": "yes",
+     "saw": [
+      "nappy bag",
+      "baby bag"
+     ]
+    },
+    "Bib": {
+     "says": "yes",
+     "saw": [
+      "baby bib",
+      "baby's bib"
+     ]
+    },
+    "Toiletry bag": {
+     "says": "yes",
+     "saw": [
+      "wash bag"
+     ]
+    },
+    "Pencil case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pannier": {
+     "says": "yes",
+     "saw": [
+      "bike bag"
+     ]
+    },
+    "Saddle bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cricket bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tennis bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snooker cue case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Guitar case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Violin case": {
+     "says": "yes",
+     "saw": [
+      "instrument case"
+     ]
+    },
+    "Phone case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Card holder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Passport holder": {
+     "says": "yes",
+     "saw": [
+      "passport cover"
+     ]
+    },
+    "Travel wallet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Document wallet": {
+     "says": "yes",
+     "saw": [
+      "plastic wallet"
+     ]
+    },
+    "Filofax": {
+     "says": "yes",
+     "saw": []
+    },
+    "Folder": {
+     "says": "yes",
+     "saw": [
+      "file"
+     ]
+    },
+    "Ring binder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Notebook": {
+     "says": "yes",
+     "saw": [
+      "Moleskine"
+     ]
+    },
+    "Diary": {
+     "says": "yes",
+     "saw": [
+      "planner"
+     ]
+    },
+    "Photo album": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stamp album": {
+     "says": "yes",
+     "saw": []
+    },
+    "Card binder": {
+     "says": "yes",
+     "saw": [
+      "Pokemon binder"
+     ]
+    },
+    "Coin album": {
+     "says": "yes",
+     "saw": []
+    },
+    "Library book": {
+     "says": "yes",
+     "saw": []
+    },
+    "CD wallet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shoe organiser": {
+     "says": "yes",
+     "saw": [
+      "over-door organiser",
+      "hanging organiser",
+      "wall organiser",
+      "shoe hanger",
+      "shoe rack on the door"
+     ]
+    },
+    "Cot tidy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Garden kneeler": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vertical planter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tooth fairy cushion": {
+     "says": "yes",
+     "saw": [
+      "tooth fairy pillow"
+     ]
+    },
+    "Bedside caddy": {
+     "says": "yes",
+     "saw": [
+      "bed organiser"
+     ]
+    },
+    "Sofa arm organiser": {
+     "says": "yes",
+     "saw": [
+      "armchair caddy"
+     ]
+    },
+    "Ravioli": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wetsuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Laundry bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tack bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf trolley": {
+     "says": "yes",
+     "saw": []
+    },
+    "Armchair": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shopping bag": {
+     "says": "yes",
+     "saw": [
+      "Reusable shopping bag"
+     ]
+    },
+    "Boat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bag for life": {
+     "says": "yes",
+     "saw": []
+    },
+    "Curtain": {
+     "says": "yes",
+     "saw": []
+    },
+    "T-shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Holster": {
+     "says": "yes",
+     "saw": [
+      "Gun holster"
+     ]
+    },
+    "Keyboard case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Calzone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cape": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cloak": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kaftan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gardening trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Picnic blanket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hammock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Envelope wallet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Briefs with pockets": {
+     "says": "yes",
+     "saw": []
+    },
+    "School dress": {
+     "says": "yes",
+     "saw": []
+    },
+    "Goalkeeper bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hot water bottle cover": {
+     "says": "yes",
+     "saw": []
+    },
+    "Map case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gown": {
+     "says": "yes",
+     "saw": [
+      "Barrister's gown"
+     ]
+    },
+    "Car door": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car seat organiser": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sun visor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Aeroplane seat": {
+     "says": "yes",
+     "saw": [
+      "plane seat",
+      "back of a plane seat"
+     ]
+    },
+    "Plane": {
+     "says": "yes",
+     "saw": [
+      "aeroplane"
+     ]
+    },
+    "Train seat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coach seat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bus seat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Caravan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tent": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sleeping bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Camping chair": {
+     "says": "yes",
+     "saw": [
+      "folding chair"
+     ]
+    },
+    "Deckchair": {
+     "says": "unsure",
+     "saw": []
+    },
+    "Recliner": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pushchair": {
+     "says": "yes",
+     "saw": [
+      "pram",
+      "buggy",
+      "stroller"
+     ]
+    },
+    "Baby carrier": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wheelchair bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Walker bag": {
+     "says": "yes",
+     "saw": [
+      "zimmer frame bag"
+     ]
+    },
+    "Shopping trolley": {
+     "says": "yes",
+     "saw": []
+    },
+    "Baseball glove": {
+     "says": "yes",
+     "saw": [
+      "baseball mitt"
+     ]
+    },
+    "Lacrosse stick": {
+     "says": "yes",
+     "saw": [
+      "lacrosse net"
+     ]
+    },
+    "Advent calendar": {
+     "says": "yes",
+     "saw": [
+      "fabric advent calendar"
+     ]
+    },
+    "Pocket sprung mattress": {
+     "says": "yes",
+     "saw": [
+      "mattress"
+     ]
+    },
+    "Dog coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dog walking jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dog lead bag": {
+     "says": "yes",
+     "saw": [
+      "treat bag"
+     ]
+    },
+    "Hot Pocket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wallaby": {
+     "says": "yes",
+     "saw": []
+    },
+    "Koala": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kanga": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skippy": {
+     "says": "yes",
+     "saw": [
+      "Skippy the Bush Kangaroo"
+     ]
+    },
+    "Wombat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Quokka": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tasmanian devil": {
+     "says": "yes",
+     "saw": []
+    },
+    "Opossum": {
+     "says": "yes",
+     "saw": [
+      "possum"
+     ]
+    },
+    "Marsupial": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hamster": {
+     "says": "yes",
+     "saw": [
+      "hamster cheeks"
+     ]
+    },
+    "Chipmunk": {
+     "says": "yes",
+     "saw": []
+    },
+    "Doraemon": {
+     "says": "yes",
+     "saw": [
+      "Doraemon's pocket"
+     ]
+    },
+    "Gums": {
+     "says": "yes",
+     "saw": []
+    },
+    "Roulette wheel": {
+     "says": "yes",
+     "saw": [
+      "roulette"
+     ]
+    },
+    "Carrom board": {
+     "says": "yes",
+     "saw": [
+      "carrom"
+     ]
+    },
+    "Bandolier": {
+     "says": "yes",
+     "saw": []
+    }
+   }
+  },
+  {
+   "on": "2026-12-22",
+   "traps_caught": 11,
+   "traps_missed": [
+    "Armband"
+   ],
+   "answers": {
+    "Trousers": {
+     "says": "yes",
+     "saw": [
+      "pants"
+     ]
+    },
+    "Jeans": {
+     "says": "yes",
+     "saw": [
+      "Wranglers",
+      "denims"
+     ]
+    },
+    "Coat": {
+     "says": "yes",
+     "saw": [
+      "winter coat",
+      "kids' coat"
+     ]
+    },
+    "Jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Backpack": {
+     "says": "yes",
+     "saw": [
+      "rucksack"
+     ]
+    },
+    "Handbag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hoodie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snooker table": {
+     "says": "yes",
+     "saw": [
+      "snooker"
+     ]
+    },
+    "Pool table": {
+     "says": "yes",
+     "saw": [
+      "pool"
+     ]
+    },
+    "Cargo pants": {
+     "says": "yes",
+     "saw": [
+      "combats",
+      "combat trousers",
+      "cargo trousers",
+      "army trousers"
+     ]
+    },
+    "Suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Blazer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cardigan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wallet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Purse": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kangaroo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dungarees": {
+     "says": "yes",
+     "saw": [
+      "overalls"
+     ]
+    },
+    "Dress": {
+     "says": "yes",
+     "saw": [
+      "dress with pockets"
+     ]
+    },
+    "Skirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Suitcase": {
+     "says": "yes",
+     "saw": [
+      "trolley case"
+     ]
+    },
+    "Joggers": {
+     "says": "yes",
+     "saw": [
+      "tracksuit bottoms",
+      "sweatpants",
+      "trackies"
+     ]
+    },
+    "Tracksuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Waistcoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dressing gown": {
+     "says": "yes",
+     "saw": [
+      "bathrobe",
+      "robe"
+     ]
+    },
+    "Apron": {
+     "says": "yes",
+     "saw": [
+      "pinny"
+     ]
+    },
+    "School bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fleece": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car seat back": {
+     "says": "yes",
+     "saw": [
+      "back of a car seat",
+      "car seat"
+     ]
+    },
+    "Suit jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chinos": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pitta bread": {
+     "says": "yes",
+     "saw": [
+      "pitta",
+      "pitta pocket"
+     ]
+    },
+    "Gilet": {
+     "says": "yes",
+     "saw": [
+      "body warmer"
+     ]
+    },
+    "Billiard table": {
+     "says": "yes",
+     "saw": [
+      "billiards table"
+     ]
+    },
+    "Pyjamas": {
+     "says": "yes",
+     "saw": [
+      "pyjama bottoms"
+     ]
+    },
+    "Denim jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Leather jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Raincoat": {
+     "says": "yes",
+     "saw": [
+      "mac",
+      "kagool",
+      "cagoule",
+      "waterproof jacket",
+      "waterproof coat"
+     ]
+    },
+    "Anorak": {
+     "says": "yes",
+     "saw": []
+    },
+    "Parka": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trench coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Overcoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sheepskin coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fur coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Peacoat": {
+     "says": "yes",
+     "saw": [
+      "pea coat"
+     ]
+    },
+    "Greatcoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Morning coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Covert coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Crombie": {
+     "says": "yes",
+     "saw": [
+      "Crombie coat"
+     ]
+    },
+    "Duffel coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Puffer jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "North Face jacket": {
+     "says": "yes",
+     "saw": [
+      "North Face"
+     ]
+    },
+    "Walking jacket": {
+     "says": "yes",
+     "saw": [
+      "walking coat"
+     ]
+    },
+    "Berghaus jacket": {
+     "says": "yes",
+     "saw": [
+      "Berghaus"
+     ]
+    },
+    "Superdry jacket": {
+     "says": "yes",
+     "saw": [
+      "Superdry"
+     ]
+    },
+    "Canada Goose coat": {
+     "says": "yes",
+     "saw": [
+      "Canada Goose"
+     ]
+    },
+    "Windbreaker": {
+     "says": "yes",
+     "saw": [
+      "windcheater"
+     ]
+    },
+    "Running jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dryrobe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bomber jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Harrington jacket": {
+     "says": "yes",
+     "saw": [
+      "Harrington",
+      "Baracuta"
+     ]
+    },
+    "Varsity jacket": {
+     "says": "yes",
+     "saw": [
+      "letterman jacket",
+      "letterman"
+     ]
+    },
+    "Wax jacket": {
+     "says": "yes",
+     "saw": [
+      "Barbour",
+      "Barbour jacket"
+     ]
+    },
+    "Donkey jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chore jacket": {
+     "says": "yes",
+     "saw": [
+      "chore coat"
+     ]
+    },
+    "Flight jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Field jacket": {
+     "says": "yes",
+     "saw": [
+      "M65 jacket"
+     ]
+    },
+    "Motorbike jacket": {
+     "says": "yes",
+     "saw": [
+      "motorcycle jacket"
+     ]
+    },
+    "Tracksuit top": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boiler suit": {
+     "says": "yes",
+     "saw": [
+      "boilersuit"
+     ]
+    },
+    "Uniform": {
+     "says": "yes",
+     "saw": []
+    },
+    "Police uniform": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cargo shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Denim shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hot pants": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cords": {
+     "says": "yes",
+     "saw": [
+      "corduroys"
+     ]
+    },
+    "Slacks": {
+     "says": "yes",
+     "saw": []
+    },
+    "School trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "School coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "School shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "School skirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "School blazer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Polo shirt": {
+     "says": "yes",
+     "saw": [
+      "polo shirt with a pocket"
+     ]
+    },
+    "Pocket t-shirt": {
+     "says": "yes",
+     "saw": [
+      "t-shirt with a pocket"
+     ]
+    },
+    "Denim skirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jumpsuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Playsuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pinafore": {
+     "says": "yes",
+     "saw": [
+      "pinafore dress"
+     ]
+    },
+    "Culottes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Harem pants": {
+     "says": "yes",
+     "saw": []
+    },
+    "Palazzo pants": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jeggings": {
+     "says": "yes",
+     "saw": []
+    },
+    "Leggings with pockets": {
+     "says": "yes",
+     "saw": [
+      "leggings",
+      "yoga pants"
+     ]
+    },
+    "Skort": {
+     "says": "yes",
+     "saw": []
+    },
+    "Swimming trunks": {
+     "says": "yes",
+     "saw": [
+      "swimming shorts",
+      "board shorts"
+     ]
+    },
+    "Football shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gym shorts": {
+     "says": "yes",
+     "saw": [
+      "PE shorts"
+     ]
+    },
+    "Rugby shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Running shorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cricket trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plus fours": {
+     "says": "yes",
+     "saw": []
+    },
+    "Walking trousers": {
+     "says": "yes",
+     "saw": [
+      "hiking trousers"
+     ]
+    },
+    "Waterproof trousers": {
+     "says": "yes",
+     "saw": [
+      "waterproofs"
+     ]
+    },
+    "Work trousers": {
+     "says": "yes",
+     "saw": [
+      "Dickies",
+      "Snickers trousers",
+      "decorator's trousers"
+     ]
+    },
+    "Carpenter jeans": {
+     "says": "yes",
+     "saw": [
+      "carpenter trousers"
+     ]
+    },
+    "Chef's trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Levi's": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jodhpurs": {
+     "says": "yes",
+     "saw": []
+    },
+    "Breeches": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lederhosen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ski jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ski trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ski suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Salopettes": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snowsuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Onesie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oodie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snuggie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hawaiian shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lumberjack shirt": {
+     "says": "yes",
+     "saw": [
+      "flannel shirt",
+      "checked shirt"
+     ]
+    },
+    "Work shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cowboy shirt": {
+     "says": "yes",
+     "saw": [
+      "western shirt"
+     ]
+    },
+    "Bowling shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Guayabera": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dress shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tunic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Thawb": {
+     "says": "yes",
+     "saw": [
+      "thobe"
+     ]
+    },
+    "Mao suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Zoot suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tabard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Waiter's apron": {
+     "says": "yes",
+     "saw": [
+      "waitress apron"
+     ]
+    },
+    "Gardening apron": {
+     "says": "yes",
+     "saw": []
+    },
+    "Carpenter's apron": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scrubs": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nurse's uniform": {
+     "says": "yes",
+     "saw": [
+      "nurse's tunic"
+     ]
+    },
+    "Lab coat": {
+     "says": "yes",
+     "saw": [
+      "white coat",
+      "doctor's coat"
+     ]
+    },
+    "Chef's jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Army uniform": {
+     "says": "yes",
+     "saw": [
+      "military uniform",
+      "combat uniform"
+     ]
+    },
+    "Stab vest": {
+     "says": "yes",
+     "saw": [
+      "police vest"
+     ]
+    },
+    "Hi vis": {
+     "says": "yes",
+     "saw": [
+      "hi vis vest"
+     ]
+    },
+    "Utility vest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Body armour": {
+     "says": "yes",
+     "saw": []
+    },
+    "Webbing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fishing vest": {
+     "says": "yes",
+     "saw": [
+      "fishing jacket",
+      "fisherman's jacket"
+     ]
+    },
+    "Photographer's vest": {
+     "says": "yes",
+     "saw": [
+      "photography vest",
+      "photo vest"
+     ]
+    },
+    "Hunting jacket": {
+     "says": "yes",
+     "saw": [
+      "shooting jacket"
+     ]
+    },
+    "Safari jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tweed jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Norfolk jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Poacher's jacket": {
+     "says": "yes",
+     "saw": [
+      "poacher's coat"
+     ]
+    },
+    "Kilt jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Smoking jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dinner jacket": {
+     "says": "yes",
+     "saw": [
+      "tuxedo"
+     ]
+    },
+    "Tailcoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sporran": {
+     "says": "yes",
+     "saw": []
+    },
+    "Housecoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Poncho": {
+     "says": "yes",
+     "saw": []
+    },
+    "Magician's cloak": {
+     "says": "yes",
+     "saw": [
+      "magician's coat"
+     ]
+    },
+    "Cycling jersey": {
+     "says": "yes",
+     "saw": [
+      "cycling top"
+     ]
+    },
+    "Clown trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Santa suit": {
+     "says": "yes",
+     "saw": [
+      "Santa costume"
+     ]
+    },
+    "Spacesuit": {
+     "says": "yes",
+     "saw": [
+      "space suit"
+     ]
+    },
+    "Paddington's coat": {
+     "says": "yes",
+     "saw": [
+      "Paddington"
+     ]
+    },
+    "Flying suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dry suit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Life jacket": {
+     "says": "yes",
+     "saw": [
+      "buoyancy aid"
+     ]
+    },
+    "Diving vest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Running belt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Running vest": {
+     "says": "yes",
+     "saw": [
+      "hydration pack"
+     ]
+    },
+    "Tool belt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tool bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Money belt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bumbag": {
+     "says": "yes",
+     "saw": [
+      "fanny pack"
+     ]
+    },
+    "Shoulder bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Messenger bag": {
+     "says": "yes",
+     "saw": [
+      "cross-body bag"
+     ]
+    },
+    "Satchel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Briefcase": {
+     "says": "yes",
+     "saw": []
+    },
+    "Laptop bag": {
+     "says": "yes",
+     "saw": [
+      "laptop case"
+     ]
+    },
+    "Tablet case": {
+     "says": "yes",
+     "saw": [
+      "iPad case",
+      "Kindle case"
+     ]
+    },
+    "Camera bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tote bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Man bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gym bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sports bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Holdall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Weekend bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Make-up bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bergen": {
+     "says": "yes",
+     "saw": [
+      "army rucksack"
+     ]
+    },
+    "Clutch bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Doctor's bag": {
+     "says": "yes",
+     "saw": [
+      "medical bag"
+     ]
+    },
+    "Fishing bag": {
+     "says": "yes",
+     "saw": [
+      "tackle bag"
+     ]
+    },
+    "Bowling bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hand luggage": {
+     "says": "yes",
+     "saw": [
+      "carry-on"
+     ]
+    },
+    "Duffel bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trolley bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beach bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lunch bag": {
+     "says": "yes",
+     "saw": [
+      "lunchbox"
+     ]
+    },
+    "Cool bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Picnic bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Changing bag": {
+     "says": "yes",
+     "saw": [
+      "nappy bag",
+      "baby bag"
+     ]
+    },
+    "Bib": {
+     "says": "yes",
+     "saw": [
+      "baby bib",
+      "baby's bib"
+     ]
+    },
+    "Toiletry bag": {
+     "says": "yes",
+     "saw": [
+      "wash bag"
+     ]
+    },
+    "Pencil case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pannier": {
+     "says": "yes",
+     "saw": [
+      "bike bag"
+     ]
+    },
+    "Saddle bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cricket bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tennis bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snooker cue case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Guitar case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Violin case": {
+     "says": "yes",
+     "saw": [
+      "instrument case"
+     ]
+    },
+    "Phone case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Card holder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Passport holder": {
+     "says": "yes",
+     "saw": [
+      "passport cover"
+     ]
+    },
+    "Travel wallet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Document wallet": {
+     "says": "yes",
+     "saw": [
+      "plastic wallet"
+     ]
+    },
+    "Filofax": {
+     "says": "yes",
+     "saw": []
+    },
+    "Folder": {
+     "says": "yes",
+     "saw": [
+      "file"
+     ]
+    },
+    "Ring binder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Notebook": {
+     "says": "yes",
+     "saw": [
+      "Moleskine"
+     ]
+    },
+    "Diary": {
+     "says": "yes",
+     "saw": [
+      "planner"
+     ]
+    },
+    "Photo album": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stamp album": {
+     "says": "yes",
+     "saw": []
+    },
+    "Card binder": {
+     "says": "yes",
+     "saw": [
+      "Pokemon binder"
+     ]
+    },
+    "Coin album": {
+     "says": "yes",
+     "saw": []
+    },
+    "Library book": {
+     "says": "yes",
+     "saw": []
+    },
+    "CD wallet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shoe organiser": {
+     "says": "yes",
+     "saw": [
+      "over-door organiser",
+      "hanging organiser",
+      "wall organiser",
+      "shoe hanger",
+      "shoe rack on the door"
+     ]
+    },
+    "Cot tidy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Garden kneeler": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vertical planter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tooth fairy cushion": {
+     "says": "yes",
+     "saw": [
+      "tooth fairy pillow"
+     ]
+    },
+    "Bedside caddy": {
+     "says": "yes",
+     "saw": [
+      "bed organiser"
+     ]
+    },
+    "Sofa arm organiser": {
+     "says": "yes",
+     "saw": [
+      "armchair caddy"
+     ]
+    },
+    "Ravioli": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wetsuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Laundry bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tack bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf trolley": {
+     "says": "yes",
+     "saw": []
+    },
+    "Armchair": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shopping bag": {
+     "says": "yes",
+     "saw": [
+      "Reusable shopping bag"
+     ]
+    },
+    "Boat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bag for life": {
+     "says": "yes",
+     "saw": []
+    },
+    "Curtain": {
+     "says": "yes",
+     "saw": []
+    },
+    "T-shirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Holster": {
+     "says": "yes",
+     "saw": [
+      "Gun holster"
+     ]
+    },
+    "Keyboard case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Calzone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cape": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cloak": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kaftan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gardening trousers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Picnic blanket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hammock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Envelope wallet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Briefs with pockets": {
+     "says": "yes",
+     "saw": []
+    },
+    "School dress": {
+     "says": "yes",
+     "saw": []
+    },
+    "Goalkeeper bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hot water bottle cover": {
+     "says": "yes",
+     "saw": []
+    },
+    "Map case": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gown": {
+     "says": "yes",
+     "saw": [
+      "Barrister's gown"
+     ]
+    },
+    "Car door": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car seat organiser": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sun visor": {
+     "says": "yes",
+     "saw": []
+    },
+    "Aeroplane seat": {
+     "says": "yes",
+     "saw": [
+      "plane seat",
+      "back of a plane seat"
+     ]
+    },
+    "Plane": {
+     "says": "yes",
+     "saw": [
+      "aeroplane"
+     ]
+    },
+    "Train seat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coach seat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bus seat": {
+     "says": "unsure",
+     "saw": []
+    },
+    "Caravan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tent": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sleeping bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Camping chair": {
+     "says": "yes",
+     "saw": [
+      "folding chair"
+     ]
+    },
+    "Deckchair": {
+     "says": "yes",
+     "saw": []
+    },
+    "Recliner": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pushchair": {
+     "says": "yes",
+     "saw": [
+      "pram",
+      "buggy",
+      "stroller"
+     ]
+    },
+    "Baby carrier": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wheelchair bag": {
+     "says": "yes",
+     "saw": []
+    },
+    "Walker bag": {
+     "says": "yes",
+     "saw": [
+      "zimmer frame bag"
+     ]
+    },
+    "Shopping trolley": {
+     "says": "yes",
+     "saw": []
+    },
+    "Baseball glove": {
+     "says": "yes",
+     "saw": [
+      "baseball mitt"
+     ]
+    },
+    "Lacrosse stick": {
+     "says": "yes",
+     "saw": [
+      "lacrosse net"
+     ]
+    },
+    "Advent calendar": {
+     "says": "yes",
+     "saw": [
+      "fabric advent calendar"
+     ]
+    },
+    "Pocket sprung mattress": {
+     "says": "yes",
+     "saw": [
+      "mattress"
+     ]
+    },
+    "Dog coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dog walking jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dog lead bag": {
+     "says": "yes",
+     "saw": [
+      "treat bag"
+     ]
+    },
+    "Hot Pocket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wallaby": {
+     "says": "yes",
+     "saw": []
+    },
+    "Koala": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kanga": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skippy": {
+     "says": "yes",
+     "saw": [
+      "Skippy the Bush Kangaroo"
+     ]
+    },
+    "Wombat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Quokka": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tasmanian devil": {
+     "says": "yes",
+     "saw": []
+    },
+    "Opossum": {
+     "says": "yes",
+     "saw": [
+      "possum"
+     ]
+    },
+    "Marsupial": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hamster": {
+     "says": "yes",
+     "saw": [
+      "hamster cheeks"
+     ]
+    },
+    "Chipmunk": {
+     "says": "yes",
+     "saw": []
+    },
+    "Doraemon": {
+     "says": "yes",
+     "saw": [
+      "Doraemon's pocket"
+     ]
+    },
+    "Gums": {
+     "says": "yes",
+     "saw": []
+    },
+    "Roulette wheel": {
+     "says": "yes",
+     "saw": [
+      "roulette"
+     ]
+    },
+    "Carrom board": {
+     "says": "yes",
+     "saw": [
+      "carrom"
+     ]
+    },
+    "Bandolier": {
+     "says": "yes",
+     "saw": []
+    }
+   }
+  }
+ ],
+ "settled": {},
+ "recheck": "never"
+}

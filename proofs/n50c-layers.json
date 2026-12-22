@@ -1,0 +1,7116 @@
+{
+ "text": "Name something with layers (like an onion or a cake)",
+ "rule": "Bare names, brands, idioms, slang and mild swearing count if they truly fit. Counts: food, natural things, clothing, objects and buildings commonly described as having layers, including ogres because of Shrek. Does not count: things that are one solid piece.",
+ "kind": "open",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Layer",
+   "names": [
+    "Cake",
+    "Clothing",
+    "Hair",
+    "Soil",
+    "Rock",
+    "OSI model",
+    "Map"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Layer_cake",
+   "names": [
+    "Cake",
+    "Wedding cake",
+    "Chocolate cake",
+    "Black forest gateau",
+    "Swiss roll",
+    "Sandwich"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_cakes",
+   "names": [
+    "Chocolate cake",
+    "Puff pastry",
+    "Jaffa Cake",
+    "Battenberg",
+    "Opera cake",
+    "Red velvet cake",
+    "Angel cake",
+    "Black forest gateau",
+    "Wedding cake",
+    "Birthday cake",
+    "Pavlova",
+    "Swiss roll",
+    "Yule log",
+    "Cheesecake",
+    "Carrot cake",
+    "Pancake",
+    "Tiramisu",
+    "Coffee and walnut cake"
+   ]
+  },
+  {
+   "url": "https://dictionary.cambridge.org/dictionary/english/layer",
+   "names": [
+    "Cake",
+    "Hair",
+    "Ozone layer",
+    "Paint",
+    "Soil",
+    "Road",
+    "Fat",
+    "Management",
+    "Bureaucracy"
+   ]
+  },
+  {
+   "url": "https://www.ldoceonline.com/dictionary/layer",
+   "names": [
+    "Clothing",
+    "Hair",
+    "Ozone layer",
+    "Paint",
+    "Soil",
+    "Rock",
+    "Cliffs",
+    "Ice",
+    "Song",
+    "Story",
+    "Poem",
+    "Management",
+    "Bureaucracy"
+   ]
+  },
+  {
+   "url": "https://en.wiktionary.org/wiki/layer",
+   "names": [
+    "Cake",
+    "Paint",
+    "Ozone layer",
+    "Soil",
+    "Rock",
+    "Seven layer dip",
+    "Salad",
+    "Lies"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Layered_drink",
+   "names": [
+    "Cocktail",
+    "B-52",
+    "Pousse cafe",
+    "Tequila sunrise",
+    "Latte macchiato"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Trifle",
+   "names": [
+    "Trifle",
+    "Sponge cake",
+    "Jelly"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Puff_pastry",
+   "names": [
+    "Puff pastry",
+    "Pastry",
+    "Strudel",
+    "Croissant"
+   ]
+  },
+  {
+   "url": "https://apinchofadventure.com/layered-desserts",
+   "names": [
+    "Trifle",
+    "Tiramisu",
+    "Chocolate cake",
+    "Cheesecake",
+    "Crepe cake",
+    "Parfait",
+    "Cake",
+    "Eton mess",
+    "Key lime pie",
+    "Fool",
+    "Panna cotta"
+   ]
+  },
+  {
+   "url": "https://spinneys.com/ar-ae/lifestyle/layered-desserts",
+   "names": [
+    "Trifle",
+    "Tiramisu",
+    "Jelly",
+    "Cake"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Garlic",
+   "names": [
+    "Garlic"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Suit",
+   "names": [
+    "Suit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Wetsuit",
+   "names": [
+    "Wetsuit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kimono",
+   "names": [
+    "Kimono"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Curtain",
+   "names": [
+    "Curtains"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Decoupage",
+   "names": [
+    "Decoupage"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Collage",
+   "names": [
+    "Collage"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nail_%28anatomy%29",
+   "names": [
+    "Nails"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Varnish",
+   "names": [
+    "Varnish"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Primer_%28paint%29",
+   "names": [
+    "Primer"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Automotive_paint",
+   "names": [
+    "Car paint"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Drywall",
+   "names": [
+    "Plasterboard"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Building_insulation",
+   "names": [
+    "Insulation"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Safety_glass",
+   "names": [
+    "Safety glass"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Step_pyramid",
+   "names": [
+    "Step pyramid"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Colin_the_Caterpillar",
+   "names": [
+    "Colin the Caterpillar"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Neapolitan_ice_cream",
+   "names": [
+    "Neapolitan ice cream"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ice_cream_sandwich",
+   "names": [
+    "Ice cream sandwich"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Baked_Alaska",
+   "names": [
+    "Baked Alaska"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bakewell_tart",
+   "names": [
+    "Bakewell tart"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Macaron",
+   "names": [
+    "Macaron"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Magnum_%28ice_cream%29",
+   "names": [
+    "Magnum"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/BLT",
+   "names": [
+    "BLT"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Enchilada",
+   "names": [
+    "Enchiladas"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pastitsio",
+   "names": [
+    "Pastitsio"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Scotch_egg",
+   "names": [
+    "Scotch egg"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Eggshell",
+   "names": [
+    "Eggshell"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Earth%27s_mantle",
+   "names": [
+    "Mantle"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Jurassic_Coast",
+   "names": [
+    "Jurassic Coast"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Geode",
+   "names": [
+    "Geode"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Stalactite",
+   "names": [
+    "Stalactite"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Permafrost",
+   "names": [
+    "Permafrost"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Seabed",
+   "names": [
+    "Seabed"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Jupiter",
+   "names": [
+    "Jupiter"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Saturn",
+   "names": [
+    "Saturn"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Archaeological_excavation",
+   "names": [
+    "Archaeological dig"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Troy",
+   "names": [
+    "Troy"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pompeii",
+   "names": [
+    "Pompeii"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Epidermis",
+   "names": [
+    "Epidermis"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dendrochronology",
+   "names": [
+    "Tree rings"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Scalp",
+   "names": [
+    "Scalp"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Blubber",
+   "names": [
+    "Blubber"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bone",
+   "names": [
+    "Bone"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Stomach",
+   "names": [
+    "Stomach"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Heart",
+   "names": [
+    "Heart"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Callus",
+   "names": [
+    "Callus"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Feather",
+   "names": [
+    "Feathers"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Coral",
+   "names": [
+    "Coral"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Honeycomb",
+   "names": [
+    "Honeycomb"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Rachel",
+   "names": [
+    "The Rachel"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bob_cut",
+   "names": [
+    "Bob"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Composite_armour",
+   "names": [
+    "Tank armour"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Tent",
+   "names": [
+    "Tent"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Coaxial_cable",
+   "names": [
+    "Coaxial cable"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/3D_printing",
+   "names": [
+    "3D print"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Golf_ball",
+   "names": [
+    "Golf ball"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cricket_ball",
+   "names": [
+    "Cricket ball"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Tetra_Pak",
+   "names": [
+    "Tetrapak"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ski",
+   "names": [
+    "Skis"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Snowboard",
+   "names": [
+    "Snowboard"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Damascus_steel",
+   "names": [
+    "Damascus steel"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dark_web",
+   "names": [
+    "Dark web"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Tire",
+   "names": [
+    "Tyre"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Linoleum",
+   "names": [
+    "Lino"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Social_class",
+   "names": [
+    "Class system"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Shag_(haircut)",
+   "names": [
+    "Shaggy haircut",
+    "Wolf cut"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bar_cookie",
+   "names": [
+    "Tray bake"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ice_cream_cake",
+   "names": [
+    "Ice cream cake"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Coconut_cake",
+   "names": [
+    "Coconut cake"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Lamington",
+   "names": [
+    "Lamington"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Boston_cream_pie",
+   "names": [
+    "Boston cream pie"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Princess_cake",
+   "names": [
+    "Princess cake"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hummingbird_cake",
+   "names": [
+    "Hummingbird cake"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dobos_torte",
+   "names": [
+    "Dobos torte"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Baumkuchen",
+   "names": [
+    "Baumkuchen"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kue_lapis",
+   "names": [
+    "Kue lapis"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Summer_pudding",
+   "names": [
+    "Summer pudding"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bread_and_butter_pudding",
+   "names": [
+    "Bread and butter pudding"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Queen_of_Puddings",
+   "names": [
+    "Queen of Puddings"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Charlotte_(cake)",
+   "names": [
+    "Charlotte"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cassata",
+   "names": [
+    "Cassata"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Spumoni",
+   "names": [
+    "Spumoni"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nanaimo_bar",
+   "names": [
+    "Nanaimo bar"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cronut",
+   "names": [
+    "Cronut"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pain_aux_raisins",
+   "names": [
+    "Pain aux raisins"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kouign-amann",
+   "names": [
+    "Kouign-amann"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Palmier",
+   "names": [
+    "Palmier"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sfogliatella",
+   "names": [
+    "Sfogliatella"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dagwood_sandwich",
+   "names": [
+    "Dagwood sandwich"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Muffuletta",
+   "names": [
+    "Muffuletta"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pork_belly",
+   "names": [
+    "Pork belly"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Savory_spinach_pie",
+   "names": [
+    "Spanakopita"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/B%C3%B6rek",
+   "names": [
+    "Borek"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Turducken",
+   "names": [
+    "Turducken"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pommes_boulang%C3%A8re",
+   "names": [
+    "Boulangere potatoes"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pommes_Anna",
+   "names": [
+    "Potatoes Anna"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Leaf",
+   "names": [
+    "Leaf"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Coconut",
+   "names": [
+    "Coconut"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cappuccino",
+   "names": [
+    "Cappuccino"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Black_and_tan",
+   "names": [
+    "Black and tan"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Limestone",
+   "names": [
+    "Limestone"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Shale",
+   "names": [
+    "Shale"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mica",
+   "names": [
+    "Mica"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Avalanche",
+   "names": [
+    "Avalanche"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hail",
+   "names": [
+    "Hailstone"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Lake",
+   "names": [
+    "Lake"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Peat",
+   "names": [
+    "Peat bog"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Neptune",
+   "names": [
+    "Neptune"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Venus",
+   "names": [
+    "Venus"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Moon",
+   "names": [
+    "The moon"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Star",
+   "names": [
+    "Star"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Stromatolite",
+   "names": [
+    "Stromatolite"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cornea",
+   "names": [
+    "Cornea"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cerebral_cortex",
+   "names": [
+    "Brain"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Meninges",
+   "names": [
+    "Meninges"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Small_intestine",
+   "names": [
+    "Intestines"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Esophagus",
+   "names": [
+    "Oesophagus"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Uterus",
+   "names": [
+    "Womb"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cell_membrane",
+   "names": [
+    "Cell membrane"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fish_scale",
+   "names": [
+    "Fish scales"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hoof",
+   "names": [
+    "Hoof"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Space_suit",
+   "names": [
+    "Spacesuit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gore-Tex",
+   "names": [
+    "Gore-Tex"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hanfu",
+   "names": [
+    "Hanfu"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Menstrual_pad",
+   "names": [
+    "Sanitary towel"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Japanese_armour",
+   "names": [
+    "Samurai armour"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kevlar",
+   "names": [
+    "Kevlar"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Thatching",
+   "names": [
+    "Thatched roof"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bituminous_waterproofing",
+   "names": [
+    "Roofing felt"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Formica_(plastic)",
+   "names": [
+    "Formica"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Lacquer",
+   "names": [
+    "Lacquer"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Roman_roads",
+   "names": [
+    "Roman road"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pagoda",
+   "names": [
+    "Pagoda"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Amphitheatre",
+   "names": [
+    "Amphitheatre"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Skateboard",
+   "names": [
+    "Skateboard"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Surfboard",
+   "names": [
+    "Surfboard"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fiberglass",
+   "names": [
+    "Fibreglass"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Integrated_circuit",
+   "names": [
+    "Computer chip"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Solar_cell",
+   "names": [
+    "Solar panel"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Screen_protector",
+   "names": [
+    "Screen protector"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/DVD",
+   "names": [
+    "DVD"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/OLED",
+   "names": [
+    "OLED screen"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Internet_protocol_suite",
+   "names": [
+    "TCP/IP"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)",
+   "names": [
+    "Neural network"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/AutoCAD",
+   "names": [
+    "AutoCAD"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Swiss_cheese_model",
+   "names": [
+    "Swiss cheese model"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Christmas_cake",
+   "names": [
+    "Christmas cake"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Simnel_cake",
+   "names": [
+    "Simnel cake"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sachertorte",
+   "names": [
+    "Sachertorte"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Medovik",
+   "names": [
+    "Honey cake"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Tiffin_(confectionery)",
+   "names": [
+    "Tiffin"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Jammie_Dodgers",
+   "names": [
+    "Jammie Dodger"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Empire_biscuit",
+   "names": [
+    "Empire biscuit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Double_Decker_(chocolate_bar)",
+   "names": [
+    "Double Decker chocolate bar"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Parmigiana",
+   "names": [
+    "Aubergine parmigiana"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Canyon",
+   "names": [
+    "Canyon"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Volcano",
+   "names": [
+    "Volcano"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mars",
+   "names": [
+    "Mars"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Uranus",
+   "names": [
+    "Uranus"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vein",
+   "names": [
+    "Vein"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Blood_vessel",
+   "names": [
+    "Blood vessel"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bladder",
+   "names": [
+    "Bladder"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Eyelid",
+   "names": [
+    "Eyelid"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fur",
+   "names": [
+    "Fur"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bulletproof_glass",
+   "names": [
+    "Bulletproof glass"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Jenga",
+   "names": [
+    "Jenga"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+   "names": [
+    "Rubik's Cube"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Procreate_(software)",
+   "names": [
+    "Procreate"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adobe_Illustrator",
+   "names": [
+    "Adobe Illustrator"
+   ]
+  },
+  {
+   "url": "https://www.perfumesociety.org/ask-the-experts/how-to-layer-fragrance/",
+   "names": [
+    "Perfume"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Tor_(network)",
+   "names": [
+    "Tor"
+   ]
+  },
+  {
+   "url": "https://www.foodleclub.com/lancashire-hotpot/",
+   "names": [
+    "Lancashire hotpot"
+   ]
+  },
+  {
+   "url": "https://sentence.yourdictionary.com/layered",
+   "names": [
+    "Casserole",
+    "Necklace",
+    "Mountain"
+   ]
+  },
+  {
+   "url": "https://madeincookware.com/recipes/layered-ratatouille",
+   "names": [
+    "Ratatouille"
+   ]
+  },
+  {
+   "url": "https://www.greatbritishchefs.com/recipes/ratatouille-tartiflette-recipe",
+   "names": [
+    "Tartiflette"
+   ]
+  },
+  {
+   "url": "https://marksandspencer.com/c/food-and-wine/cooking/recipes/210486/giant-cheesy-leek-and-cauliflower-vol-au-vents",
+   "names": [
+    "Vol-au-vent"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Okonomiyaki",
+   "names": [
+    "Okonomiyaki"
+   ]
+  },
+  {
+   "url": "https://insanelygoodrecipes.com/british-desserts/",
+   "names": [
+    "Eve's pudding",
+    "Cranachan"
+   ]
+  },
+  {
+   "url": "https://www.cocoaandheart.co.uk/the-ultimate-list-of-chocolate-bars/",
+   "names": [
+    "Milky Way",
+    "Time Out",
+    "Lion Bar",
+    "Drifter"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Candy_corn",
+   "names": [
+    "Candy corn"
+   ]
+  },
+  {
+   "url": "https://www.laceandfavour.com/veil-faqs/what-is-a-two-tier-veil",
+   "names": [
+    "Veil"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bunker_gear",
+   "names": [
+    "Firefighter's uniform"
+   ]
+  },
+  {
+   "url": "https://sentence.yourdictionary.com/layers",
+   "names": [
+    "Mascara",
+    "GIMP"
+   ]
+  },
+  {
+   "url": "https://a-z-animals.com/blog/types-of-double-bloom-flowers/",
+   "names": [
+    "Carnation"
+   ]
+  },
+  {
+   "url": "https://www.epicgardening.com/dahlia-types/",
+   "names": [
+    "Dahlia"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Citrus",
+   "names": [
+    "Citrus fruit"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Siberian_Husky",
+   "names": [
+    "Husky"
+   ]
+  },
+  {
+   "url": "https://jobsinfootball.com/blog/english-football-pyramid-tiers/",
+   "names": [
+    "Football pyramid"
+   ]
+  },
+  {
+   "url": "https://glenngeffcken.substack.com/p/the-onion-and-the-nature-of-truth",
+   "names": [
+    "Truth"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Irony",
+   "names": [
+    "Irony"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Blockchain",
+   "names": [
+    "Blockchain"
+   ]
+  },
+  {
+   "url": "https://inspirepearls.com/blogs/people/what-does-it-mean-when-someone-calls-you-an-onion",
+   "names": [
+    "Emotions"
+   ]
+  },
+  {
+   "url": "https://insanelygoodrecipes.com/layered-desserts/",
+   "names": [
+    "Strawberry shortcake"
+   ]
+  },
+  {
+   "url": "https://learning.sciencemuseumgroup.org.uk/resources/liquid-lava-layers",
+   "names": [
+    "Oil and water"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Snowpack",
+   "names": [
+    "Snowpack"
+   ]
+  }
+ ],
+ "guesses": [
+  [
+   "onion",
+   "cake",
+   "trifle",
+   "lasagne",
+   "sandwich",
+   "ogre",
+   "Shrek",
+   "clothes",
+   "lettuce",
+   "cabbage",
+   "leek",
+   "spring onion",
+   "shallot",
+   "red cabbage",
+   "sprouts",
+   "artichoke",
+   "wedding cake",
+   "birthday cake",
+   "Victoria sponge",
+   "sponge cake",
+   "chocolate cake",
+   "layer cake",
+   "red velvet cake",
+   "carrot cake",
+   "Battenberg",
+   "angel cake",
+   "Viennetta",
+   "Arctic roll",
+   "tiramisu",
+   "cheesecake",
+   "parfait",
+   "knickerbocker glory",
+   "millefeuille",
+   "custard slice",
+   "vanilla slice",
+   "croissant",
+   "puff pastry",
+   "filo pastry",
+   "pastry",
+   "sausage roll",
+   "baklava",
+   "strudel",
+   "Danish pastry",
+   "pain au chocolat",
+   "paratha",
+   "mille crepe cake",
+   "pancake stack",
+   "pancakes",
+   "pavlova",
+   "Eton mess",
+   "black forest gateau",
+   "gateau",
+   "opera cake",
+   "millionaire's shortbread",
+   "caramel shortbread",
+   "tray bake",
+   "rocky road",
+   "Jaffa Cake",
+   "KitKat",
+   "wafer",
+   "Tunnock's caramel wafer",
+   "pink wafer",
+   "custard cream",
+   "bourbon",
+   "Oreo",
+   "Mars bar",
+   "Twix",
+   "After Eight",
+   "box of chocolates",
+   "chocolate box",
+   "Milk Tray",
+   "Quality Street",
+   "biscuit tin",
+   "gobstopper",
+   "Everlasting Gobstopper",
+   "liquorice allsorts",
+   "Fab lolly",
+   "rainbow lolly",
+   "jelly",
+   "rainbow jelly",
+   "burger",
+   "Big Mac",
+   "club sandwich",
+   "BLT",
+   "toastie",
+   "burrito",
+   "pizza",
+   "moussaka",
+   "dauphinoise potatoes",
+   "potato dauphinoise",
+   "potato gratin",
+   "shepherd's pie",
+   "cottage pie",
+   "fish pie",
+   "pie",
+   "steak bake",
+   "nachos",
+   "seven layer dip",
+   "layered dip",
+   "layered salad",
+   "biryani",
+   "terrine",
+   "sushi",
+   "kebab",
+   "donner kebab",
+   "pate en croute",
+   "pork pie",
+   "beef Wellington",
+   "cocktail",
+   "B-52",
+   "baby Guinness",
+   "Irish coffee",
+   "latte",
+   "latte macchiato",
+   "Guinness",
+   "pousse cafe",
+   "tequila sunrise",
+   "Earth",
+   "Earth's crust",
+   "atmosphere",
+   "ozone layer",
+   "ozone",
+   "soil",
+   "ground",
+   "rock",
+   "rocks",
+   "sedimentary rock",
+   "cliffs",
+   "Grand Canyon",
+   "sand",
+   "sand art",
+   "rainforest",
+   "forest",
+   "ocean",
+   "sea",
+   "snow",
+   "ice",
+   "glacier",
+   "sky",
+   "clouds",
+   "Jupiter",
+   "the sun",
+   "planets",
+   "skin",
+   "epidermis",
+   "human skin",
+   "hair",
+   "haircut",
+   "teeth",
+   "tooth",
+   "muscle",
+   "fat",
+   "bone",
+   "eyeball",
+   "retina",
+   "stomach",
+   "heart",
+   "arteries",
+   "artichoke heart",
+   "tree",
+   "tree trunk",
+   "tree bark",
+   "bark",
+   "tree rings",
+   "flower",
+   "rose",
+   "rose petals",
+   "tulip bulb",
+   "bulb",
+   "corn on the cob",
+   "sweetcorn",
+   "pine cone",
+   "egg",
+   "pearl",
+   "oyster shell",
+   "feathers",
+   "blubber",
+   "bed",
+   "bedding",
+   "mattress",
+   "blankets",
+   "duvet",
+   "quilt",
+   "bunk bed",
+   "winter clothes",
+   "coat",
+   "puffer jacket",
+   "ski wear",
+   "thermals",
+   "wedding dress",
+   "petticoat",
+   "tutu",
+   "ruffled skirt",
+   "ra-ra skirt",
+   "skirt",
+   "net skirt",
+   "dress",
+   "suit",
+   "three piece suit",
+   "scarves",
+   "socks",
+   "outfit in winter",
+   "Russian doll",
+   "Russian dolls",
+   "pass the parcel",
+   "present",
+   "wrapping paper",
+   "parcel",
+   "Christmas present",
+   "mummy",
+   "Egyptian mummy",
+   "papier mache",
+   "paper",
+   "book",
+   "newspaper",
+   "toilet roll",
+   "toilet paper",
+   "kitchen roll",
+   "tissue",
+   "tissues",
+   "nappy",
+   "face mask",
+   "cardboard",
+   "corrugated cardboard",
+   "plywood",
+   "laminate flooring",
+   "laminate",
+   "carpet",
+   "lino",
+   "flooring",
+   "wallpaper",
+   "paint",
+   "primer",
+   "varnish",
+   "nail varnish",
+   "nail polish",
+   "gel nails",
+   "make-up",
+   "fake tan",
+   "foundation",
+   "plaster",
+   "plasterboard",
+   "wall",
+   "brick wall",
+   "bricks",
+   "cavity wall",
+   "roof",
+   "roof tiles",
+   "slates",
+   "insulation",
+   "loft insulation",
+   "double glazing",
+   "triple glazing",
+   "building",
+   "multi-storey car park",
+   "car park",
+   "shopping centre",
+   "skyscraper",
+   "tower block",
+   "house",
+   "road",
+   "tarmac",
+   "pavement",
+   "Photoshop",
+   "Photoshop image",
+   "Google Maps",
+   "map",
+   "oil painting",
+   "painting",
+   "collage",
+   "decoupage",
+   "animation",
+   "music",
+   "song",
+   "track",
+   "harmony",
+   "3D print",
+   "circuit board",
+   "tyre",
+   "bulletproof vest",
+   "armour",
+   "chain mail",
+   "tent",
+   "thermos",
+   "flask",
+   "tank armour",
+   "cable",
+   "coaxial cable",
+   "wire",
+   "golf ball",
+   "tennis ball",
+   "cricket ball",
+   "Tetrapak",
+   "crisp packet",
+   "tin foil",
+   "Inception",
+   "dream in Inception",
+   "film",
+   "story",
+   "story plot",
+   "novel",
+   "poem",
+   "personality",
+   "person",
+   "people",
+   "people's emotions",
+   "Donkey's parfait",
+   "hell",
+   "Dante's Inferno",
+   "bureaucracy",
+   "management",
+   "government",
+   "society",
+   "security",
+   "internet",
+   "dark web",
+   "network",
+   "OSI model",
+   "cybersecurity",
+   "compost",
+   "compost heap",
+   "landfill",
+   "rubbish",
+   "bin",
+   "archaeological dig",
+   "archaeology site",
+   "ruins",
+   "Troy",
+   "Pompeii",
+   "fossil",
+   "slate",
+   "flagstone",
+   "geode",
+   "agate",
+   "stalactite",
+   "gravel path",
+   "flower bed",
+   "lasagne bed",
+   "football stadium",
+   "theatre",
+   "tiers of a stadium",
+   "cake stand",
+   "afternoon tea",
+   "afternoon tea stand",
+   "double decker bus",
+   "double decker",
+   "hot cross bun",
+   "Swiss roll",
+   "yule log",
+   "cinnamon roll",
+   "roulade",
+   "crumble",
+   "banoffee pie",
+   "lemon meringue pie",
+   "Bakewell tart",
+   "cherry Bakewell",
+   "Mr Kipling French Fancies",
+   "French Fancy",
+   "macaron",
+   "Wagon Wheel",
+   "Penguin",
+   "Club biscuit",
+   "Blue Riband",
+   "Toffee Crisp",
+   "ice cream sandwich",
+   "Neapolitan ice cream",
+   "Magnum",
+   "Feast",
+   "ice cream sundae",
+   "yoghurt with fruit corner",
+   "overnight oats",
+   "Pousse",
+   "Kinder Bueno",
+   "Ferrero Rocher",
+   "gooey Creme Egg",
+   "Scotch egg",
+   "chips and gravy",
+   "enchiladas",
+   "quesadilla",
+   "pastitsio",
+   "tortilla",
+   "crepes",
+   "roti",
+   "naan",
+   "seaweed",
+   "kimchi",
+   "fennel",
+   "celery",
+   "bok choy",
+   "pak choi",
+   "endive",
+   "radicchio",
+   "chicory",
+   "garlic",
+   "iceberg lettuce",
+   "kale",
+   "burger king whopper",
+   "whopper",
+   "corset",
+   "curtains",
+   "blinds",
+   "mask",
+   "disguise",
+   "scab",
+   "callus",
+   "bandage",
+   "plaster cast",
+   "wasps' nest",
+   "honeycomb",
+   "beehive",
+   "bird's nest",
+   "spider web",
+   "anthill",
+   "coral",
+   "seabed",
+   "permafrost",
+   "crust",
+   "mantle",
+   "stratosphere",
+   "troposphere",
+   "Saturn",
+   "onion ring",
+   "cocktail trifle",
+   "bean dip",
+   "hairstyle",
+   "the Rachel",
+   "mullet",
+   "shaggy haircut",
+   "bob",
+   "hedge",
+   "lawn",
+   "turf",
+   "patio"
+  ],
+  [
+   "onion",
+   "cake",
+   "trifle",
+   "lasagne",
+   "ogre",
+   "Shrek",
+   "wedding cake",
+   "Victoria sponge",
+   "birthday cake",
+   "parfait",
+   "sandwich",
+   "club sandwich",
+   "burger",
+   "Big Mac",
+   "moussaka",
+   "tiramisu",
+   "millefeuille",
+   "croissant",
+   "puff pastry",
+   "pastry",
+   "filo pastry",
+   "baklava",
+   "pie",
+   "shepherd's pie",
+   "cottage pie",
+   "fish pie",
+   "sausage roll",
+   "pain au chocolat",
+   "Danish pastry",
+   "pancakes",
+   "pancake stack",
+   "crepe cake",
+   "cheesecake",
+   "Black Forest gateau",
+   "gateau",
+   "Battenberg",
+   "Angel Slice",
+   "angel cake",
+   "Jaffa Cake",
+   "mille feuille",
+   "millionaire's shortbread",
+   "caramel shortcake",
+   "Viennetta",
+   "Arctic roll",
+   "ice cream sundae",
+   "knickerbocker glory",
+   "sundae",
+   "jelly",
+   "opera cake",
+   "red velvet cake",
+   "rainbow cake",
+   "Colin the Caterpillar",
+   "wafer",
+   "Tunnock's wafer",
+   "Tunnock's caramel wafer",
+   "KitKat",
+   "Kit Kat",
+   "Blue Riband",
+   "Twix",
+   "Mars bar",
+   "After Eight",
+   "Ferrero Rocher",
+   "gobstopper",
+   "gob stopper",
+   "jawbreaker",
+   "Liquorice Allsorts",
+   "Drumstick lolly",
+   "Fab lolly",
+   "Rainbow Drops",
+   "Custard cream",
+   "Oreo",
+   "Bourbon",
+   "pizza",
+   "nachos",
+   "seven-layer dip",
+   "seven layer dip",
+   "dip",
+   "dauphinoise potatoes",
+   "potato gratin",
+   "scalloped potatoes",
+   "vegetable stack",
+   "terrine",
+   "paratha",
+   "roti",
+   "biryani",
+   "dim sum",
+   "beef Wellington",
+   "wrap",
+   "burrito",
+   "kebab",
+   "doner kebab",
+   "salad",
+   "layered salad",
+   "prawn cocktail",
+   "cabbage",
+   "lettuce",
+   "leek",
+   "leeks",
+   "shallot",
+   "spring onion",
+   "artichoke",
+   "sprout",
+   "Brussels sprout",
+   "red cabbage",
+   "cocktail",
+   "layered cocktail",
+   "B-52",
+   "B52",
+   "Guinness",
+   "Irish coffee",
+   "latte",
+   "latte macchiato",
+   "pousse-café",
+   "tequila sunrise",
+   "Baby Guinness",
+   "Earth",
+   "the Earth",
+   "Earth's crust",
+   "planet",
+   "atmosphere",
+   "ozone layer",
+   "ozone",
+   "rock",
+   "sedimentary rock",
+   "sandstone",
+   "soil",
+   "cliff",
+   "fossils",
+   "Grand Canyon",
+   "Jurassic Coast",
+   "rainforest",
+   "forest",
+   "ocean",
+   "sea",
+   "sun",
+   "ice",
+   "glacier",
+   "snow",
+   "clouds",
+   "tree",
+   "tree trunk",
+   "tree bark",
+   "pearl",
+   "oyster shell",
+   "skin",
+   "your skin",
+   "hair",
+   "haircut",
+   "scalp",
+   "the eye",
+   "retina",
+   "tooth",
+   "teeth",
+   "muscle",
+   "artery",
+   "egg",
+   "eggshell",
+   "rose",
+   "flower",
+   "duvet",
+   "bed",
+   "bedding",
+   "blankets",
+   "mattress",
+   "quilt",
+   "clothes",
+   "clothing",
+   "winter clothes",
+   "outfit",
+   "coat",
+   "ski jacket",
+   "puffer jacket",
+   "jumper",
+   "thermals",
+   "skirt",
+   "ra-ra skirt",
+   "petticoat",
+   "wedding dress",
+   "tutu",
+   "ballgown",
+   "dress",
+   "tulle skirt",
+   "kimono",
+   "anorak",
+   "cagoule",
+   "cardigan",
+   "socks",
+   "hiking gear",
+   "mountaineer",
+   "ski wear",
+   "wetsuit",
+   "face mask",
+   "nappy",
+   "toilet paper",
+   "toilet roll",
+   "bog roll",
+   "Andrex",
+   "kitchen roll",
+   "tissue",
+   "tissue paper",
+   "plywood",
+   "cardboard",
+   "corrugated cardboard",
+   "laminate",
+   "laminate flooring",
+   "wallpaper",
+   "paint",
+   "plaster",
+   "wall",
+   "cavity wall",
+   "brick wall",
+   "roof",
+   "floor",
+   "carpet",
+   "road",
+   "tarmac",
+   "house",
+   "building",
+   "skyscraper",
+   "multi-storey car park",
+   "tower block",
+   "car park",
+   "parking garage",
+   "double decker bus",
+   "shopping centre",
+   "bunk bed",
+   "bookshelf",
+   "shelves",
+   "filing trays",
+   "pyramid",
+   "ziggurat",
+   "step pyramid",
+   "stadium",
+   "castle",
+   "landfill",
+   "compost heap",
+   "compost",
+   "lasagna garden",
+   "papier mache",
+   "papier-mâché",
+   "parcel",
+   "pass the parcel",
+   "present",
+   "wrapping paper",
+   "Russian doll",
+   "Russian dolls",
+   "matryoshka",
+   "mummy",
+   "box of chocolates",
+   "Milk Tray",
+   "Quality Street",
+   "chocolate box",
+   "bandage",
+   "plaster cast",
+   "nails",
+   "nail polish",
+   "gel nails",
+   "make-up",
+   "make up",
+   "foundation",
+   "fake tan",
+   "mascara",
+   "oil painting",
+   "painting",
+   "Photoshop",
+   "Photoshop file",
+   "Photoshop image",
+   "Photoshopped picture",
+   "digital art",
+   "map",
+   "Google Maps",
+   "music",
+   "song",
+   "sound",
+   "story",
+   "novel",
+   "plot",
+   "film",
+   "Inception",
+   "a personality",
+   "personality",
+   "people",
+   "person",
+   "relationship",
+   "society",
+   "class system",
+   "management",
+   "organisation",
+   "government",
+   "security",
+   "cyber security",
+   "internet",
+   "computer network",
+   "circuit board",
+   "sand art",
+   "bottle of coloured sand",
+   "sandcastle",
+   "tiered cake stand",
+   "afternoon tea",
+   "safety glass",
+   "windscreen",
+   "double glazing",
+   "triple glazing",
+   "bulletproof vest",
+   "armour",
+   "car paint",
+   "skis",
+   "snowboard",
+   "Damascus steel",
+   "samurai sword",
+   "baked Alaska",
+   "mince and tatties",
+   "haggis neeps and tatties",
+   "Christmas pudding trifle",
+   "clootie dumpling"
+  ]
+ ],
+ "gaps": {
+  "cakes and puddings": [
+   "Lemon meringue pie",
+   "Banoffee pie",
+   "Rainbow cake",
+   "Ice cream cake",
+   "Crumble",
+   "French Fancy",
+   "Coconut cake",
+   "Lamington",
+   "Boston cream pie",
+   "Princess cake",
+   "Hummingbird cake",
+   "Dobos torte",
+   "Baumkuchen",
+   "Kue lapis",
+   "Summer pudding",
+   "Bread and butter pudding",
+   "Queen of Puddings",
+   "Charlotte",
+   "Cassata",
+   "Spumoni",
+   "Nanaimo bar",
+   "Cinnamon roll",
+   "Cronut",
+   "Pain aux raisins",
+   "Kouign-amann",
+   "Palmier",
+   "Sfogliatella"
+  ],
+  "biscuits, sweets and ice lollies": [
+   "Wagon Wheel",
+   "Penguin",
+   "Club biscuit",
+   "Toffee Crisp",
+   "Kinder Bueno",
+   "Biscuit tin",
+   "Feast",
+   "Rainbow lolly"
+  ],
+  "savoury dishes and sandwiches": [
+   "Whopper",
+   "Toastie",
+   "Quesadilla",
+   "Dagwood sandwich",
+   "Muffuletta",
+   "Prawn cocktail",
+   "Pork pie",
+   "Steak bake",
+   "Pork belly",
+   "Spanakopita",
+   "Borek",
+   "Turducken",
+   "Boulangere potatoes",
+   "Potatoes Anna"
+  ],
+  "vegetables, plants and fruit": [
+   "Fennel",
+   "Pak choi",
+   "Chicory",
+   "Bulb",
+   "Leaf",
+   "Coconut"
+  ],
+  "drinks": [
+   "Cappuccino",
+   "Black and tan"
+  ],
+  "earth, weather and space": [
+   "Sandstone",
+   "Slate",
+   "Limestone",
+   "Shale",
+   "Mica",
+   "Agate",
+   "Avalanche",
+   "Hailstone",
+   "Lake",
+   "Peat bog",
+   "Neptune",
+   "Venus",
+   "The moon",
+   "Star",
+   "Stromatolite",
+   "Wasps' nest"
+  ],
+  "body and animals": [
+   "Cornea",
+   "Brain",
+   "Meninges",
+   "Intestines",
+   "Oesophagus",
+   "Womb",
+   "Cell membrane",
+   "Fish scales",
+   "Hoof"
+  ],
+  "clothes and protection": [
+   "Ballgown",
+   "Spacesuit",
+   "Gore-Tex",
+   "Hanfu",
+   "Sanitary towel",
+   "Samurai armour",
+   "Kevlar",
+   "Samurai sword"
+  ],
+  "house, building and materials": [
+   "Pavement",
+   "Thatched roof",
+   "Roofing felt",
+   "Windscreen",
+   "Formica",
+   "Lacquer",
+   "Roman road",
+   "Pagoda",
+   "Amphitheatre",
+   "Skateboard",
+   "Surfboard",
+   "Fibreglass"
+  ],
+  "everyday objects and technology": [
+   "Thermos",
+   "Crisp packet",
+   "Cable",
+   "Computer chip",
+   "Solar panel",
+   "Screen protector",
+   "DVD",
+   "OLED screen",
+   "TCP/IP",
+   "Neural network",
+   "AutoCAD"
+  ],
+  "ideas, stories and art": [
+   "Harmony",
+   "Animation",
+   "Hell",
+   "Organisation",
+   "Swiss cheese model",
+   "Mullet",
+   "Relationship"
+  ],
+  "British cakes, biscuits and bars": [
+   "Christmas cake",
+   "Simnel cake",
+   "Sachertorte",
+   "Honey cake",
+   "Tiffin",
+   "Jammie Dodger",
+   "Empire biscuit",
+   "Double Decker chocolate bar",
+   "Aubergine parmigiana"
+  ],
+  "planets and landforms": [
+   "Canyon",
+   "Volcano",
+   "Mars",
+   "Uranus"
+  ],
+  "body and fur": [
+   "Vein",
+   "Blood vessel",
+   "Bladder",
+   "Eyelid",
+   "Fur",
+   "Wolf cut"
+  ],
+  "games, screens and scents": [
+   "Bulletproof glass",
+   "Jenga",
+   "Rubik's Cube",
+   "Procreate",
+   "Adobe Illustrator",
+   "Perfume",
+   "Tor"
+  ],
+  "names split off from another answer": [
+   "Radicchio"
+  ],
+  "hairstyles and clothes, second look": [],
+  "dishes built in layers": [
+   "Lancashire hotpot",
+   "Casserole",
+   "Ratatouille",
+   "Tartiflette",
+   "Vol-au-vent",
+   "Okonomiyaki"
+  ],
+  "puddings and flans": [
+   "Eton mess",
+   "Key lime pie",
+   "Eve's pudding",
+   "Cranachan",
+   "Fool",
+   "Panna cotta"
+  ],
+  "more chocolate bars and sweets": [
+   "Milky Way",
+   "Time Out",
+   "Lion Bar",
+   "Drifter",
+   "Candy corn"
+  ],
+  "flowers, fruit, animals and clothes": [
+   "Veil",
+   "Firefighter's uniform",
+   "Necklace",
+   "Mascara",
+   "Carnation",
+   "Dahlia",
+   "Citrus fruit",
+   "Husky"
+  ],
+  "organisations, abstract things and places": [
+   "Mountain",
+   "Theatre",
+   "Football pyramid",
+   "Truth",
+   "Lies",
+   "Irony"
+  ],
+  "computer programs": [
+   "GIMP",
+   "Blockchain"
+  ],
+  "split from another answer, third round": [
+   "Black Forest gateau",
+   "Emotions"
+  ],
+  "puddings and cakes, fourth round": [
+   "Strawberry shortcake",
+   "Coffee and walnut cake"
+  ],
+  "kitchen science, fourth round": [
+   "Oil and water"
+  ],
+  "the mind, jokes and video games, fourth round": [],
+  "passed by both judges": [
+   "Castle",
+   "Paper",
+   "Casserole",
+   "Filing trays",
+   "Vegetable stack",
+   "Necklace",
+   "Skis",
+   "Gravel path",
+   "Corset",
+   "Bird's nest",
+   "Newspaper",
+   "Pate en croute",
+   "Disguise",
+   "Mountain",
+   "Shelves",
+   "Corn on the cob",
+   "Hedge",
+   "Anorak",
+   "Mountaineer",
+   "Haggis neeps and tatties",
+   "Mascara",
+   "Stadium",
+   "Rubbish",
+   "Gooey Creme Egg",
+   "Tennis ball",
+   "Lake",
+   "Football pyramid",
+   "Turf",
+   "Shopping centre",
+   "Sushi",
+   "Okonomiyaki",
+   "Kimchi",
+   "Bob",
+   "Amphitheatre",
+   "Book",
+   "Wrap",
+   "Overnight oats",
+   "Patio",
+   "Ruins",
+   "Relationship",
+   "Surfboard",
+   "Beehive",
+   "Lawn",
+   "Onion ring",
+   "Pine cone",
+   "Theatre",
+   "Blockchain",
+   "Fool",
+   "Roti",
+   "Harmony",
+   "Film",
+   "Truth",
+   "Irony",
+   "Coral",
+   "Honeycomb",
+   "Hiking gear",
+   "Internet",
+   "Snowboard"
+  ]
+ },
+ "gap_rounds": [
+  120,
+  27,
+  33,
+  3
+ ],
+ "traps": [
+  "Potato",
+  "Carrot",
+  "Spoon",
+  "Paperclip",
+  "Glass of water",
+  "Hammer",
+  "Crayon",
+  "Spider web",
+  "Tin foil",
+  "Chips and gravy",
+  "Rainbow Drops",
+  "Yoghurt with fruit corner",
+  "Hot cross bun",
+  "Ice cube"
+ ],
+ "rejected": {
+  "Quality Street": "a tin of loose sweets, not layered",
+  "hot cross bun": "not known for layers",
+  "seaweed": "not known for layers",
+  "dim sum": "not known for layers",
+  "Drumstick lolly": "not known for layers",
+  "Rainbow Drops": "not known for layers",
+  "clootie dumpling": "not known for layers",
+  "sandcastle": "not known for layers",
+  "blinds": "not known for layers",
+  "tin foil": "one solid sheet or slab",
+  "tortilla": "one solid sheet or slab",
+  "chips and gravy": "foods served side by side or mixed, not in layers",
+  "mince and tatties": "foods served side by side or mixed, not in layers",
+  "yoghurt with fruit corner": "foods served side by side or mixed, not in layers",
+  "scarves": "single garments worn as one of the layers, not layered themselves",
+  "jumper": "single garments worn as one of the layers, not layered themselves",
+  "cardigan": "single garments worn as one of the layers, not layered themselves",
+  "cagoule": "single garments worn as one of the layers, not layered themselves",
+  "troposphere": "one layer of the atmosphere, not a thing with layers",
+  "Stratosphere": "it is one layer of the atmosphere, not a thing with layers",
+  "sound": "too vague",
+  "Kale": "only one helper gave it, and it is a doubtful or loose fit for the rule",
+  "Sand": "only one helper gave it, and it is a doubtful or loose fit for the rule",
+  "Bin": "only one helper gave it, and it is a doubtful or loose fit for the rule",
+  "Scab": "only one helper gave it, and it is a doubtful or loose fit for the rule",
+  "sweetcorn": "only one helper gave it, and it is a doubtful or loose fit for the rule",
+  "Anthill": "only one helper gave it, and it is a doubtful or loose fit for the rule",
+  "Chain mail": "only one helper gave it, and it is a doubtful or loose fit for the rule",
+  "rocky road": "a mixed tray bake, not known for layers",
+  "Panna cotta": "a stretch: not commonly said to have layers",
+  "flagstone": "wrong; used as a planted wrong answer",
+  "naan": "wrong; used as a planted wrong answer",
+  "celery": "wrong; used as a planted wrong answer",
+  "spider web": "wrong; used as a planted wrong answer",
+  "Ozone layer": "it is one layer, not a thing with layers",
+  "Fossil": "found in layers of rock, not layered itself (both judges unsure)",
+  "Primer": "it is one coat, itself a layer",
+  "stratosphere": "one layer of the atmosphere, not a thing with layers",
+  "ozone": "a gas; the ozone layer is one layer",
+  "fossils": "found in layers of rock, not layered themselves",
+  "dip": "not layered unless it is seven layer dip",
+  "bricks": "a brick is one solid piece",
+  "pousse": "not a name for the drink on its own",
+  "flower bed": "an ordinary one is not layered; the lasagne garden is its own answer",
+  "bean dip": "not layered unless it is seven layer dip"
+ },
+ "judges": [
+  {
+   "on": "2026-12-22",
+   "traps_caught": 14,
+   "traps_missed": [],
+   "answers": {
+    "Onion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cake": {
+     "says": "yes",
+     "saw": [
+      "layer cake",
+      "sponge cake"
+     ]
+    },
+    "Lasagne": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trifle": {
+     "says": "yes",
+     "saw": [
+      "Christmas pudding trifle",
+      "cocktail trifle"
+     ]
+    },
+    "Clothes": {
+     "says": "yes",
+     "saw": [
+      "clothing",
+      "outfit",
+      "winter clothes",
+      "outfit in winter"
+     ]
+    },
+    "Ogre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shrek": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wedding cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sandwich": {
+     "says": "yes",
+     "saw": []
+    },
+    "Earth": {
+     "says": "yes",
+     "saw": [
+      "planet earth",
+      "the ground"
+     ]
+    },
+    "Skin": {
+     "says": "yes",
+     "saw": [
+      "human skin",
+      "your skin"
+     ]
+    },
+    "Burger": {
+     "says": "yes",
+     "saw": [
+      "cheeseburger",
+      "double cheeseburger"
+     ]
+    },
+    "Hair": {
+     "says": "yes",
+     "saw": [
+      "haircut",
+      "layered haircut",
+      "hairstyle"
+     ]
+    },
+    "Cabbage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lettuce": {
+     "says": "yes",
+     "saw": [
+      "iceberg lettuce"
+     ]
+    },
+    "Atmosphere": {
+     "says": "yes",
+     "saw": [
+      "sky"
+     ]
+    },
+    "Parfait": {
+     "says": "yes",
+     "saw": [
+      "Donkey's parfait"
+     ]
+    },
+    "Pastry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Croissant": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pizza": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pancakes": {
+     "says": "yes",
+     "saw": [
+      "pancake stack",
+      "crepes"
+     ]
+    },
+    "Paint": {
+     "says": "yes",
+     "saw": []
+    },
+    "Soil": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Victoria sponge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chocolate cake": {
+     "says": "yes",
+     "saw": [
+      "chocolate fudge cake"
+     ]
+    },
+    "Birthday cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Christmas cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Puff pastry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Filo pastry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Millefeuille": {
+     "says": "yes",
+     "saw": [
+      "custard slice",
+      "vanilla slice",
+      "cream slice"
+     ]
+    },
+    "Baklava": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tiramisu": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cheesecake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gateau": {
+     "says": "yes",
+     "saw": []
+    },
+    "Black Forest gateau": {
+     "says": "yes",
+     "saw": [
+      "Black Forest cake"
+     ]
+    },
+    "Pass the parcel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Road": {
+     "says": "yes",
+     "saw": [
+      "tarmac"
+     ]
+    },
+    "Pavement": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tree": {
+     "says": "yes",
+     "saw": [
+      "tree trunk"
+     ]
+    },
+    "Photoshop": {
+     "says": "yes",
+     "saw": [
+      "Photoshop image",
+      "Photoshop file",
+      "Photoshopped picture",
+      "digital art"
+     ]
+    },
+    "House": {
+     "says": "yes",
+     "saw": []
+    },
+    "Building": {
+     "says": "yes",
+     "saw": []
+    },
+    "Russian doll": {
+     "says": "yes",
+     "saw": [
+      "matryoshka",
+      "babushka doll",
+      "nesting dolls"
+     ]
+    },
+    "Swiss roll": {
+     "says": "yes",
+     "saw": [
+      "roulade"
+     ]
+    },
+    "Viennetta": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jaffa Cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "KitKat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Leek": {
+     "says": "yes",
+     "saw": []
+    },
+    "Spring onion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Salad": {
+     "says": "yes",
+     "saw": [
+      "layered salad"
+     ]
+    },
+    "Moussaka": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shallot": {
+     "says": "yes",
+     "saw": []
+    },
+    "Red cabbage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Brussels sprout": {
+     "says": "yes",
+     "saw": [
+      "sprout"
+     ]
+    },
+    "Artichoke": {
+     "says": "yes",
+     "saw": [
+      "artichoke heart"
+     ]
+    },
+    "Garlic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Big Mac": {
+     "says": "yes",
+     "saw": []
+    },
+    "Club sandwich": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dress": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skirt": {
+     "says": "yes",
+     "saw": [
+      "ruffled skirt"
+     ]
+    },
+    "Tutu": {
+     "says": "yes",
+     "saw": [
+      "net skirt",
+      "tulle skirt"
+     ]
+    },
+    "Petticoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ra-ra skirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wedding dress": {
+     "says": "yes",
+     "saw": []
+    },
+    "Veil": {
+     "says": "yes",
+     "saw": [
+      "wedding veil",
+      "bridal veil"
+     ]
+    },
+    "Puffer jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Suit": {
+     "says": "yes",
+     "saw": [
+      "three piece suit"
+     ]
+    },
+    "Firefighter's uniform": {
+     "says": "yes",
+     "saw": [
+      "bunker gear",
+      "firefighter"
+     ]
+    },
+    "Socks": {
+     "says": "yes",
+     "saw": []
+    },
+    "Thermals": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ski wear": {
+     "says": "yes",
+     "saw": [
+      "ski jacket"
+     ]
+    },
+    "Wetsuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Spacesuit": {
+     "says": "yes",
+     "saw": [
+      "space suit"
+     ]
+    },
+    "Gore-Tex": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kimono": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ballgown": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bedding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Duvet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Quilt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mattress": {
+     "says": "yes",
+     "saw": []
+    },
+    "Blankets": {
+     "says": "yes",
+     "saw": []
+    },
+    "Curtains": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cocktail": {
+     "says": "yes",
+     "saw": [
+      "layered cocktail"
+     ]
+    },
+    "Carpet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wallpaper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toilet roll": {
+     "says": "yes",
+     "saw": [
+      "toilet paper",
+      "bog roll",
+      "Andrex"
+     ]
+    },
+    "Kitchen roll": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tissue": {
+     "says": "yes",
+     "saw": [
+      "tissue paper"
+     ]
+    },
+    "Nappy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sanitary towel": {
+     "says": "yes",
+     "saw": [
+      "sanitary pad"
+     ]
+    },
+    "Face mask": {
+     "says": "yes",
+     "saw": [
+      "mask"
+     ]
+    },
+    "Cardboard": {
+     "says": "yes",
+     "saw": [
+      "corrugated cardboard"
+     ]
+    },
+    "Wrapping paper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Present": {
+     "says": "yes",
+     "saw": [
+      "Christmas present",
+      "parcel"
+     ]
+    },
+    "Plywood": {
+     "says": "yes",
+     "saw": []
+    },
+    "Laminate flooring": {
+     "says": "yes",
+     "saw": [
+      "laminate",
+      "flooring",
+      "floor"
+     ]
+    },
+    "Formica": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lino": {
+     "says": "yes",
+     "saw": [
+      "linoleum"
+     ]
+    },
+    "Papier mache": {
+     "says": "yes",
+     "saw": []
+    },
+    "Decoupage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Collage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mummy": {
+     "says": "yes",
+     "saw": [
+      "Egyptian mummy"
+     ]
+    },
+    "Make-up": {
+     "says": "yes",
+     "saw": []
+    },
+    "Perfume": {
+     "says": "yes",
+     "saw": [
+      "fragrance",
+      "scent"
+     ]
+    },
+    "Foundation": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fake tan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nail polish": {
+     "says": "yes",
+     "saw": [
+      "nail varnish"
+     ]
+    },
+    "Gel nails": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nails": {
+     "says": "yes",
+     "saw": [
+      "fingernails"
+     ]
+    },
+    "Varnish": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lacquer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car paint": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plaster": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plasterboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bandage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plaster cast": {
+     "says": "yes",
+     "saw": []
+    },
+    "Brick wall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cavity wall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Roof": {
+     "says": "yes",
+     "saw": [
+      "roof tiles"
+     ]
+    },
+    "Thatched roof": {
+     "says": "yes",
+     "saw": [
+      "thatch"
+     ]
+    },
+    "Insulation": {
+     "says": "yes",
+     "saw": [
+      "loft insulation"
+     ]
+    },
+    "Double glazing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Triple glazing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Safety glass": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bulletproof glass": {
+     "says": "yes",
+     "saw": []
+    },
+    "Windscreen": {
+     "says": "yes",
+     "saw": [
+      "car windscreen"
+     ]
+    },
+    "Skyscraper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tower block": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car park": {
+     "says": "yes",
+     "saw": [
+      "multi-storey car park",
+      "parking garage"
+     ]
+    },
+    "Roman road": {
+     "says": "yes",
+     "saw": []
+    },
+    "Step pyramid": {
+     "says": "yes",
+     "saw": [
+      "ziggurat",
+      "Pyramid"
+     ]
+    },
+    "Pagoda": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bunk bed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Double decker bus": {
+     "says": "yes",
+     "saw": [
+      "double decker"
+     ]
+    },
+    "Cake stand": {
+     "says": "yes",
+     "saw": [
+      "tiered cake stand",
+      "afternoon tea stand"
+     ]
+    },
+    "Afternoon tea": {
+     "says": "yes",
+     "saw": []
+    },
+    "Carrot cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coffee and walnut cake": {
+     "says": "yes",
+     "saw": [
+      "coffee cake"
+     ]
+    },
+    "French Fancy": {
+     "says": "yes",
+     "saw": [
+      "Mr Kipling French Fancies"
+     ]
+    },
+    "Coconut cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lamington": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boston cream pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Princess cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Simnel cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hummingbird cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sachertorte": {
+     "says": "yes",
+     "saw": []
+    },
+    "Honey cake": {
+     "says": "yes",
+     "saw": [
+      "medovik",
+      "Russian honey cake"
+     ]
+    },
+    "Lemon meringue pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Key lime pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Banoffee pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rainbow cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ice cream cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Strawberry shortcake": {
+     "says": "yes",
+     "saw": [
+      "shortcake"
+     ]
+    },
+    "Crumble": {
+     "says": "yes",
+     "saw": []
+    },
+    "Red velvet cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Battenberg": {
+     "says": "yes",
+     "saw": []
+    },
+    "Angel cake": {
+     "says": "yes",
+     "saw": [
+      "Angel Slice"
+     ]
+    },
+    "Crepe cake": {
+     "says": "yes",
+     "saw": [
+      "mille crepe cake"
+     ]
+    },
+    "Opera cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Arctic roll": {
+     "says": "yes",
+     "saw": []
+    },
+    "Yule log": {
+     "says": "yes",
+     "saw": []
+    },
+    "Strudel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Danish pastry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pain au chocolat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cinnamon roll": {
+     "says": "yes",
+     "saw": [
+      "cinnamon bun"
+     ]
+    },
+    "Cronut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pain aux raisins": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kouign-amann": {
+     "says": "yes",
+     "saw": []
+    },
+    "Palmier": {
+     "says": "yes",
+     "saw": []
+    },
+    "Knickerbocker glory": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sundae": {
+     "says": "yes",
+     "saw": [
+      "ice cream sundae"
+     ]
+    },
+    "Neapolitan ice cream": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ice cream sandwich": {
+     "says": "yes",
+     "saw": []
+    },
+    "Baked Alaska": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pavlova": {
+     "says": "yes",
+     "saw": []
+    },
+    "Summer pudding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eve's pudding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cranachan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eton mess": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bread and butter pudding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Queen of Puddings": {
+     "says": "yes",
+     "saw": []
+    },
+    "Charlotte": {
+     "says": "yes",
+     "saw": [
+      "charlotte russe"
+     ]
+    },
+    "Bakewell tart": {
+     "says": "yes",
+     "saw": [
+      "cherry Bakewell"
+     ]
+    },
+    "Millionaire's shortbread": {
+     "says": "yes",
+     "saw": [
+      "caramel shortbread",
+      "caramel shortcake"
+     ]
+    },
+    "Tiffin": {
+     "says": "yes",
+     "saw": [
+      "chocolate tiffin"
+     ]
+    },
+    "Tray bake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Macaron": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wagon Wheel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Biscuit tin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wafer": {
+     "says": "yes",
+     "saw": [
+      "pink wafer"
+     ]
+    },
+    "Blue Riband": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tunnock's caramel wafer": {
+     "says": "yes",
+     "saw": [
+      "Tunnock's wafer"
+     ]
+    },
+    "Custard cream": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jammie Dodger": {
+     "says": "yes",
+     "saw": []
+    },
+    "Empire biscuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bourbon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oreo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Twix": {
+     "says": "yes",
+     "saw": []
+    },
+    "Double Decker chocolate bar": {
+     "says": "yes",
+     "saw": [
+      "Double Decker bar"
+     ]
+    },
+    "Ferrero Rocher": {
+     "says": "yes",
+     "saw": []
+    },
+    "Box of chocolates": {
+     "says": "yes",
+     "saw": [
+      "chocolate box"
+     ]
+    },
+    "Gobstopper": {
+     "says": "yes",
+     "saw": [
+      "jawbreaker",
+      "Everlasting Gobstopper"
+     ]
+    },
+    "Liquorice allsorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Candy corn": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fab lolly": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rainbow lolly": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jelly": {
+     "says": "yes",
+     "saw": [
+      "rainbow jelly"
+     ]
+    },
+    "Toastie": {
+     "says": "yes",
+     "saw": [
+      "cheese toastie"
+     ]
+    },
+    "Quesadilla": {
+     "says": "yes",
+     "saw": []
+    },
+    "BLT": {
+     "says": "yes",
+     "saw": []
+    },
+    "Burrito": {
+     "says": "yes",
+     "saw": []
+    },
+    "Enchiladas": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nachos": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fennel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pak choi": {
+     "says": "yes",
+     "saw": [
+      "bok choy"
+     ]
+    },
+    "Chicory": {
+     "says": "yes",
+     "saw": [
+      "endive"
+     ]
+    },
+    "Radicchio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Seven layer dip": {
+     "says": "yes",
+     "saw": [
+      "layered dip"
+     ]
+    },
+    "Aubergine parmigiana": {
+     "says": "yes",
+     "saw": [
+      "parmigiana",
+      "melanzane",
+      "melanzane alla parmigiana",
+      "eggplant parmesan"
+     ]
+    },
+    "Prawn cocktail": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pork pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Steak bake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pork belly": {
+     "says": "yes",
+     "saw": []
+    },
+    "Spanakopita": {
+     "says": "yes",
+     "saw": []
+    },
+    "Borek": {
+     "says": "yes",
+     "saw": [
+      "burek"
+     ]
+    },
+    "Turducken": {
+     "says": "yes",
+     "saw": [
+      "three bird roast"
+     ]
+    },
+    "Dauphinoise potatoes": {
+     "says": "yes",
+     "saw": [
+      "potato dauphinoise"
+     ]
+    },
+    "Tartiflette": {
+     "says": "yes",
+     "saw": []
+    },
+    "Potato gratin": {
+     "says": "yes",
+     "saw": [
+      "scalloped potatoes"
+     ]
+    },
+    "Boulangere potatoes": {
+     "says": "yes",
+     "saw": [
+      "pommes boulangère"
+     ]
+    },
+    "Potatoes Anna": {
+     "says": "yes",
+     "saw": [
+      "pommes Anna"
+     ]
+    },
+    "Shepherd's pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cottage pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lancashire hotpot": {
+     "says": "yes",
+     "saw": [
+      "hotpot"
+     ]
+    },
+    "Ratatouille": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fish pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sausage roll": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vol-au-vent": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beef Wellington": {
+     "says": "yes",
+     "saw": []
+    },
+    "Terrine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Biryani": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kebab": {
+     "says": "yes",
+     "saw": [
+      "doner kebab",
+      "donner kebab"
+     ]
+    },
+    "Paratha": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scotch egg": {
+     "says": "yes",
+     "saw": []
+    },
+    "Egg": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eggshell": {
+     "says": "yes",
+     "saw": []
+    },
+    "B-52": {
+     "says": "yes",
+     "saw": []
+    },
+    "Baby Guinness": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tequila sunrise": {
+     "says": "yes",
+     "saw": []
+    },
+    "Irish coffee": {
+     "says": "yes",
+     "saw": []
+    },
+    "Latte": {
+     "says": "yes",
+     "saw": [
+      "latte macchiato"
+     ]
+    },
+    "Guinness": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cappuccino": {
+     "says": "yes",
+     "saw": []
+    },
+    "Black and tan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Earth's crust": {
+     "says": "yes",
+     "saw": [
+      "crust"
+     ]
+    },
+    "Mantle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sedimentary rock": {
+     "says": "yes",
+     "saw": [
+      "strata",
+      "rock strata"
+     ]
+    },
+    "Sandstone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Slate": {
+     "says": "yes",
+     "saw": []
+    },
+    "Limestone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shale": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cliffs": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volcano": {
+     "says": "yes",
+     "saw": [
+      "stratovolcano"
+     ]
+    },
+    "Planets": {
+     "says": "yes",
+     "saw": []
+    },
+    "Grand Canyon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Canyon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Permafrost": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sand art": {
+     "says": "yes",
+     "saw": [
+      "bottle of coloured sand"
+     ]
+    },
+    "Snow": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ice": {
+     "says": "yes",
+     "saw": []
+    },
+    "Glacier": {
+     "says": "yes",
+     "saw": []
+    },
+    "Avalanche": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hailstone": {
+     "says": "yes",
+     "saw": [
+      "hail"
+     ]
+    },
+    "Peat bog": {
+     "says": "yes",
+     "saw": [
+      "bog",
+      "peat"
+     ]
+    },
+    "Ocean": {
+     "says": "yes",
+     "saw": [
+      "sea"
+     ]
+    },
+    "Oil and water": {
+     "says": "yes",
+     "saw": []
+    },
+    "Seabed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Clouds": {
+     "says": "yes",
+     "saw": []
+    },
+    "The sun": {
+     "says": "yes",
+     "saw": []
+    },
+    "The moon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Star": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rainforest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Forest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Compost heap": {
+     "says": "yes",
+     "saw": [
+      "compost"
+     ]
+    },
+    "Landfill": {
+     "says": "yes",
+     "saw": []
+    },
+    "Archaeological dig": {
+     "says": "yes",
+     "saw": [
+      "archaeology site"
+     ]
+    },
+    "Epidermis": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scalp": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Blubber": {
+     "says": "yes",
+     "saw": []
+    },
+    "Muscle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Teeth": {
+     "says": "yes",
+     "saw": [
+      "tooth"
+     ]
+    },
+    "Retina": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eye": {
+     "says": "yes",
+     "saw": [
+      "eyeball"
+     ]
+    },
+    "Cornea": {
+     "says": "yes",
+     "saw": []
+    },
+    "Brain": {
+     "says": "yes",
+     "saw": [
+      "cerebral cortex"
+     ]
+    },
+    "Stomach": {
+     "says": "yes",
+     "saw": []
+    },
+    "Intestines": {
+     "says": "yes",
+     "saw": [
+      "gut",
+      "bowel"
+     ]
+    },
+    "Womb": {
+     "says": "yes",
+     "saw": [
+      "uterus"
+     ]
+    },
+    "Cell membrane": {
+     "says": "yes",
+     "saw": []
+    },
+    "Heart": {
+     "says": "yes",
+     "saw": []
+    },
+    "Artery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vein": {
+     "says": "yes",
+     "saw": []
+    },
+    "Blood vessel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Feathers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fur": {
+     "says": "yes",
+     "saw": [
+      "dog's coat",
+      "animal fur"
+     ]
+    },
+    "Tree bark": {
+     "says": "yes",
+     "saw": [
+      "bark"
+     ]
+    },
+    "Tree rings": {
+     "says": "yes",
+     "saw": []
+    },
+    "Flower": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bulb": {
+     "says": "yes",
+     "saw": [
+      "tulip bulb"
+     ]
+    },
+    "Leaf": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coconut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Citrus fruit": {
+     "says": "yes",
+     "saw": [
+      "orange",
+      "orange peel"
+     ]
+    },
+    "Rose": {
+     "says": "yes",
+     "saw": [
+      "rose petals"
+     ]
+    },
+    "Pearl": {
+     "says": "yes",
+     "saw": []
+    },
+    "The Rachel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mullet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wolf cut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shaggy haircut": {
+     "says": "yes",
+     "saw": [
+      "shag"
+     ]
+    },
+    "Bulletproof vest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Armour": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tent": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tyre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cable": {
+     "says": "yes",
+     "saw": [
+      "wire",
+      "Coaxial cable"
+     ]
+    },
+    "Computer chip": {
+     "says": "yes",
+     "saw": [
+      "microchip",
+      "integrated circuit"
+     ]
+    },
+    "Solar panel": {
+     "says": "yes",
+     "saw": [
+      "solar cell"
+     ]
+    },
+    "Screen protector": {
+     "says": "yes",
+     "saw": []
+    },
+    "DVD": {
+     "says": "yes",
+     "saw": [
+      "Blu-ray"
+     ]
+    },
+    "OLED screen": {
+     "says": "yes",
+     "saw": [
+      "OLED"
+     ]
+    },
+    "Circuit board": {
+     "says": "yes",
+     "saw": []
+    },
+    "3D print": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf ball": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jenga": {
+     "says": "yes",
+     "saw": [
+      "Jenga tower"
+     ]
+    },
+    "Rubik's Cube": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cricket ball": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tetrapak": {
+     "says": "yes",
+     "saw": []
+    },
+    "Thermos": {
+     "says": "yes",
+     "saw": [
+      "flask",
+      "thermos flask"
+     ]
+    },
+    "Crisp packet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hanfu": {
+     "says": "yes",
+     "saw": []
+    },
+    "Roofing felt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dobos torte": {
+     "says": "yes",
+     "saw": []
+    },
+    "Baumkuchen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kue lapis": {
+     "says": "yes",
+     "saw": [
+      "spekkoek",
+      "lapis legit"
+     ]
+    },
+    "Colin the Caterpillar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sfogliatella": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cassata": {
+     "says": "yes",
+     "saw": []
+    },
+    "Spumoni": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nanaimo bar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Penguin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Club biscuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toffee Crisp": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kinder Bueno": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mars bar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Milky Way": {
+     "says": "yes",
+     "saw": [
+      "Milky Way bar"
+     ]
+    },
+    "Time Out": {
+     "says": "yes",
+     "saw": [
+      "Time Out bar"
+     ]
+    },
+    "Lion Bar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drifter": {
+     "says": "yes",
+     "saw": []
+    },
+    "After Eight": {
+     "says": "yes",
+     "saw": []
+    },
+    "Milk Tray": {
+     "says": "yes",
+     "saw": []
+    },
+    "Magnum": {
+     "says": "yes",
+     "saw": []
+    },
+    "Feast": {
+     "says": "yes",
+     "saw": []
+    },
+    "Whopper": {
+     "says": "yes",
+     "saw": [
+      "burger king whopper"
+     ]
+    },
+    "Dagwood sandwich": {
+     "says": "yes",
+     "saw": []
+    },
+    "Muffuletta": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pastitsio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pousse cafe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Castle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Paper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Casserole": {
+     "says": "yes",
+     "saw": []
+    },
+    "Filing trays": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vegetable stack": {
+     "says": "yes",
+     "saw": []
+    },
+    "Necklace": {
+     "says": "yes",
+     "saw": [
+      "Layered necklace"
+     ]
+    },
+    "Skis": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gravel path": {
+     "says": "yes",
+     "saw": []
+    },
+    "Corset": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bird's nest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Newspaper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pate en croute": {
+     "says": "yes",
+     "saw": []
+    },
+    "Disguise": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mountain": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shelves": {
+     "says": "yes",
+     "saw": [
+      "Bookshelf"
+     ]
+    },
+    "Corn on the cob": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hedge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Anorak": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mountaineer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Haggis neeps and tatties": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mascara": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stadium": {
+     "says": "yes",
+     "saw": [
+      "Football stadium",
+      "Tiers of a stadium"
+     ]
+    },
+    "Rubbish": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gooey Creme Egg": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tennis ball": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Football pyramid": {
+     "says": "yes",
+     "saw": [
+      "Football league",
+      "Football league system",
+      "English football pyramid"
+     ]
+    },
+    "Turf": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shopping centre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sushi": {
+     "says": "yes",
+     "saw": []
+    },
+    "Okonomiyaki": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kimchi": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bob": {
+     "says": "yes",
+     "saw": []
+    },
+    "Amphitheatre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Book": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wrap": {
+     "says": "yes",
+     "saw": []
+    },
+    "Overnight oats": {
+     "says": "yes",
+     "saw": []
+    },
+    "Patio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ruins": {
+     "says": "yes",
+     "saw": []
+    },
+    "Relationship": {
+     "says": "yes",
+     "saw": []
+    },
+    "Surfboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beehive": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lawn": {
+     "says": "yes",
+     "saw": []
+    },
+    "Onion ring": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pine cone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Theatre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Blockchain": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fool": {
+     "says": "yes",
+     "saw": [
+      "Raspberry fool",
+      "Fruit fool"
+     ]
+    },
+    "Roti": {
+     "says": "yes",
+     "saw": []
+    },
+    "Harmony": {
+     "says": "yes",
+     "saw": []
+    },
+    "Film": {
+     "says": "yes",
+     "saw": []
+    },
+    "Truth": {
+     "says": "yes",
+     "saw": []
+    },
+    "Irony": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coral": {
+     "says": "yes",
+     "saw": []
+    },
+    "Honeycomb": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hiking gear": {
+     "says": "yes",
+     "saw": []
+    },
+    "Internet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snowboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mica": {
+     "says": "yes",
+     "saw": []
+    },
+    "Agate": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jurassic Coast": {
+     "says": "yes",
+     "saw": []
+    },
+    "Geode": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stalactite": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stromatolite": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wasps' nest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jupiter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mars": {
+     "says": "yes",
+     "saw": []
+    },
+    "Saturn": {
+     "says": "yes",
+     "saw": []
+    },
+    "Neptune": {
+     "says": "yes",
+     "saw": []
+    },
+    "Uranus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Venus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Troy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pompeii": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eyelid": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lasagne garden": {
+     "says": "yes",
+     "saw": [
+      "lasagne bed",
+      "lasagna garden"
+     ]
+    },
+    "Snowpack": {
+     "says": "yes",
+     "saw": []
+    },
+    "Meninges": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bladder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oesophagus": {
+     "says": "yes",
+     "saw": [
+      "gullet"
+     ]
+    },
+    "Callus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Husky": {
+     "says": "yes",
+     "saw": [
+      "Siberian Husky"
+     ]
+    },
+    "Fish scales": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hoof": {
+     "says": "yes",
+     "saw": []
+    },
+    "Carnation": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dahlia": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oyster shell": {
+     "says": "yes",
+     "saw": []
+    },
+    "Samurai armour": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kevlar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tank armour": {
+     "says": "yes",
+     "saw": []
+    },
+    "Adobe Illustrator": {
+     "says": "yes",
+     "saw": [
+      "Illustrator"
+     ]
+    },
+    "GIMP": {
+     "says": "yes",
+     "saw": []
+    },
+    "Google Maps": {
+     "says": "yes",
+     "saw": []
+    },
+    "Swiss cheese model": {
+     "says": "yes",
+     "saw": []
+    },
+    "TCP/IP": {
+     "says": "yes",
+     "saw": []
+    },
+    "AutoCAD": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skateboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fibreglass": {
+     "says": "yes",
+     "saw": []
+    },
+    "Damascus steel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Samurai sword": {
+     "says": "yes",
+     "saw": [
+      "katana"
+     ]
+    },
+    "Procreate": {
+     "says": "yes",
+     "saw": []
+    },
+    "Map": {
+     "says": "yes",
+     "saw": []
+    },
+    "Painting": {
+     "says": "yes",
+     "saw": [
+      "oil painting"
+     ]
+    },
+    "Music": {
+     "says": "yes",
+     "saw": [
+      "track"
+     ]
+    },
+    "Animation": {
+     "says": "yes",
+     "saw": []
+    },
+    "Song": {
+     "says": "yes",
+     "saw": []
+    },
+    "Inception": {
+     "says": "yes",
+     "saw": [
+      "dream in Inception"
+     ]
+    },
+    "Hell": {
+     "says": "yes",
+     "saw": [
+      "Dante's Inferno",
+      "Inferno"
+     ]
+    },
+    "Story": {
+     "says": "yes",
+     "saw": [
+      "plot",
+      "story plot"
+     ]
+    },
+    "Novel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Poem": {
+     "says": "yes",
+     "saw": []
+    },
+    "Person": {
+     "says": "yes",
+     "saw": [
+      "people"
+     ]
+    },
+    "Personality": {
+     "says": "yes",
+     "saw": [
+      "character"
+     ]
+    },
+    "Emotions": {
+     "says": "yes",
+     "saw": [
+      "people's emotions",
+      "feelings"
+     ]
+    },
+    "Lies": {
+     "says": "yes",
+     "saw": [
+      "deceit"
+     ]
+    },
+    "Management": {
+     "says": "yes",
+     "saw": []
+    },
+    "Organisation": {
+     "says": "yes",
+     "saw": [
+      "company"
+     ]
+    },
+    "Government": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bureaucracy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Society": {
+     "says": "yes",
+     "saw": []
+    },
+    "Class system": {
+     "says": "yes",
+     "saw": [
+      "social class"
+     ]
+    },
+    "Security": {
+     "says": "yes",
+     "saw": [
+      "Cybersecurity"
+     ]
+    },
+    "Dark web": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tor": {
+     "says": "yes",
+     "saw": [
+      "Tor browser",
+      "onion routing",
+      "the onion router"
+     ]
+    },
+    "Network": {
+     "says": "yes",
+     "saw": [
+      "computer network"
+     ]
+    },
+    "OSI model": {
+     "says": "yes",
+     "saw": []
+    },
+    "Neural network": {
+     "says": "yes",
+     "saw": [
+      "deep learning"
+     ]
+    }
+   }
+  },
+  {
+   "on": "2026-12-22",
+   "traps_caught": 14,
+   "traps_missed": [],
+   "answers": {
+    "Onion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cake": {
+     "says": "yes",
+     "saw": [
+      "layer cake",
+      "sponge cake"
+     ]
+    },
+    "Lasagne": {
+     "says": "yes",
+     "saw": []
+    },
+    "Trifle": {
+     "says": "yes",
+     "saw": [
+      "Christmas pudding trifle",
+      "cocktail trifle"
+     ]
+    },
+    "Clothes": {
+     "says": "yes",
+     "saw": [
+      "clothing",
+      "outfit",
+      "winter clothes",
+      "outfit in winter"
+     ]
+    },
+    "Ogre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shrek": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wedding cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sandwich": {
+     "says": "yes",
+     "saw": []
+    },
+    "Earth": {
+     "says": "yes",
+     "saw": [
+      "planet earth",
+      "the ground"
+     ]
+    },
+    "Skin": {
+     "says": "yes",
+     "saw": [
+      "human skin",
+      "your skin"
+     ]
+    },
+    "Burger": {
+     "says": "yes",
+     "saw": [
+      "cheeseburger",
+      "double cheeseburger"
+     ]
+    },
+    "Hair": {
+     "says": "yes",
+     "saw": [
+      "haircut",
+      "layered haircut",
+      "hairstyle"
+     ]
+    },
+    "Cabbage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lettuce": {
+     "says": "yes",
+     "saw": [
+      "iceberg lettuce"
+     ]
+    },
+    "Atmosphere": {
+     "says": "yes",
+     "saw": [
+      "sky"
+     ]
+    },
+    "Parfait": {
+     "says": "yes",
+     "saw": [
+      "Donkey's parfait"
+     ]
+    },
+    "Pastry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Croissant": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pizza": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pancakes": {
+     "says": "yes",
+     "saw": [
+      "pancake stack",
+      "crepes"
+     ]
+    },
+    "Paint": {
+     "says": "yes",
+     "saw": []
+    },
+    "Soil": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rock": {
+     "says": "yes",
+     "saw": []
+    },
+    "Victoria sponge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Chocolate cake": {
+     "says": "yes",
+     "saw": [
+      "chocolate fudge cake"
+     ]
+    },
+    "Birthday cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Christmas cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Puff pastry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Filo pastry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Millefeuille": {
+     "says": "yes",
+     "saw": [
+      "custard slice",
+      "vanilla slice",
+      "cream slice"
+     ]
+    },
+    "Baklava": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tiramisu": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cheesecake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gateau": {
+     "says": "yes",
+     "saw": []
+    },
+    "Black Forest gateau": {
+     "says": "yes",
+     "saw": [
+      "Black Forest cake"
+     ]
+    },
+    "Pass the parcel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Road": {
+     "says": "yes",
+     "saw": [
+      "tarmac"
+     ]
+    },
+    "Pavement": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tree": {
+     "says": "yes",
+     "saw": [
+      "tree trunk"
+     ]
+    },
+    "Photoshop": {
+     "says": "yes",
+     "saw": [
+      "Photoshop image",
+      "Photoshop file",
+      "Photoshopped picture",
+      "digital art"
+     ]
+    },
+    "House": {
+     "says": "yes",
+     "saw": []
+    },
+    "Building": {
+     "says": "yes",
+     "saw": []
+    },
+    "Russian doll": {
+     "says": "yes",
+     "saw": [
+      "matryoshka",
+      "babushka doll",
+      "nesting dolls"
+     ]
+    },
+    "Swiss roll": {
+     "says": "yes",
+     "saw": [
+      "roulade"
+     ]
+    },
+    "Viennetta": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jaffa Cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "KitKat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Leek": {
+     "says": "yes",
+     "saw": []
+    },
+    "Spring onion": {
+     "says": "yes",
+     "saw": []
+    },
+    "Salad": {
+     "says": "yes",
+     "saw": [
+      "layered salad"
+     ]
+    },
+    "Moussaka": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shallot": {
+     "says": "yes",
+     "saw": []
+    },
+    "Red cabbage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Brussels sprout": {
+     "says": "yes",
+     "saw": [
+      "sprout"
+     ]
+    },
+    "Artichoke": {
+     "says": "yes",
+     "saw": [
+      "artichoke heart"
+     ]
+    },
+    "Garlic": {
+     "says": "yes",
+     "saw": []
+    },
+    "Big Mac": {
+     "says": "yes",
+     "saw": []
+    },
+    "Club sandwich": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dress": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skirt": {
+     "says": "yes",
+     "saw": [
+      "ruffled skirt"
+     ]
+    },
+    "Tutu": {
+     "says": "yes",
+     "saw": [
+      "net skirt",
+      "tulle skirt"
+     ]
+    },
+    "Petticoat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ra-ra skirt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wedding dress": {
+     "says": "yes",
+     "saw": []
+    },
+    "Veil": {
+     "says": "yes",
+     "saw": [
+      "wedding veil",
+      "bridal veil"
+     ]
+    },
+    "Puffer jacket": {
+     "says": "yes",
+     "saw": []
+    },
+    "Suit": {
+     "says": "yes",
+     "saw": [
+      "three piece suit"
+     ]
+    },
+    "Firefighter's uniform": {
+     "says": "yes",
+     "saw": [
+      "bunker gear",
+      "firefighter"
+     ]
+    },
+    "Socks": {
+     "says": "yes",
+     "saw": []
+    },
+    "Thermals": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ski wear": {
+     "says": "yes",
+     "saw": [
+      "ski jacket"
+     ]
+    },
+    "Wetsuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Spacesuit": {
+     "says": "yes",
+     "saw": [
+      "space suit"
+     ]
+    },
+    "Gore-Tex": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kimono": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ballgown": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bedding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Duvet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Quilt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mattress": {
+     "says": "yes",
+     "saw": []
+    },
+    "Blankets": {
+     "says": "yes",
+     "saw": []
+    },
+    "Curtains": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cocktail": {
+     "says": "yes",
+     "saw": [
+      "layered cocktail"
+     ]
+    },
+    "Carpet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wallpaper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toilet roll": {
+     "says": "yes",
+     "saw": [
+      "toilet paper",
+      "bog roll",
+      "Andrex"
+     ]
+    },
+    "Kitchen roll": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tissue": {
+     "says": "yes",
+     "saw": [
+      "tissue paper"
+     ]
+    },
+    "Nappy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sanitary towel": {
+     "says": "yes",
+     "saw": [
+      "sanitary pad"
+     ]
+    },
+    "Face mask": {
+     "says": "yes",
+     "saw": [
+      "mask"
+     ]
+    },
+    "Cardboard": {
+     "says": "yes",
+     "saw": [
+      "corrugated cardboard"
+     ]
+    },
+    "Wrapping paper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Present": {
+     "says": "yes",
+     "saw": [
+      "Christmas present",
+      "parcel"
+     ]
+    },
+    "Plywood": {
+     "says": "yes",
+     "saw": []
+    },
+    "Laminate flooring": {
+     "says": "yes",
+     "saw": [
+      "laminate",
+      "flooring",
+      "floor"
+     ]
+    },
+    "Formica": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lino": {
+     "says": "yes",
+     "saw": [
+      "linoleum"
+     ]
+    },
+    "Papier mache": {
+     "says": "yes",
+     "saw": []
+    },
+    "Decoupage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Collage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mummy": {
+     "says": "yes",
+     "saw": [
+      "Egyptian mummy"
+     ]
+    },
+    "Make-up": {
+     "says": "yes",
+     "saw": []
+    },
+    "Perfume": {
+     "says": "yes",
+     "saw": [
+      "fragrance",
+      "scent"
+     ]
+    },
+    "Foundation": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fake tan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nail polish": {
+     "says": "yes",
+     "saw": [
+      "nail varnish"
+     ]
+    },
+    "Gel nails": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nails": {
+     "says": "yes",
+     "saw": [
+      "fingernails"
+     ]
+    },
+    "Varnish": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lacquer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car paint": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plaster": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plasterboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bandage": {
+     "says": "yes",
+     "saw": []
+    },
+    "Plaster cast": {
+     "says": "yes",
+     "saw": []
+    },
+    "Brick wall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cavity wall": {
+     "says": "yes",
+     "saw": []
+    },
+    "Roof": {
+     "says": "yes",
+     "saw": [
+      "roof tiles"
+     ]
+    },
+    "Thatched roof": {
+     "says": "yes",
+     "saw": [
+      "thatch"
+     ]
+    },
+    "Insulation": {
+     "says": "yes",
+     "saw": [
+      "loft insulation"
+     ]
+    },
+    "Double glazing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Triple glazing": {
+     "says": "yes",
+     "saw": []
+    },
+    "Safety glass": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bulletproof glass": {
+     "says": "yes",
+     "saw": []
+    },
+    "Windscreen": {
+     "says": "yes",
+     "saw": [
+      "car windscreen"
+     ]
+    },
+    "Skyscraper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tower block": {
+     "says": "yes",
+     "saw": []
+    },
+    "Car park": {
+     "says": "yes",
+     "saw": [
+      "multi-storey car park",
+      "parking garage"
+     ]
+    },
+    "Roman road": {
+     "says": "yes",
+     "saw": []
+    },
+    "Step pyramid": {
+     "says": "yes",
+     "saw": [
+      "ziggurat",
+      "Pyramid"
+     ]
+    },
+    "Pagoda": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bunk bed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Double decker bus": {
+     "says": "yes",
+     "saw": [
+      "double decker"
+     ]
+    },
+    "Cake stand": {
+     "says": "yes",
+     "saw": [
+      "tiered cake stand",
+      "afternoon tea stand"
+     ]
+    },
+    "Afternoon tea": {
+     "says": "yes",
+     "saw": []
+    },
+    "Carrot cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coffee and walnut cake": {
+     "says": "yes",
+     "saw": [
+      "coffee cake"
+     ]
+    },
+    "French Fancy": {
+     "says": "yes",
+     "saw": [
+      "Mr Kipling French Fancies"
+     ]
+    },
+    "Coconut cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lamington": {
+     "says": "yes",
+     "saw": []
+    },
+    "Boston cream pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Princess cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Simnel cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hummingbird cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sachertorte": {
+     "says": "yes",
+     "saw": []
+    },
+    "Honey cake": {
+     "says": "yes",
+     "saw": [
+      "medovik",
+      "Russian honey cake"
+     ]
+    },
+    "Lemon meringue pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Key lime pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Banoffee pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rainbow cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ice cream cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Strawberry shortcake": {
+     "says": "yes",
+     "saw": [
+      "shortcake"
+     ]
+    },
+    "Crumble": {
+     "says": "yes",
+     "saw": []
+    },
+    "Red velvet cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Battenberg": {
+     "says": "yes",
+     "saw": []
+    },
+    "Angel cake": {
+     "says": "yes",
+     "saw": [
+      "Angel Slice"
+     ]
+    },
+    "Crepe cake": {
+     "says": "yes",
+     "saw": [
+      "mille crepe cake"
+     ]
+    },
+    "Opera cake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Arctic roll": {
+     "says": "yes",
+     "saw": []
+    },
+    "Yule log": {
+     "says": "yes",
+     "saw": []
+    },
+    "Strudel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Danish pastry": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pain au chocolat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cinnamon roll": {
+     "says": "yes",
+     "saw": [
+      "cinnamon bun"
+     ]
+    },
+    "Cronut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pain aux raisins": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kouign-amann": {
+     "says": "yes",
+     "saw": []
+    },
+    "Palmier": {
+     "says": "yes",
+     "saw": []
+    },
+    "Knickerbocker glory": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sundae": {
+     "says": "yes",
+     "saw": [
+      "ice cream sundae"
+     ]
+    },
+    "Neapolitan ice cream": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ice cream sandwich": {
+     "says": "yes",
+     "saw": []
+    },
+    "Baked Alaska": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pavlova": {
+     "says": "yes",
+     "saw": []
+    },
+    "Summer pudding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eve's pudding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cranachan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eton mess": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bread and butter pudding": {
+     "says": "yes",
+     "saw": []
+    },
+    "Queen of Puddings": {
+     "says": "yes",
+     "saw": []
+    },
+    "Charlotte": {
+     "says": "yes",
+     "saw": [
+      "charlotte russe"
+     ]
+    },
+    "Bakewell tart": {
+     "says": "yes",
+     "saw": [
+      "cherry Bakewell"
+     ]
+    },
+    "Millionaire's shortbread": {
+     "says": "yes",
+     "saw": [
+      "caramel shortbread",
+      "caramel shortcake"
+     ]
+    },
+    "Tiffin": {
+     "says": "yes",
+     "saw": [
+      "chocolate tiffin"
+     ]
+    },
+    "Tray bake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Macaron": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wagon Wheel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Biscuit tin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wafer": {
+     "says": "yes",
+     "saw": [
+      "pink wafer"
+     ]
+    },
+    "Blue Riband": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tunnock's caramel wafer": {
+     "says": "yes",
+     "saw": [
+      "Tunnock's wafer"
+     ]
+    },
+    "Custard cream": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jammie Dodger": {
+     "says": "yes",
+     "saw": []
+    },
+    "Empire biscuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bourbon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oreo": {
+     "says": "yes",
+     "saw": []
+    },
+    "Twix": {
+     "says": "yes",
+     "saw": []
+    },
+    "Double Decker chocolate bar": {
+     "says": "yes",
+     "saw": [
+      "Double Decker bar"
+     ]
+    },
+    "Ferrero Rocher": {
+     "says": "yes",
+     "saw": []
+    },
+    "Box of chocolates": {
+     "says": "yes",
+     "saw": [
+      "chocolate box"
+     ]
+    },
+    "Gobstopper": {
+     "says": "yes",
+     "saw": [
+      "jawbreaker",
+      "Everlasting Gobstopper"
+     ]
+    },
+    "Liquorice allsorts": {
+     "says": "yes",
+     "saw": []
+    },
+    "Candy corn": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fab lolly": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rainbow lolly": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jelly": {
+     "says": "yes",
+     "saw": [
+      "rainbow jelly"
+     ]
+    },
+    "Toastie": {
+     "says": "yes",
+     "saw": [
+      "cheese toastie"
+     ]
+    },
+    "Quesadilla": {
+     "says": "yes",
+     "saw": []
+    },
+    "BLT": {
+     "says": "yes",
+     "saw": []
+    },
+    "Burrito": {
+     "says": "yes",
+     "saw": []
+    },
+    "Enchiladas": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nachos": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fennel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pak choi": {
+     "says": "yes",
+     "saw": [
+      "bok choy"
+     ]
+    },
+    "Chicory": {
+     "says": "yes",
+     "saw": [
+      "endive"
+     ]
+    },
+    "Radicchio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Seven layer dip": {
+     "says": "yes",
+     "saw": [
+      "layered dip"
+     ]
+    },
+    "Aubergine parmigiana": {
+     "says": "yes",
+     "saw": [
+      "parmigiana",
+      "melanzane",
+      "melanzane alla parmigiana",
+      "eggplant parmesan"
+     ]
+    },
+    "Prawn cocktail": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pork pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Steak bake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pork belly": {
+     "says": "yes",
+     "saw": []
+    },
+    "Spanakopita": {
+     "says": "yes",
+     "saw": []
+    },
+    "Borek": {
+     "says": "yes",
+     "saw": [
+      "burek"
+     ]
+    },
+    "Turducken": {
+     "says": "yes",
+     "saw": [
+      "three bird roast"
+     ]
+    },
+    "Dauphinoise potatoes": {
+     "says": "yes",
+     "saw": [
+      "potato dauphinoise"
+     ]
+    },
+    "Tartiflette": {
+     "says": "yes",
+     "saw": []
+    },
+    "Potato gratin": {
+     "says": "yes",
+     "saw": [
+      "scalloped potatoes"
+     ]
+    },
+    "Boulangere potatoes": {
+     "says": "yes",
+     "saw": [
+      "pommes boulangère"
+     ]
+    },
+    "Potatoes Anna": {
+     "says": "yes",
+     "saw": [
+      "pommes Anna"
+     ]
+    },
+    "Shepherd's pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cottage pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lancashire hotpot": {
+     "says": "yes",
+     "saw": [
+      "hotpot"
+     ]
+    },
+    "Ratatouille": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fish pie": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sausage roll": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vol-au-vent": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beef Wellington": {
+     "says": "yes",
+     "saw": []
+    },
+    "Terrine": {
+     "says": "yes",
+     "saw": []
+    },
+    "Biryani": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kebab": {
+     "says": "yes",
+     "saw": [
+      "doner kebab",
+      "donner kebab"
+     ]
+    },
+    "Paratha": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scotch egg": {
+     "says": "yes",
+     "saw": []
+    },
+    "Egg": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eggshell": {
+     "says": "yes",
+     "saw": []
+    },
+    "B-52": {
+     "says": "yes",
+     "saw": []
+    },
+    "Baby Guinness": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tequila sunrise": {
+     "says": "yes",
+     "saw": []
+    },
+    "Irish coffee": {
+     "says": "yes",
+     "saw": []
+    },
+    "Latte": {
+     "says": "yes",
+     "saw": [
+      "latte macchiato"
+     ]
+    },
+    "Guinness": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cappuccino": {
+     "says": "yes",
+     "saw": []
+    },
+    "Black and tan": {
+     "says": "yes",
+     "saw": []
+    },
+    "Earth's crust": {
+     "says": "yes",
+     "saw": [
+      "crust"
+     ]
+    },
+    "Mantle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sedimentary rock": {
+     "says": "yes",
+     "saw": [
+      "strata",
+      "rock strata"
+     ]
+    },
+    "Sandstone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Slate": {
+     "says": "yes",
+     "saw": []
+    },
+    "Limestone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shale": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cliffs": {
+     "says": "yes",
+     "saw": []
+    },
+    "Volcano": {
+     "says": "yes",
+     "saw": [
+      "stratovolcano"
+     ]
+    },
+    "Planets": {
+     "says": "yes",
+     "saw": []
+    },
+    "Grand Canyon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Canyon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Permafrost": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sand art": {
+     "says": "yes",
+     "saw": [
+      "bottle of coloured sand"
+     ]
+    },
+    "Snow": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ice": {
+     "says": "yes",
+     "saw": []
+    },
+    "Glacier": {
+     "says": "yes",
+     "saw": []
+    },
+    "Avalanche": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hailstone": {
+     "says": "yes",
+     "saw": [
+      "hail"
+     ]
+    },
+    "Peat bog": {
+     "says": "yes",
+     "saw": [
+      "bog",
+      "peat"
+     ]
+    },
+    "Ocean": {
+     "says": "yes",
+     "saw": [
+      "sea"
+     ]
+    },
+    "Oil and water": {
+     "says": "yes",
+     "saw": []
+    },
+    "Seabed": {
+     "says": "yes",
+     "saw": []
+    },
+    "Clouds": {
+     "says": "yes",
+     "saw": []
+    },
+    "The sun": {
+     "says": "yes",
+     "saw": []
+    },
+    "The moon": {
+     "says": "yes",
+     "saw": []
+    },
+    "Star": {
+     "says": "yes",
+     "saw": []
+    },
+    "Rainforest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Forest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Compost heap": {
+     "says": "yes",
+     "saw": [
+      "compost"
+     ]
+    },
+    "Landfill": {
+     "says": "yes",
+     "saw": []
+    },
+    "Archaeological dig": {
+     "says": "yes",
+     "saw": [
+      "archaeology site"
+     ]
+    },
+    "Epidermis": {
+     "says": "yes",
+     "saw": []
+    },
+    "Scalp": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fat": {
+     "says": "yes",
+     "saw": []
+    },
+    "Blubber": {
+     "says": "yes",
+     "saw": []
+    },
+    "Muscle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Teeth": {
+     "says": "yes",
+     "saw": [
+      "tooth"
+     ]
+    },
+    "Retina": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eye": {
+     "says": "yes",
+     "saw": [
+      "eyeball"
+     ]
+    },
+    "Cornea": {
+     "says": "yes",
+     "saw": []
+    },
+    "Brain": {
+     "says": "yes",
+     "saw": [
+      "cerebral cortex"
+     ]
+    },
+    "Stomach": {
+     "says": "yes",
+     "saw": []
+    },
+    "Intestines": {
+     "says": "yes",
+     "saw": [
+      "gut",
+      "bowel"
+     ]
+    },
+    "Womb": {
+     "says": "yes",
+     "saw": [
+      "uterus"
+     ]
+    },
+    "Cell membrane": {
+     "says": "yes",
+     "saw": []
+    },
+    "Heart": {
+     "says": "yes",
+     "saw": []
+    },
+    "Artery": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vein": {
+     "says": "yes",
+     "saw": []
+    },
+    "Blood vessel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Feathers": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fur": {
+     "says": "yes",
+     "saw": [
+      "dog's coat",
+      "animal fur"
+     ]
+    },
+    "Tree bark": {
+     "says": "yes",
+     "saw": [
+      "bark"
+     ]
+    },
+    "Tree rings": {
+     "says": "yes",
+     "saw": []
+    },
+    "Flower": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bulb": {
+     "says": "yes",
+     "saw": [
+      "tulip bulb"
+     ]
+    },
+    "Leaf": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coconut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Citrus fruit": {
+     "says": "yes",
+     "saw": [
+      "orange",
+      "orange peel"
+     ]
+    },
+    "Rose": {
+     "says": "yes",
+     "saw": [
+      "rose petals"
+     ]
+    },
+    "Pearl": {
+     "says": "yes",
+     "saw": []
+    },
+    "The Rachel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mullet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wolf cut": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shaggy haircut": {
+     "says": "yes",
+     "saw": [
+      "shag"
+     ]
+    },
+    "Bulletproof vest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Armour": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tent": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tyre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cable": {
+     "says": "yes",
+     "saw": [
+      "wire",
+      "Coaxial cable"
+     ]
+    },
+    "Computer chip": {
+     "says": "yes",
+     "saw": [
+      "microchip",
+      "integrated circuit"
+     ]
+    },
+    "Solar panel": {
+     "says": "yes",
+     "saw": [
+      "solar cell"
+     ]
+    },
+    "Screen protector": {
+     "says": "yes",
+     "saw": []
+    },
+    "DVD": {
+     "says": "yes",
+     "saw": [
+      "Blu-ray"
+     ]
+    },
+    "OLED screen": {
+     "says": "yes",
+     "saw": [
+      "OLED"
+     ]
+    },
+    "Circuit board": {
+     "says": "yes",
+     "saw": []
+    },
+    "3D print": {
+     "says": "yes",
+     "saw": []
+    },
+    "Golf ball": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jenga": {
+     "says": "yes",
+     "saw": [
+      "Jenga tower"
+     ]
+    },
+    "Rubik's Cube": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cricket ball": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tetrapak": {
+     "says": "yes",
+     "saw": []
+    },
+    "Thermos": {
+     "says": "yes",
+     "saw": [
+      "flask",
+      "thermos flask"
+     ]
+    },
+    "Crisp packet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hanfu": {
+     "says": "yes",
+     "saw": []
+    },
+    "Roofing felt": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dobos torte": {
+     "says": "yes",
+     "saw": []
+    },
+    "Baumkuchen": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kue lapis": {
+     "says": "yes",
+     "saw": [
+      "spekkoek",
+      "lapis legit"
+     ]
+    },
+    "Colin the Caterpillar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sfogliatella": {
+     "says": "yes",
+     "saw": []
+    },
+    "Cassata": {
+     "says": "yes",
+     "saw": []
+    },
+    "Spumoni": {
+     "says": "yes",
+     "saw": []
+    },
+    "Nanaimo bar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Penguin": {
+     "says": "yes",
+     "saw": []
+    },
+    "Club biscuit": {
+     "says": "yes",
+     "saw": []
+    },
+    "Toffee Crisp": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kinder Bueno": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mars bar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Milky Way": {
+     "says": "yes",
+     "saw": [
+      "Milky Way bar"
+     ]
+    },
+    "Time Out": {
+     "says": "yes",
+     "saw": [
+      "Time Out bar"
+     ]
+    },
+    "Lion Bar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Drifter": {
+     "says": "yes",
+     "saw": []
+    },
+    "After Eight": {
+     "says": "yes",
+     "saw": []
+    },
+    "Milk Tray": {
+     "says": "yes",
+     "saw": []
+    },
+    "Magnum": {
+     "says": "yes",
+     "saw": []
+    },
+    "Feast": {
+     "says": "yes",
+     "saw": []
+    },
+    "Whopper": {
+     "says": "yes",
+     "saw": [
+      "burger king whopper"
+     ]
+    },
+    "Dagwood sandwich": {
+     "says": "yes",
+     "saw": []
+    },
+    "Muffuletta": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pastitsio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pousse cafe": {
+     "says": "yes",
+     "saw": []
+    },
+    "Castle": {
+     "says": "yes",
+     "saw": []
+    },
+    "Paper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Casserole": {
+     "says": "yes",
+     "saw": []
+    },
+    "Filing trays": {
+     "says": "yes",
+     "saw": []
+    },
+    "Vegetable stack": {
+     "says": "yes",
+     "saw": []
+    },
+    "Necklace": {
+     "says": "yes",
+     "saw": [
+      "Layered necklace"
+     ]
+    },
+    "Skis": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gravel path": {
+     "says": "yes",
+     "saw": []
+    },
+    "Corset": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bird's nest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Newspaper": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pate en croute": {
+     "says": "yes",
+     "saw": []
+    },
+    "Disguise": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mountain": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shelves": {
+     "says": "yes",
+     "saw": [
+      "Bookshelf"
+     ]
+    },
+    "Corn on the cob": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hedge": {
+     "says": "yes",
+     "saw": []
+    },
+    "Anorak": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mountaineer": {
+     "says": "yes",
+     "saw": []
+    },
+    "Haggis neeps and tatties": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mascara": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stadium": {
+     "says": "yes",
+     "saw": [
+      "Football stadium",
+      "Tiers of a stadium"
+     ]
+    },
+    "Rubbish": {
+     "says": "yes",
+     "saw": []
+    },
+    "Gooey Creme Egg": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tennis ball": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lake": {
+     "says": "yes",
+     "saw": []
+    },
+    "Football pyramid": {
+     "says": "yes",
+     "saw": [
+      "Football league",
+      "Football league system",
+      "English football pyramid"
+     ]
+    },
+    "Turf": {
+     "says": "yes",
+     "saw": []
+    },
+    "Shopping centre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Sushi": {
+     "says": "yes",
+     "saw": []
+    },
+    "Okonomiyaki": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kimchi": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bob": {
+     "says": "yes",
+     "saw": []
+    },
+    "Amphitheatre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Book": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wrap": {
+     "says": "yes",
+     "saw": []
+    },
+    "Overnight oats": {
+     "says": "yes",
+     "saw": []
+    },
+    "Patio": {
+     "says": "yes",
+     "saw": []
+    },
+    "Ruins": {
+     "says": "yes",
+     "saw": []
+    },
+    "Relationship": {
+     "says": "yes",
+     "saw": []
+    },
+    "Surfboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Beehive": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lawn": {
+     "says": "yes",
+     "saw": []
+    },
+    "Onion ring": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pine cone": {
+     "says": "yes",
+     "saw": []
+    },
+    "Theatre": {
+     "says": "yes",
+     "saw": []
+    },
+    "Blockchain": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fool": {
+     "says": "yes",
+     "saw": [
+      "Raspberry fool",
+      "Fruit fool"
+     ]
+    },
+    "Roti": {
+     "says": "yes",
+     "saw": []
+    },
+    "Harmony": {
+     "says": "yes",
+     "saw": []
+    },
+    "Film": {
+     "says": "yes",
+     "saw": []
+    },
+    "Truth": {
+     "says": "yes",
+     "saw": []
+    },
+    "Irony": {
+     "says": "yes",
+     "saw": []
+    },
+    "Coral": {
+     "says": "yes",
+     "saw": []
+    },
+    "Honeycomb": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hiking gear": {
+     "says": "yes",
+     "saw": []
+    },
+    "Internet": {
+     "says": "yes",
+     "saw": []
+    },
+    "Snowboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mica": {
+     "says": "yes",
+     "saw": []
+    },
+    "Agate": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jurassic Coast": {
+     "says": "yes",
+     "saw": []
+    },
+    "Geode": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stalactite": {
+     "says": "yes",
+     "saw": []
+    },
+    "Stromatolite": {
+     "says": "yes",
+     "saw": []
+    },
+    "Wasps' nest": {
+     "says": "yes",
+     "saw": []
+    },
+    "Jupiter": {
+     "says": "yes",
+     "saw": []
+    },
+    "Mars": {
+     "says": "yes",
+     "saw": []
+    },
+    "Saturn": {
+     "says": "yes",
+     "saw": []
+    },
+    "Neptune": {
+     "says": "yes",
+     "saw": []
+    },
+    "Uranus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Venus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Troy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Pompeii": {
+     "says": "yes",
+     "saw": []
+    },
+    "Eyelid": {
+     "says": "yes",
+     "saw": []
+    },
+    "Lasagne garden": {
+     "says": "yes",
+     "saw": [
+      "lasagne bed",
+      "lasagna garden"
+     ]
+    },
+    "Snowpack": {
+     "says": "yes",
+     "saw": []
+    },
+    "Meninges": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bladder": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oesophagus": {
+     "says": "yes",
+     "saw": [
+      "gullet"
+     ]
+    },
+    "Callus": {
+     "says": "yes",
+     "saw": []
+    },
+    "Husky": {
+     "says": "yes",
+     "saw": [
+      "Siberian Husky"
+     ]
+    },
+    "Fish scales": {
+     "says": "yes",
+     "saw": []
+    },
+    "Hoof": {
+     "says": "yes",
+     "saw": []
+    },
+    "Carnation": {
+     "says": "yes",
+     "saw": []
+    },
+    "Dahlia": {
+     "says": "yes",
+     "saw": []
+    },
+    "Oyster shell": {
+     "says": "yes",
+     "saw": []
+    },
+    "Samurai armour": {
+     "says": "yes",
+     "saw": []
+    },
+    "Kevlar": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tank armour": {
+     "says": "yes",
+     "saw": []
+    },
+    "Adobe Illustrator": {
+     "says": "yes",
+     "saw": [
+      "Illustrator"
+     ]
+    },
+    "GIMP": {
+     "says": "yes",
+     "saw": []
+    },
+    "Google Maps": {
+     "says": "yes",
+     "saw": []
+    },
+    "Swiss cheese model": {
+     "says": "yes",
+     "saw": []
+    },
+    "TCP/IP": {
+     "says": "yes",
+     "saw": []
+    },
+    "AutoCAD": {
+     "says": "yes",
+     "saw": []
+    },
+    "Skateboard": {
+     "says": "yes",
+     "saw": []
+    },
+    "Fibreglass": {
+     "says": "yes",
+     "saw": []
+    },
+    "Damascus steel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Samurai sword": {
+     "says": "yes",
+     "saw": [
+      "katana"
+     ]
+    },
+    "Procreate": {
+     "says": "yes",
+     "saw": []
+    },
+    "Map": {
+     "says": "yes",
+     "saw": []
+    },
+    "Painting": {
+     "says": "yes",
+     "saw": [
+      "oil painting"
+     ]
+    },
+    "Music": {
+     "says": "yes",
+     "saw": [
+      "track"
+     ]
+    },
+    "Animation": {
+     "says": "yes",
+     "saw": []
+    },
+    "Song": {
+     "says": "yes",
+     "saw": []
+    },
+    "Inception": {
+     "says": "yes",
+     "saw": [
+      "dream in Inception"
+     ]
+    },
+    "Hell": {
+     "says": "yes",
+     "saw": [
+      "Dante's Inferno",
+      "Inferno"
+     ]
+    },
+    "Story": {
+     "says": "yes",
+     "saw": [
+      "plot",
+      "story plot"
+     ]
+    },
+    "Novel": {
+     "says": "yes",
+     "saw": []
+    },
+    "Poem": {
+     "says": "yes",
+     "saw": []
+    },
+    "Person": {
+     "says": "yes",
+     "saw": [
+      "people"
+     ]
+    },
+    "Personality": {
+     "says": "yes",
+     "saw": [
+      "character"
+     ]
+    },
+    "Emotions": {
+     "says": "yes",
+     "saw": [
+      "people's emotions",
+      "feelings"
+     ]
+    },
+    "Lies": {
+     "says": "yes",
+     "saw": [
+      "deceit"
+     ]
+    },
+    "Management": {
+     "says": "yes",
+     "saw": []
+    },
+    "Organisation": {
+     "says": "yes",
+     "saw": [
+      "company"
+     ]
+    },
+    "Government": {
+     "says": "yes",
+     "saw": []
+    },
+    "Bureaucracy": {
+     "says": "yes",
+     "saw": []
+    },
+    "Society": {
+     "says": "yes",
+     "saw": []
+    },
+    "Class system": {
+     "says": "yes",
+     "saw": [
+      "social class"
+     ]
+    },
+    "Security": {
+     "says": "yes",
+     "saw": [
+      "Cybersecurity"
+     ]
+    },
+    "Dark web": {
+     "says": "yes",
+     "saw": []
+    },
+    "Tor": {
+     "says": "yes",
+     "saw": [
+      "Tor browser",
+      "onion routing",
+      "the onion router"
+     ]
+    },
+    "Network": {
+     "says": "yes",
+     "saw": [
+      "computer network"
+     ]
+    },
+    "OSI model": {
+     "says": "yes",
+     "saw": []
+    },
+    "Neural network": {
+     "says": "yes",
+     "saw": [
+      "deep learning"
+     ]
+    }
+   }
+  }
+ ],
+ "settled": {},
+ "recheck": "never"
+}
