@@ -49,7 +49,9 @@
      "grass fire",
      "moorland fire",
      "heath fire",
-     "megafire"
+     "megafire",
+     "fire",
+     "wildland fire"
     ],
     [
      "Avalanche",
@@ -116,9 +118,14 @@
     ],
     [
      "Heatwave",
-     "extreme heat"
+     "extreme heat",
+     "extreme temperatures"
     ],
-    "Famine",
+    [
+     "Famine",
+     "potato famine",
+     "starvation"
+    ],
     [
      "Sinkhole",
      "sink hole"
@@ -127,7 +134,10 @@
     [
      "Cloudburst",
      "torrential rain",
-     "heavy rain"
+     "heavy rain",
+     "heavy rainfall",
+     "extreme rainfall",
+     "downpour"
     ],
     [
      "Storm surge",
@@ -166,7 +176,10 @@
      "Dust storm",
      "haboob"
     ],
-    "Dust devil",
+    [
+     "Dust devil",
+     "willy-willy"
+    ],
     [
      "Monsoon",
      "monsoon flood"
@@ -183,11 +196,15 @@
      "meteor",
      "meteorite"
     ],
-    "Pandemic",
+    [
+     "Pandemic",
+     "flu pandemic"
+    ],
     [
      "Epidemic",
      "disease outbreak",
-     "outbreak"
+     "outbreak",
+     "disease"
     ],
     [
      "Plague",
@@ -198,7 +215,8 @@
      "geomagnetic storm",
      "solar flare",
      "coronal mass ejection",
-     "CME"
+     "CME",
+     "space weather"
     ],
     [
      "Windstorm",
@@ -206,13 +224,18 @@
      "gale",
      "strong winds",
      "high winds",
-     "strong wind"
+     "strong wind",
+     "strong gales",
+     "hurricane-force winds"
     ],
     [
      "Cold snap",
      "cold wave",
      "big freeze",
-     "extreme cold"
+     "extreme cold",
+     "deep freeze",
+     "cold spell",
+     "freeze"
     ],
     [
      "Rockfall",
@@ -225,7 +248,8 @@
     "Lava flow",
     [
      "Volcanic ash cloud",
-     "ash cloud"
+     "ash cloud",
+     "volcanic ash"
     ],
     [
      "Supervolcano",
@@ -259,6 +283,7 @@
      "super storm"
     ],
     "Coastal erosion",
+    "Whirlwind",
     "Subsidence",
     "Desertification",
     [
@@ -267,7 +292,8 @@
     ],
     [
      "Rogue wave",
-     "freak wave"
+     "freak wave",
+     "monster wave"
     ],
     "Seiche",
     [
@@ -376,6 +402,12 @@
      "coastal landslide"
     ],
     [
+     "Bog burst",
+     "bog slide",
+     "peat slide",
+     "peat landslide"
+    ],
+    [
      "Fissure eruption",
      "volcanic fissure"
     ],
@@ -399,6 +431,10 @@
     "Slab avalanche",
     "Glacier collapse",
     [
+     "Mass movement",
+     "mass wasting"
+    ],
+    [
      "Megathrust earthquake",
      "megaquake"
     ],
@@ -416,6 +452,10 @@
     [
      "Meteotsunami",
      "meteorological tsunami"
+    ],
+    [
+     "Extreme weather",
+     "severe weather"
     ],
     "Tidal bore",
     [
@@ -437,6 +477,7 @@
      "Mass extinction",
      "extinction event"
     ],
+    "Rock avalanche",
     [
      "Sea level rise",
      "rising sea levels"
@@ -462,6 +503,11 @@
     ],
     "Dry thunderstorm",
     [
+     "Crop blight",
+     "blight",
+     "potato blight"
+    ],
+    [
      "Cyclonic storm",
      "severe cyclonic storm"
     ],
@@ -472,7 +518,10 @@
     ],
     "Plinian eruption",
     "Mud volcano",
-    "Dzud",
+    [
+     "Dzud",
+     "zud"
+    ],
     [
      "Water shortage",
      "water scarcity"
@@ -9358,10 +9407,15 @@
    ],
    "answers": [
     "Coal",
-    "Gold",
+    [
+     "Gold",
+     "Welsh gold",
+     "Scottish gold"
+    ],
     [
      "Diamonds",
-     "diamond"
+     "diamond",
+     "uncut diamonds"
     ],
     [
      "Iron ore",
@@ -9375,12 +9429,19 @@
     [
      "Salt",
      "rock salt",
-     "halite"
+     "halite",
+     "Cheshire salt"
     ],
-    "Tin",
+    [
+     "Tin",
+     "Cornish tin"
+    ],
     [
      "Slate",
-     "Welsh slate"
+     "Welsh slate",
+     "Cumbrian slate",
+     "Ballachulish slate",
+     "Honister slate"
     ],
     [
      "Uranium",
@@ -9410,10 +9471,18 @@
      "gemstones",
      "precious stones"
     ],
-    "Granite",
+    [
+     "Granite",
+     "Aberdeen granite",
+     "Mourne granite",
+     "Cornish granite"
+    ],
     "Marble",
     "Limestone",
-    "Sandstone",
+    [
+     "Sandstone",
+     "red sandstone"
+    ],
     "Chalk",
     [
      "Clay",
@@ -9506,7 +9575,10 @@
      "talcum"
     ],
     "Asbestos",
-    "Graphite",
+    [
+     "Graphite",
+     "plumbago"
+    ],
     [
      "Jet",
      "Whitby jet"
@@ -9522,7 +9594,10 @@
     "Topaz",
     "Garnet",
     "Lapis lazuli",
-    "Tanzanite",
+    [
+     "Tanzanite",
+     "blue zoisite"
+    ],
     "Aquamarine",
     "Agate",
     "Onyx",
@@ -9569,19 +9644,27 @@
     ],
     "Shale",
     "Oil shale",
-    "Peat",
+    [
+     "Peat",
+     "turf"
+    ],
     [
      "Lignite",
      "brown coal"
     ],
-    "Anthracite",
+    [
+     "Anthracite",
+     "hard coal"
+    ],
     [
      "Oil",
-     "crude oil"
+     "crude oil",
+     "petroleum"
     ],
     [
      "Natural gas",
-     "gas"
+     "gas",
+     "methane"
     ],
     [
      "Tar sands",
@@ -9590,7 +9673,8 @@
     ],
     [
      "Mercury",
-     "cinnabar"
+     "cinnabar",
+     "quicksilver"
     ],
     "Arsenic",
     "Antimony",
@@ -9617,6 +9701,7 @@
      "Zirconium",
      "zircon"
     ],
+    "Shale gas",
     "Tantalum",
     "Niobium",
     "Thorium",
@@ -9629,10 +9714,14 @@
      "Hematite",
      "haematite"
     ],
-    "Magnetite",
+    [
+     "Magnetite",
+     "lodestone"
+    ],
     [
      "Pyrite",
-     "fool's gold"
+     "fool's gold",
+     "iron pyrites"
     ],
     "Malachite",
     "Cassiterite",
@@ -9641,10 +9730,17 @@
     "Sphalerite",
     "Dolomite",
     "Alabaster",
-    "Soapstone",
+    [
+     "Soapstone",
+     "Steatite"
+    ],
     "Serpentine",
     "Portland stone",
     "Bath stone",
+    [
+     "Bluestone",
+     "Preseli bluestone"
+    ],
     [
      "York stone",
      "Yorkstone"
@@ -9683,6 +9779,10 @@
     "Chalcedony",
     "Bloodstone",
     "Alexandrite",
+    [
+     "Alum",
+     "alum shale"
+    ],
     "Spinel",
     "Kunzite",
     "Labradorite",
@@ -9698,20 +9798,27 @@
     "Azurite",
     "Chrysoprase",
     "Chrysocolla",
-    "Smoky quartz",
+    [
+     "Smoky quartz",
+     "cairngorm"
+    ],
     "Milky quartz",
     "Morganite",
     [
      "Heliodor",
      "golden beryl"
     ],
+    "Guano",
     "Iolite",
     "Tsavorite",
     "Chrysoberyl",
     "Spodumene",
     "Hiddenite",
     "Benitoite",
-    "Red beryl",
+    [
+     "Red beryl",
+     "bixbite"
+    ],
     "Variscite",
     [
      "Sphene",
@@ -9750,19 +9857,23 @@
     "Molybdenite",
     "Cerussite",
     "Anglesite",
+    "Anhydrite",
     [
      "Smithsonite",
      "calamine"
     ],
     "Cobaltite",
     "Carnotite",
+    "Beer stone",
     "Autunite",
     "Carnallite",
     "Sylvite",
     "Polyhalite",
+    "Doulting stone",
     "Kainite",
     "Kieserite",
     "Colemanite",
+    "Caen stone",
     "Ulexite",
     "Kernite",
     "Cryolite",
@@ -9770,16 +9881,23 @@
      "Celestine",
      "celestite"
     ],
+    [
+     "Caithness flagstone",
+     "Caithness stone"
+    ],
     "Strontianite",
     "Witherite",
     "Corundum",
+    "Purbeck stone",
     "Emery",
     "Kyanite",
     "Andalusite",
     "Sillimanite",
+    "Chert",
     "Wollastonite",
     "Zeolite",
     "Bentonite",
+    "Ganister",
     [
      "Palygorskite",
      "attapulgite"
@@ -9787,13 +9905,16 @@
     "Nepheline syenite",
     "Olivine",
     "Travertine",
+    "Coprolite",
     "Tuff",
     "Gabbro",
     "Gneiss",
     "Rhyolite",
+    "Ammolite",
     "Andesite",
     "Porphyry",
     "Diorite",
+    "Moldavite",
     "Greywacke",
     [
      "Gritstone",
@@ -9801,34 +9922,49 @@
     ],
     "Ironstone",
     "Marl",
+    [
+     "Oolite",
+     "oolitic limestone"
+    ],
     "Schist",
     "Conglomerate",
     "Breccia",
+    [
+     "Mammoth ivory",
+     "mammoth tusks"
+    ],
     "Syenite",
     "Larvikite",
     "Anorthosite",
     "Selenium",
+    "Sylvinite",
     "Tellurium",
     "Rhenium",
     "Ruthenium",
+    "Boulders",
     "Scandium",
     "Yttrium",
     "Lanthanum",
     "Cerium",
+    "Pebbles",
     "Praseodymium",
     "Samarium",
     "Europium",
+    "Painite",
     "Gadolinium",
     "Terbium",
     "Dysprosium",
     "Holmium",
+    "Taaffeite",
     "Erbium",
     "Thulium",
     "Ytterbium",
+    "Zoisite",
     "Lutetium",
     "Hafnium",
     "Thallium",
     "Rubidium",
+    "Loess",
     [
      "Coking coal",
      "metallurgical coal",
@@ -9841,12 +9977,20 @@
     "Cannel coal",
     "Clunch",
     [
+     "Coalbed methane",
+     "coal gas"
+    ],
+    [
      "Ham stone",
      "hamstone",
      "ham hill stone"
     ],
     "Ketton stone",
     "Clipsham stone",
+    [
+     "Soil",
+     "topsoil"
+    ],
     "Ancaster stone",
     [
      "Kentish ragstone",
@@ -9860,28 +10004,33 @@
      "Lias",
      "blue lias"
     ],
+    "Connemara marble",
     "Hopton Wood stone",
     "Delabole slate",
     "Tufa",
+    "Brine",
     "Coquina",
     "Laterite",
     "Amazonite",
     "Aventurine",
+    "Greensand",
     "Hawk's eye",
     "Howlite",
     "Kimberlite",
+    "Pozzolana",
     "Petrified wood",
     "Electrum",
     "Native copper",
     "Sapphirine",
+    "Loam",
     "Danburite",
     "Diopside",
     "Fuchsite",
+    "Actinolite",
     "Lepidolite",
     "Pegmatite",
     "Umber",
     "Sienna",
-    "Steatite",
     [
      "Meerschaum",
      "sepiolite"

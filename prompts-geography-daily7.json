@@ -14,7 +14,8 @@
      "Brit",
      "Briton",
      "Britons",
-     "Britisher"
+     "Britisher",
+     "British citizen"
     ],
     [
      "English",
@@ -27,7 +28,8 @@
      "Scotsman",
      "Scotswoman",
      "Scots",
-     "Scotch"
+     "Scotch",
+     "Caledonian"
     ],
     [
      "Welsh",
@@ -52,13 +54,15 @@
     ],
     [
      "Spanish",
-     "Spaniard"
+     "Spaniard",
+     "Spaniards"
     ],
     "Italian",
     [
      "American",
      "Yank",
-     "Yankee"
+     "Yankee",
+     "US citizen"
     ],
     [
      "Australian",
@@ -78,7 +82,9 @@
     [
      "Dutch",
      "Dutchman",
-     "Netherlander"
+     "Netherlander",
+     "Hollander",
+     "Dutchwoman"
     ],
     "Russian",
     "Portuguese",
@@ -93,12 +99,18 @@
     "Norwegian",
     [
      "Danish",
-     "Dane"
+     "Dane",
+     "Danes"
     ],
     "Swiss",
     "Belgian",
     "Austrian",
-    "Northern Irish",
+    [
+     "Northern Irish",
+     "Northern Irishman",
+     "Northern Irishwoman",
+     "Ulsterman"
+    ],
     [
      "New Zealander",
      "Kiwi",
@@ -109,7 +121,8 @@
     [
      "Argentinian",
      "Argentine",
-     "Argentinean"
+     "Argentinean",
+     "Argie"
     ],
     "Jamaican",
     "Pakistani",
@@ -129,7 +142,10 @@
     "South African",
     "Egyptian",
     "Moroccan",
-    "Thai",
+    [
+     "Thai",
+     "Siamese"
+    ],
     "Vietnamese",
     "Korean",
     "South Korean",
@@ -155,7 +171,10 @@
     ],
     "Singaporean",
     "Bangladeshi",
-    "Sri Lankan",
+    [
+     "Sri Lankan",
+     "Ceylonese"
+    ],
     [
      "Nepalese",
      "Nepali"
@@ -167,7 +186,8 @@
     ],
     [
      "Iranian",
-     "Persian"
+     "Persian",
+     "Irani"
     ],
     "Iraqi",
     "Israeli",
@@ -212,7 +232,10 @@
      "Serbian",
      "Serb"
     ],
-    "Bosnian",
+    [
+     "Bosnian",
+     "Bosnian and Herzegovinian"
+    ],
     "Montenegrin",
     "Albanian",
     [
@@ -262,6 +285,10 @@
      "Mongol"
     ],
     "Tibetan",
+    [
+     "Czechoslovakian",
+     "Czechoslovak"
+    ],
     "Taiwanese",
     [
      "Hong Konger",
@@ -313,12 +340,15 @@
     [
      "Jerseyman",
      "Jerseywoman",
-     "Jersian"
+     "Jersian",
+     "Jersey"
     ],
     [
      "Guernseyman",
-     "Guernseywoman"
+     "Guernseywoman",
+     "Guernsey"
     ],
+    "East German",
     [
      "Faroese",
      "Faroe Islander"
@@ -329,7 +359,10 @@
     ],
     "Kenyan",
     "Ghanaian",
-    "Ethiopian",
+    [
+     "Ethiopian",
+     "Abyssinian"
+    ],
     [
      "Somali",
      "Somalian"
@@ -348,6 +381,10 @@
     "Cameroonian",
     "Ivorian",
     "Congolese",
+    [
+     "Flemish",
+     "Fleming"
+    ],
     "Angolan",
     "Mozambican",
     "Namibian",
@@ -366,12 +403,18 @@
      "Burkinabé",
      "Burkinan"
     ],
-    "Beninese",
+    [
+     "Beninese",
+     "Beninois"
+    ],
     "Togolese",
     "Gambian",
     "Guinean",
     "Bissau-Guinean",
-    "Equatorial Guinean",
+    [
+     "Equatorial Guinean",
+     "Equatoguinean"
+    ],
     "Sierra Leonean",
     "Liberian",
     "Mauritanian",
@@ -394,7 +437,10 @@
      "São Toméan"
     ],
     "Chadian",
-    "Central African",
+    [
+     "Central African",
+     "Central African Republican"
+    ],
     "Gabonese",
     "Burundian",
     [
@@ -417,19 +463,27 @@
      "Ecuadorian",
      "Ecuadorean"
     ],
+    "West German",
     "Bolivian",
     "Paraguayan",
+    "Rhodesian",
     "Uruguayan",
     "Guyanese",
     "Surinamese",
+    [
+     "Zairean",
+     "Zairian"
+    ],
     "Cuban",
     "Dominican",
+    "Ottoman",
     "Haitian",
     "Puerto Rican",
     [
      "Barbadian",
      "Bajan"
     ],
+    "Bosniak",
     [
      "Trinidadian",
      "Trinidadian and Tobagonian",
@@ -437,11 +491,23 @@
      "Trinbagonian"
     ],
     "Tobagonian",
+    "Orcadian",
     "Bahamian",
     "Grenadian",
-    "Antiguan",
-    "Kittitian",
+    [
+     "Antiguan",
+     "Antiguan and Barbudan"
+    ],
+    "Shetlander",
+    [
+     "Kittitian",
+     "Kittitian and Nevisian"
+    ],
     "Nevisian",
+    [
+     "Réunionese",
+     "Réunionnais"
+    ],
     [
      "St Lucian",
      "Saint Lucian"
@@ -452,8 +518,10 @@
      "Vincy"
     ],
     "Belizean",
+    "Mahoran",
     "Guatemalan",
     "Honduran",
+    "Saban",
     [
      "Salvadoran",
      "Salvadorian",
@@ -461,11 +529,13 @@
     ],
     "Nicaraguan",
     "Costa Rican",
+    "Ascension Islander",
     "Panamanian",
     [
      "Bermudian",
      "Bermudan"
     ],
+    "Chagossian",
     [
      "Caymanian",
      "Cayman Islander"
@@ -475,24 +545,35 @@
      "Falklander"
     ],
     "Anguillan",
+    "Zanzibari",
     "Montserratian",
     "British Virgin Islander",
     "Turks and Caicos Islander",
+    "Turkish Cypriot",
     [
      "St Helenian",
      "Saint Helenian"
     ],
     "Tristanian",
+    "Greek Cypriot",
     [
      "Pitcairn Islander",
      "Pitcairner"
     ],
     "Fijian",
     "Samoan",
+    [
+     "Easter Islander",
+     "Rapa Nui"
+    ],
     "Tongan",
     [
      "Papua New Guinean",
      "Papuan"
+    ],
+    [
+     "Åland Islander",
+     "Ålander"
     ],
     "Solomon Islander",
     [
@@ -500,47 +581,57 @@
      "Vanuatuan"
     ],
     "I-Kiribati",
+    "Crimean",
     "Tuvaluan",
     "Nauruan",
+    "Dagestani",
     "Palauan",
     [
      "Marshallese",
      "Marshall Islander"
     ],
     "Micronesian",
+    "Tatar",
     [
      "Timorese",
      "East Timorese"
     ],
     "Bruneian",
+    "Ingush",
     "Macanese",
     [
      "Kurdish",
      "Kurd"
     ],
     "Basque",
+    "Silesian",
     [
      "Catalan",
      "Catalonian"
     ],
     "Prussian",
+    "Moravian",
     "Walloon",
     "Sardinian",
     "Bavarian",
+    "Bohemian",
     "Corsican",
     "Breton",
     "Galician",
+    "Venetian",
     "Chechen",
     [
      "Abkhazian",
      "Abkhaz"
     ],
+    "Bougainvillean",
     [
      "South Ossetian",
      "Ossetian"
     ],
     "Transnistrian",
     "Somalilander",
+    "Tanganyikan",
     [
      "French Polynesian",
      "Tahitian"
@@ -549,19 +640,24 @@
      "Guamanian",
      "Chamorro"
     ],
+    "Upper Voltan",
     "American Samoan",
     [
      "Cook Islander",
      "Cook Island"
     ],
     "Niuean",
+    "Dahomean",
     "Tokelauan",
     "Norfolk Islander",
+    "Northern Cypriot",
     "Christmas Islander",
     "Cocos Islander",
     "Aruban",
+    "Newfoundlander",
     "Curaçaoan",
     "Bonairean",
+    "Biafran",
     "Sint Maartener",
     [
      "Martinican",
@@ -570,6 +666,10 @@
     [
      "US Virgin Islander",
      "Virgin Islander"
+    ],
+    [
+     "Uyghur",
+     "Uighur"
     ],
     "Wallisian",
     "Kashmiri",

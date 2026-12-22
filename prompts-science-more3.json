@@ -16383,7 +16383,10 @@
      "Colon cancer",
      "Bowel cancer"
     ],
-    "Rectal",
+    [
+     "Rectal",
+     "Rectum"
+    ],
     [
      "Prostate",
      "Prostate cancer",
@@ -16391,23 +16394,14 @@
     ],
     [
      "Skin",
-     "Skin cancer",
-     "Melanoma",
-     "melanoma skin cancer"
+     "Skin cancer"
     ],
     [
      "Leukaemia",
-     "Leukemia",
-     "ALL"
+     "Leukemia"
     ],
     [
-     "Lymphoma",
-     "Hodgkin lymphoma",
-     "Non-Hodgkin lymphoma",
-     "Hodgkin's lymphoma",
-     "Hodgkin's disease",
-     "Hodgkins",
-     "Non-Hodgkin's lymphoma"
+     "Lymphoma"
     ],
     [
      "Pancreatic",
@@ -16425,7 +16419,8 @@
     ],
     [
      "Brain",
-     "Brain tumour"
+     "Brain tumour",
+     "brain cancer"
     ],
     "Bladder",
     [
@@ -16440,7 +16435,8 @@
     [
      "Stomach",
      "Gastric",
-     "tummy"
+     "tummy",
+     "belly"
     ],
     [
      "Oesophageal",
@@ -16449,18 +16445,24 @@
      "Gullet",
      "food pipe"
     ],
-    "Thyroid",
+    [
+     "Thyroid",
+     "thyroid gland"
+    ],
     [
      "Testicular",
      "Testis",
      "testicle",
      "ball",
      "testes",
-     "testicles"
+     "testicles",
+     "bollock",
+     "nuts"
     ],
     [
      "Mouth",
-     "Oral"
+     "Oral",
+     "Oral cavity"
     ],
     [
      "Myeloma",
@@ -16469,8 +16471,6 @@
     "Sarcoma",
     [
      "Throat",
-     "Laryngeal",
-     "Larynx",
      "Throat cancer"
     ],
     [
@@ -16482,22 +16482,39 @@
      "Endometrium"
     ],
     "Bone",
-    "Head and neck",
+    [
+     "Head and neck",
+     "head"
+    ],
     "Eye",
     [
-     "Gallbladder",
-     "Bile duct"
+     "Gallbladder"
     ],
     "Mesothelioma",
-    "Anal",
+    [
+     "Anal",
+     "anus",
+     "bum",
+     "arse"
+    ],
     [
      "Vulval",
-     "Vaginal"
+     "vulva"
     ],
-    "Penile",
-    "Nasal",
+    [
+     "Penile",
+     "penis"
+    ],
+    [
+     "Nasal",
+     "Nasal cavity",
+     "nose"
+    ],
     "Thymus",
-    "Adrenal",
+    [
+     "Adrenal",
+     "adrenal gland"
+    ],
     [
      "Blood",
      "haematological"
@@ -16506,14 +16523,26 @@
     "Lip",
     "Pharyngeal",
     "Tonsil",
-    "Salivary gland",
+    [
+     "Melanoma",
+     "malignant melanoma",
+     "melanoma skin cancer"
+    ],
+    [
+     "Salivary gland",
+     "saliva gland"
+    ],
     "Neuroblastoma",
     "Retinoblastoma",
     [
      "Wilms tumour",
      "Nephroblastoma"
     ],
-    "Glioblastoma",
+    [
+     "Glioblastoma",
+     "GBM",
+     "glioblastoma multiforme"
+    ],
     "Glioma",
     "Astrocytoma",
     "Meningioma",
@@ -16526,39 +16555,87 @@
     "Chondrosarcoma",
     "Kaposi sarcoma",
     "Burkitt lymphoma",
-    "Acute lymphoblastic leukaemia",
-    "Acute myeloid leukaemia",
-    "Chronic lymphocytic leukaemia",
-    "Chronic myeloid leukaemia",
-    "Basal cell carcinoma",
-    "Squamous cell carcinoma",
-    "Merkel cell carcinoma",
+    [
+     "Acute lymphoblastic leukaemia",
+     "ALL"
+    ],
+    [
+     "Acute myeloid leukaemia",
+     "AML"
+    ],
+    [
+     "Chronic lymphocytic leukaemia",
+     "CLL"
+    ],
+    [
+     "Chronic myeloid leukaemia",
+     "CML"
+    ],
+    [
+     "Basal cell carcinoma",
+     "BCC",
+     "rodent ulcer"
+    ],
+    [
+     "Squamous cell carcinoma",
+     "SCC"
+    ],
+    [
+     "Merkel cell carcinoma",
+     "Merkel cell"
+    ],
     "Small cell lung",
     "Non-small cell lung",
     "Adenocarcinoma",
     "Carcinoma",
-    "Cholangiocarcinoma",
-    "Small intestine",
+    [
+     "Bile duct cancer",
+     "Cholangiocarcinoma",
+     "bile duct"
+    ],
+    [
+     "Small intestine",
+     "Small bowel"
+    ],
     "Appendix",
-    "Neuroendocrine",
+    [
+     "Neuroendocrine",
+     "neuroendocrine tumour",
+     "NETs"
+    ],
     "Carcinoid",
-    "Gastrointestinal stromal tumour",
+    [
+     "Gastrointestinal stromal tumour",
+     "GIST"
+    ],
     "Hepatocellular carcinoma",
     "Renal cell carcinoma",
     "Urethral",
     "Ureter",
     "Fallopian tube",
-    "Peritoneal",
-    "Spinal cord",
+    [
+     "Peritoneal",
+     "Primary peritoneal"
+    ],
+    [
+     "Spinal cord",
+     "spinal",
+     "spine"
+    ],
     "Nasopharyngeal",
-    "Sinus",
+    [
+     "Sinus",
+     "Paranasal sinus"
+    ],
     "Parathyroid",
     "Phaeochromocytoma",
     "Male breast",
     "Inflammatory breast",
     "Triple-negative breast",
-    "Secondary",
-    "Metastatic",
+    [
+     "Secondary",
+     "Metastatic"
+    ],
     "Heart",
     "Spleen",
     "Thymoma",
@@ -16569,6 +16646,12 @@
     "Mycosis fungoides",
     "Myelodysplastic syndrome",
     "Hairy cell leukaemia",
+    [
+     "Hodgkin lymphoma",
+     "Hodgkin's lymphoma",
+     "Hodgkin's disease",
+     "Hodgkins"
+    ],
     "Waldenström's macroglobulinaemia",
     "Non-melanoma skin cancer",
     "Oropharyngeal",
@@ -16576,7 +16659,10 @@
     "Gum",
     "Mantle cell lymphoma",
     "Follicular lymphoma",
-    "Diffuse large B-cell lymphoma",
+    [
+     "Diffuse large B-cell lymphoma",
+     "DLBCL"
+    ],
     "T-cell lymphoma",
     "Marginal zone lymphoma",
     "MALT lymphoma",
@@ -16585,6 +16671,11 @@
     "Myelofibrosis",
     "Polycythaemia vera",
     "Essential thrombocythaemia",
+    [
+     "Non-Hodgkin lymphoma",
+     "Non-Hodgkin's lymphoma",
+     "NHL"
+    ],
     "Chordoma",
     "Liposarcoma",
     "Leiomyosarcoma",
@@ -16601,6 +16692,11 @@
     "Hepatoblastoma",
     "Oligodendroglioma",
     "DIPG",
+    [
+     "Laryngeal",
+     "larynx",
+     "voice box"
+    ],
     "Craniopharyngioma",
     "Pancreatic neuroendocrine tumour",
     "Insulinoma",
@@ -16618,14 +16714,20 @@
     "Ductal carcinoma",
     "Lobular carcinoma",
     [
+     "Vaginal",
+     "vagina"
+    ],
+    [
      "DCIS",
      "Ductal carcinoma in situ"
     ],
     "Paget's disease of the breast",
     "Phyllodes tumour",
     "Signet ring cell carcinoma",
-    "Transitional cell carcinoma",
-    "Urothelial carcinoma",
+    [
+     "Urothelial carcinoma",
+     "Transitional cell carcinoma"
+    ],
     "Juvenile myelomonocytic leukaemia",
     "Chronic myelomonocytic leukaemia",
     "Acute promyelocytic leukaemia",
@@ -16641,7 +16743,10 @@
     "HER2-positive breast",
     "Amelanotic melanoma",
     "Lung carcinoid",
-    "Tracheal",
+    [
+     "Tracheal",
+     "Trachea"
+    ],
     "Mediastinal",
     "Ear",
     "Cheek",
@@ -16651,10 +16756,7 @@
     "Optic glioma",
     "Ganglioglioma",
     "Clear cell renal",
-    "Bile duct cancer",
-    "Malignant melanoma",
     "Uterine sarcoma",
-    "Rectum",
     "Childhood cancer",
     "Soft tissue sarcoma",
     "Bone sarcoma",
@@ -16668,6 +16770,7 @@
      "molar pregnancy",
      "persistent trophoblastic disease"
     ],
+    "Muscle",
     "Bone marrow",
     "Lymph node",
     "Placenta",
@@ -16675,16 +16778,15 @@
     "Nipple",
     "Eyelid",
     "Scalp",
-    "Nasal cavity",
-    "Paranasal sinus",
+    "Nodular melanoma",
     "Palate",
-    "Trachea",
     "Pleural",
     "Acute leukaemia",
     "Lymphocytic leukaemia",
     "Myeloid leukaemia",
     "B-cell lymphoma",
     "Anaplastic large cell lymphoma",
+    "Superficial spreading melanoma",
     "Peripheral T-cell lymphoma",
     "Angioimmunoblastic T-cell lymphoma",
     "Enteropathy-associated T-cell lymphoma",
@@ -16693,6 +16795,10 @@
     "Primary mediastinal B-cell lymphoma",
     "Primary effusion lymphoma",
     "Splenic marginal zone lymphoma",
+    [
+     "Lentigo maligna melanoma",
+     "lentigo maligna"
+    ],
     "Nodular lymphocyte predominant Hodgkin lymphoma",
     "NK cell lymphoma",
     "AIDS-related lymphoma",
@@ -16702,6 +16808,11 @@
     [
      "Systemic mastocytosis",
      "mastocytosis"
+    ],
+    [
+     "Subungual melanoma",
+     "nail melanoma",
+     "nail"
     ],
     "Myeloproliferative neoplasm",
     [
@@ -16716,6 +16827,7 @@
      "Choroid plexus carcinoma",
      "choroid plexus tumour"
     ],
+    "Mucosal melanoma",
     "Paraganglioma",
     "Glucagonoma",
     "VIPoma",
@@ -16723,6 +16835,7 @@
     "Adenoid cystic carcinoma",
     "Adenosquamous carcinoma",
     "Mucinous carcinoma",
+    "Fibrolamellar carcinoma",
     "Medullary carcinoma",
     "Tubular carcinoma",
     "Papillary carcinoma",
@@ -16736,6 +16849,10 @@
      "invasive lobular"
     ],
     "Carcinoma in situ",
+    [
+     "Esthesioneuroblastoma",
+     "olfactory neuroblastoma"
+    ],
     "Bowen's disease",
     "Extramammary Paget's disease",
     "Sebaceous carcinoma",
@@ -16746,6 +16863,7 @@
      "large cell lung"
     ],
     "Small cell carcinoma",
+    "Smouldering myeloma",
     "Squamous cell lung",
     "Bronchial",
     "Clear cell carcinoma",
@@ -16753,14 +16871,15 @@
     "Epithelial ovarian",
     "Granulosa cell tumour",
     "Dysgerminoma",
+    "Gastro-oesophageal junction",
     "Embryonal carcinoma",
     "Leydig cell tumour",
     "Sertoli cell tumour",
-    "Primary peritoneal",
     "Pseudomyxoma peritonei",
     "Epithelioid sarcoma",
     "Clear cell sarcoma",
     "Alveolar soft part sarcoma",
+    "Neck",
     "Alveolar rhabdomyosarcoma",
     "Embryonal rhabdomyosarcoma",
     [
@@ -16779,9 +16898,7 @@
     "Rhabdoid tumour",
     "Clear cell sarcoma of the kidney",
     "Mesoblastic nephroma",
-    "Brain metastases",
-    "Small bowel",
-    "Oral cavity"
+    "Brain metastases"
    ]
   },
   {
@@ -17014,7 +17131,10 @@
      "Echo",
      "heart ultrasound"
     ],
-    "Bone marrow biopsy",
+    [
+     "Bone marrow biopsy",
+     "bone marrow test"
+    ],
     [
      "Amniocentesis",
      "amnio"
@@ -17056,14 +17176,25 @@
     ],
     [
      "Pulse oximetry",
-     "Pulse oximeter"
+     "Pulse oximeter",
+     "blood oxygen test",
+     "oxygen levels",
+     "sats",
+     "oxygen saturation"
     ],
     "Scan",
     "Breast screening",
-    "Heel prick test",
+    [
+     "Heel prick test",
+     "Guthrie test"
+    ],
     "Newborn hearing test",
     "PCR test",
-    "Temperature check",
+    [
+     "Temperature check",
+     "thermometer",
+     "temperature"
+    ],
     "Pulse check",
     [
      "Heart rate",
@@ -17102,11 +17233,19 @@
     "Ovulation test",
     "Glucose tolerance test",
     [
+     "Glass test",
+     "tumbler test",
+     "meningitis test"
+    ],
+    [
      "Liver function test",
      "LFTs",
      "LFT"
     ],
-    "Kidney function test",
+    [
+     "Kidney function test",
+     "renal function test"
+    ],
     "Thyroid function test",
     [
      "Full blood count",
@@ -17131,7 +17270,10 @@
     "Laparoscopy",
     "Arthroscopy",
     "Colposcopy",
-    "Hysteroscopy",
+    [
+     "Hysteroscopy",
+     "womb camera"
+    ],
     "Nuclear medicine scan",
     "Bone scan",
     "Thallium scan",
@@ -17140,8 +17282,15 @@
      "Doppler ultrasound",
      "Doppler scan"
     ],
-    "Pregnancy scan",
-    "Dating scan",
+    [
+     "Pregnancy scan",
+     "baby scan",
+     "antenatal scan"
+    ],
+    [
+     "Dating scan",
+     "12-week scan"
+    ],
     [
      "20-week scan",
      "Anomaly scan"
@@ -17151,7 +17300,11 @@
      "Chorionic villus sampling",
      "CVS"
     ],
-    "NIPT",
+    [
+     "NIPT",
+     "Harmony test",
+     "non-invasive prenatal test"
+    ],
     [
      "Holter monitor",
      "24-hour ECG"
@@ -17168,7 +17321,8 @@
     ],
     [
      "Sleep study",
-     "Polysomnography"
+     "Polysomnography",
+     "sleep apnoea test"
     ],
     "Tympanometry",
     "Visual field test",
@@ -17176,9 +17330,15 @@
     "Retinal scan",
     "OCT scan",
     "Snellen chart",
-    "Colour blindness test",
+    [
+     "Colour blindness test",
+     "colour vision test"
+    ],
     "Ishihara test",
-    "Reflex test",
+    [
+     "Reflex test",
+     "knee-jerk test"
+    ],
     "Romberg test",
     "Mini-mental state exam",
     "Memory test",
@@ -17186,11 +17346,16 @@
     "Hearing screening",
     "AAA screening",
     "Diabetic eye screening",
-    "Prostate exam",
+    [
+     "Prostate exam",
+     "finger up the bum"
+    ],
     "Digital rectal exam",
     [
      "Mole check",
-     "Skin check"
+     "Skin check",
+     "skin cancer check",
+     "mole mapping"
     ],
     [
      "Breast exam",
@@ -17211,9 +17376,18 @@
     ],
     "Hepatitis test",
     "Troponin test",
-    "D-dimer",
-    "CRP test",
-    "ESR test",
+    [
+     "D-dimer",
+     "DVT test"
+    ],
+    [
+     "CRP test",
+     "C-reactive protein"
+    ],
+    [
+     "ESR test",
+     "erythrocyte sedimentation rate"
+    ],
     [
      "INR test",
      "INR",
@@ -17231,6 +17405,10 @@
     "Paternity test",
     "Carrier screening",
     "Liquid biopsy",
+    [
+     "FAST test",
+     "stroke test"
+    ],
     "Fine needle aspiration",
     "Sentinel node biopsy",
     "Skin biopsy",
@@ -17239,7 +17417,8 @@
     [
      "Covid test",
      "coronavirus test",
-     "covid-19 test"
+     "covid-19 test",
+     "corona test"
     ],
     "HbA1c test",
     [
@@ -17257,6 +17436,11 @@
     [
      "Pregnancy blood test",
      "hCG test"
+    ],
+    [
+     "Full body scan",
+     "whole body scan",
+     "full body MRI"
     ],
     [
      "Blood group test",
@@ -17285,6 +17469,11 @@
      "Midstream urine sample",
      "MSU"
     ],
+    [
+     "Cancer screening",
+     "cancer test",
+     "cancer check"
+    ],
     "24-hour urine collection",
     "Hair drug test",
     "Blood alcohol test",
@@ -17306,6 +17495,12 @@
     "Health visitor check",
     "NHS Health Check",
     "Abdominal ultrasound",
+    [
+     "Dental check-up",
+     "dentist check-up",
+     "dental exam",
+     "dental check"
+    ],
     "Pelvic ultrasound",
     "Transvaginal ultrasound",
     "Scrotal ultrasound",
@@ -17323,6 +17518,10 @@
     "ERCP",
     "Endoscopic ultrasound",
     "Flexible sigmoidoscopy",
+    [
+     "Tuberculosis test",
+     "TB test"
+    ],
     "Video fluoroscopy",
     "Urodynamics",
     "Cystometry",
@@ -17344,6 +17543,10 @@
     "FeNO test",
     "Gas transfer test",
     "Bronchial challenge test",
+    [
+     "Well woman check",
+     "well man check"
+    ],
     "Six-minute walk test",
     "Shuttle walk test",
     "Exercise tolerance test",
@@ -17389,15 +17592,24 @@
     ],
     "Rheumatoid factor test",
     "HLA-B27 test",
-    "Uric acid test",
+    [
+     "Uric acid test",
+     "gout test"
+    ],
     "Joint aspiration",
     "Synovial fluid analysis",
     "Otoacoustic emissions test",
     "Tuning fork test",
+    "Heaf test",
     "Rinne test",
     "Weber test",
     "Caloric test",
     "Dix-Hallpike test",
+    [
+     "Sponge on a string test",
+     "Cytosponge",
+     "capsule sponge test"
+    ],
     [
      "Eye pressure test",
      "Tonometry"
@@ -17411,19 +17623,27 @@
      "Fundoscopy",
      "ophthalmoscopy"
     ],
+    "Galleri test",
     "Dilated eye exam",
     "Corneal topography",
     "Visual acuity test",
     "Smell test",
+    "Lyme disease test",
     "Taste test",
     "Speech assessment",
     "Swallow assessment",
     "Cognitive assessment",
+    "Malaria test",
     "ADHD assessment",
     "Autism assessment",
     [
      "Psychiatric assessment",
      "Mental health assessment"
+    ],
+    [
+     "Glandular fever test",
+     "monospot test",
+     "mono test"
     ],
     [
      "Depression screening",
@@ -17432,32 +17652,58 @@
     "GAD-7",
     "Gait assessment",
     "Balance test",
+    "Proctoscopy",
     "Grip strength test",
     "Frailty assessment",
     "Falls assessment",
     "Neurological examination",
+    [
+     "Oesophageal manometry",
+     "manometry"
+    ],
     "Tensilon test",
     "BRCA test",
-    "Prenatal screening",
-    "Combined test",
+    [
+     "Prenatal screening",
+     "antenatal screening",
+     "prenatal test"
+    ],
+    [
+     "Combined test",
+     "Down's syndrome test",
+     "Down's syndrome screening"
+    ],
+    [
+     "pH monitoring",
+     "24-hour pH test"
+    ],
     "Triple test",
     "Quadruple test",
     "Glucose challenge test",
     "Group B strep test",
+    "SeHCAT scan",
     "Cervical length scan",
     "Growth scan",
     [
      "Fetal heart monitoring",
-     "CTG"
+     "CTG",
+     "foetal heart monitoring"
     ],
+    "HIDA scan",
     "Pre-op assessment",
     "Nasal swab",
     "Wound swab",
     "High vaginal swab",
+    "Venogram",
     "MRSA screen",
-    "Rapid strep test",
+    [
+     "Rapid strep test",
+     "strep test",
+     "strep A test"
+    ],
     "Flu test",
     "RSV test",
+    "Myelogram",
     [
      "Syphilis test",
      "VDRL"
@@ -17465,23 +17711,35 @@
     "Gonorrhoea test",
     "Hepatitis C test",
     "Hepatitis B test",
+    "Cholangiogram",
     "Viral load test",
     "CD4 count",
     "Quantiferon test",
     "Interferon-gamma release assay",
+    "Cystogram",
     "Sputum test",
     "Chest CT",
     [
      "Lung cancer screening",
      "lung health check"
     ],
-    "Bowel cancer screening",
+    [
+     "Bowel cancer screening",
+     "bowel screening test"
+    ],
+    [
+     "Intravenous urogram",
+     "IVU",
+     "intravenous pyelogram",
+     "IVP"
+    ],
     "Diabetic foot check",
     "Foot pulse check",
     [
      "Ankle brachial pressure index",
      "ABPI"
     ],
+    "Schirmer's test",
     "Capillary refill test",
     "Continuous glucose monitoring",
     "Ovulation scan",
@@ -17489,25 +17747,31 @@
      "Hysterosalpingogram",
      "HSG"
     ],
+    "Amsler grid test",
     "Testicular ultrasound",
     "Sperm DNA fragmentation test",
     "Thyroid antibody test",
     "Cortisol test",
+    "Phalen's test",
     "Short Synacthen test",
     "Dexamethasone suppression test",
     "Growth hormone test",
     "Prolactin test",
+    "Tinel's test",
     "Parathyroid hormone test",
     "Zinc test",
     "Magnesium test",
     "Potassium test",
+    "Trendelenburg test",
     "Sodium test",
     "Calcium test",
     "Phosphate test",
+    "Kernig's sign",
     "Albumin test",
     "Bilirubin test",
     "eGFR",
     "Creatinine test",
+    "Monofilament test",
     [
      "Urine albumin test",
      "ACR test",
@@ -17523,6 +17787,7 @@
      "Physical examination",
      "physical exam"
     ],
+    "Haemoglobin test",
     "Blood pressure",
     [
      "Brain scan",
@@ -17534,21 +17799,36 @@
      "FibroScan",
      "elastography"
     ],
+    [
+     "Cough test",
+     "cough and drop",
+     "turn your head and cough"
+    ],
     "Glasgow Coma Scale",
     "Pure tone audiometry",
     "Auditory brainstem response",
     "Electronystagmography",
+    [
+     "Rorschach test",
+     "inkblot test"
+    ],
     "Laryngoscopy",
     "Straight leg raise",
     "McMurray test",
     "Drawer test",
+    [
+     "Fasting blood glucose test",
+     "fasting blood sugar"
+    ],
     "Arthrogram",
     "Antigen test",
     "Serology",
+    "Cardiac CT",
     "ELISA",
     "Western blot",
     "Sputum culture",
     "Cardiotocography",
+    "Schilling test",
     "Creatinine clearance",
     [
      "Urea test",
@@ -17556,19 +17836,33 @@
     ],
     "Protein test",
     "Creatine kinase test",
+    "Mpox test",
     "LDH test",
     "Procalcitonin",
     "Ceruloplasmin",
     "White blood cell count",
+    [
+     "Dementia test",
+     "dementia screening"
+    ],
     "Platelet count",
     "Bleeding time",
     "APTT",
     "Prothrombin time",
+    [
+     "Nit check",
+     "head lice check"
+    ],
     "Protein electrophoresis",
     "Flow cytometry",
     [
      "Karyotype",
      "karyotyping"
+    ],
+    [
+     "Toxicology test",
+     "toxicology screen",
+     "tox screen"
     ],
     "AFP test",
     "Anoscopy",

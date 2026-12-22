@@ -1120,7 +1120,10 @@
      "save-all",
      "saveall"
     ],
-    "pardon",
+    [
+     "pardon",
+     "pardon-ip"
+    ],
     [
      "ban-ip",
      "banip"
@@ -1132,36 +1135,54 @@
     "tick",
     "fillbiome",
     "schedule",
+    "dialog",
     "publish",
     "trigger",
+    "waypoint",
     "return",
-    "teammsg",
+    [
+     "teammsg",
+     "tm"
+    ],
+    "rotate",
     "transfer",
     "debug",
     "jfr",
+    "version",
     "setidletimeout",
     "camerashake",
+    "fetchprofile",
     "clearspawnpoint",
     "daylock",
+    "stopwatch",
     "event",
     "fog",
+    "perf",
     "mobevent",
     "music",
+    "unpublish",
     "playanimation",
     "replaceitem",
+    "save-on",
     "setmaxplayers",
     "testforblock",
+    "save-off",
     "testforblocks",
     "titleraw",
     "wsserver",
+    "locatebiome",
     "hud",
     "inputpermission",
+    "achievement",
     "allowlist",
     "permission",
+    "entitydata",
     "dialogue",
     "aimassist",
+    "blockdata",
     "scriptevent",
     "gametest",
+    "stats",
     "changesetting",
     "controlscheme",
     "save",
@@ -2274,41 +2295,91 @@
    ],
    "text": "Name something you can craft using wooden planks in Minecraft",
    "answers": [
-    "Crafting Table",
+    [
+     "Crafting Table",
+     "Crafting Bench",
+     "Workbench"
+    ],
     "Chest",
     [
      "Stick",
      "Sticks"
     ],
     "Boat",
-    "Door",
+    "Shield",
+    [
+     "Door",
+     "Wooden Door"
+    ],
     "Trapdoor",
     "Fence",
     "Fence Gate",
-    "Button",
-    "Pressure Plate",
+    [
+     "Button",
+     "Wooden Button"
+    ],
+    [
+     "Pressure Plate",
+     "Wooden Pressure Plate"
+    ],
     "Sign",
     "Bowl",
+    "Piston",
     "Barrel",
     "Bed",
+    "Tripwire Hook",
     "Loom",
-    "Bookshelf",
+    [
+     "Bookshelf",
+     "Bookcase"
+    ],
+    "Beehive",
     "Chiseled Bookshelf",
     "Jukebox",
-    "Note Block",
-    "Stairs",
-    "Slab",
-    "Wooden Pickaxe",
-    "Wooden Axe",
-    "Wooden Shovel",
-    "Wooden Hoe",
-    "Wooden Sword",
+    [
+     "Note Block",
+     "Noteblock"
+    ],
+    [
+     "Stairs",
+     "Wooden Stairs"
+    ],
+    [
+     "Slab",
+     "Wooden Slab"
+    ],
+    [
+     "Wooden Pickaxe",
+     "Pickaxe"
+    ],
+    [
+     "Wooden Axe",
+     "Axe"
+    ],
+    [
+     "Wooden Shovel",
+     "Shovel"
+    ],
+    [
+     "Wooden Hoe",
+     "Hoe"
+    ],
+    [
+     "Wooden Sword",
+     "Sword"
+    ],
     "Cartography Table",
     "Fletching Table",
     "Smithing Table",
     "Grindstone",
-    "Bamboo Raft",
-    "Wooden Spear"
+    [
+     "Bamboo Raft",
+     "Raft"
+    ],
+    [
+     "Wooden Spear",
+     "Spear"
+    ]
    ]
   },
   {
@@ -12668,11 +12739,20 @@
     ],
     "Bloatfly",
     "Mirelurk",
-    "Yao Guai",
+    [
+     "Yao Guai",
+     "Mutant Bear"
+    ],
     "Protectron",
     "Brahmin",
-    "Behemoth",
-    "Sentry Bot",
+    [
+     "Behemoth",
+     "Super Mutant Behemoth"
+    ],
+    [
+     "Sentry Bot",
+     "Sentrybot"
+    ],
     "Centaur",
     "Gecko",
     "Cazador",
@@ -12689,7 +12769,8 @@
     "Robobrain",
     [
      "Mister Gutsy",
-     "Gutsy"
+     "Gutsy",
+     "Mr Gutsy"
     ],
     "Nightstalker",
     [
@@ -12700,46 +12781,77 @@
     "Wanamingo",
     "Radstag",
     "Bloodworm",
+    "Dogmeat",
     "Mongrel",
     "Fog Crawler",
+    "Cat",
     "Angler",
-    "Liberty Prime",
+    "Rat",
+    [
+     "Liberty Prime",
+     "Liberty"
+    ],
     "Codsworth",
+    "Vulture",
     [
      "Synth",
-     "Synths"
+     "Synths",
+     "Gen 3 Synth",
+     "Gen 1 Synth",
+     "Gen 2 Synth"
     ],
-    "Glowing One",
+    [
+     "Glowing One",
+     "Glowing Ghoul"
+    ],
+    "Curie",
     "Mirelurk King",
     "Mirelurk Queen",
+    "Ada",
     "Mirelurk Hunter",
+    "ED-E",
     "Scorchbeast",
     "Scorchbeast Queen",
+    "Rex",
     "Snallygaster",
     "Grafton Monster",
+    "Yes Man",
     "Wendigo",
+    "Nick Valentine",
     "Flatwoods Monster",
     "Sheepsquatch",
+    "Crow",
     [
      "Mega Sloth",
      "Megasloth"
     ],
     "Mutant Hound",
+    "Fawkes",
     "Floater",
+    "Strong",
     "Spore Carrier",
     "Spore Plant",
+    "Super Mutant Overlord",
     "Lakelurk",
     "Nightkin",
-    "Tunneler",
+    "Nukalurk",
+    [
+     "Tunneler",
+     "Tunnelers"
+    ],
     "Trog",
+    "Pig Rat",
     "Swamplurk",
+    "Bigfoot",
     "Ghost People",
     "Marked Men",
+    "Swan",
     "Lobotomite",
     [
      "Roboscorpion",
      "Robo-scorpion"
     ],
+    "Jackalope",
     "Cyberdog",
     [
      "Alien",
@@ -12747,59 +12859,102 @@
     ],
     "Gulper",
     "Lurk",
-    "Hermit Crab",
+    [
+     "Hermit Crab",
+     "Giant Hermit Crab"
+    ],
     "Gatorclaw",
     "Bighorner",
     "Golden Gecko",
+    "Victor",
     "Fire Gecko",
+    "Frank Horrigan",
     [
      "Giant Mantis",
-     "Mantis"
+     "Mantis",
+     "Great Mantis"
     ],
+    "Thrasher",
     [
      "Rad Rat",
      "Radrat"
     ],
+    "Storm Goliath",
     "Radtoad",
+    "Fox",
     [
      "Radrabbit",
      "Rad Rabbit"
     ],
+    "Frog",
     "Scorched",
+    "Beaver",
     "Mole Miner",
+    "Squirrel",
     "Honey Beast",
     "Miss Nanny",
+    "Rabbit",
     "Courser",
+    "Owl",
     "Turret",
+    "Opossum",
     "Vertibot",
+    "Chicken",
     "Coyote",
+    "Raven",
     [
      "Dog",
      "Wild Dog"
     ],
+    "Firefly",
     [
      "Rad Ant",
      "Radant"
     ],
+    "Iguana",
     "Ghoul Reaver",
+    "Komodo Dragon",
     "Super Mutant Master",
-    "Radchicken",
+    "Boom Bug",
+    [
+     "Radchicken",
+     "Rad Chicken"
+    ],
+    "Abomination",
     "Ogua",
+    "Gorilla",
     "Wolf",
+    "Gazelle",
     "Earle Williams",
+    "Barnacle",
     "Ultracite Titan",
+    "Tick",
     "Chameleon Deathclaw",
+    "Axolotl",
     "Wendigo Colossus",
+    "Plesiosaur",
     "Blue Devil",
     "Lesser Devil",
+    "Thunder Crab",
     "Strangler Heart",
+    "Fog Ghoul",
     "Radhog",
+    "Commie Bear",
     "Bleached Ogua",
+    "Butterfly",
     "Feral Ghoul Reaver",
+    "Moth",
     "Giant Rat",
+    "Cockroach",
     "Bark Scorpion",
+    "The Lost",
     "Cave Cricket",
+    [
+     "Goldfish",
+     "Mutated Goldfish"
+    ],
     "Sawgill",
+    "Pheasant",
     "Mutant Wasp",
     "Mutant Blob",
     "Overgrown",
@@ -13848,16 +14003,23 @@
    "text": "Name a famous weapon from Warcraft lore",
    "answers": [
     "Frostmourne",
-    "Ashbringer",
+    [
+     "Ashbringer",
+     "Corrupted Ashbringer"
+    ],
     "Doomhammer",
-    "Gorehowl",
+    [
+     "Gorehowl",
+     "Grom's axe"
+    ],
     [
      "Thunderfury",
      "Thunderfury, Blessed Blade of the Windseeker"
     ],
     [
      "Sulfuras",
-     "Sulfuras, Hand of Ragnaros"
+     "Sulfuras, Hand of Ragnaros",
+     "Hand of Ragnaros"
     ],
     "Shadowmourne",
     [
@@ -13866,39 +14028,123 @@
     ],
     [
      "Warglaives of Azzinoth",
-     "Warglaives"
+     "Warglaives",
+     "Warglaive of Azzinoth",
+     "Illidan's Warglaives",
+     "Illidan's glaives"
     ],
     [
      "Thori'dal",
      "Thori'dal, the Stars' Fury"
     ],
-    "Quel'Delar",
+    [
+     "Val'anyr",
+     "Val'anyr, Hammer of Ancient Kings"
+    ],
+    [
+     "Quel'Delar",
+     "Quel'Delar, Might of the Faithful"
+    ],
+    "Benediction",
     [
      "Dragonwrath",
      "Dragonwrath, Tarecgosa's Rest",
      "Tarecgosa's Rest"
     ],
+    "Quel'Serrar",
+    "Shalamayne",
     "Sword of a Thousand Truths",
+    "Twinblades of the Deceiver",
     "Truthguard",
+    "Aldrachi Warblades",
     "Felo'melorn",
+    [
+     "Fyr'alath",
+     "Fyr'alath the Dreamrender"
+    ],
     "Titanstrike",
+    "The Silver Hand",
+    "Scepter of Sargeras",
     "Maw of the Damned",
+    "Skull of the Man'ari",
     [
      "Xal'atath, Blade of the Black Empire",
      "Xal'atath"
     ],
+    "Dreadblades",
     "Ebonchill",
     "Aluneth",
-    "Sheilun",
-    "Ulthalesh",
+    [
+     "Sheilun",
+     "Sheilun, Staff of the Mists"
+    ],
+    "Fangs of the Father",
+    [
+     "Golad",
+     "Golad, Twilight of Aspects"
+    ],
+    [
+     "Tiriosh",
+     "Tiriosh, Nightmare of Ages"
+    ],
+    [
+     "Ulthalesh",
+     "Ulthalesh, the Deadwind Harvester"
+    ],
+    [
+     "Nasz'uro",
+     "Nasz'uro, the Unbound Legacy"
+    ],
+    "Sulfuron Hammer",
     "Light's Wrath",
+    "Anathema",
+    "Rhok'delar",
+    "Taeshalach",
     "Fangs of Ashamane",
+    "Gorshalach",
+    "Kingsmourne",
     "Scythe of Elune",
+    [
+     "Rae'shalare",
+     "Rae'shalare, Death's Whisper"
+    ],
+    "Ashkandi",
+    "Zin'rokh",
     "Apocalypse",
-    "Strom'kar",
-    "Thas'dorah",
+    "Trol'kalar",
+    "Serathil",
+    [
+     "Strom'kar",
+     "Strom'kar, the Warbreaker"
+    ],
+    [
+     "T'uure",
+     "T'uure, Beacon of the Naaru"
+    ],
+    "Blades of the Fallen Prince",
+    [
+     "Fu Zan",
+     "Fu Zan, the Wanderer's Companion"
+    ],
+    [
+     "Thas'dorah",
+     "Thas'dorah, Legacy of the Windrunners"
+    ],
+    "Fists of the Heavens",
+    "Fangs of the Devourer",
     "Kingslayers",
-    "G'Hanir",
+    "The Fist of Ra-den",
+    [
+     "Sharas'dal",
+     "Sharas'dal, Scepter of Tides"
+    ],
+    "Warswords of the Valarjar",
+    [
+     "G'Hanir",
+     "G'Hanir, the Mother Tree"
+    ],
+    "Scale of the Earth-Warder",
+    "Oathseeker",
     "Claws of Ursoc",
     "Talonclaw"
    ]

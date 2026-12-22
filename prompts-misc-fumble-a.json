@@ -6388,7 +6388,10 @@
    ],
    "text": "Name something you'd find at a swimming pool",
    "answers": [
-    "Water",
+    [
+     "Water",
+     "Pool water"
+    ],
     [
      "Lifeguard",
      "lifeguards"
@@ -6408,7 +6411,8 @@
     [
      "Armbands",
      "arm bands",
-     "water wings"
+     "water wings",
+     "Inflatable armbands"
     ],
     [
      "Float",
@@ -6422,14 +6426,18 @@
      "cossie",
      "swimsuit",
      "bathing suit",
-     "costume"
+     "costume",
+     "Leotard"
     ],
     [
      "Swimming trunks",
      "trunks",
      "swim shorts",
      "budgie smugglers",
-     "Speedos"
+     "Speedos",
+     "Shorts",
+     "Swimming shorts",
+     "Jammers"
     ],
     [
      "Bikini",
@@ -6438,7 +6446,8 @@
     [
      "Swimming cap",
      "swim cap",
-     "bathing cap"
+     "bathing cap",
+     "Swimming hat"
     ],
     [
      "Towel",
@@ -6447,7 +6456,8 @@
     [
      "Changing rooms",
      "changing room",
-     "changing village"
+     "changing village",
+     "Communal changing room"
     ],
     [
      "Cubicles",
@@ -6462,7 +6472,8 @@
      "Locker key",
      "key",
      "wristband",
-     "locker band"
+     "locker band",
+     "Key band"
     ],
     [
      "Shower",
@@ -6505,7 +6516,8 @@
     [
      "Lane ropes",
      "lane rope",
-     "lane dividers"
+     "lane dividers",
+     "Lane markers"
     ],
     "Slow lane",
     "Fast lane",
@@ -6524,7 +6536,10 @@
      "swimming lessons"
     ],
     "Diving instructor",
-    "Swimming coach",
+    [
+     "Swimming coach",
+     "Swim coach"
+    ],
     "Cleaner",
     "Receptionist",
     "Pensioners",
@@ -6609,7 +6624,8 @@
      "Life ring",
      "lifebuoy",
      "life buoy",
-     "ring"
+     "ring",
+     "Life saver"
     ],
     [
      "Rescue pole",
@@ -6623,7 +6639,8 @@
     ],
     [
      "Defibrillator",
-     "defib"
+     "defib",
+     "AED"
     ],
     [
      "Swimming teacher",
@@ -6634,7 +6651,10 @@
     [
      "Swimming badges",
      "badges",
-     "certificates"
+     "certificates",
+     "Swimming lesson certificate",
+     "10 metre badge",
+     "Swimming badge"
     ],
     [
      "Children",
@@ -6678,7 +6698,8 @@
      "Jacuzzi",
      "hot tub",
      "spa pool",
-     "whirlpool"
+     "whirlpool",
+     "Whirlpool bath"
     ],
     "Sauna",
     "Steam room",
@@ -6737,11 +6758,13 @@
     [
      "Swim nappy",
      "swim nappies",
-     "swimming nappies"
+     "swimming nappies",
+     "Aqua nappy"
     ],
     [
      "Nose clip",
-     "nose clips"
+     "nose clips",
+     "Nose plugs"
     ],
     [
      "Ear plugs",
@@ -6753,6 +6776,11 @@
      "Starting blocks",
      "blocks",
      "starting block"
+    ],
+    [
+     "Shoe covers",
+     "Overshoes",
+     "Blue overshoes"
     ],
     [
      "Starting gun",
@@ -6768,6 +6796,7 @@
      "Touch pads",
      "touchpads"
     ],
+    "Shoes",
     [
      "Scoreboard",
      "electronic scoreboard"
@@ -6784,6 +6813,7 @@
      "benches",
      "bench"
     ],
+    "Socks",
     [
      "Café",
      "canteen"
@@ -6791,11 +6821,18 @@
     "Snacks",
     [
      "Vending machine",
-     "vending machines"
+     "vending machines",
+     "Snack machine"
+    ],
+    [
+     "Underwear",
+     "Pants",
+     "Knickers"
     ],
     "Hot chocolate",
     "Crisps",
     "Chips",
+    "Pyjamas",
     "Sweets",
     [
      "Reception",
@@ -6804,6 +6841,11 @@
     [
      "Turnstiles",
      "turnstile"
+    ],
+    [
+     "Buggy",
+     "Pram",
+     "Pushchair"
     ],
     [
      "Tickets",
@@ -6815,6 +6857,7 @@
      "hair dryers",
      "hairdryers"
     ],
+    "Teenagers",
     [
      "Mirror",
      "mirrors"
@@ -6825,6 +6868,7 @@
      "toilet",
      "loos"
     ],
+    "Mums",
     "Baby changing",
     [
      "Coat hooks",
@@ -6832,12 +6876,14 @@
      "pegs"
     ],
     "Lost property",
+    "Dads",
     [
      "Shampoo",
      "shower gel"
     ],
     "Soap",
     "Conditioner",
+    "Couples",
     [
      "Hairbrush",
      "comb"
@@ -6851,13 +6897,19 @@
      "Plastic bag for wet costume",
      "wet bag"
     ],
+    "Deodorant",
     [
      "Wet floor sign",
-     "caution sign"
+     "caution sign",
+     "Slippery when wet sign"
     ],
     [
      "Puddles",
      "wet floor"
+    ],
+    [
+     "Talcum powder",
+     "Talc"
     ],
     [
      "Footbath",
@@ -6876,16 +6928,19 @@
      "filters",
      "pool filter"
     ],
+    "Restaurant",
     [
      "Pump",
      "pool pump"
     ],
     "Skimmer",
     "Pool cover",
+    "Spa",
     [
      "Pool vacuum",
      "pool robot",
-     "pool cleaner"
+     "pool cleaner",
+     "Robot cleaner"
     ],
     [
      "Net",
@@ -6897,6 +6952,10 @@
      "pool chemicals"
     ],
     [
+     "Vomit",
+     "Sick"
+    ],
+    [
      "Test kit",
      "pH tester",
      "water testing kit"
@@ -6906,6 +6965,7 @@
      "Water temperature board",
      "temperature sign"
     ],
+    "Nappy",
     [
      "Underwater lights",
      "lights",
@@ -6917,11 +6977,14 @@
      "glass roof"
     ],
     "Roof",
+    "Floor",
     [
      "Sun loungers",
      "sun lounger",
      "loungers",
-     "deckchairs"
+     "deckchairs",
+     "Sunbed",
+     "Lounger"
     ],
     [
      "Parasol",
@@ -6932,11 +6995,14 @@
      "Sun cream",
      "suncream",
      "sunscreen",
-     "sun lotion"
+     "sun lotion",
+     "Factor 50"
     ],
+    "Glasses",
     "Sunglasses",
     "Sunbathers",
     "Palm trees",
+    "Beach towel",
     [
      "Pool bar",
      "swim-up bar",
@@ -6952,6 +7018,7 @@
      "airbed",
      "inflatable mattress"
     ],
+    "Splash park",
     [
      "Inflatable flamingo",
      "flamingo",
@@ -6965,23 +7032,30 @@
     ],
     [
      "Synchronised swimming",
-     "artistic swimming"
+     "artistic swimming",
+     "Synchronised swimmers"
     ],
+    "Contact lenses",
     [
      "Diving",
      "divers",
-     "diver"
+     "diver",
+     "Dives",
+     "Dive"
     ],
     [
      "Aqua aerobics",
      "aquafit",
-     "aqua fit"
+     "aqua fit",
+     "Water aerobics"
     ],
     [
      "Lengths",
      "length",
-     "widths"
+     "widths",
+     "Laps"
     ],
+    "Tom Daley",
     [
      "Breaststroke",
      "breast stroke"
@@ -6994,18 +7068,22 @@
      "Handstand",
      "handstands"
     ],
+    "Adam Peaty",
     [
      "Splashing",
      "splash"
     ],
     [
      "Lane swimming",
-     "lane swim"
+     "lane swim",
+     "Swimming"
     ],
+    "Michael Phelps",
     [
      "Swimming club",
      "swim club",
-     "swim team"
+     "swim team",
+     "Swim school"
     ],
     [
      "Gala",
@@ -7014,8 +7092,10 @@
     ],
     [
      "Medals",
-     "trophies"
+     "trophies",
+     "Trophy"
     ],
+    "Rebecca Adlington",
     [
      "Olympic pool",
      "50 metre pool"
@@ -7023,7 +7103,12 @@
     "25 metre pool",
     [
      "Leisure centre",
-     "leisure pool"
+     "leisure pool",
+     "Sports centre"
+    ],
+    [
+     "Medley",
+     "Individual medley"
     ],
     "Gym",
     [
@@ -7032,27 +7117,47 @@
      "bobble"
     ],
     "Rope",
+    "Aqua trampoline",
     "Railings",
     "Signs",
     "No bombing sign",
+    [
+     "Sandals",
+     "Crocs"
+    ],
     "No petting sign",
     "Shallow water sign",
     "Warning sign",
+    "Hotel guests",
     "Emergency button",
-    "Alarm",
+    [
+     "Alarm",
+     "Fire alarm"
+    ],
     "Megaphone",
+    "Bag",
     "Microphone",
     "Music",
-    "Loudspeaker",
+    [
+     "Loudspeaker",
+     "Tannoy"
+    ],
+    "Clothes",
     "Lifeguard uniform",
     "Yellow t-shirt",
     "Red shorts",
+    "Keys",
     "Throw rope",
-    "Life jacket",
+    [
+     "Life jacket",
+     "Life vest"
+    ],
     "Spinal board",
+    "Germs",
     "Stretcher",
     "Pull buoy",
     "Hand paddles",
+    "Jumping in",
     "Monofin",
     "Swim vest",
     "Float suit",
@@ -7074,18 +7179,23 @@
     "One-piece",
     "Board shorts",
     "Dressing gown",
-    "Dryrobe",
+    [
+     "Dryrobe",
+     "Changing robe",
+     "Bathrobe"
+    ],
     "Family changing room",
     "Disabled changing room",
+    "Moisturiser",
     "Basket",
     [
      "Pound coin for the locker",
      "pound coin"
     ],
     "Padlock",
-    "Key band",
     "Cold shower",
     "Drinking fountain",
+    "Razor",
     "Water bottle",
     "Sink",
     "Toilet roll",
@@ -7094,121 +7204,161 @@
      "Swimming costume spinner",
      "spinner"
     ],
+    "Earring",
     "Hair in the drain",
     "Floating plaster",
     [
      "Wee",
-     "urine"
+     "urine",
+     "Piss",
+     "Pee"
     ],
-    "Poo",
+    [
+     "Poo",
+     "Floater",
+     "Shit",
+     "Turd"
+    ],
+    "Manager",
     "Dirt",
     "Leaves",
     "Insects",
     "Dead flies",
     "Athlete's foot",
+    "Swim skirt",
     "Red eyes",
-    "Wrinkled fingers",
+    [
+     "Wrinkled fingers",
+     "Pruney fingers"
+    ],
     "Smell of chlorine",
     "Chlorine tablets",
     "Salt",
+    "Plant room",
     "Algae",
     "Echo",
     "Noise",
     "Screaming",
     "Crying children",
+    "Extractor fan",
     "Blue tiles",
     "White tiles",
     "Grout",
     "Plughole",
+    "Air conditioning",
     "Overflow",
     "Pipes",
     "Heater",
     "Boiler",
     "Skylight",
+    "Snorkelling",
     "Ceiling",
     "Walls",
     "Doors",
-    "Fire exit",
+    [
+     "Fire exit",
+     "Exit"
+    ],
     "Emergency exit",
+    "Mermaid tail",
     "CCTV",
     "Clipboard",
     "Timetable",
     "Price list",
     "Posters",
+    "Webbed gloves",
     "Noticeboard",
     "Ticket machine",
     "Barrier",
     "Desk",
+    "Surf simulator",
     "Till",
     "Shop",
     "Goggles vending machine",
     "Chocolate",
     "Ice cream",
+    "Paralympic swimmers",
     "Coffee",
     "Burger",
     "Slush",
     "Ice lolly",
     "Parents watching",
+    "Triathletes",
     "Chairs",
     "Tables",
-    "Sunbed",
     "Plants",
     "Fence",
+    "Frog",
     "Decking",
     "Patio",
     "Grass",
     "Towel on a sunbed",
     "Book",
-    "Phone",
+    "Wasps",
+    [
+     "Phone",
+     "Mobile phone"
+    ],
     "Waterproof phone case",
     "Camera",
     "Radio",
-    "Inflatable armbands",
-    "Swimming lesson certificate",
-    "Trophy",
     "Race",
+    "Duncan Goodhew",
     "Relay",
-    "Front crawl",
-    "Butterfly",
+    [
+     "Front crawl",
+     "Freestyle",
+     "Crawl"
+    ],
+    [
+     "Butterfly",
+     "Butterfly stroke"
+    ],
     "Doggy paddle",
     "Treading water",
+    "Sharron Davies",
     "Tumble turn",
     "Belly flop",
     [
      "Dive bomb",
-     "bombing"
+     "bombing",
+     "Cannonball"
     ],
-    "Dives",
     "Underwater swimming",
+    "Duncan Scott",
     "Floating",
     "Star float",
     "Holding your breath",
     "Aqua jogging",
     "Aqua Zumba",
+    "Ian Thorpe",
     "Underwater hockey",
     "Water volleyball",
     "Volleyball net",
     "Basketball hoop",
     "Water gun",
+    "Ellie Simmonds",
     "Pool party",
     "Women only session",
     "Adult lane swimming",
     [
      "Pool hoist",
-     "disabled hoist"
+     "disabled hoist",
+     "Chair lift"
     ],
     "Wheelchair",
+    [
+     "Rubber mat",
+     "Floating mat"
+    ],
     "Steps into the pool",
     "Moveable floor",
     "Swimming cap with a name",
-    "Nose plugs",
-    "Lane markers",
     "Finish line",
     "Pool brush",
     "Squeegee",
     "Mop",
     "Hose",
-    "Robot cleaner",
     "Shark",
     "Waterfall",
     "Pirate ship",

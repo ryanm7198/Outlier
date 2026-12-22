@@ -4659,7 +4659,8 @@
      "Pie chart",
      "pie graph",
      "pie",
-     "circle chart"
+     "circle chart",
+     "Circle graph"
     ],
     [
      "Line graph",
@@ -4669,14 +4670,17 @@
     ],
     [
      "Histogram",
-     "histograph"
+     "histograph",
+     "frequency histogram"
     ],
     [
      "Scatter graph",
      "scatter plot",
      "scatter chart",
      "scatter diagram",
-     "scatterplot"
+     "scatterplot",
+     "scattergram",
+     "scatter"
     ],
     [
      "Box plot",
@@ -4688,13 +4692,17 @@
     [
      "Pictogram",
      "pictograph",
-     "pictogram chart"
+     "pictogram chart",
+     "picture graph",
+     "picture chart"
     ],
     "Frequency polygon",
     [
      "Cumulative frequency graph",
      "cumulative frequency",
-     "ogive"
+     "ogive",
+     "cumulative frequency curve",
+     "cumulative frequency diagram"
     ],
     [
      "Stem and leaf diagram",
@@ -4715,7 +4723,10 @@
      "Radar chart",
      "spider chart",
      "radar graph",
-     "star chart"
+     "star chart",
+     "Star plot",
+     "web chart",
+     "spiderweb chart"
     ],
     [
      "Bubble chart",
@@ -4752,7 +4763,10 @@
      "Choropleth map",
      "choropleth"
     ],
-    "Dot plot",
+    [
+     "Dot plot",
+     "Dot chart"
+    ],
     [
      "Stacked bar chart",
      "stacked bar",
@@ -4770,27 +4784,45 @@
     [
      "Grouped bar chart",
      "Dual bar chart",
-     "Comparative bar chart"
+     "Comparative bar chart",
+     "Clustered bar chart",
+     "double bar chart",
+     "multiple bar chart",
+     "side-by-side bar chart"
     ],
     "Horizontal bar chart",
-    "Population pyramid",
+    [
+     "Population pyramid",
+     "age-sex pyramid"
+    ],
     [
      "Flow chart",
      "Flowchart"
     ],
-    "Organisation chart",
+    [
+     "Organisation chart",
+     "Organogram",
+     "org chart",
+     "hierarchy chart"
+    ],
     "Mind map",
     [
      "Network diagram",
      "network graph"
     ],
     "Timeline",
-    "Dot map",
+    [
+     "Dot map",
+     "Dot density map"
+    ],
     "Flow map",
     "Isoline map",
     "Contour map",
     "Weather map",
-    "Climate graph",
+    [
+     "Climate graph",
+     "climograph"
+    ],
     "Hythergraph",
     "Wind rose",
     "Rose diagram",
@@ -4811,9 +4843,13 @@
     [
      "Gauge chart",
      "Dial chart",
-     "Speedometer chart"
+     "Speedometer chart",
+     "Gauge"
     ],
-    "Step chart",
+    [
+     "Step chart",
+     "step graph"
+    ],
     "Range chart",
     "Error bar chart",
     "Forest plot",
@@ -4822,10 +4858,17 @@
     "Normal probability plot",
     "Residual plot",
     "Control chart",
+    [
+     "Bell curve",
+     "normal distribution curve",
+     "normal distribution graph"
+    ],
     "Run chart",
     [
      "Ishikawa diagram",
-     "Fishbone diagram"
+     "Fishbone diagram",
+     "Cause-and-effect diagram",
+     "Fishbone"
     ],
     "Chord diagram",
     "Arc diagram",
@@ -4842,10 +4885,14 @@
     ],
     "Hexbin plot",
     "Contour plot",
+    "Family tree",
     "Surface plot",
     "3D bar chart",
     "Pyramid chart",
-    "Marimekko chart",
+    [
+     "Marimekko chart",
+     "Mekko chart"
+    ],
     "Mosaic plot",
     "Waffle chart",
     "Dendrogram",
@@ -4856,20 +4903,30 @@
      "Survival curve"
     ],
     "Lorenz curve",
+    "Percentage bar chart",
     "Probability tree",
     "Sample space diagram",
     "Argand diagram",
     "Cartesian graph",
     [
      "Distance-time graph",
-     "Travel graph"
+     "Travel graph",
+     "journey graph"
     ],
-    "Velocity-time graph",
+    [
+     "Velocity-time graph",
+     "speed-time graph"
+    ],
     "Conversion graph",
     "Time series graph",
     "Frequency diagram",
     "Block graph",
     "Nomogram",
+    [
+     "Hydrograph",
+     "storm hydrograph",
+     "flood hydrograph"
+    ],
     "PERT chart",
     "Burndown chart",
     [
@@ -4879,7 +4936,10 @@
     "Dumbbell chart",
     "Lollipop chart",
     "Bump chart",
-    "Beeswarm plot",
+    [
+     "Beeswarm plot",
+     "swarm plot"
+    ],
     "Strip plot",
     [
      "Density plot",
@@ -4905,94 +4965,155 @@
     "Correlogram",
     "Biplot",
     "Bode plot",
+    [
+     "Quadratic graph",
+     "parabola"
+    ],
     "Nyquist plot",
+    "Exponential graph",
     "Smith chart",
     "Manhattan plot",
+    [
+     "Logarithmic graph",
+     "log graph",
+     "log-log plot",
+     "semi-log plot"
+    ],
     "Volcano plot",
     "Bland-Altman plot",
+    [
+     "Sine graph",
+     "sine wave"
+    ],
     "ROC curve",
-    "OHLC chart",
+    [
+     "OHLC chart",
+     "Open-high-low-close chart"
+    ],
+    "Hockey stick graph",
     "Renko chart",
+    "Growth chart",
     "Point and figure chart",
     "Kagi chart",
+    [
+     "Supply and demand graph",
+     "demand curve"
+    ],
     "Heikin-Ashi chart",
     "Circle packing",
+    "Quadrant chart",
     "Voronoi diagram",
+    [
+     "Hertzsprung-Russell diagram",
+     "HR diagram"
+    ],
     "Decision tree",
     "Euler diagram",
+    "Scree plot",
     "Swimlane diagram",
     "Desire line map",
+    "Raincloud plot",
     "Radial bar chart",
+    [
+     "Calendar chart",
+     "calendar heat map"
+    ],
     "Spider diagram",
     "Table",
+    "Two-way table",
     "Frequency table",
     "Curve",
+    "Calibration curve",
     "Map",
-    "Circle graph",
-    "Star plot",
+    "Titration curve",
     "Polar chart",
     "Multi-level pie chart",
+    "Heating curve",
     "Radial tree",
     "Phylogenetic tree",
+    "Force-extension graph",
     "Cladogram",
-    "Organogram",
+    "Temperature graph",
     "Flow diagram",
     "Data flow diagram",
-    "Cause-and-effect diagram",
+    "Rainfall graph",
     "Concept map",
     "Argument map",
+    "S-curve",
     "Fan chart",
+    "J-curve",
     "Span chart",
     "Proportional area chart",
+    "Phillips curve",
     "Spaghetti plot",
     "Bagplot",
+    "Laffer curve",
     "Stripe graphic",
+    "Punch card chart",
     "Bubble map",
     "Connection map",
-    "Dot density map",
+    [
+     "Percentile chart",
+     "centile chart"
+    ],
     [
      "Dot matrix chart",
      "dot matrix"
     ],
     "Isotype",
+    "Displacement-time graph",
     "Topographic map",
     "Star map",
+    "Cooling curve",
     "Connected scatter plot",
+    "Seismogram",
     "3D scatter plot",
     "Vector field",
+    "Spectrogram",
     "Correlation matrix",
     [
      "Matrix diagram",
      "matrix chart"
     ],
+    "Skew-T log-P diagram",
     "Phase diagram",
+    [
+     "Topographic profile",
+     "cross-section"
+    ],
     "Recurrence plot",
-    "Galbraith plot",
+    [
+     "Galbraith plot",
+     "radial plot"
+    ],
+    "Reciprocal graph",
     "Dalitz plot",
-    "Gauge",
     "Progress bar",
-    "Function graph",
+    "Cubic graph",
+    [
+     "Function graph",
+     "algebraic graph"
+    ],
+    [
+     "Linear graph",
+     "straight line graph"
+    ],
     "Trend line",
     [
      "Ichimoku",
      "Ichimoku cloud"
     ],
     "Stock chart",
-    "Open-high-low-close chart",
     "Sociogram",
     "Node-link diagram",
     "Parallel sets",
-    "Mekko chart",
     [
      "Trellis plot",
      "trellis chart",
      "lattice plot",
      "small multiples"
     ],
-    "Chernoff faces",
-    "Fishbone",
-    "Clustered bar chart",
-    "Dot chart"
+    "Chernoff faces"
    ]
   },
   {
