@@ -20,7 +20,7 @@ Why: checking 1,720 of the old questions turned up about 41,300 missing answers,
    - Each writes `{"1": "yes", "2": "no", "3": "unsure", ...}`. Store them with `python prompt_proof.py judged ID sheet.json one.json two.json`.
 8. **Settle disagreements.** Two yeses pass. One yes and one unsure stays in as a loose fit. Anything else comes out, or gets looked up and goes in `settled` with a web address.
 9. **Set `recheck`** to the date the list could next go out of date, or `never`.
-10. **Run** `python check_prompts.py` and `python test_prompt_proof.py`. Fix everything reported; never add an id to `proofs/older-ids.txt` to get past it.
+10. **Run** `python check_prompts.py`, `python test_prompt_proof.py` and `python test_verbs.py`. (On prompts about doing things the game takes other verb endings itself, so "nicking" and "nicked" need no alias next to Nick.) Fix everything reported; never add an id to `proofs/older-ids.txt` to get past it.
 
 ## Adding an answer later
 

@@ -314,7 +314,7 @@ def add_prompt(pid, text, cat, tags, deep, answers, era_only=None, kind=None, ta
         return
     PROMPTS[pid] = {"id": pid, "text": text, "cat": cat, "tags": tags, "deep": deep, "era_only": era_only,
                     "names": [sys.intern(a[0]) for a in answers], "input": kind, "target": target,
-                    "one_word": bool(ONE_WORD.search(text)),
+                    "one_word": bool(ONE_WORD.search(text)), "verbs": bool(VERB_PROMPT.search(text) and not NOT_VERB_PROMPT.search(text)),
                     "wrong": {norm(w) for w in wrong or ()}}   # wrong answers one typo from a right one
     ALIASES[pid] = [(sys.intern(a[0]), sys.intern(alias)) for a in answers for alias in a[1:]]
     if code_for(pid) in CODES:
@@ -374,6 +374,10 @@ def match_detail(pid, raw):
     for many in plurals(pid, n):   # and the other way round: "strawberry" for Strawberries, "bun" for Buns
         hit = table.get(many)
         if hit and norm(hit) == many and not hit.isupper():   # the answer itself, not a surname ("wood" isn't Tiger Woods)
+            return hit, True
+    for form in verb_forms(pid, n):   # "stealing" or "stole" for Steal, "go for a run" for Going for a run
+        hit = table.get(form)
+        if hit and not hit.isupper() and (" " in form or norm(hit) == form or form not in norm(hit).split()):   # not a surname: "read" isn't Al Reading
             return hit, True
     for v in abbrev_forms(n):   # "Bond St", "Abbey Rd", "Mt Everest", "Saint Pauls" / "St Pauls"
         hit = table.get(v)
@@ -492,6 +496,98 @@ def plurals(pid, n):
     if w.endswith("y"):
         out.append(n[:-1] + "ies")
     return out
+
+
+# Irregular verbs, base form first. Forms that are common words in their own right (rose, saw, felt, left) are left out.
+IRREGULAR = {}
+for _row in """be being been was were|become became|begin began begun|bite bitten|blow blew blown|break broke broken|bring brought
+buy bought|build built|burn burnt|catch caught|choose chose chosen|come came|creep crept|dig dug|do did done|draw drew drawn
+dream dreamt|drink drank drunk|drive drove driven|eat ate eaten|fall fallen|feed fed|fight fought|fly flew flown|forget forgot forgotten
+forgive forgave forgiven|freeze froze frozen|get got gotten|give gave given|go went gone|grow grew grown|have had|hear heard
+hide hid hidden|hold held|keep kept|kneel knelt|know knew known|lead led|lean leant|leap leapt|learn learnt|lend lent|light lit
+lose lost|make made|meet met|pay paid|ride rode ridden|ring rang rung|run ran|say said|sell sold|send sent|shake shook shaken
+shoot shot|show shown|shrink shrank shrunk|sing sang sung|sink sank sunk|sit sat|sleep slept|slide slid|smell smelt|speak spoke spoken
+spend spent|spill spilt|spin spun|spit spat|spoil spoilt|stand stood|steal stole stolen|stick stuck|sting stung|strike struck
+swear swore sworn|sweep swept|swim swam swum|swing swung|take took taken|teach taught|tear tore torn|tell told|think thought
+throw threw thrown|wake woke woken|wear wore worn|weep wept|win won|write wrote written""".replace("\n", "|").split("|"):
+    _row = _row.split()
+    for _w in _row:
+        IRREGULAR[_w] = _row
+
+# Words that look like a form of a verb, or like a verb, but mean something else: evening isn't even, a booking isn't a book.
+NOT_A_FORM = set("evening morning ceiling stocking wicked earring herring legging shilling wedding bedding clothing booking booked "
+                 "incoming singed kindling moped icing iced barred matching interesting singe caste grille steppe pas teeth".split())
+
+
+# One syllable, one vowel, one last consonant: these double it (rat -> ratting)
+SHORT = re.compile(r"(qu|[^aeiou])*[aeiou][^aeiouwxy]$")
+
+
+def verb_bases(w):
+    """Every verb w could be a form of, itself included: "stopping" -> stop, "making" -> make, "tried" -> try, "stole" -> steal."""
+    out = [w]
+    if w in IRREGULAR:
+        out.append(IRREGULAR[w][0])
+    for end in ("ing", "ed"):
+        stem = w[:-len(end)]
+        if not w.endswith(end) or len(stem) < 2 or w.endswith("eed"):
+            continue
+        if not SHORT.match(stem):   # "rating" is from rate, never rat, which would double its t
+            out.append(stem)
+        if not stem.endswith("e"):
+            out.append(stem + "e")
+        if len(stem) > 3 and stem[-1] == stem[-2] and stem not in WORDS:
+            out.append(stem[:-1])
+        if end == "ed" and stem.endswith("i"):
+            out.append(stem[:-1] + "y")
+        if end == "ing" and stem.endswith("y"):
+            out.append(stem[:-1] + "ie")
+    return [b for b in dict.fromkeys(out) if b == w or len(b) > 2 and b in WORDS or b in IRREGULAR]
+
+
+def verb_endings(b):
+    """The forms of a verb an answer may be stored in: steal -> stealing. Not stole, as an answer kept in the past is
+    usually a word of its own: "crack" isn't Cracked (crazy). Nor steals: "watching" isn't Watches."""
+    ing = []
+    if b.endswith("ie"):
+        ing.append(b[:-2] + "ying")
+    if not SHORT.match(b):
+        ing.append((b[:-1] if b.endswith("e") and not b.endswith(("ee", "oe", "ye")) else b) + "ing")
+    if len(b) > 2 and b[-1] not in "aeiouwxy" and b[-2] in "aeiou":
+        ing.append(b + b[-1] + "ing")   # stop -> stopping
+    return [x for x in ing if x in WORDS and x not in NOT_A_FORM]
+
+
+# Prompts about doing things, where the ending of a verb doesn't matter: "stealing" is as good as "steal". Everywhere else it
+# does (icing isn't ice, a moped isn't a mop), so the rule stays off.
+VERB_PROMPT = re.compile(
+    r"\b(you|people|kids|romans|body|dentist|dog|cat)\b[^.()]{0,20}\bdo(es)?\b"
+    r"|\bmeaning to (?!be\b)|\bfor dying\b|\bways? of (preparing|cooking)\b"
+    r"|\b(hobby|chore|bad habit|DIY job|excuse for|exercise|superstition|motoring offence|fitness class|martial art|resolution)\b"
+    r"|\ba sport\b(?!s)|\breasons?\b|\bthat hurts\b|\bsymptom\b"
+    r"|\bpeople( often)? (lie about|argue about|give up|get addicted|forget|find annoying)\b|\bcouples argue\b", re.I)
+NOT_VERB_PROMPT = re.compile(r"\b(songs?|films?|vehicle|diet)\b", re.I)
+
+
+def verb_forms(pid, n):
+    """n with its first or last word as another form of the same verb: "stealing cars" -> steal cars, stole cars..."""
+    if not PROMPTS[pid]["verbs"]:
+        return []
+    words, out = n.split(), []
+    if len(words) > 1 and words[0] == "to":   # "to steal"
+        words = words[1:]
+        out.append(" ".join(words))
+    for i in sorted({0, len(words) - 1}) if words else ():
+        w = words[i]
+        if w in NOT_A_FORM:
+            continue
+        if len(w) < 3 and w not in IRREGULAR or w not in WORDS and w not in IRREGULAR:
+            continue
+        for b in verb_bases(w):
+            for f in [b] + verb_endings(b):
+                if f != w:
+                    out.append(" ".join(words[:i] + [f] + words[i + 1:]))
+    return list(dict.fromkeys(out))
 
 
 def singular(w):
