@@ -10,7 +10,9 @@
    "answers": [
     [
      "Champagne",
-     "Champers"
+     "Champers",
+     "Champs",
+     "Shampoo"
     ],
     "Prosecco",
     "Cava",
@@ -19,13 +21,16 @@
     [
      "Asti",
      "Asti Spumante",
-     "Moscato Spumante"
+     "Moscato Spumante",
+     "Asti DOCG"
     ],
     "Lambrusco",
     "Sekt",
     "Rosé Champagne",
-    "Pink Prosecco",
-    "Prosecco Rosé",
+    [
+     "Pink Prosecco",
+     "Prosecco Rosé"
+    ],
     "Brut",
     "Extra Brut",
     "Demi-sec",
@@ -48,7 +53,10 @@
     "Lambrusco Rosso",
     "Lambrusco di Sorbara",
     "Sparkling Moscato",
-    "Méthode Traditionnelle",
+    [
+     "Méthode Traditionnelle",
+     "Traditional Method"
+    ],
     "Crémant de Bordeaux",
     "Crémant du Jura",
     "Crémant de Die",
@@ -59,7 +67,12 @@
     ],
     "Champagne Blanc de Blancs",
     "Vintage Champagne",
-    "Cava Rosado",
+    [
+     "Cava Rosado",
+     "Cava Rosé",
+     "Pink Cava",
+     "Rosé Cava"
+    ],
     "Corpinnat",
     "Clàssic Penedès",
     "Trentodoc",
@@ -78,10 +91,16 @@
      "Sovetskoye"
     ],
     "Russian sparkling wine",
-    "Tasmanian sparkling",
+    [
+     "Tasmanian sparkling",
+     "Tasmanian sparkling wine"
+    ],
     "Sparkling Chardonnay",
     "Sparkling Riesling",
-    "Sparkling Vouvray",
+    [
+     "Sparkling Vouvray",
+     "Vouvray"
+    ],
     [
      "Non-vintage",
      "NV"
@@ -100,16 +119,39 @@
     "Méthode ancestrale",
     "Cuvée",
     "Grand Cru Champagne",
-    "Prestige cuvée",
+    [
+     "Prestige cuvée",
+     "Cuvée Prestige"
+    ],
     "Babycham",
-    "Lanson",
-    "Veuve Clicquot",
-    "Dom Pérignon",
-    "Bollinger",
+    [
+     "Lanson",
+     "Champagne Lanson"
+    ],
+    [
+     "Veuve Clicquot",
+     "Veuve"
+    ],
+    [
+     "Dom Pérignon",
+     "Dom P",
+     "DP"
+    ],
+    [
+     "Bollinger",
+     "Bolly",
+     "Bollie"
+    ],
     "Taittinger",
-    "Laurent-Perrier",
+    [
+     "Laurent-Perrier",
+     "LP"
+    ],
     "Krug",
-    "Cristal",
+    [
+     "Cristal",
+     "Cristal Champagne"
+    ],
     "Pol Roger",
     "Piper-Heidsieck",
     "Perrier-Jouët",
@@ -182,7 +224,8 @@
     "Blanc de Noirs",
     [
      "Bubbly",
-     "Bubbles"
+     "Bubbles",
+     "Fizz"
     ],
     [
      "Brut Nature",
@@ -210,6 +253,7 @@
     "Ayala",
     "Drappier",
     "Jacquart",
+    "Costellore",
     "Duval-Leroy",
     "Thiénot",
     "Joseph Perrier",
@@ -237,7 +281,8 @@
     ],
     [
      "Armand de Brignac",
-     "Ace of Spades"
+     "Ace of Spades",
+     "Jay-Z champagne"
     ],
     [
      "Moët Ice Impérial",
@@ -250,6 +295,10 @@
     "Egly-Ouriet",
     "Comte de Senneval",
     "Veuve Monsigny",
+    [
+     "Oyster Bay Sparkling",
+     "Oyster Bay"
+    ],
     "Grower Champagne",
     "Bottega Gold",
     [
@@ -287,6 +336,7 @@
      "Castillo Perelada",
      "Perelada"
     ],
+    "Organic Prosecco",
     "Anna de Codorníu",
     "Hambledon",
     "Exton Park",
@@ -348,7 +398,10 @@
     "Croser",
     "Seppelt",
     "Yellowglen",
-    "Pelorus",
+    [
+     "Pelorus",
+     "Cloudy Bay Pelorus"
+    ],
     "Lindauer",
     "Schramsberg",
     "Roederer Estate",
@@ -364,17 +417,25 @@
      "Söhnlein"
     ],
     "Kupferberg",
+    "Tsarine",
     "Faber",
     "Schlumberger",
+    [
+     "Telmont",
+     "Champagne Telmont"
+    ],
     "Törley",
     "Hungaria",
+    "Abelé",
     [
      "Krimsekt",
      "Crimean sparkling wine"
     ],
     "Abrau-Durso",
+    "Paul Goerg",
     "Metodo Classico",
     "Méthode Champenoise",
+    "Delbeck",
     [
      "Charmat Method",
      "Tank Method",
@@ -384,59 +445,81 @@
      "Vin Mousseux",
      "Mousseux"
     ],
+    "Binet",
     "Lambrusco Grasparossa",
     "Lambrusco Salamino",
+    [
+     "Rare Champagne",
+     "Rare"
+    ],
     "Lambrusco Rosato",
     [
      "Pink Moscato",
      "Moscato Rosa"
     ],
+    "Adrien Chopin",
     "Sparkling Sauvignon Blanc",
+    "Philizot",
     "Sparkling Pinot Noir",
     "Sparkling Red",
+    "Agrapart",
     "Sparkling White",
     "Bairrada Espumante",
-    "Asti DOCG",
+    "Larmandier-Bernier",
     "Cava Reserva",
     "Cava Gran Reserva",
+    "Pierre Péters",
     "Cava de Paraje Calificado",
     "Crémant de Wallonie",
+    "Leclerc Briant",
     [
      "Franciacorta Satèn",
      "Satèn"
     ],
     "Vintage Cava",
-    "Tasmanian sparkling wine",
+    [
+     "Bollinger R.D.",
+     "R.D."
+    ],
     "English Sparkling Rosé",
     "Welsh sparkling wine",
+    "Bollinger Rosé",
     "Prosecco Spumante",
     "Prosecco Frizzante",
+    "Dom Pérignon Rosé",
     "Asolo Prosecco",
     [
      "Durello",
      "Lessini Durello"
     ],
+    "Laurent-Perrier Brut",
     "Malvasia frizzante",
     "Pignoletto",
+    "Amour de Deutz",
     "Gutturnio frizzante",
     "Brachetto",
+    "Cuvée Louise",
     "Sparkling Malbec",
     [
      "Espumante Brasileiro",
      "Brazilian sparkling wine"
     ],
+    "Carr Taylor",
     "Sparkling Mead",
     "Champagne Brut",
+    "New Hall",
     "Champagne Demi-Sec",
     "Blanc de Noirs Champagne",
-    "Cuvée Prestige",
+    "Oxney",
     "Louis Roederer Cristal",
     "Krug Grande Cuvée",
+    "Ashling Park",
     [
      "Laurent-Perrier Rosé",
      "Laurent-Perrier Cuvée Rosé"
     ],
     "Bollinger Special Cuvée",
+    "Hundred Hills",
     [
      "Veuve Clicquot Yellow Label",
      "Yellow Label"
@@ -445,77 +528,102 @@
      "Moët Brut Impérial",
      "Brut Impérial"
     ],
+    "Albourne",
     "Bohemia Sekt",
     [
      "House of Arras",
      "Arras"
     ],
+    "Lyme Bay",
     "Chandon Garden Spritz",
     "Jacob's Creek Sparkling",
+    "Bride Valley",
     "Hardys Crest",
     [
      "Roederer Quartet",
      "Quartet"
     ],
+    "Tinwood",
     "Gruet",
     [
      "Moët Nectar Impérial",
      "Nectar Imperial"
     ],
+    "Leonardslee",
     "La Grande Dame",
     "Veuve Clicquot Rich",
+    "Domaine Evremond",
     "Veuve Clicquot Rosé",
     [
      "Bollinger La Grande Année",
      "La Grande Année"
     ],
+    "Ancre Hill",
     [
      "Krug Clos du Mesnil",
      "Clos du Mesnil"
     ],
+    "Bellavista",
     "Laurent-Perrier La Cuvée",
     "Grand Siècle",
+    "Ca' del Bosco",
     "Laurent-Perrier Ultra Brut",
     [
      "Pol Roger Sir Winston Churchill",
      "Sir Winston Churchill"
     ],
+    "Berlucchi",
     [
      "Taittinger Comtes de Champagne",
      "Comtes de Champagne"
     ],
     "Taittinger Prestige Rosé",
-    "Belle Époque",
+    "Recaredo",
+    [
+     "Belle Époque",
+     "Perrier-Jouët Belle Époque"
+    ],
     [
      "Mumm Cordon Rouge",
      "Cordon Rouge"
     ],
+    "Mestres",
     "Heidsieck",
     "Dom Ruinart",
+    "Vilarnau",
     "Ruinart Blanc de Blancs",
     "Ruinart Rosé",
+    "Marqués de Cáceres Cava",
     [
      "Lanson Black Label",
      "Lanson Black"
     ],
     "Lanson Rosé",
+    "Scavi & Ray",
     "Mercier",
     "Clos des Goisses",
+    "Skinny Prosecco",
     "De Castellane",
     "De Saint Gall",
+    "Echo Falls Sparkling",
     "Barons de Rothschild",
     "Boizel",
+    "Wolf Blass Sparkling",
     "Cattier",
     "Chanoine",
+    "Casillero del Diablo Sparkling",
     [
      "Pierre Gimonnet",
      "Gimonnet"
     ],
     "Vilmart",
+    "Brancott Estate Sparkling",
     "Chartogne-Taillet",
     "Lallier",
+    "Sparkling Burgundy",
     "Vranken-Pommery",
     "Charles Lafitte",
+    "Sparkling Pinot Grigio",
     [
      "Charles de Cazanove",
      "De Cazanove"
@@ -524,13 +632,16 @@
      "Dopff au Moulin",
      "Dopff"
     ],
+    "Sparkling Chenin Blanc",
     "Bernard-Massard",
     "La Gioiosa",
+    "Sparkling Zinfandel",
     "Bottega",
     [
      "Bottega Rosé",
      "Bottega Pink"
     ],
+    "Fragolino",
     [
      "Della Vite",
      "Della Vite Prosecco"
@@ -540,19 +651,29 @@
      "Kylie Prosecco",
      "Kylie Minogue Prosecco Rosé"
     ],
+    "Perlwein",
     [
      "Thomson & Scott Noughty",
      "Noughty"
     ],
     "Cinzano",
-    "Ferrari",
-    "Ferrari Trento",
+    "Sula Brut",
+    [
+     "Ferrari",
+     "Ferrari Trento"
+    ],
     "Nyetimber Classic Cuvée",
+    "Sangue di Giuda",
     "Nyetimber Rosé",
     "Chapel Down Brut",
+    "Verdi Spumante",
     [
      "Langham",
      "Langham Estate"
+    ],
+    [
+     "Semi-sparkling wine",
+     "Semi-sparkling"
     ],
     "Roebuck",
     "Henners",
@@ -567,7 +688,9 @@
     "Wild Idol",
     [
      "Alcohol-free Sparkling Wine",
-     "Alcohol-free Prosecco"
+     "Alcohol-free Prosecco",
+     "Non-alcoholic sparkling wine",
+     "Alcohol-free fizz"
     ],
     "French Bloom",
     "McGuigan Black Label",
@@ -9336,15 +9459,25 @@
    ],
    "text": "Name a cocktail or mixed drink made with ginger beer or ginger ale",
    "answers": [
-    "Moscow Mule",
+    [
+     "Moscow Mule",
+     "Vodka Buck",
+     "Vodka Mule",
+     "Kyiv Mule",
+     "Kiev Mule"
+    ],
     [
      "Dark 'n' Stormy",
      "Dark and Stormy",
      "Dark N Stormy",
-     "Dark & Stormy"
+     "Dark & Stormy",
+     "Dark rum and ginger beer"
     ],
     "Mamie Taylor",
-    "Kentucky Mule",
+    [
+     "Kentucky Mule",
+     "Bourbon Mule"
+    ],
     [
      "Gin-Gin Mule",
      "Gin Gin Mule"
@@ -9355,17 +9488,39 @@
     ],
     [
      "Whisky and ginger",
-     "Whiskey Ginger"
+     "Whiskey Ginger",
+     "Whisky and ginger ale",
+     "Whisky ginger",
+     "Scotch and ginger",
+     "Whisky and dry"
     ],
-    "Rum and ginger",
-    "Brandy and ginger",
-    "Gin and ginger",
-    "Vodka and ginger beer",
+    [
+     "Rum and ginger",
+     "Rum and ginger beer"
+    ],
+    [
+     "Brandy and ginger",
+     "Brandy and ginger ale",
+     "Brandy and dry"
+    ],
+    [
+     "Gin and ginger",
+     "Gin and ginger ale",
+     "Gin and ginger beer"
+    ],
+    [
+     "Vodka and ginger beer",
+     "Vodka and ginger"
+    ],
     [
      "Pimm's",
-     "Pimm's Cup"
+     "Pimm's Cup",
+     "Pimm's and ginger ale"
     ],
-    "Jäger Mule",
+    [
+     "Jäger Mule",
+     "Berlin Mule"
+    ],
     "Pisco Mule",
     "Apple Mule",
     "Cider Mule",
@@ -9373,69 +9528,198 @@
     "Ginger Mojito",
     "Suffering Bastard",
     "El Diablo",
-    "Rum Buck",
+    [
+     "Rum Buck",
+     "Jamaican Buck"
+    ],
+    "Tennessee Mule",
     [
      "Chilcano",
      "Pisco Buck"
     ],
+    [
+     "Rum Mule",
+     "Caribbean Mule"
+    ],
     "Irish Buck",
+    [
+     "Whisky Mule",
+     "Whiskey Mule"
+    ],
     "Bourbon Buck",
+    "Southern Mule",
     "Scotch Buck",
+    "Gunner",
     "Kentucky Buck",
     "Shandy Gaff",
+    "Dirty Shirley",
     "Ginger Shandy",
+    [
+     "Jack and Ginger",
+     "Jack Daniel's and Ginger Ale"
+    ],
     "Ginger beer shandy",
+    [
+     "Jägermeister and Ginger Beer",
+     "Jägermeister and ginger",
+     "Jäger and ginger"
+    ],
     "Ginger Rogers",
+    "Peach Mule",
     "Ginger Fizz",
     [
      "Horse Feathers",
      "Horsefeather"
     ],
-    "Whiskey Buck",
+    "Strawberry Mule",
+    [
+     "Whiskey Buck",
+     "Whisky Buck"
+    ],
+    "Blackberry Mule",
     "Bundaberg Rum and Ginger Beer",
+    "Passion Fruit Mule",
     "Rum and ginger ale",
+    [
+     "Virgin Mule",
+     "Virgin Moscow Mule",
+     "Mocktail Mule"
+    ],
     "Highball",
-    "Japanese Highball",
     "Ginger Highball",
+    [
+     "Tequila and Ginger",
+     "Tequila and ginger beer",
+     "Tequila and ginger ale"
+    ],
     "Mezcal Mule",
+    [
+     "Malibu and Ginger",
+     "Malibu and ginger beer"
+    ],
     "Fernet and ginger",
-    "London Mule",
-    "Irish Mule",
+    [
+     "London Mule",
+     "Munich Mule",
+     "Gin Mule"
+    ],
+    [
+     "Irish Mule",
+     "Jameson Mule"
+    ],
     [
      "Horse's Neck",
      "Horses Neck"
     ],
     [
      "Gin Buck",
-     "London Buck"
+     "London Buck",
+     "British Buck"
+    ],
+    "Glasgow Mule",
+    [
+     "French Mule",
+     "Cognac Mule"
     ],
     "Buck",
+    "Oslo Mule",
+    "Aussie Mule",
     "Jamaican Mule",
+    "Bohemian Mule",
+    "Budapest Mule",
     "Foghorn",
+    "Tuscan Mule",
+    "Mumbai Mule",
     "Presbyterian",
+    "Manila Mule",
+    "Prickly Pear Mule",
+    "Mississippi Mule",
     "Shirley Temple",
+    "Idaho Mule",
+    "New Orleans Mule",
     "Mule",
+    "Dead Man's Mule",
+    "Brandy Buck",
     "Cranberry Mule",
+    "Tequila Buck",
+    "Shanghai Buck",
     "Mistletoe Mule",
+    "Barbados Buck",
+    "Añejo Highball",
     "Aperol Mule",
+    "Klondike",
+    "Boston Cooler",
     "Campari Mule",
+    "Ginger Snap",
+    "Gin Spider Highball",
+    "Cider and Stormy",
     "Amaretto Mule",
+    "Ginger Apple Cooler",
+    "Episcopal Punch",
     "Disaronno Mule",
+    "Cranberry Smash",
+    "Bourbon Peach Smash",
     "Pineapple Mule",
+    [
+     "White Wine Ginger Spritz",
+     "Ginger Spritz"
+    ],
+    [
+     "Southern Comfort and Ginger Ale",
+     "Southern Comfort and Ginger"
+    ],
     [
      "Jameson Ginger & Lime",
      "Jameson and ginger ale",
      "Jameson Ginger"
     ],
-    "Bourbon and ginger ale",
-    "Rye and Ginger",
+    "Blueberry Mule",
+    "Mango Mule",
+    [
+     "Bourbon and ginger ale",
+     "Bourbon and ginger"
+    ],
+    "Watermelon Mule",
+    "Pomegranate Mule",
+    [
+     "Elderflower Mule",
+     "Elderflower and ginger mule"
+    ],
+    [
+     "Rye and Ginger",
+     "Canadian Club and ginger",
+     "Rye and ginger ale"
+    ],
+    "Pear Mule",
+    "Cucumber Mule",
     "Vodka and ginger ale",
+    "Rhubarb Mule",
+    [
+     "Christmas Mule",
+     "Yule Mule"
+    ],
     "Cablegram",
+    "Ginger Margarita",
+    "Ginger Paloma",
     "Dead Bastard",
+    [
+     "Cognac and Ginger Ale",
+     "Hennessy and ginger ale",
+     "Hennessy and ginger",
+     "Cognac and ginger"
+    ],
+    [
+     "Ginger Beer Float",
+     "Ginger ale float"
+    ],
     "Amaretto Ginger",
+    "Pimm's Mule",
+    "Sloe Gin Mule",
     [
      "Spiced rum and ginger beer",
-     "Spiced rum and ginger"
+     "Spiced rum and ginger",
+     "Captain Morgan and ginger",
+     "Kraken and ginger beer"
     ],
     "Ginger Ale Highball",
     "Desert Healer"

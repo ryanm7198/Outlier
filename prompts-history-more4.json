@@ -726,28 +726,55 @@
    ],
    "text": "Name a weapon, piece of armour or siege engine used by ancient Greek or Roman armies",
    "answers": [
-    "Gladius",
-    "Pilum",
-    "Scutum",
+    [
+     "Gladius",
+     "Short sword"
+    ],
+    [
+     "Pilum",
+     "Roman javelin"
+    ],
+    [
+     "Scutum",
+     "Tower shield"
+    ],
     [
      "Hoplon",
-     "Aspis"
+     "Aspis",
+     "Round shield",
+     "Hoplite shield"
     ],
-    "Dory",
+    [
+     "Dory",
+     "Doru"
+    ],
     "Xiphos",
     "Galea",
     [
      "Lorica segmentata",
-     "Lorica"
+     "Lorica",
+     "Segmented armour",
+     "Plate armour"
     ],
-    "Pugio",
-    "Caligae",
-    "Spatha",
+    [
+     "Pugio",
+     "Roman dagger"
+    ],
+    [
+     "Caligae",
+     "Sandals",
+     "Boots"
+    ],
+    [
+     "Spatha",
+     "Long sword"
+    ],
     [
      "Sarissa",
      "pike"
     ],
     "Ballista",
+    "Axe",
     "Onager",
     [
      "Scorpion",
@@ -760,12 +787,16 @@
     ],
     [
      "Greaves",
-     "Knemides"
+     "Knemides",
+     "Shin guards"
     ],
+    "Knife",
     [
      "Cuirass",
      "Breastplate",
-     "thorax"
+     "thorax",
+     "Chest plate",
+     "Body armour"
     ],
     [
      "Testudo",
@@ -775,9 +806,13 @@
     "War elephant",
     [
      "Sling",
-     "Funda"
+     "Funda",
+     "Slingshot"
     ],
-    "Javelin",
+    [
+     "Javelin",
+     "Throwing spear"
+    ],
     [
      "Lorica hamata",
      "Chainmail",
@@ -793,27 +828,45 @@
      "Helepolis"
     ],
     "Gastraphetes",
-    "Bow",
+    [
+     "Bow",
+     "Bow and arrow"
+    ],
     "Arrow",
     "Spear",
     "Shield",
-    "Helmet",
+    [
+     "Helmet",
+     "Helm"
+    ],
     "Dagger",
     "Sword",
     "Plumbata",
+    "Club",
     "Corinthian helmet",
-    "Linothorax",
+    [
+     "Linothorax",
+     "Linen armour"
+    ],
     [
      "Tribulus",
      "caltrop"
     ],
-    "Lancea",
+    [
+     "Lancea",
+     "Lance"
+    ],
     "Hasta",
     "Pelta",
     "Corvus",
     [
      "Lorica squamata",
      "scale armour"
+    ],
+    [
+     "Siege ladder",
+     "Ladder",
+     "Scaling ladder"
     ],
     "Manica",
     [
@@ -826,8 +879,16 @@
     "Fustibalus",
     "Carroballista",
     "Polybolos",
+    [
+     "Claw of Archimedes",
+     "Archimedes' claw",
+     "Iron hand"
+    ],
     "Oxybeles",
-    "Lithobolos",
+    [
+     "Lithobolos",
+     "Stone thrower"
+    ],
     "Sambuca",
     "Hoplite helmet",
     "Chalcidian helmet",
@@ -851,50 +912,86 @@
     "Ridge helmet",
     "Spangenhelm",
     "Thracian helmet",
+    "Siege ramp",
     "Boeotian helmet",
     [
      "Pilos helmet",
      "Pilos"
     ],
+    [
+     "Boeotian flamethrower",
+     "Flamethrower"
+    ],
     "Illyrian helmet",
     "Pteruges",
     "Verutum",
+    [
+     "Sling bullets",
+     "Lead shot",
+     "Glandes",
+     "Sling stones"
+    ],
     "Spiculum",
     [
      "Contus",
      "Kontos"
     ],
+    [
+     "Pila muralia",
+     "Sudis",
+     "Wooden stakes"
+    ],
     "Akontion",
     "Clipeus",
     "Arcuballista",
+    "Bell cuirass",
     "Manuballista",
     "Cheiroballistra",
+    "Parmula",
     "Euthytonon",
     "Palintonon",
+    [
+     "Bolt",
+     "Ballista bolt"
+    ],
     [
      "Siege ram",
      "Aries"
     ],
     "Vinea",
     "Pluteus",
+    "Horse armour",
     [
      "Testudo arietaria",
      "Ram tortoise"
     ],
     "Harpax",
+    [
+     "Crest",
+     "Plume",
+     "Helmet crest"
+    ],
     "Malleolus",
     "Falarica",
     "Sagitta",
+    "Belt",
     "Sica",
     [
      "Falx",
      "Dacian falx"
     ],
+    [
+     "Arm guard",
+     "Vambrace",
+     "Bracer"
+    ],
     "Rhomphaia",
     "Gladius Hispaniensis",
+    "Semispatha",
     "Mainz gladius",
     "Pompeii gladius",
     "Parazonium",
+    "Mantlet",
     "Subarmalis",
     "Scythed chariot",
     "Composite bow",
@@ -910,12 +1007,24 @@
    ],
    "text": "Name an architectural feature or building type from ancient Greece or Rome",
    "answers": [
-    "Doric",
-    "Ionic",
-    "Corinthian",
+    [
+     "Doric",
+     "Doric column"
+    ],
+    [
+     "Ionic",
+     "Ionic column"
+    ],
+    [
+     "Corinthian",
+     "Corinthian column"
+    ],
     "Tuscan",
     "Composite",
-    "Column",
+    [
+     "Column",
+     "Pillar"
+    ],
     "Capital",
     "Frieze",
     "Architrave",
@@ -923,23 +1032,36 @@
     "Entablature",
     "Cornice",
     "Portico",
-    "Colonnade",
+    [
+     "Colonnade",
+     "Row of columns"
+    ],
     "Stylobate",
     "Metope",
     "Triglyph",
-    "Caryatid",
+    [
+     "Caryatid",
+     "Karyatid"
+    ],
     "Acanthus",
     "Volute",
     "Plinth",
     "Pilaster",
+    "Courtyard",
     "Atrium",
     "Peristyle",
     [
      "Amphitheatre",
-     "Amphitheater"
+     "Amphitheater",
+     "Colosseum"
     ],
     "Forum",
     "Basilica",
+    [
+     "Steps",
+     "Staircase",
+     "Stairs"
+    ],
     "Aqueduct",
     [
      "Thermae",
@@ -949,11 +1071,21 @@
     ],
     [
      "Hippodrome",
-     "Circus"
+     "Circus",
+     "Racetrack",
+     "Chariot track"
     ],
     "Odeon",
-    "Stoa",
-    "Agora",
+    [
+     "Stoa",
+     "Covered walkway"
+    ],
+    [
+     "Agora",
+     "Marketplace",
+     "Market"
+    ],
+    "Roof",
     "Acropolis",
     [
      "Propylaea",
@@ -962,8 +1094,15 @@
     "Bridge",
     "Fountain",
     "Altar",
-    "Tomb",
-    "City walls",
+    "Wall",
+    [
+     "Tomb",
+     "Grave"
+    ],
+    [
+     "City walls",
+     "Defensive wall"
+    ],
     [
      "Cella",
      "Naos"
@@ -973,38 +1112,60 @@
      "Triumphal arch",
      "Arch"
     ],
+    "Statue",
     [
      "Theatre",
      "Theater"
     ],
     "Temple",
     "Villa",
-    "Insula",
+    [
+     "Insula",
+     "Apartment block",
+     "Flats"
+    ],
     "Domus",
     "Mausoleum",
     "Nymphaeum",
-    "Hypocaust",
+    [
+     "Hypocaust",
+     "Underfloor heating"
+    ],
     "Stadium",
     "Gymnasium",
     "Palaestra",
     "Arena",
     "Cavea",
-    "Dome",
+    [
+     "Dome",
+     "Domed roof"
+    ],
     "Vault",
     "Apse",
     "Pantheon",
     "Mosaic",
     "Fresco",
     "Lararium",
-    "Triclinium",
+    [
+     "Triclinium",
+     "Dining room"
+    ],
     "Tablinum",
     "Impluvium",
     "Exedra",
     "Rotunda",
     "Naumachia",
     "Macellum",
-    "Horreum",
-    "Curia",
+    [
+     "Horreum",
+     "Warehouse",
+     "Granary"
+    ],
+    [
+     "Curia",
+     "Senate house"
+    ],
+    "Orchestra",
     "Rostra",
     "Temenos",
     "Pronaos",
@@ -1013,14 +1174,20 @@
     "Bouleuterion",
     "Prytaneion",
     [
+     "Garden",
+     "Hortus"
+    ],
+    [
      "Roman concrete",
-     "opus caementicium"
+     "opus caementicium",
+     "Concrete"
     ],
     "Keystone",
     "Voussoir",
     "Barrel vault",
     "Groin vault",
     "Oculus",
+    "Palace",
     "Coffer",
     "Dentil",
     "Egg-and-dart",
@@ -1028,6 +1195,7 @@
     "Entasis",
     "Abacus",
     "Echinus",
+    "House",
     "Acroterion",
     "Tympanum",
     [
@@ -1040,6 +1208,7 @@
      "Peripteros"
     ],
     "Prostyle",
+    "Shrine",
     "Amphiprostyle",
     "Pseudoperipteral",
     [
@@ -1056,6 +1225,7 @@
      "Krepis",
      "Crepidoma"
     ],
+    "Obelisk",
     "Euthynteria",
     "Stereobate",
     "Sima",
@@ -1063,6 +1233,11 @@
     "Mutule",
     "Guttae",
     "Regula",
+    [
+     "Triumphal column",
+     "Victory column",
+     "Trajan's Column"
+    ],
     "Taenia",
     [
      "Hypotrachelium",
@@ -1072,6 +1247,7 @@
     "Scotia",
     "Bead and reel",
     "Guilloche",
+    "Sculpture",
     [
      "Meander",
      "Greek key",
@@ -1088,32 +1264,58 @@
      "Rostral column"
     ],
     "Arcade",
-    "Cubiculum",
+    [
+     "Cubiculum",
+     "Bedroom"
+    ],
+    [
+     "Column base",
+     "Base"
+    ],
     "Fauces",
     "Vestibulum",
     [
      "Taberna",
-     "Tabernae"
+     "Tabernae",
+     "Shop",
+     "Tavern"
     ],
-    "Thermopolium",
+    [
+     "Thermopolium",
+     "Snack bar"
+    ],
     "Popina",
     "Caupona",
-    "Lupanar",
+    [
+     "Lupanar",
+     "Brothel"
+    ],
     [
      "Pistrinum",
      "Bakery"
     ],
-    "Fullonica",
+    [
+     "Fullonica",
+     "Laundry"
+    ],
     [
      "Latrina",
-     "Latrinae"
+     "Latrinae",
+     "Toilet",
+     "Public toilet"
     ],
     [
      "Cloaca",
      "Sewer"
     ],
-    "Piscina",
-    "Natatio",
+    [
+     "Piscina",
+     "Fish pond"
+    ],
+    [
+     "Natatio",
+     "Swimming pool"
+    ],
     "Caldarium",
     "Tepidarium",
     "Frigidarium",
@@ -1121,22 +1323,32 @@
     "Laconicum",
     "Sudatorium",
     "Praefurnium",
+    "Compluvium",
     "Opus reticulatum",
     "Opus incertum",
+    [
+     "Roof tiles",
+     "Tegula",
+     "Imbrex"
+    ],
     [
      "Opus latericium",
      "Opus testaceum"
     ],
     "Opus quadratum",
+    "Aedicula",
     "Opus sectile",
     "Opus signinum",
+    "Niche",
     "Opus vermiculatum",
     "Opus tessellatum",
+    "Cryptoporticus",
     [
      "Tessera",
      "Tesserae"
     ],
     "Spolia",
+    "Balneum",
     [
      "Cyclopean masonry",
      "Cyclopean walls"
@@ -1145,94 +1357,147 @@
      "Tholos tomb",
      "Beehive tomb"
     ],
+    "Oecus",
     "Dromos",
     "Columbarium",
+    "Andron",
     [
      "Catacomb",
      "Catacombs"
     ],
     "Hypogeum",
+    [
+     "Gynaeceum",
+     "Gynaikonitis"
+    ],
     "Heroon",
     [
      "Treasury",
      "Thesauros"
     ],
+    "Engaged column",
     "Monopteros",
     [
      "Hippodamian plan",
      "Grid plan"
     ],
+    "Modillion",
     "Cardo",
     "Decumanus",
+    "Rustication",
     [
      "Castrum",
-     "Roman fort"
+     "Roman fort",
+     "Fort"
     ],
     "Principia",
+    "Pendentive",
     "Praetorium",
     [
      "Lighthouse",
      "Pharos"
     ],
+    "Ashlar",
     [
      "Via",
-     "Roman road"
+     "Roman road",
+     "Road"
     ],
     "Spina",
     "Carceres",
+    "Telesterion",
     [
      "Meta",
      "Metae"
     ],
     "Scaenae frons",
+    "Ekklesiasterion",
     "Skene",
     [
      "Proskenion",
      "Proscenium"
     ],
+    "Asclepieion",
     "Theatron",
     [
      "Velarium",
      "Velum"
     ],
+    "Capitolium",
     "Vomitorium",
     "Podium",
+    "Comitium",
     "Peribolos",
     "Tetrastyle",
+    "Sacellum",
     "Hexastyle",
     "Octastyle",
+    [
+     "Valetudinarium",
+     "Hospital"
+    ],
     "Decastyle",
     "Dipteral",
+    "Watermill",
     "Pseudodipteral",
     "Clerestory",
+    [
+     "Tetrapylon",
+     "Quadrifrons"
+    ],
     "Aisle",
     "Antefix",
+    "Pulvinar",
     "Corbel",
     "Pier",
+    "Parodos",
     "Milestone",
     "Sanctuary",
+    "Diazoma",
     "Peristasis",
     "Gate",
+    [
+     "Cyma",
+     "Cymatium"
+    ],
     "Attic",
     "Spandrel",
+    "Fascia",
     "Intercolumniation",
     "Library",
-    "Harbour",
+    [
+     "Harbour",
+     "Port"
+    ],
+    [
+     "Column drum",
+     "Drum"
+    ],
     "Cistern",
     "Mosaic floor",
+    "Barracks",
     "Systyle",
     "Eustyle",
+    "Dam",
     "Diastyle",
     "Araeostyle",
+    "Tunnel",
     "Astragal",
     "Fillet",
+    [
+     "Relief",
+     "Bas-relief"
+    ],
     "Annulet",
     "Shaft",
     "Villa rustica",
     "Villa urbana",
     "Nave",
     "Necropolis",
-    "Mithraeum",
+    [
+     "Mithraeum",
+     "Temple of Mithras"
+    ],
     "Pedestal",
     "Hypaethral"
    ]
@@ -1246,10 +1511,18 @@
    "answers": [
     [
      "Olympic Games",
-     "Olympics"
+     "Olympics",
+     "Ancient Olympics",
+     "Ancient Olympic Games"
     ],
-    "Saturnalia",
-    "Lupercalia",
+    [
+     "Saturnalia",
+     "Festival of Saturn"
+    ],
+    [
+     "Lupercalia",
+     "Lupercal"
+    ],
     [
      "Panathenaea",
      "Panathenaia",
@@ -1259,8 +1532,14 @@
      "Pythian Games",
      "Pythia"
     ],
-    "Nemean Games",
-    "Isthmian Games",
+    [
+     "Nemean Games",
+     "Nemea"
+    ],
+    [
+     "Isthmian Games",
+     "Isthmia"
+    ],
     "Bacchanalia",
     [
      "Floralia",
@@ -1269,7 +1548,8 @@
     [
      "Dionysia",
      "Great Dionysia",
-     "City Dionysia"
+     "City Dionysia",
+     "Festival of Dionysus"
     ],
     "Vestalia",
     "Parilia",
@@ -1283,13 +1563,17 @@
     "Anthesteria",
     [
      "Ludi Romani",
-     "Roman Games"
+     "Roman Games",
+     "Ludi Magni"
     ],
     "Lemuria",
     "Matronalia",
     "Quirinalia",
     "Liberalia",
-    "Cerealia",
+    [
+     "Cerealia",
+     "Ludi Ceriales"
+    ],
     [
      "Megalesia",
      "ludi megalenses"
@@ -1297,7 +1581,11 @@
     "Ludi Apollinares",
     "Ludi Plebeii",
     "Fornacalia",
-    "Ludi circenses",
+    [
+     "Ludi circenses",
+     "Chariot races",
+     "Chariot racing"
+    ],
     "Terminalia",
     "Feralia",
     "Robigalia",
@@ -1322,10 +1610,19 @@
     "Rural Dionysia",
     "Brauronia",
     "Haloa",
-    "Skira",
+    [
+     "Skira",
+     "Skirophoria"
+    ],
     "Panionia",
-    "Actian Games",
-    "Capitoline Games",
+    [
+     "Actian Games",
+     "Actia"
+    ],
+    [
+     "Capitoline Games",
+     "Agon Capitolinus"
+    ],
     "Neptunalia",
     "Vulcanalia",
     "Fordicidia",
@@ -1337,6 +1634,7 @@
     "Agonalia",
     "Equirria",
     "Tubilustrium",
+    "Theoxenia",
     "Vinalia",
     "Armilustrium",
     "Portunalia",
@@ -1346,13 +1644,20 @@
     "Faunalia",
     "Fontinalia",
     "Carmentalia",
-    "Sementivae",
+    [
+     "Sementivae",
+     "Sementina"
+    ],
     "Kronia",
     "Arrhephoria",
-    "Pyanepsia",
+    [
+     "Pyanepsia",
+     "Pyanopsia"
+    ],
     "Oschophoria",
     "Apaturia",
     "Plynteria",
+    "Dies Sanguinis",
     "Diasia",
     "Synoikia",
     "Hephaestia",
@@ -1381,41 +1686,59 @@
     "Epitaphia",
     "Genesia",
     "Aphrodisia",
+    "Halieia",
     "Elaphebolia",
     [
      "Hermaea",
      "Hermaia"
     ],
+    "Ascolia",
     "Kallynteria",
     "Eleutheria",
+    "Epidauria",
     "Olympieia",
     "Basileia",
+    "Gamelia",
     "Soteria",
     "Agrionia",
+    "Hybristica",
     "Daphnephoria",
-    "Ludi Taurii",
+    [
+     "Ludi Taurii",
+     "Taurian Games"
+    ],
+    "Hydrophoria",
     "Ludi Piscatorii",
+    "Hellotia",
     "Nonae Caprotinae",
     "Poplifugia",
+    "Sthenia",
     "Lucaria",
     "Furrinalia",
+    "Cotyttia",
     [
      "Feriae Latinae",
      "Latin Festival"
     ],
     "Paganalia",
+    "Noumenia",
     "Rosalia",
     "Parentalia",
+    "Apellai",
     "Caristia",
     "Regifugium",
+    "Maiuma",
     "Quinquatria",
+    "Tiberinalia",
     "Mamuralia",
     [
      "Anna Perenna",
      "Festival of Anna Perenna"
     ],
+    "Junonalia",
     "Bona Dea",
     "Fors Fortuna",
+    "Serapia",
     [
      "Equus October",
      "October Horse"
@@ -1424,42 +1747,61 @@
      "Sol Invictus",
      "Dies Natalis Solis Invicti"
     ],
+    "Pelusia",
     [
      "Natalis Romae",
      "Birthday of Rome"
     ],
-    "Divalia",
+    [
+     "Divalia",
+     "Angeronalia"
+    ],
+    "Decennalia",
     "Juvenalia",
+    "Laphria",
     "Neronia",
     [
      "Augustalia",
      "Ludi Augustales"
     ],
+    "Stenia",
     [
      "Triumph",
      "Roman triumph"
     ],
     [
      "Gladiatorial games",
-     "Munera"
+     "Munera",
+     "Gladiator games",
+     "Gladiator fights"
     ],
+    "Proerosia",
     [
      "Venatio",
      "Venationes"
     ],
     "Heracleia",
+    "Ludi Triumphales",
     "Amphidromia",
     "Delphinia",
+    "Inaugural games of the Colosseum",
     "Ludi scaenici",
     "Ludi Victoriae Caesaris",
+    "Amarysia",
     "Mercuralia",
+    "Anthesphoria",
     "Matralia",
     "Nemoralia",
+    "Caryateia",
     "Epulum Jovis",
     "Lectisternium",
+    "Ithomaea",
     "Amburbium",
     "Argei",
-    "Navigium Isidis",
+    [
+     "Navigium Isidis",
+     "Festival of Isis"
+    ],
     "Transvectio equitum",
     "Supplicia canum",
     "Vitulatio",

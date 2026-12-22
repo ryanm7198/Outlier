@@ -4584,7 +4584,9 @@
     [
      "Greenwich Mean Time",
      "GMT",
-     "Greenwich Time"
+     "Greenwich Time",
+     "London time",
+     "UK time"
     ],
     [
      "British Summer Time",
@@ -4601,7 +4603,9 @@
      "CET",
      "Central Europe Time",
      "European Central Time",
-     "Middle European Time"
+     "Middle European Time",
+     "Paris time",
+     "Berlin time"
     ],
     [
      "Central European Summer Time",
@@ -4611,11 +4615,14 @@
     ],
     [
      "Eastern Standard Time",
-     "EST"
+     "EST",
+     "New York time"
     ],
     [
      "Pacific Standard Time",
-     "PST"
+     "PST",
+     "LA time",
+     "Los Angeles time"
     ],
     [
      "Eastern Time",
@@ -4656,7 +4663,8 @@
     ],
     [
      "Central Daylight Time",
-     "CDT"
+     "CDT",
+     "US Central Daylight Time"
     ],
     [
      "Mountain Daylight Time",
@@ -4716,15 +4724,23 @@
     [
      "Moscow Time",
      "MSK",
-     "Moscow Standard Time"
+     "Moscow Standard Time",
+     "Russian time"
     ],
     [
      "Gulf Standard Time",
      "GST",
      "Dubai time"
     ],
-    "Arabia Standard Time",
-    "Israel Standard Time",
+    [
+     "Arabia Standard Time",
+     "Arabian Standard Time",
+     "Saudi time"
+    ],
+    [
+     "Israel Standard Time",
+     "Israel Time"
+    ],
     [
      "Turkey Time",
      "TRT"
@@ -4745,7 +4761,9 @@
     ],
     [
      "Australian Eastern Time",
-     "AET"
+     "AET",
+     "Sydney time",
+     "Melbourne time"
     ],
     [
      "Australian Central Standard Time",
@@ -4758,7 +4776,9 @@
     ],
     [
      "Australian Western Standard Time",
-     "AWST"
+     "AWST",
+     "Perth time",
+     "Western Australia Time"
     ],
     [
      "New Zealand Standard Time",
@@ -4802,7 +4822,9 @@
      "Hawaii Standard Time",
      "HST",
      "Hawaii-Aleutian Standard Time",
-     "Hawaii Time"
+     "Hawaii Time",
+     "Hawaii-Aleutian Time",
+     "Aleutian Time"
     ],
     [
      "Hawaii-Aleutian Daylight Time",
@@ -4835,15 +4857,24 @@
      "PKT",
      "Pakistan Time"
     ],
-    "Bangladesh Standard Time",
-    "Bougainville Standard Time",
+    [
+     "Bangladesh Standard Time",
+     "Bangladesh Time"
+    ],
+    [
+     "Bougainville Standard Time",
+     "Bougainville Time"
+    ],
     [
      "Nepal Time",
-     "NPT"
+     "NPT",
+     "Nepal Standard Time",
+     "Kathmandu time"
     ],
     [
      "Sri Lanka Standard Time",
-     "SLST"
+     "SLST",
+     "Sri Lanka Time"
     ],
     [
      "Iran Standard Time",
@@ -4856,7 +4887,8 @@
     ],
     [
      "Afghanistan Time",
-     "AFT"
+     "AFT",
+     "Kabul time"
     ],
     [
      "Indochina Time",
@@ -4989,7 +5021,10 @@
      "EAST",
      "Easter Island Time"
     ],
-    "Cuba Standard Time",
+    [
+     "Cuba Standard Time",
+     "Cuba Time"
+    ],
     [
      "Fiji Time",
      "FJT"
@@ -5061,6 +5096,7 @@
      "Novosibirsk Time",
      "NOVT"
     ],
+    "British Standard Time",
     [
      "Krasnoyarsk Time",
      "KRAT"
@@ -5153,7 +5189,8 @@
     "Pyongyang Time",
     [
      "Further-eastern European Time",
-     "FET"
+     "FET",
+     "Minsk Time"
     ],
     [
      "Western Greenland Time",
@@ -5172,7 +5209,8 @@
     [
      "Zulu time",
      "Zulu",
-     "Z"
+     "Z",
+     "Zulu Time Zone"
     ],
     [
      "International Date Line West",
@@ -5260,7 +5298,8 @@
     ],
     [
      "Alma-Ata Time",
-     "ALMT"
+     "ALMT",
+     "Almaty Time"
     ],
     [
      "Hovd Time",
@@ -5274,12 +5313,16 @@
      "Fernando de Noronha Time",
      "FNT"
     ],
-    "Acre Time",
+    [
+     "Acre Time",
+     "ACT"
+    ],
     "South Georgia Time",
     [
      "Pierre and Miquelon Standard Time",
      "PMST"
     ],
+    "Dublin Mean Time",
     [
      "Israel Daylight Time",
      "IDT"
@@ -5296,6 +5339,7 @@
      "Baker Island Time",
      "BIT"
     ],
+    "Paris Mean Time",
     [
      "Chatham Daylight Time",
      "CHADT"
@@ -5320,6 +5364,7 @@
      "Srednekolymsk Time",
      "SRET"
     ],
+    "Amsterdam Time",
     [
      "Wake Island Time",
      "WAKT"
@@ -5340,6 +5385,7 @@
      "Echo Time Zone",
      "Echo time"
     ],
+    "Eastern Caribbean Time",
     [
      "Foxtrot Time Zone",
      "Foxtrot time"
@@ -5361,6 +5407,7 @@
      "Lima Time Zone",
      "Lima time"
     ],
+    "Bombay Time",
     [
      "Mike Time Zone",
      "Mike time"
@@ -5382,6 +5429,7 @@
      "Romeo Time Zone",
      "Romeo time"
     ],
+    "Calcutta Time",
     [
      "Sierra Time Zone",
      "Sierra time"
@@ -5392,7 +5440,8 @@
     ],
     [
      "Uniform Time Zone",
-     "Uniform time"
+     "Uniform time",
+     "Uniform"
     ],
     [
      "Victor Time Zone",
@@ -5402,6 +5451,7 @@
      "Whiskey Time Zone",
      "Whiskey time"
     ],
+    "Madras Time",
     [
      "X-ray Time Zone",
      "X-ray time"
@@ -5420,6 +5470,7 @@
      "Aqtobe Time",
      "AQTT"
     ],
+    "Morocco Standard Time",
     [
      "Australian Western Daylight Time",
      "AWDT"
@@ -5434,6 +5485,10 @@
     [
      "Chuuk Time",
      "CHUT"
+    ],
+    [
+     "Egypt Standard Time",
+     "Egypt Time"
     ],
     [
      "Davis Time",
@@ -5453,8 +5508,10 @@
     ],
     [
      "Mawson Time",
-     "MAWT"
+     "MAWT",
+     "Mawson Station Time"
     ],
+    "Western Standard Time",
     [
      "Oral Time",
      "ORAT"
@@ -5465,7 +5522,8 @@
     ],
     [
      "Vostok Time",
-     "VOST"
+     "VOST",
+     "Vostok Station Time"
     ],
     [
      "Uruguay Summer Time",
@@ -5481,6 +5539,7 @@
      "EGST",
      "East Greenland Summer Time"
     ],
+    "Hong Kong Summer Time",
     [
      "Hovd Summer Time",
      "HOVST"
@@ -5503,11 +5562,14 @@
     ],
     [
      "Rothera Time",
-     "ROTT"
+     "ROTT",
+     "Rothera Research Station Time"
     ],
+    "Eastern War Time",
     [
      "French Southern and Antarctic Time",
-     "TFT"
+     "TFT",
+     "French Southern Territories Time"
     ],
     [
      "Indian Ocean Time",
@@ -5524,6 +5586,7 @@
      "YEKST"
     ],
     "Omsk Summer Time",
+    "Kazakhstan Time",
     "Novosibirsk Summer Time",
     "Krasnoyarsk Summer Time",
     "Irkutsk Summer Time",
@@ -5551,10 +5614,7 @@
     ],
     "Western Sahara Standard Time",
     "Yukon Time",
-    "Heard and McDonald Islands Time",
-    "Mawson Station Time",
-    "Vostok Station Time",
-    "Rothera Research Station Time"
+    "Heard and McDonald Islands Time"
    ]
   },
   {
@@ -7865,7 +7925,10 @@
     [
      "Karaoke"
     ],
-    "Izakaya",
+    [
+     "Izakaya",
+     "Japanese pubs"
+    ],
     [
      "Kimonos",
      "Kimono"
@@ -7875,7 +7938,8 @@
     ],
     [
      "Pokémon",
-     "Pokemon"
+     "Pokemon",
+     "Pikachu"
     ],
     [
      "Nintendo"
@@ -7899,7 +7963,9 @@
     [
      "Technology",
      "Electronics",
-     "Gadgets"
+     "Gadgets",
+     "Tech",
+     "High tech"
     ],
     [
      "Robots",
@@ -7913,7 +7979,8 @@
     ],
     [
      "Super Mario",
-     "Mario"
+     "Mario",
+     "Mario Bros"
     ],
     [
      "PlayStation"
@@ -7967,6 +8034,11 @@
      "Sashimi"
     ],
     [
+     "Yakuza",
+     "Japanese mafia",
+     "Gangsters"
+    ],
+    [
      "Tempura"
     ],
     [
@@ -8003,6 +8075,10 @@
      "Second World War"
     ],
     "Japanese Grand Prix",
+    [
+     "Cameras",
+     "Digital cameras"
+    ],
     "Yen",
     "Skyscrapers",
     [
@@ -8034,6 +8110,10 @@
     ],
     [
      "Yakitori"
+    ],
+    [
+     "Motorbikes",
+     "Motorcycles"
     ],
     "Yakiniku",
     [
@@ -8206,6 +8286,11 @@
      "Miyajima"
     ],
     [
+     "Seppuku",
+     "Harakiri",
+     "Hara-kiri"
+    ],
+    [
      "Shibuya Crossing",
      "Scramble crossing"
     ],
@@ -8214,11 +8299,13 @@
      "Shinjuku"
     ],
     [
-     "Harajuku"
+     "Harajuku",
+     "Harajuku girls"
     ],
     [
      "Akihabara"
     ],
+    "Sudoku",
     "Dotonbori",
     [
      "Tokyo Tower"
@@ -8231,6 +8318,11 @@
      "Ginza"
     ],
     "Odaiba",
+    [
+     "Knives",
+     "Japanese knives",
+     "Kitchen knives"
+    ],
     [
      "Hachiko",
      "Hachikō"
@@ -8251,11 +8343,20 @@
     [
      "Punctuality",
      "Trains on time",
-     "Punctual trains"
+     "Punctual trains",
+     "Being on time"
+    ],
+    [
+     "Conveyor belt sushi",
+     "Sushi train",
+     "Kaitenzushi",
+     "Sushi trains"
     ],
     [
      "Politeness",
-     "Manners"
+     "Manners",
+     "Being polite",
+     "Respect"
     ],
     [
      "Bowing",
@@ -8267,15 +8368,21 @@
     ],
     [
      "Cleanliness",
-     "Clean streets"
+     "Clean streets",
+     "Being clean",
+     "Cleaning"
     ],
     [
      "Safety",
      "Low crime"
     ],
+    "Hentai",
     [
      "Hard work",
-     "Long working hours"
+     "Long working hours",
+     "Overwork",
+     "Work ethic",
+     "Karoshi"
     ],
     [
      "Salarymen",
@@ -8293,7 +8400,12 @@
     [
      "Gachapon",
      "Capsule toys",
-     "Gashapon"
+     "Gashapon",
+     "Gacha"
+    ],
+    [
+     "Ninja Warrior",
+     "Sasuke"
     ],
     [
      "Capsule hotels",
@@ -8313,12 +8425,17 @@
      "Cat cafe"
     ],
     [
-     "Love hotels"
+     "Love hotels",
+     "Love hotel"
     ],
     [
      "Kawaii",
      "Cuteness",
      "Cute things"
+    ],
+    [
+     "Nunchucks",
+     "Nunchaku"
     ],
     [
      "Cosplay"
@@ -8338,6 +8455,7 @@
      "Takeshi's Castle",
      "Takeshis Castle"
     ],
+    "Shiba Inu",
     [
      "Emojis",
      "Emoji"
@@ -8354,6 +8472,7 @@
     [
      "Pac-Man"
     ],
+    "Attack on Titan",
     [
      "Space Invaders"
     ],
@@ -8371,6 +8490,7 @@
     [
      "Street Fighter"
     ],
+    "Digimon",
     [
      "Nintendo Switch",
      "Switch"
@@ -8390,6 +8510,12 @@
      "One Piece"
     ],
     [
+     "Tokyo Disneyland",
+     "Disneyland",
+     "Tokyo DisneySea",
+     "DisneySea"
+    ],
+    [
      "Yu-Gi-Oh!",
      "Yugioh"
     ],
@@ -8404,6 +8530,11 @@
      "Evangelion"
     ],
     "Cowboy Bebop",
+    [
+     "Face masks",
+     "Masks",
+     "Surgical masks"
+    ],
     [
      "Transformers"
     ],
@@ -8420,6 +8551,10 @@
      "Suzuki"
     ],
     [
+     "Tattoos",
+     "Irezumi"
+    ],
+    [
      "Yamaha"
     ],
     [
@@ -8434,6 +8569,7 @@
     [
      "Canon"
     ],
+    "Typhoons",
     [
      "Nikon"
     ],
@@ -8451,6 +8587,12 @@
      "Fuji film"
     ],
     [
+     "Ageing population",
+     "Aging population",
+     "Old people",
+     "Elderly population"
+    ],
+    [
      "Casio"
     ],
     [
@@ -8465,6 +8607,7 @@
     [
      "Asics"
     ],
+    "Watches",
     [
      "Shiseido"
     ],
@@ -8482,6 +8625,11 @@
      "Whisky"
     ],
     [
+     "Overcrowding",
+     "Crowds",
+     "Crowded cities"
+    ],
+    [
      "Suntory"
     ],
     [
@@ -8497,6 +8645,10 @@
      "Martial arts"
     ],
     [
+     "Curry",
+     "Japanese curry"
+    ],
+    [
      "Kendo"
     ],
     [
@@ -8508,16 +8660,22 @@
      "Jiu-jitsu"
     ],
     [
-     "Baseball"
+     "Baseball",
+     "Baseball players"
     ],
     [
      "Rugby World Cup 2019",
      "2019 Rugby World Cup"
     ],
     [
+     "Knotweed",
+     "Japanese knotweed"
+    ],
+    [
      "Tokyo Olympics",
      "2020 Olympics",
-     "Olympics"
+     "Olympics",
+     "1964 Olympics"
     ],
     [
      "Swords",
@@ -8534,13 +8692,15 @@
      "Land of the Rising Sun"
     ],
     "Rising Sun flag",
+    "Mario Kart",
     [
      "Red circle flag",
      "Japanese flag",
      "Hinomaru"
     ],
     [
-     "Kabuki"
+     "Kabuki",
+     "Kabuki theatre"
     ],
     [
      "Noh"
@@ -8552,6 +8712,7 @@
      "Ikebana",
      "Flower arranging"
     ],
+    "Fishing",
     [
      "Zen gardens",
      "Rock gardens",
@@ -8574,6 +8735,7 @@
      "Tatami mats",
      "Tatami"
     ],
+    "Seafood",
     [
      "Futons",
      "Futon"
@@ -8622,7 +8784,8 @@
     ],
     [
      "Islands",
-     "Island nation"
+     "Island nation",
+     "Archipelago"
     ],
     [
      "Hokkaido"
@@ -8662,16 +8825,29 @@
      "Yokohama"
     ],
     [
+     "Wooden sandals",
+     "Geta"
+    ],
+    [
      "Kobe"
     ],
+    "Hikikomori",
     [
      "Gundam"
     ],
+    "Otaku",
     "Universal Studios Japan",
+    [
+     "Marie Kondo",
+     "KonMari",
+     "Tidying up",
+     "Decluttering"
+    ],
     [
      "Convenience stores",
      "Konbini"
     ],
+    "Minimalism",
     [
      "Don Quijote",
      "Don Quixote",
@@ -8682,20 +8858,30 @@
      "Plastic food",
      "Sampuru"
     ],
+    "Kintsugi",
     [
      "Rice cookers",
      "Rice cooker"
     ],
+    "Wabi-sabi",
     [
      "Tuna",
      "Bluefin tuna"
     ],
+    "Ikigai",
     "Squid",
+    "Kaizen",
     "Octopus",
+    [
+     "Yayoi Kusama",
+     "Kusama",
+     "Polka dots"
+    ],
     [
      "Eel",
      "Unagi"
     ],
+    "Demon Slayer",
     [
      "Fugu",
      "Pufferfish",
@@ -8705,185 +8891,394 @@
      "Sea urchin",
      "Uni"
     ],
+    "Death Note",
     "Wakame",
+    "Jujutsu Kaisen",
     "Kombu",
+    "Bleach",
     "Dashi",
+    "My Hero Academia",
     "Shabu-shabu",
+    "Astro Boy",
     "Sukiyaki",
+    "Doraemon",
     "Teppanyaki",
     "Okonomiyaki",
+    [
+     "Beyblades",
+     "Beyblade"
+    ],
     "Yakisoba",
+    "Battle Royale",
     "Donburi",
+    [
+     "The Grudge",
+     "Ju-On"
+    ],
     "Oyakodon",
+    [
+     "Horror films",
+     "J-horror",
+     "Horror movies"
+    ],
     "Gyudon",
+    "Babymetal",
     [
      "Tonkotsu ramen",
      "Tonkotsu"
     ],
+    [
+     "Shohei Ohtani",
+     "Ohtani"
+    ],
     "Natto",
     "Daikon",
+    "Naomi Osaka",
     [
      "Pickles",
      "Tsukemono"
     ],
+    "Umbrellas",
     "Ponzu",
+    [
+     "Denim",
+     "Japanese denim",
+     "Jeans"
+    ],
     "Mirin",
+    [
+     "Pearls",
+     "Cultured pearls",
+     "Mikimoto"
+    ],
     [
      "Panko",
      "Panko breadcrumbs"
     ],
     [
-     "Kewpie mayonnaise",
-     "Japanese mayonnaise"
+     "Kokeshi dolls",
+     "Kokeshi",
+     "Japanese dolls",
+     "Dolls"
     ],
+    [
+     "Kewpie mayonnaise",
+     "Japanese mayonnaise",
+     "Kewpie"
+    ],
+    "Yokai",
     [
      "Shiitake mushrooms",
      "Shiitake"
     ],
     "Yuzu",
+    [
+     "Autumn leaves",
+     "Koyo",
+     "Autumn colours"
+    ],
     "Dorayaki",
+    [
+     "Low birth rate",
+     "Falling birth rate"
+    ],
     "Castella",
+    [
+     "Suicide forest",
+     "Aokigahara"
+    ],
     "Ramune",
+    [
+     "Dolphin hunting",
+     "Taiji",
+     "The Cove"
+    ],
     [
      "Calpis",
      "Calpico"
     ],
+    [
+     "Square watermelons",
+     "Square watermelon"
+    ],
     "Pocari Sweat",
+    "Expensive fruit",
     [
      "Umeshu",
      "Plum wine"
     ],
     "Shochu",
+    [
+     "QR codes",
+     "QR code"
+    ],
     "Hojicha",
+    [
+     "Calculators",
+     "Pocket calculators"
+    ],
     "Sencha",
+    "Stationery",
     "Genmaicha",
+    [
+     "Arcades",
+     "Amusement arcades",
+     "Game centres"
+    ],
     [
      "Coffee in cans",
      "Canned coffee"
     ],
+    [
+     "Rickshaws",
+     "Rickshaw"
+    ],
     "Omakase",
+    [
+     "Tokyo Metro",
+     "Tokyo subway",
+     "Tokyo Underground"
+    ],
     "Kaiseki",
     [
      "Whale meat",
      "Whaling"
     ],
+    [
+     "Small apartments",
+     "Tiny apartments",
+     "Tiny flats"
+    ],
     "Nissin",
+    "Squat toilets",
     "Kikkoman",
+    "No tipping",
     [
      "Ajinomoto",
      "MSG"
     ],
+    [
+     "Slurping noodles",
+     "Slurping"
+    ],
     "Umami",
+    "Slippers",
     "Lawson",
+    "Business cards",
     "Konami",
     "Capcom",
+    [
+     "Rabbit Island",
+     "Okunoshima"
+    ],
     "Resident Evil",
+    "Kyoto Protocol",
     "Kaiju",
+    "Olympus",
     [
      "Monkey",
      "Monkey Magic"
     ],
+    "Bridgestone",
     "Hatsune Miku",
+    "Epson",
     "Vocaloid",
+    "Sanyo",
     "Idols",
     "Koto",
+    "JVC",
     "Shamisen",
+    "Fujitsu",
     "Bunraku",
+    "Isuzu",
     "Enka",
+    "Daihatsu",
     [
      "Haruki Murakami",
      "Murakami"
     ],
+    "Makita",
     "The Tale of Genji",
+    "Yonex",
     [
      "Matsuo Basho",
      "Basho"
     ],
     "Tabi",
-    "Lolita fashion",
-    "Ring",
+    "Mizuno",
+    [
+     "Lolita fashion",
+     "Lolita"
+    ],
+    "Datsun",
+    [
+     "Ring",
+     "Ringu"
+    ],
+    "Issey Miyake",
     "Rashomon",
+    "Comme des Garçons",
     [
      "Pottery",
      "Ceramics",
      "Japanese pottery"
     ],
+    "Kenzo",
     "Lacquerware",
     "Hinamatsuri",
+    [
+     "Bape",
+     "A Bathing Ape"
+    ],
     "Mountains",
+    "Onitsuka Tiger",
     [
      "Chrysanthemum",
      "Chrysanthemums"
     ],
+    [
+     "Nintendo Wii",
+     "Wii"
+    ],
     "Bamboo",
+    "Nintendo DS",
     [
      "Akita",
      "Akita dog"
     ],
+    "Metal Gear Solid",
     "Japanese macaque",
+    "Tekken",
     [
      "Tanuki",
      "Raccoon dog"
     ],
-    "Bushido",
+    [
+     "Bushido",
+     "Way of the warrior"
+    ],
+    "Gran Turismo",
     [
      "Tokugawa Ieyasu",
      "Tokugawa"
     ],
+    "Elden Ring",
     "Oda Nobunaga",
+    "Animal Crossing",
     "Toyotomi Hideyoshi",
+    "Kirby",
     [
      "Tokugawa shogunate",
      "Edo period"
     ],
+    [
+     "Shigeru Miyamoto",
+     "Miyamoto"
+    ],
     "Edo",
+    "Hideo Kojima",
     "Meiji Restoration",
     "Meiji",
+    [
+     "Takeshi Kitano",
+     "Beat Takeshi"
+    ],
     "Russo-Japanese War",
+    "Ken Watanabe",
     [
      "Shinzo Abe",
      "Abe"
     ],
+    "Ryuichi Sakamoto",
     [
      "Public baths",
      "Sento"
     ],
+    [
+     "Japanese pancakes",
+     "Souffle pancakes",
+     "Fluffy pancakes"
+    ],
     "Innovation",
+    "Bubble economy",
     "Semiconductors",
+    "Obon",
     "Citizen",
     "Pioneer",
+    "Golden Week",
     "Drifting",
+    [
+     "Sapporo Snow Festival",
+     "Snow festival"
+    ],
     "Suzuka",
+    "Coming of Age Day",
     [
      "Japan Airlines",
      "JAL"
     ],
+    [
+     "Naked festival",
+     "Hadaka Matsuri"
+    ],
     "J.League",
+    "Haneda Airport",
     "Football",
+    "Narita Airport",
     "Rugby",
     [
      "Nagano",
      "Nagano Olympics"
     ],
+    "Kanazawa",
     "Swimming",
+    "Lake Biwa",
     "Keirin",
+    "Naoshima",
     "Kyudo",
+    "Mount Aso",
     "Table tennis",
+    "Iwo Jima",
     "Volleyball",
+    "Architecture",
     [
      "Wrestling",
      "New Japan Pro-Wrestling"
     ],
     "Hakuho",
+    "Go",
     "Shogi",
+    "Hanafuda",
     "Nagoya",
+    [
+     "Taiko drums",
+     "Taiko",
+     "Drums"
+    ],
     "Fukuoka",
+    [
+     "Japanese maple",
+     "Maples",
+     "Acer"
+    ],
     "Sendai",
+    [
+     "Hornets",
+     "Giant hornets",
+     "Japanese giant hornet"
+    ],
     "Takayama",
+    [
+     "Expo 2025",
+     "Osaka Expo"
+    ],
     "Shirakawa-go",
     "Kyushu",
+    "SoftBank",
     "Shikoku",
+    "Mechanical pencils",
     "Honshu",
+    "Kappa",
     "Yakushima",
     "Iriomote",
     "Aomori",

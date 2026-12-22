@@ -11592,7 +11592,11 @@
    ],
    "text": "Name an app or service used for video calls (past or present)",
    "answers": [
-    "Zoom",
+    [
+     "Zoom",
+     "Zoom Workplace",
+     "Zoom Meetings"
+    ],
     "Skype",
     [
      "Microsoft Teams",
@@ -11606,7 +11610,8 @@
     "WhatsApp",
     [
      "Webex",
-     "cisco webex"
+     "cisco webex",
+     "Cisco Spark"
     ],
     [
      "Messenger",
@@ -11615,7 +11620,10 @@
      "Facebook Messenger Rooms"
     ],
     "Discord",
-    "Slack",
+    [
+     "Slack",
+     "Slack huddle"
+    ],
     "Jitsi",
     "GoToMeeting",
     "Houseparty",
@@ -11631,7 +11639,10 @@
     "Omegle",
     "Chatroulette",
     "Snapchat",
-    "Viber",
+    [
+     "Viber",
+     "Rakuten Viber"
+    ],
     [
      "Google Duo",
      "duo"
@@ -11639,7 +11650,8 @@
     [
      "Google Hangouts",
      "hangouts",
-     "google+ hangouts"
+     "google+ hangouts",
+     "Google+"
     ],
     "BlueJeans",
     "Signal",
@@ -11650,7 +11662,10 @@
      "Whereby",
      "appear.in"
     ],
-    "Tango",
+    [
+     "Tango",
+     "Tango Live"
+    ],
     "Lifesize",
     [
      "Join.me",
@@ -11672,14 +11687,18 @@
     [
      "Lync",
      "microsoft lync",
-     "Skype for Business"
+     "Skype for Business",
+     "Office Communicator",
+     "Microsoft Office Communicator"
     ],
     "ooVoo",
     "Camfrog",
     "Paltalk",
     [
      "AIM",
-     "aol instant messenger"
+     "aol instant messenger",
+     "AOL",
+     "AOL Messenger"
     ],
     [
      "Google Talk",
@@ -11694,10 +11713,17 @@
     "RingCentral",
     "8x8",
     "Adobe Connect",
+    [
+     "X",
+     "Twitter"
+    ],
     "imo",
     "Botim",
     "Glide",
-    "KakaoTalk",
+    [
+     "KakaoTalk",
+     "Kakao"
+    ],
     "DingTalk",
     [
      "Facebook Portal",
@@ -11709,6 +11735,7 @@
      "microsoft netmeeting"
     ],
     "CU-SeeMe",
+    "Bumble",
     "iChat",
     "Tinychat",
     "Stickam",
@@ -11720,6 +11747,7 @@
     ],
     "Around",
     "Pexip",
+    "Tinder",
     "StarLeaf",
     "Vidyo",
     [
@@ -11734,6 +11762,11 @@
      "feishu"
     ],
     "Zalo",
+    [
+     "Attend Anywhere",
+     "NHS Near Me",
+     "Near Me"
+    ],
     "Wire",
     "Element",
     "Threema",
@@ -11749,7 +11782,10 @@
     [
      "Echo Show",
      "alexa calling",
-     "drop in"
+     "drop in",
+     "Alexa",
+     "Amazon Alexa",
+     "Amazon Echo"
     ],
     "Jami",
     "Livestorm",
@@ -11765,55 +11801,88 @@
     "AnyMeeting",
     "ClickMeeting",
     "GoToWebinar",
+    "Purple Visits",
     "Zoho Cliq",
     [
      "Workplace",
      "workplace from meta"
     ],
     "Flock",
+    "Badoo",
     "aMSN",
     "Alfaview",
     "BiP",
+    "Hinge",
     "Ekiga",
     "Empathy",
     "Fuze",
+    [
+     "Doxy.me",
+     "Doxy"
+    ],
     "Galene",
     "Gizmo5",
     [
      "HCL Sametime",
      "Sametime"
     ],
+    [
+     "Nextcloud Talk",
+     "Nextcloud"
+    ],
     "Libon",
     "Linphone",
     "MeBeam",
     "Nefsis",
+    "Rocket.Chat",
     "Rounds",
     "Scopia",
     "SightSpeed",
+    "Kumospace",
     "Tandberg",
     "TeamTalk",
     "ToTok",
+    [
+     "Messenger Kids",
+     "Facebook Messenger Kids"
+    ],
     "Tox",
     "Truphone",
     "VSee",
+    [
+     "Xbox Kinect",
+     "Kinect",
+     "Video Kinect"
+    ],
     "Voxeet",
     "RingID",
     "Radvision",
+    [
+     "Google Nest Hub",
+     "Nest Hub",
+     "Google Nest"
+    ],
     "Avaya",
     "Accurx",
     [
      "OpenMeetings",
      "Apache OpenMeetings"
     ],
+    "PictureTel",
     "Mattermost",
     "Facebook",
     "Highfive",
+    [
+     "Skype Qik",
+     "Qik"
+    ],
     [
      "Cisco TelePresence",
      "TelePresence"
     ],
     "GoTo",
     "iMeet",
+    "Windows Messenger",
     "Wickr",
     "Session",
     "TokBox",
@@ -11821,7 +11890,6 @@
     "Trillian",
     "Pidgin",
     "SOMA",
-    "Tango Live",
     "Wengo"
    ]
   },

@@ -732,26 +732,52 @@
     "Tart Apple",
     "Cracked Pot",
     "Chipped Pot",
-    "Linking Cord",
+    [
+     "Linking Cord",
+     "Link Cable"
+    ],
     "Black Augurite",
     "Peat Block",
     "Auspicious Armor",
     "Malicious Armor",
     "Strawberry Sweet",
+    "Sun Shard",
     "Syrupy Apple",
     "Galarica Cuff",
+    "Moon Shard",
     "Leader's Crest",
     "Metal Alloy",
+    [
+     "Magnetic Lure Module",
+     "Magnetic Lure"
+    ],
     "Galarica Wreath",
     "Unremarkable Teacup",
+    [
+     "Mossy Lure Module",
+     "Mossy Lure"
+    ],
     "Scroll of Darkness",
     "Masterpiece Teacup",
+    [
+     "Glacial Lure Module",
+     "Glacial Lure"
+    ],
     "Scroll of Waters",
     "Gimmighoul Coin",
+    [
+     "Rainy Lure Module",
+     "Rainy Lure"
+    ],
     "Love Sweet",
     "Berry Sweet",
+    [
+     "Candy",
+     "Pokémon GO Candy"
+    ],
     "Star Sweet",
     "Clover Sweet",
+    "Exp. Candy",
     "Flower Sweet",
     "Ribbon Sweet",
     "Sinnoh Stone",
@@ -2486,13 +2512,18 @@
     ],
     [
      "Donkey Kong Country",
-     "DKC"
+     "DKC",
+     "Donkey Kong"
     ],
     [
      "The Legend of Zelda: A Link to the Past",
      "A Link to the Past",
      "Link to the Past",
-     "Zelda A Link to the Past"
+     "Zelda A Link to the Past",
+     "Zelda",
+     "The Legend of Zelda",
+     "Zelda 3",
+     "ALttP"
     ],
     [
      "Street Fighter II: The World Warrior",
@@ -2507,7 +2538,8 @@
     ],
     [
      "Star Fox",
-     "Starfox"
+     "Starfox",
+     "Starwing"
     ],
     [
      "Super Mario World 2: Yoshi's Island",
@@ -8609,36 +8641,112 @@
    ],
    "text": "Name a game mode in Overwatch or Overwatch 2",
    "answers": [
-    "Quick Play",
-    "Competitive",
-    "Escort",
-    "Control",
+    [
+     "Quick Play",
+     "QP",
+     "Unranked"
+    ],
+    [
+     "Competitive",
+     "Comp",
+     "Ranked",
+     "Competitive Play"
+    ],
+    [
+     "Escort",
+     "Payload"
+    ],
+    [
+     "Control",
+     "King of the Hill",
+     "KOTH"
+    ],
     "Hybrid",
     "Arcade",
     "Push",
-    "Assault",
-    "Deathmatch",
+    [
+     "Assault",
+     "2CP"
+    ],
+    "No Limits",
+    [
+     "Deathmatch",
+     "FFA",
+     "Free for all"
+    ],
     [
      "Capture the Flag",
      "CTF"
     ],
-    "Team Deathmatch",
+    "Role Queue",
+    [
+     "Team Deathmatch",
+     "TDM"
+    ],
     "Custom Games",
+    [
+     "Practice Range",
+     "Training Range"
+    ],
     "Flashpoint",
     "Clash",
     "Elimination",
+    "Low Gravity",
+    [
+     "Limited Duel",
+     "1v1 Limited Duel",
+     "1v1 Duel"
+    ],
     "Mystery Heroes",
+    "Bounty Hunter",
+    [
+     "CTF Blitz",
+     "Capture the Flag Blitz"
+    ],
+    [
+     "Mei's Snowball Offensive",
+     "Snowball Offensive"
+    ],
     [
      "Lúcioball",
      "Lucioball"
+    ],
+    "Snowball Deathmatch",
+    [
+     "Yeti Hunter",
+     "Yeti Hunt"
     ],
     [
      "Junkenstein's Revenge",
      "Junkenstein"
     ],
+    [
+     "Winston's Beach Volleyball",
+     "Beach Volleyball"
+    ],
+    "Lúcioball Remix",
     "Total Mayhem",
+    "Anima Strike",
+    "6v6",
+    "Open Queue",
     "Stadium",
+    [
+     "Uprising",
+     "Overwatch Archives",
+     "Archives"
+    ],
+    "Retribution",
     "Hero Mastery",
+    "Storm Rising",
+    [
+     "Practice vs AI",
+     "Vs AI"
+    ],
+    [
+     "Story Missions",
+     "Invasion",
+     "PvE"
+    ],
     "Mystery Duel",
     "Overwatch Classic"
    ]
@@ -14896,7 +15004,8 @@
    "answers": [
     [
      "Sargeras",
-     "Avatar of Sargeras"
+     "Avatar of Sargeras",
+     "Dark Titan"
     ],
     [
      "C'Thun",
@@ -14910,7 +15019,11 @@
      "N'Zoth",
      "Nzoth"
     ],
-    "Azeroth",
+    [
+     "Azeroth",
+     "World-soul",
+     "The Final Titan"
+    ],
     [
      "Aman'Thul",
      "Amanthul"
@@ -14921,7 +15034,10 @@
     "Golganneth",
     "Aggramar",
     "Argus",
-    "Pantheon",
+    [
+     "Pantheon",
+     "Pantheon of Order"
+    ],
     "Loken",
     "Thorim",
     "Freya",
@@ -14932,7 +15048,8 @@
     [
      "Ra-den",
      "Ra",
-     "Keeper Ra"
+     "Keeper Ra",
+     "Highkeeper Ra"
     ],
     "Algalon",
     [
@@ -14940,24 +15057,66 @@
      "Yshaarj"
     ],
     "G'huun",
+    "Norushen",
+    "MOTHER",
     "Archaedas",
+    "Auriaya",
+    "Kologarn",
     "Ironaya",
+    "Rajh",
+    "Isiset",
     "Eyir",
+    "Ammunae",
+    "Setesh",
     "Helya",
+    "Anraphet",
+    "Maiden of Virtue",
     [
      "The Keepers",
      "Titanic Watchers",
      "Watchers"
     ],
+    "Taloc",
+    [
+     "Hezrel",
+     "Titan Keeper Hezrel"
+    ],
     [
      "Titan-forged",
      "Titanforged"
     ],
+    "K'aresh",
+    "Amitus",
     "Earthen",
+    "Anubisath",
+    [
+     "Iron Dwarf",
+     "Iron Dwarves"
+    ],
     "Il'gynoth",
+    [
+     "Trogg",
+     "Stone Trogg"
+    ],
+    [
+     "Giants",
+     "Sea Giant",
+     "Stone Giant",
+     "Frost Giant",
+     "Storm Giant"
+    ],
     "Sha",
+    "Valarjar",
+    "Val'kyr",
+    [
+     "Dragons",
+     "Dragonflights"
+    ],
     "Mechagnome",
+    "Aedis",
+    "Tarneth",
     "Tol'vir",
+    "Nablya",
     "Vrykul",
     "Mogu"
    ]
