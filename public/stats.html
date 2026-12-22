@@ -25,6 +25,14 @@
     th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--line); }
     th:first-child, td:first-child { text-align: left; }
     th { color: var(--muted); font-weight: 600; font-size: .85rem; }
+    input, button { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; min-height: 44px; }
+    button { background: var(--card); font-weight: 700; cursor: pointer; }
+    button.go { background: var(--you); color: #1b1024; border-color: transparent; }
+    :focus-visible { outline: 2px solid var(--you); outline-offset: 2px; }
+    #find { width: 100%; margin: 8px 0; }
+    .player { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .player > div { flex: 1 1 200px; min-width: 0; overflow-wrap: anywhere; }
+    .player input { flex: 1 1 160px; min-width: 0; }
     .bar { height: 8px; background: var(--you); border-radius: 4px; min-width: 2px; }
   </style>
 </head>
@@ -66,6 +74,11 @@
   out.innerHTML = `
     <h2>Players (solo and daily)</h2>
     <div class="grid">${card(d.players.today, 'today')}${card(d.players.week, 'last 7 days')}${card(d.players.month, 'last 30 days')}${card(d.players.all, 'all time')}</div>
+    <h2>Leaderboard names</h2>
+    <p class="muted" style="margin:0">Change a name and it stays locked on every leaderboard and league until you unlock it. Each device is its own player.</p>
+    <input id="find" type="search" maxlength="16" placeholder="Search names" aria-label="Search leaderboard names" autocomplete="off">
+    <p class="muted" id="pnote" role="status" style="margin:0"></p>
+    <div id="players"></div>
     <h2>Answers played</h2>
     <div class="grid">${card(d.answers.today, 'today')}${card(d.answers.all, 'all time')}${card(d.leaderboardScores, 'leaderboard scores')}</div>
     <h2>Accounts</h2>
@@ -79,6 +92,57 @@
     <table><tr><th>Day</th><th>Players</th><th>Answers</th><th style="width:30%"></th></tr>
       ${d.days.map(x => `<tr><td>${x.day}</td><td>${n(x.players)}</td><td>${n(x.answers)}</td><td><div class="bar" style="width:${Math.round(100 * x.players / max)}%"></div></td></tr>`).join('')}
     </table>`;
+
+  // Leaderboard names: search, change (which locks the name) and unlock.
+  const find = document.getElementById('find'), list = document.getElementById('players'), note = document.getElementById('pnote');
+  const headers = { 'Content-Type': 'application/json', ...(session ? { 'X-Session': session } : {}) };
+  let players = [], asked = 0;
+  const row = (p, i) => `<div class="player" data-i="${i}"><div><b>${esc(p.name)}</b>${p.locked ? ` 🔒<br><span class="muted">own name: ${esc(p.own)}</span>` : ''}<br>
+    <span class="muted">last score ${n(p.total)} · ${new Date(p.ts * 1000).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })} · ${n(p.games)} game${p.games === 1 ? '' : 's'}</span></div>
+    <button data-do="edit">Change</button>${p.locked ? '<button data-do="unlock">Unlock</button>' : ''}</div>`;
+  const load = async () => {
+    const mine = ++asked;
+    let r;
+    try { r = await fetch('/api/owner/players?find=' + encodeURIComponent(find.value.trim()), { headers, credentials: 'same-origin' }); } catch { }
+    if (mine !== asked) return;   // a newer search is on its way
+    if (!r || !r.ok) { note.textContent = 'Could not load the names. Try again.'; return; }
+    const got = await r.json();
+    if (mine !== asked) return;
+    players = got.players;
+    note.textContent = !got.count ? 'No names found.' : got.count > players.length ? `Showing the latest ${players.length} of ${n(got.count)}. Search to find others.` : '';
+    list.innerHTML = players.map(row).join('');
+  };
+  const save = async (p, change, btn) => {
+    btn.disabled = true;
+    let r, err = 'Could not save. Try again.';
+    try {
+      r = await fetch('/api/owner/rename', { method: 'POST', headers, credentials: 'same-origin', body: JSON.stringify({ cid: p.cid, ...change }) });
+      if (!r.ok) err = (await r.json()).error || err;
+    } catch { }
+    if (!r || !r.ok) { btn.disabled = false; note.textContent = err; return; }
+    await load();
+    note.textContent = change.unlock ? `Unlocked. They're back to ${p.own}.` : `Saved. ${p.name} now shows as ${change.name}.`;
+  };
+  let wait;
+  find.addEventListener('input', () => { clearTimeout(wait); wait = setTimeout(load, 250); });
+  list.addEventListener('click', e => {
+    const btn = e.target.closest('button'), el = e.target.closest('.player');
+    if (!btn || !el) return;
+    const p = players[el.dataset.i], act = btn.dataset.do;
+    if (act === 'unlock') return save(p, { unlock: true }, btn);
+    if (act === 'cancel') { el.outerHTML = row(p, el.dataset.i); return; }
+    if (act !== 'edit') return;
+    el.innerHTML = `<input maxlength="16" value="${esc(p.name)}" aria-label="New name for ${esc(p.name)}" autocomplete="off"><button class="go" data-do="save">Save</button><button data-do="cancel">Cancel</button>`;
+    el.querySelector('input').select();
+  });
+  const commit = el => {
+    const name = el.querySelector('input').value.trim().replace(/\s+/g, ' ');
+    if (!name) { note.textContent = 'Type a name first.'; return; }
+    save(players[el.dataset.i], { name }, el.querySelector('.go'));
+  };
+  list.addEventListener('click', e => { if (e.target.dataset.do === 'save') commit(e.target.closest('.player')); });
+  list.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('input')) commit(e.target.closest('.player')); });
+  load();
 })();
 </script>
 </body>

@@ -716,6 +716,7 @@ def open_db():
     DB.execute("CREATE TABLE IF NOT EXISTS leagues (code TEXT PRIMARY KEY, name TEXT, owner_cid TEXT, created INTEGER)")
     DB.execute("CREATE TABLE IF NOT EXISTS league_members (code TEXT, cid TEXT, name TEXT, joined INTEGER, PRIMARY KEY (code, cid))")
     DB.execute("CREATE INDEX IF NOT EXISTS league_members_cid ON league_members (cid)")
+    DB.execute("CREATE TABLE IF NOT EXISTS locked_names (cid TEXT PRIMARY KEY, name TEXT, ts INTEGER)")   # set by the owner on the stats page
     DB.execute("CREATE TABLE IF NOT EXISTS ref_codes (code TEXT PRIMARY KEY, cid TEXT UNIQUE, created INTEGER)")   # invite-a-friend links
     DB.execute("CREATE TABLE IF NOT EXISTS plus_trials (user_id INTEGER PRIMARY KEY, until INTEGER, code TEXT, created INTEGER)")   # code NULL: only sender rewards so far
     if "user_id" not in [r[1] for r in DB.execute("PRAGMA table_info(ref_codes)")]:   # the sender's account, for their own free month
@@ -2371,12 +2372,49 @@ def bump_streak(body):
     return {"n": n, "best": best, "last": last}
 
 
+def locked_names():
+    """{cid: name} the owner has set. Laid over a player's own name wherever boards show it; the own name stays stored."""
+    return dict(DB.execute("SELECT cid, name FROM locked_names").fetchall())
+
+
+def need_owner():
+    user = current_user()
+    if not user or user["email"] not in PLUS_EMAILS:
+        raise ApiError(404, "Not found")
+
+
+def owner_players(q):
+    """Leaderboard players for the owner's stats page, latest first, or those whose name holds the search."""
+    need_owner()
+    find, locks = clean_text(q.get("find"), 16).lower(), locked_names()
+    rows = DB.execute("SELECT cid, name, total, MAX(ts), COUNT(*) FROM scores GROUP BY cid ORDER BY MAX(ts) DESC").fetchall()
+    out = [{"cid": c, "name": locks.get(c, n), "own": n, "locked": c in locks, "total": t, "ts": ts, "games": g}
+           for c, n, t, ts, g in rows if find in n.lower() or find in locks.get(c, "").lower()]
+    return {"count": len(out), "players": out[:50]}
+
+
+def owner_rename(body):
+    """The owner sets a player's leaderboard name, which then sticks; "unlock" goes back to the player's own."""
+    need_owner()
+    cid = clean_cid(body.get("cid"))
+    if not DB.execute("SELECT 1 FROM scores WHERE cid = ?", (cid,)).fetchone():
+        raise ApiError(404, "That player isn't on the leaderboard")
+    if body.get("unlock"):
+        DB.execute("DELETE FROM locked_names WHERE cid = ?", (cid,))
+    else:
+        DB.execute("INSERT OR REPLACE INTO locked_names VALUES (?, ?, ?)", (cid, polite(body.get("name")), int(time.time())))
+    DB.commit()
+    return {"ok": True}
+
+
 def board_out(seed, cid="", size=10, members=None):
     """members: {cid: name} keeps only a league's players, under their league names."""
     seed = clean_seed(seed)
     rows = DB.execute("SELECT cid, name, total FROM scores WHERE seed = ? ORDER BY total DESC, ts ASC", (seed,)).fetchall()
     if members is not None:
         rows = [(c, members[c], t) for c, n, t in rows if c in members]
+    locks = locked_names()
+    rows = [(c, locks.get(c, n), t) for c, n, t in rows]
     top = [{"name": n, "total": t, "me": c == cid} for c, n, t in rows[:size]]
     mine = next((i for i, r in enumerate(rows) if r[0] == cid), None)
     if mine is not None and mine >= size:
@@ -2386,7 +2424,7 @@ def board_out(seed, cid="", size=10, members=None):
 
 def boards_out(seeds, cid):
     """Your challenges at a glance: for each seed, how many have played, who leads and where you stand."""
-    out = []
+    out, locks = [], locked_names()
     for seed in str(seeds).split(",")[:40]:
         try:
             seed = clean_seed(seed)
@@ -2395,7 +2433,7 @@ def boards_out(seeds, cid):
         rows = DB.execute("SELECT cid, name, total FROM scores WHERE seed = ? ORDER BY total DESC, ts ASC", (seed,)).fetchall()
         mine = next((i for i, r in enumerate(rows) if r[0] == cid), None)
         out.append({"seed": seed, "count": len(rows), "rank": mine + 1 if mine is not None else None,
-                    "lead": {"name": rows[0][1], "total": rows[0][2], "me": rows[0][0] == cid} if rows else None})
+                    "lead": {"name": locks.get(rows[0][0], rows[0][1]), "total": rows[0][2], "me": rows[0][0] == cid} if rows else None})
     return out
 
 
@@ -2464,6 +2502,9 @@ def period_board(days, cid, best, size=25, members=None):
         else:
             p["total"] += total
             p["ts"] = max(p["ts"], ts)
+    for c, name in locked_names().items():
+        if c in per:
+            per[c]["name"] = name
     order = sorted(per.items(), key=lambda kv: (-kv[1]["total"], kv[1]["ts"]))
     out = lambda c, p: {"name": p["name"], "total": p["total"], "me": c == cid, "days": p["days"], "day": p["day"]}
     top = [out(c, p) for c, p in order[:size]]
@@ -2570,7 +2611,9 @@ def league_cid(body):
 
 
 def league_members(code):
-    return DB.execute("SELECT cid, name FROM league_members WHERE code = ? ORDER BY joined, rowid", (code,)).fetchall()
+    locks = locked_names()
+    return [(c, locks.get(c, n)) for c, n in
+            DB.execute("SELECT cid, name FROM league_members WHERE code = ? ORDER BY joined, rowid", (code,))]
 
 
 def league_room(cid):
@@ -3386,6 +3429,8 @@ def api_get(path, q):
                 "streak": streak_for(user["id"]) if user else None, "today": datetime.date.today().isoformat()}
     if path == "/api/stats":
         return stats()
+    if path == "/api/owner/players":
+        return owner_players(q)
     if path == "/api/me/stats":
         return my_stats(q)
     if path == "/api/dailyboard":   # the Everything daily, for the leaderboard on the main menu: today, this week or all time
@@ -3492,6 +3537,8 @@ def api_post(path, body):
         return retire_override(body)
     if path == "/api/name":   # the page checks a name before the daily, so leaderboards get real, polite names
         return {"name": polite(body.get("name"))}
+    if path == "/api/owner/rename":
+        return owner_rename(body)
     if path == "/api/league/create":
         return league_create(body)
     if path == "/api/league/join":
